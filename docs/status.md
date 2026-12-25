@@ -2,13 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon is next; setup (phase 0) is done. Last build: none yet.
-- **Done:** Phase 0: repo wired, tools fetched (list in `AGENTS.md`), selfcheck passes on the original disc (boot, input, Lua), `tools/routes/boot.txt` goes from cold boot to the name-entry screen. The standalone PCSX2 boots the disc and takes keyboard input with `tools/emu-config/PCSX2.ini`.
-- **Next:** Phase 1. What setup saw on the disc:
-  - Raw MODE2/2352 single track, ISO9660, 287,289 sectors. `SYSTEM.CNF` boots `SLPS_201.87` (2,961,532 bytes, LBA 24).
-  - Archives: `SCENARIO.DAT` (6.5 MB, LBA 100040), `SOUND.DAT` (103208), `SYSTEM.DAT` (37 MB, 113580), `BATTLE.DAT` (126 MB, 131624), `EVENT.DAT` (151 MB, 193070), `PCM.DAT` (267957). `DUMMY.DAT` (201 MB, 1736) is probably padding: a candidate for growth space, not checked.
-  - Engine is RenderWare. The only movie file is `RWSPLASH.PSS` (the RenderWare logo).
-  - Title, NEW GAME/LOAD GAME/CONFIG and BEGINNER/NORMAL are already English graphics. The name-entry screen is Japanese (kana grid, かな/カナ/英数 tabs).
-  - Archive format, compression, text encoding: not looked at. Compare with `../black-matrix-en/docs/re/` first (same developer).
-- **Open bugs:** none
+- **Phase:** 2. Debug tool is next; phases 0-1 are done. Last build: none yet.
+- **Done:** Phase 0: repo wired, tools fetched (list in `AGENTS.md`), `tools/routes/boot.txt` goes from cold boot to name entry. Phase 1: recon in `docs/re/` (archives, script VM, encoding, font, graphics-text list), checked by `tests/test_recon.py`. No earlier English patch found (one web search).
+- **Next:** Phase 2, a warp/debug tool: find how the game picks a `PSI3` script (SCENARIO.DAT entry) and event/battle, via the VM at 0x19d620 and the script-slot base 0x2f37f0 (see `docs/re/script.md`), with Lua in pcsx2-headless.
+  - Later phases: opcode signatures for extraction (phase 4); VWF, as text is 2 bytes per full-width cell (phase 5); texture dictionaries not surveyed (`docs/re/graphics.md`).
+- **Open bugs:** none (original game: 核 and 評 have no glyph, `docs/re/font.md`)
 - **Waiting on the user:** nothing
