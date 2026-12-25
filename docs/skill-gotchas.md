@@ -9,3 +9,7 @@
 - setup.md: `emu.py --selfcheck` at its default 900 frames fails on PS2 games with long logos (input not live yet); pass `--frames` at the title screen.
 - setup.md: portable PCSX2 = empty `portable.ini` beside the exe plus `inis/PCSX2.ini` with `SetupWizardIncomplete = false`; the template `.gitignore` ignores `tools/emu-config/` until `!tools/emu-config/` is added.
 - SKILL.md / assets AGENTS.md.template: the commands use `$SKILL`, which `doctor.py` fails until a `SKILL="$(python tools/skill.py)"` line is added.
+- fonts / pipeline.md §Fonts: Liberation Sans Narrow 1.07.x is NOT OFL (GPL 2 + embedding exception, only Liberation 2.x is OFL and it has no Narrow). Several sister repos list it as OFL. Read the licence file, not the table you copy from.
+- emulator-qa.md §pcsx2-headless: `emu.py` waits silently for one of 8 slots shared by every repo on the machine; a wrapper's `timeout` then kills runs that never started. Look at the process list before calling a run slow.
+- pipeline.md §Marker: use text of odd and even length in every box; a one-letter last unit showed a renderer bug that full-width rulers hid.
+- pipeline.md §Marker: grep for `memcpy` callers among the functions that use each string: strings glued from fixed-size pieces break with any new encoding.

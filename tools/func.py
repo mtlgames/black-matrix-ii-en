@@ -14,6 +14,21 @@ import elfsym
 GP = 0x2d4d70  # replaced below from the _gp symbol
 
 
+REG = ('zero at v0 v1 a0 a1 a2 a3 t0 t1 t2 t3 t4 t5 t6 t7 '
+       's0 s1 s2 s3 s4 s5 s6 s7 t8 t9 k0 k1 gp sp fp ra').split()
+
+
+def r5900(w):
+    """The EE-only instructions capstone reads as something else: lq, sq and paddub (the compiler's register move)."""
+    op, rs, rt, rd = w >> 26, REG[w >> 21 & 31], REG[w >> 16 & 31], REG[w >> 11 & 31]
+    if op in (0x1e, 0x1f):
+        imm = (w & 0xffff) - ((w & 0x8000) << 1)
+        return f"{'lq' if op == 0x1e else 'sq':8} ${rt}, {imm:#x}(${rs})"
+    if op == 0x1c and w & 0x7ff == 0x628:
+        return f"{'move':8} ${rd}, ${rs}" if rt == 'zero' else f"{'paddub':8} ${rd}, ${rs}, ${rt}"
+    return None
+
+
 def main(args):
     exe = disc.read('SLPS_201.87')
     syms = elfsym.symbols(exe)
@@ -36,6 +51,10 @@ def main(args):
         for off in range(0, size or 0x100, 4):
             a = addr + off
             word = exe[a - 0x100000 + 0x80:][:4]
+            ee = r5900(struct.unpack('<I', word)[0])
+            if ee:
+                print(f'{a:06x} {ee}')
+                continue
             ins = next(md.disasm(word, a), None)
             if not ins:
                 print(f'{a:06x} .word {struct.unpack("<I", word)[0]:08x}')

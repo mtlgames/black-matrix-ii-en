@@ -8,8 +8,9 @@ Fresh clone: `git config core.hooksPath tools/hooks`, then the `fetch_emu.py` ta
 SKILL="$(python tools/skill.py)"
 (or, in any shell, `python -X utf8 tools/sk.py <script>.py <args>` runs a skill script)
 
-- Build:    `python -X utf8 tools/build.py`        -> build/black_matrix_ii_en.bin + .cue (checks the dump against `rom.sha1` first; written in phase 3)
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Build:    `python -X utf8 tools/build.py`        -> build/black_matrix_ii_en.bin + .cue (checks the dump against `rom.sha1` first; `--text marker|ruler|torture|jp` = test builds, `tools/insert.py`)
+- Check:    `python -X utf8 tools/check.py`  (all tests; the pre-commit hook runs this). Widths: `python -X utf8 tools/lint_text.py` (pixels per box, `docs/boxes.tsv`)
+- Look around: `tools/debug/warm.py` (many scenes at once), `walk.py` (button presses with shots), `poke.lua`: `docs/re/debug.md` §Fast tours. Marker build check: `python -X utf8 tools/debug/marker_check.py`
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/black_matrix_ii_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (before phase 3: the .cue in `rom/`)
 - Warp:     `python -X utf8 $SKILL/scripts/emu.py <cue> --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 12000` (names: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - Scenes:   `python -X utf8 tools/debug/check.py [--rom <cue>]` -> states + proof shots in `work/states/` (~20 min). String viewer and save editor: `docs/re/debug.md`.

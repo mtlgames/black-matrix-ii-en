@@ -1,0 +1,41 @@
+# Widest line of each text box in screen pixels (640 x 448): measured with `tools/build.py --text ruler`, proved with
+# `--text marker` (the shots). wrap px: tools/lint_text.py checks the widths, the skill's boxes.py the rows and shots.
+# group	wrap	line_max	shot	note
+dialogue	px	369	work/qa/shots/box_dialogue.png	event window, 3 lines; the page arrow starts at 369
+dialogue_battle	px	337	work/qa/shots/box_dialogue_battle.png	battle window, 3 lines; the page arrow starts at 337
+choice	px	400	work/qa/shots/box_choice.png	the list cuts at 405
+caption_name	px	170	work/qa/shots/box_caption.png	right-aligned at x 192, plus a colon
+caption	px	380	work/qa/shots/box_caption.png	from x 208, 2 lines; the page arrow is on line 2
+narration	px	500	work/qa/shots/box_narration.png	the text raster is 512 wide
+narration_side	px	250	work/qa/shots/box_narration_side.png	from x 315-369, beside a portrait
+char_base	px	160	work/qa/shots/box_char_base.png	narrowest of status plate, battle plate, unit list and save list
+char_rename	px	160	work/qa/shots/box_char_base.png	replaces a char_base name
+weapon_name	px	212	work/qa/shots/box_weapon_name.png	narrowest of status plate, item list and shop list
+armor_name	px	212	work/qa/shots/box_weapon_name.png	the line under the weapon, same plates and lists
+accessory_name	px	212	work/qa/shots/box_accessory.png	same plates and lists as weapon_name
+item_name	px	212	work/qa/shots/box_item_name.png	shop list
+skill_name	px	200	work/qa/shots/box_skill_desc.png	the BP cost starts at 205
+accessory_desc1	px	235	work/qa/shots/box_accessory.png	left panel
+accessory_desc2	px	235	work/qa/shots/box_accessory.png	left panel
+item_desc1	px	235	work/qa/shots/box_item_name.png	left panel
+item_desc2	px	235	work/qa/shots/box_item_name.png	left panel
+item_desc3	px	235	work/qa/shots/box_item_name.png	left panel
+skill_desc1	px	235	work/qa/shots/box_skill_desc.png	right panel
+skill_desc2	px	235	work/qa/shots/box_skill_desc.png	right panel
+skill_desc3	px	235	work/qa/shots/box_skill_desc.png	right panel
+skill_desc4	px	235	work/qa/shots/box_skill_desc.png	right panel, gold line (spells; others show skill_need there)
+skill_need	px	212	work/qa/shots/box_skill_desc.png	right panel, gold line; the level digit follows
+range	px	90	work/qa/shots/box_range.png	pieces of a line, numbers between them: piece + number + piece + number fit 235
+school_name	px	105	work/qa/shots/box_school.png	experience starts at 108
+school_help	px	235	work/qa/shots/box_school.png	left panel, 3 lines
+equip_none	px	212	work/qa/shots/box_weapon_name.png	same plate as weapon_name
+history_left	px	190	work/qa/shots/box_history.png	a number of up to 4 digits follows
+history_right	px	190	work/qa/shots/box_history.png	a number of up to 4 digits follows
+message	px	475	work/qa/shots/box_message.png	large message box, 3 lines
+yes_no	px	290	work/qa/shots/box_message.png	choice bar of the message box
+help	px	475	work/qa/shots/box_help.png	message box, 3 lines
+save_point	px	213	work/qa/shots/box_save_point.png	the pieces joined: Chapter + numeral + place + number
+battle_command	px	200	work/qa/shots/box_battle_command.png	plate at the top left, centred
+battle_report	px	475	work/qa/shots/box_battle_report.png	message box
+cult_result	px	475	work/qa/shots/box_cult_result.png	message box
+config_help	px	490	work/qa/shots/box_config_help.png	the panel is 539 wide, the text raster 512

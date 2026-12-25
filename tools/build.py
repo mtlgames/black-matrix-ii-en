@@ -1,9 +1,10 @@
 """build.py: unpack and rebuild Black/Matrix II (SLPS-20187) with mkpsxiso.
 
 `python -X utf8 tools/build.py` -> build/black_matrix_ii_en.bin + .cue
-Checks rom.sha1 first. In phase 3 the build is byte-identical to the original dump.
+Checks rom.sha1 first. `--text marker|ruler` make the test builds; `--text jp` rebuilds the original byte for byte.
 """
 import argparse
+import functools
 import os
 import subprocess
 import sys
@@ -16,6 +17,7 @@ if str(ROOT / "tools") not in sys.path:
 
 import check_rom  # noqa: E402
 import dat  # noqa: E402
+import insert  # noqa: E402
 
 ORIG_BIN = ROOT / "rom" / "Black-Matrix II (Japan).bin"
 MKPSXISO_DIR = ROOT / "tools" / "mkpsxiso" / "mkpsxiso-2.30-win64"
@@ -74,8 +76,11 @@ def main():
     ap.add_argument("--out-dir", type=Path, default=DEFAULT_OUT, help="output directory (default: build/)")
     ap.add_argument("--name", default=DEFAULT_NAME, help="output base name (default: black_matrix_ii_en)")
     ap.add_argument("--repack-dats", action="store_true", help="recursively unpack and repack all .DAT archives")
+    ap.add_argument("--text", choices=("en", "marker", "ruler", "torture", "jp"), default="en",
+                    help="what to insert (tools/insert.py); jp = the untouched disc")
     args = ap.parse_args()
-    out_bin, out_cue = build(out_dir=args.out_dir, name=args.name, repack_dats=args.repack_dats)
+    patch_fn = None if args.text == "jp" else functools.partial(insert.apply, mode=args.text)
+    out_bin, out_cue = build(out_dir=args.out_dir, name=args.name, patch_fn=patch_fn, repack_dats=args.repack_dats)
     print(f"built {out_bin} + {out_cue}")
 
 

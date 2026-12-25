@@ -23,3 +23,9 @@
 
 ## Not covered yet
 Narration/caption boxes in the viewer; shop buy/sell detail, level-up, game over, total battle report, staff roll scenes.
+
+## Fast tours (phase 5)
+- `tools/debug/warm.py IMAGE.cue OUTDIR SCENE...`: one shared boot, then all warps at once from its state; `OUTDIR/<scene>/final.png` and `scene.p2s`. The states are for that build only. Title-menu scenes (`config`, `load`, `title`) need the cold boot: use `camp_config`, `camp_load`.
+- `tools/debug/walk.py IMAGE.cue OUTDIR "NAME=STATE.p2s: circle down ..."`: presses from such a state, a shot after each, one sheet per walk.
+- `tools/debug/poke.lua` (`walk.py --script ... --var`): blood counter, battle questions/reports, spell range lines, without a playthrough. Blood = 0x2f5d18 (`PsiRegister`+8).
+- Other projects' emulators share the 8 `emu.py` slots: a run can wait in the queue for minutes.

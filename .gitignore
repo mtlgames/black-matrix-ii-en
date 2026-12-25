@@ -19,6 +19,7 @@ tools/*/
 *.nds
 *.iso
 *.bin
+!asm/latin.bin
 *.cue
 *.sav
 *.srm
