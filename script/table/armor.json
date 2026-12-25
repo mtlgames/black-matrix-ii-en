@@ -246,7 +246,7 @@
    "off": 816,
    "max": 20,
    "jp": "クロスアーマー",
-   "en": "Cross Armor"
+   "en": "Cloth Armor"
   },
   {
    "id": "armor:8.desc1",
@@ -867,7 +867,7 @@
    "off": 3116,
    "max": 20,
    "jp": "ピロスアーマー",
-   "en": "Pyrrhus Armor"
+   "en": "Pilos Armor"
   },
   {
    "id": "armor:31.desc1",

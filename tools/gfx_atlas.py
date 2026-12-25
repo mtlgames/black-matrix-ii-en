@@ -470,7 +470,9 @@ SPEAKERS = ('Vidia|Gilvise|Jenarose|Parge|Uni|Forester|Deel|Phyllis|Ridiel|Angel
 
 def speakers(im, n, all4):
     a = np.asarray(im).copy()
-    tiles = np.concatenate([np.asarray(p)[:256, :192, :3].reshape(8, 32, 192, 3) for p in all4])[:31].astype(np.int32)
+    tiles = np.concatenate([np.asarray(p)[:256, :192].reshape(8, 32, 192, 4) for p in all4])[:31]
+    alpha = tiles[..., 3].min(0)  # opaque in every tile = the bar; the portrait shows through the rest
+    tiles = tiles[..., :3].astype(np.int32)
     red = tiles[..., 0] - tiles[..., 2]
     back = np.zeros((32, 192, 3), np.uint8)
     strong = (red > 24) & (tiles[..., 0] < 170)
@@ -485,7 +487,7 @@ def speakers(im, n, all4):
         t, b = ink_box(fit('H', NARROW, [23], 99))
         ink = Image.new('L', (192, 32))
         ink.paste(m, (94 - m.width // 2, 15 - (t + b) // 2), m)
-        plate = np.dstack([back, np.full((32, 192), 255, np.uint8)])
+        plate = np.dstack([back, alpha])
         a[32 * i:32 * i + 32, :192] = draw(plate, ink, (236, 236, 236), (150, 150, 150), 'sans', 2)
     return Image.fromarray(a)
 

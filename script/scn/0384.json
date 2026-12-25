@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今度こそ",
-   "en": "This time, my mark as an angel..."
+   "en": "This time, I will prove to you..."
   },
   {
    "id": "s0384:00b8e",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "証明して見せます{ext1}",
-   "en": "...I will prove it, you'll see!!"
+   "en": "...that I am truly an angel!!"
   },
   {
    "id": "s0384:00bc6",
@@ -528,7 +528,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "翼こそ持ってはいないが",
-   "en": "I may have no wings, but the mark of an angel..."
+   "en": "I may have no wings, but here and now..."
   },
   {
    "id": "s0384:00c2c",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここで証明します{ext1}",
-   "en": "...I will prove it here!!"
+   "en": "...I will prove that I am an angel!!"
   },
   {
    "id": "s0384:00c78",
@@ -738,7 +738,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今度こそ",
-   "en": "This time, my mark as an angel..."
+   "en": "This time, I will prove to you..."
   },
   {
    "id": "s0384:01112",
@@ -752,7 +752,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "証明して見せます{ext1}",
-   "en": "...I will prove it, you'll see!!"
+   "en": "...that I am truly an angel!!"
   },
   {
    "id": "s0384:0114a",
@@ -766,7 +766,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "翼こそ持ってはいないが",
-   "en": "I may have no wings, but the mark of an angel..."
+   "en": "I may have no wings, but here and now..."
   },
   {
    "id": "s0384:011b0",
@@ -780,7 +780,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここで証明します{ext1}",
-   "en": "...I will prove it here!!"
+   "en": "...I will prove that I am an angel!!"
   },
   {
    "id": "s0384:011fc",
@@ -1522,7 +1522,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレの名はファウスト",
-   "en": "My name is Faust. The Reincarnator who watches and judges the ages."
+   "en": "My name is Faust. The reincarnated one, who watches and judges the ages."
   },
   {
    "id": "s0384:022a6",
@@ -1641,7 +1641,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレの名はファウスト",
-   "en": "My name is Faust. The Reincarnator who watches and judges the ages."
+   "en": "My name is Faust. The reincarnated one, who watches and judges the ages."
   },
   {
    "id": "s0384:02536",
@@ -2607,7 +2607,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしは　気づかないうちに",
-   "en": "And without even noticing, I'd gotten spoiled, being the little sister..."
+   "en": "And without even noticing, I took being the little sister for granted..."
   },
   {
    "id": "s0384:03b06",
@@ -2628,7 +2628,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしの甘えが",
-   "en": "It was me being spoiled that killed Big Sis Paria..."
+   "en": "It was me taking her for granted that killed Big Sis Paria..."
   },
   {
    "id": "s0384:03b42",

@@ -685,7 +685,7 @@
    "sym": "@44",
    "kind": "text",
    "jp": "初期化に失敗しました",
-   "en": "Formatting failed."
+   "en": "formatting failed."
   },
   {
    "id": "slps:002bf8c0",
@@ -2709,7 +2709,7 @@
    "sym": "@330",
    "kind": "text",
    "jp": "剣血であらかじめ準備をしておかないと",
-   "en": "must be prepared beforehand with"
+   "en": "must be readied with Sword-Blood"
   },
   {
    "id": "slps:002c0f70",
@@ -2720,7 +2720,7 @@
    "sym": "@331",
    "kind": "text",
    "jp": "使用することはできません",
-   "en": "Sword-Blood, or you cannot use them."
+   "en": "beforehand, or you cannot use them."
   },
   {
    "id": "slps:002c0f90",
@@ -3006,7 +3006,7 @@
    "sym": "@357",
    "kind": "text",
    "jp": "変わらず出撃前の状態に戻ります",
-   "en": "stays, and you return to before the sortie."
+   "en": "stays the same, and you return to before the sortie."
   },
   {
    "id": "slps:002c1430",

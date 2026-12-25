@@ -472,7 +472,7 @@
    "off": 1236,
    "max": 24,
    "jp": "待機型に関係無く",
-   "en": "Lets you counter for"
+   "en": "In any stance, lets"
   },
   {
    "id": "skill:10.desc2",
@@ -481,7 +481,7 @@
    "off": 1260,
    "max": 24,
    "jp": "数ＣＴ間　反撃を",
-   "en": "several CT, whatever"
+   "en": "you counter for"
   },
   {
    "id": "skill:10.desc3",
@@ -490,7 +490,7 @@
    "off": 1284,
    "max": 24,
    "jp": "行う事が出来ます",
-   "en": "your stance is."
+   "en": "several CT."
   },
   {
    "id": "skill:10.desc4",
@@ -517,7 +517,7 @@
    "off": 1356,
    "max": 24,
    "jp": "待機型『防御』を",
-   "en": "Cancels the Guard"
+   "en": "Cancels Guard stance"
   },
   {
    "id": "skill:11.desc2",
@@ -526,7 +526,7 @@
    "off": 1380,
    "max": 24,
    "jp": "無効化し通常の",
-   "en": "stance and deals"
+   "en": "and deals normal"
   },
   {
    "id": "skill:11.desc3",
@@ -535,7 +535,7 @@
    "off": 1404,
    "max": 24,
    "jp": "ダメージを与えます",
-   "en": "normal damage."
+   "en": "damage."
   },
   {
    "id": "skill:11.desc4",
@@ -562,7 +562,7 @@
    "off": 1476,
    "max": 24,
    "jp": "待機型『反撃』を",
-   "en": "Cancels the Counter"
+   "en": "Cancels Counter stance"
   },
   {
    "id": "skill:12.desc2",
@@ -571,7 +571,7 @@
    "off": 1500,
    "max": 24,
    "jp": "無効化し通常の",
-   "en": "stance and deals"
+   "en": "and deals normal"
   },
   {
    "id": "skill:12.desc3",
@@ -580,7 +580,7 @@
    "off": 1524,
    "max": 24,
    "jp": "ダメージを与えます",
-   "en": "normal damage."
+   "en": "damage."
   },
   {
    "id": "skill:12.desc4",
@@ -607,7 +607,7 @@
    "off": 1596,
    "max": 24,
    "jp": "待機型『回避』を",
-   "en": "Cancels the Evade"
+   "en": "Cancels Evade stance"
   },
   {
    "id": "skill:13.desc2",
@@ -616,7 +616,7 @@
    "off": 1620,
    "max": 24,
    "jp": "無効化し通常の",
-   "en": "stance and deals"
+   "en": "and deals normal"
   },
   {
    "id": "skill:13.desc3",
@@ -625,7 +625,7 @@
    "off": 1644,
    "max": 24,
    "jp": "ダメージを与えます",
-   "en": "normal damage."
+   "en": "damage."
   },
   {
    "id": "skill:13.desc4",
@@ -652,7 +652,7 @@
    "off": 1716,
    "max": 24,
    "jp": "全ての待機型を",
-   "en": "Cancels every"
+   "en": "Cancels any stance"
   },
   {
    "id": "skill:14.desc2",
@@ -661,7 +661,7 @@
    "off": 1740,
    "max": 24,
    "jp": "無効化し通常の",
-   "en": "stance and deals"
+   "en": "and deals normal"
   },
   {
    "id": "skill:14.desc3",
@@ -670,7 +670,7 @@
    "off": 1764,
    "max": 24,
    "jp": "ダメージを与えます",
-   "en": "normal damage."
+   "en": "damage."
   },
   {
    "id": "skill:14.desc4",
@@ -1435,7 +1435,7 @@
    "off": 4620,
    "max": 24,
    "jp": "低下させます",
-   "en": "abilities."
+   "en": "stats."
   },
   {
    "id": "skill:39.name",

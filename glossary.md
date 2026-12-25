@@ -138,6 +138,8 @@ Shared series terms: `../black-matrix-en/glossary.md` (Black/Matrix +) and `../b
 | ペンダント | pendant | | Elrazak's and Saphael's pair | |
 | 傷病者キャンプ | Relief Camp | | Saphael's camp; キャンプ alone "camp" | |
 | 自由戦闘 | Free Battle / free battle | | | |
+| 剣血 | Sword-Blood | | as in Black/Matrix + | |
+| 待機型 | Stance / stance | | Guard, Counter, Evade | |
 | 神罰 | divine punishment | | | |
 | 御使い / 神の使い | messenger | | of God; the angels | |
 | 切り札 | trump card | | | |

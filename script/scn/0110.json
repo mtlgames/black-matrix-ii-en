@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "誰かに　探させにいってくれ",
-   "en": "Send somebody to look for her. I want to talk with her right away."
+   "en": "Send somebody to look for her. I want to talk right away."
   },
   {
    "id": "s0110:00dba",
@@ -703,7 +703,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "…………",
-   "en": "...Why... W-Why... say..."
+   "en": "...Why... W-Why... those..."
   },
   {
    "id": "s0110:030e0",
@@ -759,7 +759,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "……その言葉を……",
-   "en": "...say those words..."
+   "en": "...those words..."
   },
   {
    "id": "s0110:03686",

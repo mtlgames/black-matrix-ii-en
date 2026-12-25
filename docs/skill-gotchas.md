@@ -16,4 +16,8 @@
 - translation.md §Review: ask the reviewer for `EN: full corrected line` in every finding and collect them with a script (`tools/review.py --list / --fixes / --open`): 63 batches judged and fixed in one sitting, Minors included, so no polish backlog.
 - translation.md §Review: a reviewer enforces the exact words of `style-reference.md` and `glossary.md`; two rows for one term, or a sample line that differs from the brief's fixed lines, come back as false findings.
 - graphics.md §Edit and re-import: PS2 atlases here carry their own cut table (RWI +0x2c) and a layout file (ANP); widening a word is a data edit in both, no code patch.
+- graphics.md §Lettering: `rectcover.py` takes a neighbour within its 4 px margin for the background and counts the empty columns before it as text (false "right 1"); print the alpha per column before widening a rect, waive with the reason.
+- graphics.md §Edit and re-import: composite a redrawn image on a bright colour before judging it: a lost alpha looks right on black.
+- pipeline.md §Checks: `batches.py` checks a glossary term per line; where the English wraps the term to the next string, move words so it stays on its own line.
+- translation.md §Review: never write a story verdict by hand after a fix; a fresh re-review found two Important misreadings in a chapter that had only "Minor" edits.
 - emulator-qa.md §sheet.py: `--changed` over 65 full-size frames takes over a minute in pure Python; pick frames by number instead.

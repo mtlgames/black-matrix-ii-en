@@ -1515,7 +1515,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレ達や　魔界の記憶を失くしても",
-   "en": "You lose every memory of us and the Demon World, but you hang on to the ones of Jenarose-sama, huh..."
+   "en": "You lose all your memories of us and the Demon World, but you hang on to the ones of Jenarose-sama, huh..."
   },
   {
    "id": "s0208:02d4c",
@@ -1578,7 +1578,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉上{ext2}",
-   "en": "My sister!?"
+   "en": "My elder sister!?"
   },
   {
    "id": "s0208:02f5e",
@@ -1760,7 +1760,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とっくに復活していて",
-   "en": "She oughta have come back ages ago, but..."
+   "en": "...she oughta have come back ages ago, but..."
   },
   {
    "id": "s0208:0346e",

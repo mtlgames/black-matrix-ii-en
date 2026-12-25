@@ -1410,7 +1410,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様……！",
-   "en": "You bastard...!"
+   "en": "Damn you...!"
   },
   {
    "id": "s0064:026c6",
@@ -1543,7 +1543,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえのいうとおり",
-   "en": "If we're tainted like you say, that means God made a failure."
+   "en": "If we're tainted like you say, that means God made a failed creation."
   },
   {
    "id": "s0064:02af6",
@@ -1564,7 +1564,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "戦いを好み　汚れている存在……",
-   "en": "Tainted creatures that love to fight... Would a God who sees everything make a failure like that?"
+   "en": "Tainted creatures that love to fight... Would a God who sees everything make a failed creation like that?"
   },
   {
    "id": "s0064:02b68",

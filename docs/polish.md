@@ -14,4 +14,13 @@ were judged as they came in (`tools/review.py --list`): fixed at once, except th
 - [x] slps:002c04d0 - " Up - Down -" for " Height -" - waived: shorter label for the empty range line
 - [x] s0333:012e2 - "Sis Kishel" / "Kishel" / "Sister Kishel": reviewers disagree - waived: "Sis Kishel" in all three places
 - [x] s0377:00c7a - one hero's name instead of two - waived: the check wants both macros of the Japanese
+- [x] s0106:0107e, s0111:017be - the choked sob: "Ngh..." (a battle grunt), "...Ah..." (surprise) - fixed: "...Nnh..."
+- [x] s0106:010a6 - "Uaaahhh...!" for "Aaaahhh...!" - waived: same cry, later rounds accept it
+- [x] s0064:01496 - "I have no one like that" for "nothing of the kind" - waived: そんなもの, she brushes the question off
+- [x] s0074:03406 - "why can't you just be honest" - waived: "admit you're happy" answers Gilvise's line before it
+- [x] s0060:008a2, s0060:00bc2 - "Well, yeah" / "I guess not" for "Well, yes" / "I suppose not" - waived: Vidia is flustered and backing down here
+- [x] s0074:0320a - "might've fallen for you" for "had a thing for you" - waived: the joke still lands with "fall for me" after it
+- [x] s0278:00120 - "on display" - waived: the room and its feathers are on screen
+- [x] s0127:00bd2 - "Agh...!" for "Ah...!" - waived: her strength fades, it is no blow
+- [x] s0132:00542 - one "..." fewer - waived: the pause is a line break in the Japanese too
 - [x] s0376:00802 - "We should halt the advance" - waived: over the two-line box

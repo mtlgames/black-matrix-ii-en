@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おい　ランガー！",
-   "en": "Hey, Langer! What the hell is this about..."
+   "en": "Hey, Langer! What is this all about..."
   },
   {
    "id": "s0112:00edc",
@@ -976,7 +976,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "…………",
-   "en": "...Why... W-Why... say..."
+   "en": "...Why... W-Why... those..."
   },
   {
    "id": "s0112:03ac0",
@@ -1032,7 +1032,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "……その言葉を……",
-   "en": "...say those words..."
+   "en": "...those words..."
   },
   {
    "id": "s0112:04066",

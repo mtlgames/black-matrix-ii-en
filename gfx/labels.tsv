@@ -1,5 +1,5 @@
 # image	x,y,w,h (the box cleared and drawn in)	align (l, c = like the Japanese; b = middle of the box)	style	text
-SYSTEM/1.0	208,160,96,32	l	serif	Min.
+SYSTEM/1.0	208,160,96,32	l	serif	Need
 SYSTEM/1.0	384,192,96,32	l	serif	Free Space
 SYSTEM/1.0	448,96,64,32	l	serif	
 SYSTEM/1.0	96,160,112,32	l	serif	Files
