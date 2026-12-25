@@ -24,7 +24,8 @@ WIDEST = {'italic': 206}  # world map: the black plate behind the name is narrow
 EMBER = [(0,(0, 0, 0)), (.35, (70, 8, 0)), (.7, (190, 70, 10)), (1, (255, 150, 50))]
 BRUSH = [(0, (0, 0, 0)), (.5, (60, 20, 2)), (1, (120, 54, 16))]
 # rectangles of an image's own cut table that must be wider for the English: image -> {cut: rectangle}
-CUTS = {'SYSTEM/21.0': {24: (0, 192, 96, 32), 25: (96, 192, 96, 32)},
+CUTS = {'SYSTEM/1.0': {0: (480, 480, 16, 16)},  # a number's blank leading places: "or more" covers the old spot
+        'SYSTEM/21.0': {24: (0, 192, 96, 32), 25: (96, 192, 96, 32)},
         'SYSTEM/24.1.4': {43: (160, 0, 52, 32), 44: (160, 32, 48, 32)}}
 
 
@@ -88,7 +89,10 @@ def label(im, box, align, style, text):
         lum = a[..., :3].max(-1)
         hole = np.ones((h, w), bool) if style == 'panel' else grow((lum > 105).astype(np.uint8) * 255, 4) > 0
         hole[[0, -1]] = hole[:, [0, -1]] = False
-        a[..., :3] = smooth(a[..., :3], hole)
+        fill = smooth(a[..., :3], hole)
+        if style == 'report':  # the rim touches the bright rules: without a cap their grey smears up into a ghost box
+            fill[hole] = np.minimum(fill[hole], np.percentile(a[..., :3][~hole], 50))
+        a[..., :3] = fill
     else:
         a[:] = (0, 0, 0, 255) if solid else 0
     if text:
@@ -328,15 +332,15 @@ CONDITIONS = {5: 'Reach the Target Point', 6: 'Defeat All Enemies', 7: 'Defeat t
 def formation(im, _):
     a = np.asarray(im).copy()
     # box on the plaque, word, area the old glow covered, cut of the glow, where the layout puts that cut on the plaque
-    for (x, y, w, h), text, (gx, gy, gw, gh), (cx, cy, cw, ch), (dx, dy) in (
-            ((24, 8, 96, 24), 'Formation', (158, 0, 98, 40), (160, 0, 96, 32), (24, 3)),
-            ((20, 56, 102, 25), 'Level Up', (0, 96, 114, 32), (0, 96, 112, 32), (17, 4))):
+    for (x, y, w, h), text, (gx, gy, gw, gh), (cx, cy, cw, ch), (dx, dy), xscale in (
+            ((24, 8, 96, 28), 'Formation', (158, 0, 98, 40), (160, 0, 96, 32), (24, 3), 0.75),
+            ((20, 56, 102, 25), 'Level Up', (0, 96, 114, 32), (0, 96, 112, 32), (17, 4), 1.0)):
         piece = a[y:y + h, x:x + w].copy()
         _, top, low = old_ink(piece)
         hole = np.ones((h, w), bool)
         hole[[0, -1]] = hole[:, [0, -1]] = False
         piece[..., :3] = smooth(piece[..., :3], hole)
-        m = fit(text, CINZEL, range(18, 9, -1), 84, weight=900)
+        m = fit(text, CINZEL, range(20, 9, -1), 84, weight=900, xscale=xscale)
         t, b = ink_box(m)
         ink = Image.new('L', (w, h))
         px, py = 72 - x - m.width // 2, 12 - (t + b) // 2

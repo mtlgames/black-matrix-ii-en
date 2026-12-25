@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release is next; phases 0-8 are done. Last build: `build/black_matrix_ii_en.bin` + `.cue` (SHA-1 `0e113637b0dbfff5dea39833b41d5ea7f999b077`), `emu.py --smoke` ok.
+- **Phase:** 9. Done: all phases pass. Release `release/Black_Matrix_II_EN_v1.0.zip` (patch + README, not in git, not published). Build SHA-1 `271c2508da8eec777311897e96c5e29b8bdcab95`.
+- **Done (phase 9):** `tools/release.py` (all gates, patch re-applied and compared, patchaudit). Agent playtest of chapters 1-5, battle and camp: every report line fixed or ruled in `docs/bugs.md`; three artwork fixes (save header dashes, battle-report ghost boxes, Formation plaque) re-checked by the tour and visual QA, not replayed by playtesters.
 - **Done (phase 8):** every story text box, menu, message box, place name, battle card, ending screen and unit name seen in the emulator beside the original; visual-QA verdicts by the review agent (D8), false alarms ruled from enlarged crops with a reason each. Gate: `tools/qa_check.py`. How to re-run it: `docs/re/debug.md` §Whole-game tours.
   - Fixed on the way: dim and uneven button labels, unreadable save-screen line, weapon-school count running into the name, "Up15 Down15", staff-roll bracket gap, ailment marks, off-centre Stereo/Mono, "Slow" against the selected 1.
   - Any new build needs smoke, `tour.py` and `sweep.py` again (unchanged text blocks are skipped), then verdicts only for sheets whose pixels changed. The shots, sheets and verdicts live in `work/` (not in git).
@@ -15,6 +16,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Done (phase 3):** byte-identical rebuild (`--text jp`): `docs/re/disc.md`.
 - **Done (phase 2):** `tools/debug/`: cold-boot scenes, save editor, string viewer: `docs/re/debug.md`.
 - **Done (phase 1):** recon in `docs/re/`.
-- **Next (phase 9):** `tools/release.py` from the skill's `assets/release.py` (patch, re-apply and compare, zip), agent playtests of every chapter on the release candidate, README (hashes, how to patch, screenshots). Stop at the verified zip (D10).
+- **Next:** publishing is the owner's call (D10). Player bug reports: GitHub issues.
 - **Open bugs:** none (original game: 核 and 評 have no glyph, `docs/re/font.md`)
 - **Waiting on the user:** nothing

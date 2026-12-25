@@ -2,6 +2,7 @@
 import fnmatch
 import hashlib
 import re
+import struct
 import sys
 from pathlib import Path
 
@@ -56,6 +57,13 @@ def test_label_boxes_cover_the_japanese(files):
             if any(past) and not art and (key, box) not in NEIGHBOUR:
                 short.append((key, box, past))
     assert not short
+
+
+def test_blank_digit_of_the_save_screen_stays_blank(files):
+    # the game draws cut 0 for a number's leading places; "or more" once ran into it
+    (_, new), = gfx.redrawn(files, "SYSTEM/1.0").values()
+    x, y, w, h = struct.unpack_from("<4H", new, int.from_bytes(new[0x2c:0x30], "little"))
+    assert not np.asarray(rwi.decode(new).convert("RGBA"))[y:y + h, x:x + w, 3].any()
 
 
 def test_speaker_plates_let_the_portrait_through(files):

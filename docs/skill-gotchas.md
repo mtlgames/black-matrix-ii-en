@@ -1,5 +1,8 @@
 # Skill gotchas
 
+- pipeline.md §Release / assets/release.py: `-C 8,1,4,65536,8192,...` ran for hours on a 675 MB PS2 disc; `8,1,4,1,16,1024,1024` passed patchaudit in 2 min.
+- assets/playtester-brief.md: the loop examples press `a`, which a PS2 game rejects with a bare `emu.py exit 2`.
+- emulator-qa.md §Visual QA: a text atlas can hold a blank cell the game draws as a digit; widening a label into it shows as stray dashes.
 - emulator-qa.md §pcsx2-headless: `--script` Lua doesn't run in the repo folder; prefix relative data files with `ROOT`.
 - emulator-qa.md §Debug tool: PS2 ELFs may keep their symbol table (this one does, 13k names); check before RE by disassembly.
 - emulator-qa.md §Debug tool: `scene_states.py` passes no route, so warp.lua has to drive the pad itself (`pcsx2.set_input` in `L.on_frame`).

@@ -1,7 +1,7 @@
 # Black/Matrix II English translation
 
 Unofficial English fan translation of **Black/Matrix II** (PlayStation 2, Flight-Plan / NEC Interchannel, 2002): the
-source text and tools that build the patch. Work in progress: no patch yet.
+source text and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -18,6 +18,9 @@ helps most.
 | Title screen, logos, graphics with text | Done |
 | Name entry | Done (Latin letters) |
 | Credits roll | Done |
+
+Tested in PCSX2 2.8.2 from a cold boot; not yet played through by a person. How to apply the patch, and the patched
+image's hashes, are in the release zip's README.
 
 ## What's here
 
@@ -45,6 +48,7 @@ cd black-matrix-ii-en
 #    MD5 b52077f11c067326d22736d239ef6dc3; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/black_matrix_ii_en.bin + .cue
 python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/release.py --version 1.0 --force  # patch + zip in release/ (needs the QA results in work/)
 ```
 
 ## Support

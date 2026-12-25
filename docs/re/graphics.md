@@ -20,7 +20,7 @@ Ids are `archive/dat-path`. `redrawn` rows are checked by `tests/test_gfx.py` ag
 
 | Id | Content | State |
 |---|---|---|
-| SYSTEM/1.0 | memory card screen labels | redrawn |
+| SYSTEM/1.0 | memory card screen labels (cut 0 = a number's blank place, moved to 480,480: "or more" covers its old spot) | redrawn |
 | SYSTEM/7.14, 7.16, 7.19, 7.20 | staff roll: company names in katakana (rest was English) | redrawn |
 | SYSTEM/12.1 | Flight-Plan logo with small katakana reading | kept: a company logo |
 | SYSTEM/14.3, 14.4, 14.5 | name-entry keys and buttons | redrawn |
