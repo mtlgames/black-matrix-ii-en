@@ -40,6 +40,53 @@ def walk(blob, path=()):
             yield from walk(blob[off:off + size], path + (i,))
 
 
+def pack(items, shift=11):
+    """Pack items (bytes/bytearray, or None/b'' for empty entries) into a .DAT archive."""
+    if not items:
+        raise ValueError('archive must have at least one entry')
+    unit = 1 << shift
+    hdr_len = 8 + 8 * len(items)
+    at = (hdr_len + unit - 1) // unit
+    tbl = bytearray()
+    body = bytearray()
+    for item in items:
+        if not item:
+            tbl += struct.pack('<II', at, 0)
+            continue
+        rem = len(item) % unit
+        pad = (unit - rem) if rem else 0
+        units = (len(item) + pad) // unit
+        tbl += struct.pack('<II', at, units)
+        body += item
+        if pad:
+            body += b'\0' * pad
+        at += units
+    hdr_pad = ((hdr_len + unit - 1) // unit) * unit - hdr_len
+    return struct.pack('<HHI', len(items), 1, shift) + bytes(tbl) + (b'\0' * hdr_pad) + bytes(body)
+
+
+def unpack(blob):
+    """Recursively unpack a .DAT archive into (shift, items), or return blob if it is a leaf."""
+    entries = parse(blob)
+    if entries is None:
+        return blob
+    _, _, shift = struct.unpack_from('<HHI', blob)
+    return shift, [unpack(blob[off:off + size]) if size else None for off, size in entries]
+
+
+def build(tree):
+    """Recursively pack a tree produced by unpack() back into bytes."""
+    if isinstance(tree, tuple):
+        shift, items = tree
+        return pack([build(item) for item in items], shift)
+    return tree
+
+
+def repack(blob):
+    """Recursively unpack and repack a .DAT archive."""
+    return build(unpack(blob))
+
+
 if __name__ == '__main__':
     with open(sys.argv[1], 'rb') as f:
         data = f.read()
