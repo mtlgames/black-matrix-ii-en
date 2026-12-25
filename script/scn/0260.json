@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうした　①？",
-   "en": ""
+   "en": "What's up, ①? If it's that angel girl you're after, looks like she's already gone."
   },
   {
    "id": "s0260:000fa",
@@ -31,14 +31,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ……わかってる",
-   "en": ""
+   "en": "Yeah... I know."
   },
   {
    "id": "s0260:001c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ちょっと",
-   "en": ""
+   "en": "...You're not thinking you let a good one get away, are you?"
   },
   {
    "id": "s0260:001d8",
@@ -59,14 +59,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうだな",
-   "en": ""
+   "en": "...Maybe I am."
   },
   {
    "id": "s0260:0028a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やれやれ　うちの大将は",
-   "en": ""
+   "en": "Good grief. Since when does our boss go falling for angels?"
   },
   {
    "id": "s0260:002a6",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちがうよ！",
-   "en": ""
+   "en": "No, silly! You're just bored 'cause you didn't get to pull her wings off, right?"
   },
   {
    "id": "s0260:0033e",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　そうじゃない",
-   "en": ""
+   "en": "No, that's not it. It's not that, it's..."
   },
   {
    "id": "s0260:003c6",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつは　天使だけじゃない",
-   "en": ""
+   "en": "It wasn't only the angels. She thought about the demons and the humans too, in everything she did."
   },
   {
    "id": "s0260:00432",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その考え方は",
-   "en": ""
+   "en": "Not many people can think like that. So..."
   },
   {
    "id": "s0260:00482",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつが　天使じゃなく",
-   "en": ""
+   "en": "I was just thinking, if only she were a demon like us, and not an angel."
   },
   {
    "id": "s0260:004d2",
@@ -185,14 +185,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あのねえちゃんが　悪魔ねぇ……",
-   "en": ""
+   "en": "That girl, a demon, huh..."
   },
   {
    "id": "s0260:0059e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まぁ　そんなこといっても",
-   "en": ""
+   "en": "Well, there's no point in saying it now."
   },
   {
    "id": "s0260:005bc",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつは天使で　おれは悪魔……",
-   "en": ""
+   "en": "She's an angel and I'm a demon... We were never going to be able to fight side by side."
   },
   {
    "id": "s0260:00600",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　そういうことだ",
-   "en": ""
+   "en": "Well, that's about the size of it. No use brooding over what's over and done with."
   },
   {
    "id": "s0260:0069a",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それより　オレたちが",
-   "en": ""
+   "en": "Never mind that. What we've gotta be thinking about is..."
   },
   {
    "id": "s0260:006f6",
@@ -262,14 +262,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城の奪還　だろ？",
-   "en": ""
+   "en": "Taking back the Demon Lord's Castle, right?"
   },
   {
    "id": "s0260:007b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そういうこと",
-   "en": ""
+   "en": "You got it. And now that's settled, let's get a move on. Everyone's waiting."
   },
   {
    "id": "s0260:007c8",
@@ -290,28 +290,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　そうだな",
-   "en": ""
+   "en": "Yeah, you're right."
   },
   {
    "id": "s0260:01a36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0260:01a66",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0260:01a9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0260:01abc",
@@ -325,28 +325,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0260:01af4",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0260:01b32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0260:01b7e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0260:01b88",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0260:01bc6",
@@ -388,7 +388,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0260:01d80",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0260:01dc4",
@@ -423,35 +423,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0260:01e10",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0260:01e6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0260:01f32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0260:01f82",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0260:01f96",
@@ -465,21 +465,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0260:02012",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0260:0204e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0260:0205c",

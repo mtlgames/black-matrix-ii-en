@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここは　元々　フォレスターの",
-   "en": ""
+   "en": "This used to be Forester's research facility, right?"
   },
   {
    "id": "s0257:0015c",
@@ -24,14 +24,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "立派な建物が　建ってたが…",
-   "en": ""
+   "en": "There was a real fine building standing here once..."
   },
   {
    "id": "s0257:00226",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様は",
-   "en": ""
+   "en": "I wonder what Forester-sama was researching..."
   },
   {
    "id": "s0257:0023c",
@@ -45,21 +45,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターの　研究……",
-   "en": ""
+   "en": "Forester's research..."
   },
   {
    "id": "s0257:0039a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0257:003ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたんだ　姉さん？",
-   "en": ""
+   "en": "What is it, Sister? Do you have some business here?"
   },
   {
    "id": "s0257:003ea",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いえ",
-   "en": ""
+   "en": "...No. It is nothing."
   },
   {
    "id": "s0257:00438",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確か　ここは",
-   "en": ""
+   "en": "If I recall, this place belonged to Forester."
   },
   {
    "id": "s0257:00484",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく……",
-   "en": ""
+   "en": "Honestly... He does not even bother to look after it. What is he thinking?"
   },
   {
    "id": "s0257:004bc",
@@ -122,21 +122,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……忘れたいことも　あるのよ",
-   "en": ""
+   "en": "...There are things one wishes to forget, too."
   },
   {
    "id": "s0257:0057e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "え？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s0257:005ae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だってここは　あの子たちの……",
-   "en": ""
+   "en": "Because this place is those children's... ..."
   },
   {
    "id": "s0257:005d2",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あの子たち？",
-   "en": ""
+   "en": "...Those children? Who do you mean, Sister?"
   },
   {
    "id": "s0257:0061c",
@@ -164,14 +164,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いえ　なんでもないわ",
-   "en": ""
+   "en": "...No, it is nothing."
   },
   {
    "id": "s0257:006a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　そろそろ戻りましょう",
-   "en": ""
+   "en": "Come, let us be getting back, ①. We must not worry everyone."
   },
   {
    "id": "s0257:006c2",
@@ -192,14 +192,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0257:00812",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この建物は",
-   "en": ""
+   "en": "I wonder what this building was made for..."
   },
   {
    "id": "s0257:00822",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そいつばかりは",
-   "en": ""
+   "en": "That's one thing you'd have to ask Forester-sama..."
   },
   {
    "id": "s0257:008a2",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ",
-   "en": ""
+   "en": "Though he did keep going on and on about how it was \"a very important place\"."
   },
   {
    "id": "s0257:00900",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様には",
-   "en": ""
+   "en": "Whenever it came up with Jenarose-sama, she'd always dodge the question..."
   },
   {
    "id": "s0257:00982",
@@ -283,14 +283,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………そうか",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "s0257:00a72",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここは　元々　フォレスターの",
-   "en": ""
+   "en": "This used to be Forester's research facility, right?"
   },
   {
    "id": "s0257:00a94",
@@ -304,14 +304,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "立派な建物が　建ってたが…",
-   "en": ""
+   "en": "There was a real fine building standing here once..."
   },
   {
    "id": "s0257:00b5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様は",
-   "en": ""
+   "en": "I wonder what Forester-sama was researching..."
   },
   {
    "id": "s0257:00b74",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "一体　ここで何が…",
-   "en": ""
+   "en": "What happened here...? What was he researching...?"
   },
   {
    "id": "s0257:00bd2",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そいつばかりは",
-   "en": ""
+   "en": "That's one thing you'd have to ask Forester-sama..."
   },
   {
    "id": "s0257:00c56",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ",
-   "en": ""
+   "en": "Though he did keep going on and on about how it was \"a very important place\"."
   },
   {
    "id": "s0257:00cb4",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様には",
-   "en": ""
+   "en": "Whenever it came up with Jenarose-sama, she'd always dodge the question..."
   },
   {
    "id": "s0257:00d36",
@@ -402,21 +402,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうか",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "s0257:00e12",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここは……",
-   "en": ""
+   "en": "This is..."
   },
   {
    "id": "s0257:00e62",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　ずいぶん前に",
-   "en": ""
+   "en": "Oh, yeah. There used to be this great big building here, way back when."
   },
   {
    "id": "s0257:00e7a",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確か　フォレスター様の",
-   "en": ""
+   "en": "I think it was Forester-sama's research facility or something like that, wasn't it?"
   },
   {
    "id": "s0257:00f02",
@@ -444,21 +444,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターの　施設……？",
-   "en": ""
+   "en": "Forester's... facility?"
   },
   {
    "id": "s0257:01062",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0257:01096",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたんだ　姉さん？",
-   "en": ""
+   "en": "What is it, Sister? Do you have some business here?"
   },
   {
    "id": "s0257:010b2",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いえ",
-   "en": ""
+   "en": "...No. It is nothing."
   },
   {
    "id": "s0257:01100",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確か　ここは",
-   "en": ""
+   "en": "If I recall, this place belonged to Forester."
   },
   {
    "id": "s0257:0114c",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく……",
-   "en": ""
+   "en": "Honestly... He does not even bother to look after it. What is he thinking?"
   },
   {
    "id": "s0257:01184",
@@ -521,21 +521,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……忘れたいことも　あるのよ",
-   "en": ""
+   "en": "...There are things one wishes to forget, too."
   },
   {
    "id": "s0257:01246",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "え？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s0257:01276",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だってここは　あの子たちの……",
-   "en": ""
+   "en": "Because this place is those children's... ..."
   },
   {
    "id": "s0257:0129a",
@@ -549,7 +549,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あの子たち？",
-   "en": ""
+   "en": "...Those children? Who do you mean, Sister?"
   },
   {
    "id": "s0257:012e4",
@@ -563,14 +563,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いえ　なんでもないわ",
-   "en": ""
+   "en": "...No, it is nothing."
   },
   {
    "id": "s0257:0136a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　そろそろ戻りましょう",
-   "en": ""
+   "en": "Come, let us be getting back, ①. We must not worry everyone."
   },
   {
    "id": "s0257:0138a",
@@ -591,14 +591,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0257:014da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ギル　この建物は",
-   "en": ""
+   "en": "...Gil, do you know... what this building was made for?"
   },
   {
    "id": "s0257:014f4",
@@ -619,7 +619,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さてねぇ",
-   "en": ""
+   "en": "Beats me. Forester-sama's a big one for secrets, after all."
   },
   {
    "id": "s0257:01578",
@@ -640,7 +640,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ",
-   "en": ""
+   "en": "Though he did keep going on and on about how it was \"a very important place\"."
   },
   {
    "id": "s0257:015e0",
@@ -661,7 +661,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　ホントのところを",
-   "en": ""
+   "en": "Well, the only ones who know the real story are the man himself..."
   },
   {
    "id": "s0257:01664",
@@ -675,7 +675,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様ぐらい",
-   "en": ""
+   "en": "...and maybe Jenarose-sama, I'd say."
   },
   {
    "id": "s0257:016a0",
@@ -689,21 +689,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………そうか",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "s0257:01766",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここは……",
-   "en": ""
+   "en": "This is..."
   },
   {
    "id": "s0257:017b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　ずいぶん前に",
-   "en": ""
+   "en": "Oh, yeah. There used to be this great big building here, way back when."
   },
   {
    "id": "s0257:017ce",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確か　フォレスター様の",
-   "en": ""
+   "en": "I think it was Forester-sama's research facility or something like that, wasn't it?"
   },
   {
    "id": "s0257:01856",
@@ -731,7 +731,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんのために　作らせたんだ？",
-   "en": ""
+   "en": "What did he have it built for? And why isn't it being used now?"
   },
   {
    "id": "s0257:018c0",
@@ -745,7 +745,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さてねぇ",
-   "en": ""
+   "en": "Beats me. Forester-sama's a big one for secrets, after all."
   },
   {
    "id": "s0257:0193c",
@@ -766,7 +766,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ",
-   "en": ""
+   "en": "Though he did keep going on and on about how it was \"a very important place\"."
   },
   {
    "id": "s0257:019a4",
@@ -787,7 +787,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　ホントのところを",
-   "en": ""
+   "en": "Well, the only ones who know the real story are the man himself..."
   },
   {
    "id": "s0257:01a28",
@@ -808,14 +808,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様ぐらいじゃないか？",
-   "en": ""
+   "en": "...and maybe Jenarose-sama, I'd say."
   },
   {
    "id": "s0257:01a9a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうか",
-   "en": ""
+   "en": "...I see. What on earth could it have been..."
   },
   {
    "id": "s0257:01aaa",
@@ -829,21 +829,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0257:02d12",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0257:02d4a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0257:02d68",
@@ -857,28 +857,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0257:02da0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0257:02dde",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0257:02e2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0257:02e34",
@@ -899,7 +899,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0257:02e72",
@@ -920,7 +920,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0257:0302c",
@@ -941,7 +941,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0257:03070",
@@ -955,35 +955,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0257:030bc",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0257:0311a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0257:031de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0257:0322e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0257:03242",
@@ -997,21 +997,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0257:032be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0257:032fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0257:03308",

@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間では　防ぎきれなかったか",
-   "en": ""
+   "en": "So the humans could not hold them. Against demons who have grown strong, humans no longer stand a chance."
   },
   {
    "id": "s0162:0016c",
@@ -31,14 +31,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "エ　エルラザク様……",
-   "en": ""
+   "en": "E-Elrazak-sama..."
   },
   {
    "id": "s0162:0027a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今度は　あいつが相手ってワケね！",
-   "en": ""
+   "en": "So this time he's the one we're up against! Sounds like fun! Bring it on!!"
   },
   {
    "id": "s0162:002a0",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やったぞ！",
-   "en": ""
+   "en": "We're saved! The angels are going to beat those demons for us!"
   },
   {
    "id": "s0162:00346",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使様！",
-   "en": ""
+   "en": "O angels! Please, save Ridiel-sama from the demons' clutches!!"
   },
   {
    "id": "s0162:0038e",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もちろん　悪魔は倒す",
-   "en": ""
+   "en": "Of course I shall strike down the demons. But before that..."
   },
   {
    "id": "s0162:00424",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ぐはぁっ{ext1}",
-   "en": ""
+   "en": "Gwaaah!! ...W-Why..."
   },
   {
    "id": "s0162:0048e",
@@ -129,21 +129,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……貴様ら人間が　先だ",
-   "en": ""
+   "en": "...You humans go first."
   },
   {
    "id": "s0162:00572",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間を……斬った{ext2}",
-   "en": ""
+   "en": "He cut down... a human!?"
   },
   {
    "id": "s0162:005f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……エ　エルラザク様{ext2}",
-   "en": ""
+   "en": "...E-Elrazak-sama!? What... What are you doing!!"
   },
   {
    "id": "s0162:0060e",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "時は来た！",
-   "en": ""
+   "en": "The time has come! Take up your swords, angels!"
   },
   {
    "id": "s0162:0068e",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すべての生きとし生けるものを",
-   "en": ""
+   "en": "Wipe out every living thing! So that the world may be returned to God!!"
   },
   {
    "id": "s0162:006d0",
@@ -192,14 +192,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はっ{ext1}",
-   "en": ""
+   "en": "At once!!"
   },
   {
    "id": "s0162:007de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使どもが　人間を殺してる……",
-   "en": ""
+   "en": "The angels are killing the humans... What the hell is going on!?"
   },
   {
    "id": "s0162:00802",
@@ -213,14 +213,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "う　うわぁーーーーーっ！",
-   "en": ""
+   "en": "U-Uwaaaaaaaah!"
   },
   {
    "id": "s0162:0087e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "て　天使様！",
-   "en": ""
+   "en": "A-Angels! Why... Gwaaah!!"
   },
   {
    "id": "s0162:00890",
@@ -234,28 +234,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いやだ　死にたくない……",
-   "en": ""
+   "en": "No... I don't want to die..."
   },
   {
    "id": "s0162:00902",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "死にたくない……",
-   "en": ""
+   "en": "I don't want to die..."
   },
   {
    "id": "s0162:00936",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "助けてくれえぇぇっ{ext1}",
-   "en": ""
+   "en": "Somebody help meeeee!!"
   },
   {
    "id": "s0162:00972",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ひでぇ……　天使相手に",
-   "en": ""
+   "en": "That's just sick... No way can humans put up a fight against angels. This is a flat-out massacre."
   },
   {
    "id": "s0162:0098e",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これが　天使の本性",
-   "en": ""
+   "en": "This is the true nature of the angels. ...No, their true purpose."
   },
   {
    "id": "s0162:00a36",
@@ -290,21 +290,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんて　事を……",
-   "en": ""
+   "en": "How could they..."
   },
   {
    "id": "s0162:00ade",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "みんな　行くぞ！",
-   "en": ""
+   "en": "Everyone, let's go!"
   },
   {
    "id": "s0162:00b82",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おやめください",
-   "en": ""
+   "en": "Please stop, Elrazak-sama!!"
   },
   {
    "id": "s0162:00b96",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いったい",
-   "en": ""
+   "en": "What in the world has come over you!?"
   },
   {
    "id": "s0162:00bbc",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "世界を神に返し　ご降臨いただく",
-   "en": ""
+   "en": "The world shall be returned to God, that He may descend to us. And for that, you people are in the way."
   },
   {
    "id": "s0162:00c22",
@@ -353,14 +353,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どういう……ことですか{ext2}",
-   "en": ""
+   "en": "What... do you mean!?"
   },
   {
    "id": "s0162:00ca8",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私たちは神のために",
-   "en": ""
+   "en": "We have fought for God's sake! How can we be in the way!"
   },
   {
    "id": "s0162:00cc0",
@@ -381,14 +381,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ご降臨いただくためには……",
-   "en": ""
+   "en": "For Him to descend to us..."
   },
   {
    "id": "s0162:00d36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神が持っておられた",
-   "en": ""
+   "en": "all things that were once God's must be returned to Him."
   },
   {
    "id": "s0162:00d4e",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そう　この世界に存在する",
-   "en": ""
+   "en": "...Yes. Every last living thing that exists in this world."
   },
   {
    "id": "s0162:00da6",
@@ -423,14 +423,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それで　皆殺しってワケか",
-   "en": ""
+   "en": "And that's why you're killing everybody, huh."
   },
   {
    "id": "s0162:00e40",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　あんたたち天使も",
-   "en": ""
+   "en": "But what about you angels? Ain't you \"living things,\" too!?"
   },
   {
    "id": "s0162:00e5c",
@@ -451,7 +451,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "むろん",
-   "en": ""
+   "en": "Of course, we angels, too, shall return to God."
   },
   {
    "id": "s0162:00eba",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様たちが",
-   "en": ""
+   "en": "Once we have seen every last one of you perish."
   },
   {
    "id": "s0162:00eec",
@@ -486,21 +486,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "狂ってるわ……",
-   "en": ""
+   "en": "That's insane..."
   },
   {
    "id": "s0162:00f9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたたち　絶対におかしいわよ！",
-   "en": ""
+   "en": "You people are out of your minds!"
   },
   {
    "id": "s0162:00fea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神のご意思を",
-   "en": ""
+   "en": "You cannot comprehend the will of God. However much I tell you, my words are wasted..."
   },
   {
    "id": "s0162:00ffc",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　おまえなら分かるはずだ",
-   "en": ""
+   "en": "But you, at least, must understand, Ridiel."
   },
   {
    "id": "s0162:0105a",
@@ -535,14 +535,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0162:010ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神をご降臨させるために",
-   "en": ""
+   "en": "That God may descend to us, offer up your life."
   },
   {
    "id": "s0162:01106",
@@ -556,21 +556,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ　あぁ……",
-   "en": ""
+   "en": "Y-Yes..."
   },
   {
    "id": "s0162:011aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待て　エルラザク！",
-   "en": ""
+   "en": "Stop, Elrazak!"
   },
   {
    "id": "s0162:011e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだ？",
-   "en": ""
+   "en": "What is it? If it is a fight you want, you shall have your fill of one later."
   },
   {
    "id": "s0162:011f4",
@@ -591,7 +591,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふざけるな！",
-   "en": ""
+   "en": "Don't give me that! You think I can just stand by and let the humans die!?"
   },
   {
    "id": "s0162:01274",
@@ -612,14 +612,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえ…………",
-   "en": ""
+   "en": "...You..."
   },
   {
    "id": "s0162:01356",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おもしろい……",
-   "en": ""
+   "en": "Amusing... Then I shall dispose of you first!"
   },
   {
    "id": "s0162:0136a",
@@ -633,21 +633,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0162:0263a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0162:02672",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0162:02690",
@@ -661,28 +661,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0162:026c8",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0162:02706",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0162:02752",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0162:0275c",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0162:0279a",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0162:02954",
@@ -745,7 +745,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0162:02998",
@@ -759,35 +759,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0162:029e4",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0162:02a42",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0162:02b06",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0162:02b56",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0162:02b6a",
@@ -801,21 +801,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0162:02be6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0162:02c22",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0162:02c30",

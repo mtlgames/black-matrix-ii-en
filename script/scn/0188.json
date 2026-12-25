@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔ども",
-   "en": ""
+   "en": "Demons! You shall go no further!"
   },
   {
    "id": "s0188:00242",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おやおや　わざわざ",
-   "en": ""
+   "en": "Well, well. Such a courteous welcome, and just for us. I'm touched."
   },
   {
    "id": "s0188:0030e",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま　メルディエズの所まで",
-   "en": ""
+   "en": "I'd be even more touched if you'd let us straight through to Meldiez, though."
   },
   {
    "id": "s0188:0035a",
@@ -59,14 +59,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "エルラザク……",
-   "en": ""
+   "en": "Elrazak..."
   },
   {
    "id": "s0188:003fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天界　指折りの",
-   "en": ""
+   "en": "One of the biggest big shots in all of Heaven, here in person."
   },
   {
    "id": "s0188:0040e",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使軍も　本気に",
-   "en": ""
+   "en": "Looks like the angel army's finally getting serious..."
   },
   {
    "id": "s0188:00446",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わざわざ　超大物に",
-   "en": ""
+   "en": "Real sorry to make such a big, big shot come all the way out here, but..."
   },
   {
    "id": "s0188:004ca",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま　メルディエズの所まで",
-   "en": ""
+   "en": "you wouldn't mind letting us straight through to Meldiez, would you?"
   },
   {
    "id": "s0188:00520",
@@ -129,14 +129,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なっ……ふざけたことを！",
-   "en": ""
+   "en": "Wh... Such insolence!"
   },
   {
    "id": "s0188:005e8",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "のこのこと",
-   "en": ""
+   "en": "You dare to come strolling into Heaven? I shall make you regret it!!"
   },
   {
    "id": "s0188:005f8",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "後悔？",
-   "en": ""
+   "en": "Regret? You're the ones who will be doing that."
   },
   {
    "id": "s0188:006a2",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このおれを　怒らせたこと……",
-   "en": ""
+   "en": "You made me angry... Regret that all you like, while your minds are being erased."
   },
   {
    "id": "s0188:006f6",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おもしろい",
-   "en": ""
+   "en": "...Amusing. Then let us see you try!!"
   },
   {
    "id": "s0188:00766",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア　気をつけろ",
-   "en": ""
+   "en": "Vidia, be careful. This is their home ground. It won't be like anything we've done before."
   },
   {
    "id": "s0188:0082e",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいじょうぶ",
-   "en": ""
+   "en": "It's all right. Nothing's any different."
   },
   {
    "id": "s0188:008a8",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたは　あたしが守るわ",
-   "en": ""
+   "en": "I'll protect you, with everything I have. So don't worry about a thing. Just fight."
   },
   {
    "id": "s0188:008e6",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうだったな",
-   "en": ""
+   "en": "...That's right. Nothing's any different."
   },
   {
    "id": "s0188:0096c",
@@ -283,7 +283,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よし　いくぞ　みんな！",
-   "en": ""
+   "en": "All right, let's go, everyone! We're breaking through in one push!!"
   },
   {
    "id": "s0188:009ca",
@@ -297,14 +297,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "了解！",
-   "en": ""
+   "en": "Got it!"
   },
   {
    "id": "s0188:00aa6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①",
-   "en": ""
+   "en": "①, you need not look behind you. Look only ahead and strike down the enemy."
   },
   {
    "id": "s0188:00aae",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……？",
-   "en": ""
+   "en": "...? And if they attack from behind?"
   },
   {
    "id": "s0188:00b1a",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それはありえない",
-   "en": ""
+   "en": "They will not. ...I shall guard your back. I will let no one near you."
   },
   {
    "id": "s0188:00b80",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "たよりにしてるぜ",
-   "en": ""
+   "en": "I'm counting on you, Ridiel."
   },
   {
    "id": "s0188:00c0c",
@@ -381,14 +381,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0188:00c9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よし　いくぞ　みんな！",
-   "en": ""
+   "en": "All right, let's go, everyone! We're breaking through in one push!!"
   },
   {
    "id": "s0188:00cba",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「メルディエズを止めろ」",
-   "en": ""
+   "en": "\"Stop Meldiez.\" That is the command of our Demon Lord."
   },
   {
    "id": "s0188:00d5c",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この命をさまたげることは",
-   "en": ""
+   "en": "To hinder that command is to defy our Demon Lord."
   },
   {
    "id": "s0188:00d9a",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "消されたくないのなら",
-   "en": ""
+   "en": "Out of my way, angels, if you don't want to be wiped out. Defy me, and I will show no mercy."
   },
   {
    "id": "s0188:00dda",
@@ -451,7 +451,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王にはむかうことを",
-   "en": ""
+   "en": "Do you imagine that we angels would fear to defy the Demon Lord!?"
   },
   {
    "id": "s0188:00e54",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そいつらを",
-   "en": ""
+   "en": "Do not let them set one foot inside the Great Temple! All forces, attack!!"
   },
   {
    "id": "s0188:00e9a",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ならば　消え去るがいい",
-   "en": ""
+   "en": "Then be gone, you foolish angels!!"
   },
   {
    "id": "s0188:00f2a",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様らには用はない！",
-   "en": ""
+   "en": "I've got no business with you! It's Meldiez I'm looking for."
   },
   {
    "id": "s0188:00fcc",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "俺の前に立ちはだかるなら",
-   "en": ""
+   "en": "Stand in my way, and I'll wipe out every last one of you!"
   },
   {
    "id": "s0188:01012",
@@ -528,7 +528,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その程度の脅しで",
-   "en": ""
+   "en": "Do you imagine that we angels would fear a threat such as that!?"
   },
   {
    "id": "s0188:01070",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そいつらを",
-   "en": ""
+   "en": "Do not let them set one foot inside the Great Temple! All forces, attack!!"
   },
   {
    "id": "s0188:010b6",
@@ -563,7 +563,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ならば　消え去るがいい",
-   "en": ""
+   "en": "Then be gone, you foolish angels!!"
   },
   {
    "id": "s0188:01146",
@@ -577,7 +577,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よし　いくぞ　みんな！",
-   "en": ""
+   "en": "All right, let's go, everyone! We're breaking through in one push!!"
   },
   {
    "id": "s0188:01226",
@@ -591,7 +591,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そいつらを",
-   "en": ""
+   "en": "Do not let them set one foot inside the Great Temple! All forces, attack!!"
   },
   {
    "id": "s0188:01272",
@@ -612,21 +612,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0188:024e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0188:0251e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0188:0253c",
@@ -640,28 +640,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0188:02574",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0188:025b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0188:025fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0188:02608",
@@ -682,7 +682,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0188:02646",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0188:02800",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0188:02844",
@@ -738,35 +738,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0188:02890",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0188:028ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0188:029b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0188:02a02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0188:02a16",
@@ -780,21 +780,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0188:02a92",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0188:02ace",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0188:02adc",
@@ -808,7 +808,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いよいよ敵本陣への突入だ",
-   "en": ""
+   "en": "This is it, we're storming the enemy's HQ. Wanna head back to the Demon World first and get good and ready?"
   },
   {
    "id": "s0188:03354",
@@ -829,21 +829,21 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "このまま進む",
-   "en": ""
+   "en": "Press on"
   },
   {
    "id": "s0188:033b8",
    "op": "09/19",
    "kind": "choice",
    "jp": "一度戻る",
-   "en": ""
+   "en": "Go back for now"
   },
   {
    "id": "s0188:0344a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... Please, think it over once more..."
   },
   {
    "id": "s0188:03454",
@@ -857,7 +857,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえの気がはやるのは",
-   "en": ""
+   "en": "I understand your impatience..."
   },
   {
    "id": "s0188:034ee",
@@ -871,7 +871,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかし　ここは冷静さを",
-   "en": ""
+   "en": "But this is no time to lose our composure..."
   },
   {
    "id": "s0188:0351c",
@@ -885,7 +885,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "一度確認くらいはしておいても",
-   "en": ""
+   "en": "It would do no harm to check everything over once, would it?"
   },
   {
    "id": "s0188:0355a",
@@ -899,7 +899,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①さんが",
-   "en": ""
+   "en": "If you say so, ①-san..."
   },
   {
    "id": "s0188:035ec",
@@ -913,21 +913,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも…",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s0188:036c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ホントにいいの？",
-   "en": ""
+   "en": "Are you really sure?"
   },
   {
    "id": "s0188:036e0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほら　お買い物とか",
-   "en": ""
+   "en": "You know, shopping and stuff? Nothing left to do back in the Demon World?"
   },
   {
    "id": "s0188:036f8",
@@ -941,28 +941,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＢＰちゃんとある？",
-   "en": ""
+   "en": "Got enough BP?"
   },
   {
    "id": "s0188:0373a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "武器　防具も万全？",
-   "en": ""
+   "en": "Weapons and armor all set?"
   },
   {
    "id": "s0188:03756",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "忘れ物とか無い？",
-   "en": ""
+   "en": "You haven't forgotten anything?"
   },
   {
    "id": "s0188:037f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①が大丈夫って",
-   "en": ""
+   "en": "If ① says we're fine, then there's no problem, right?"
   },
   {
    "id": "s0188:03806",
@@ -983,14 +983,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって　心配じゃない…",
-   "en": ""
+   "en": "Well, I can't help worrying..."
   },
   {
    "id": "s0188:03926",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "武器　防具は万全か？",
-   "en": ""
+   "en": "Are your weapons and armor in order, ①?"
   },
   {
    "id": "s0188:03940",
@@ -1004,7 +1004,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この先は天使しかいないんだよね",
-   "en": ""
+   "en": "It's only angels from here on, right? Aww, I wanted to play with the humans a bit more..."
   },
   {
    "id": "s0188:03a2e",
@@ -1025,14 +1025,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お前が熱くなるのは分かる",
-   "en": ""
+   "en": "I get why you're all fired up."
   },
   {
    "id": "s0188:03ad4",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "俺も可笑しいくらいに",
-   "en": ""
+   "en": "I'm so fired up myself it's almost funny... That's why we gotta keep cool..."
   },
   {
    "id": "s0188:03aee",
@@ -1053,7 +1053,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔法に潜在に",
-   "en": ""
+   "en": "Magic, Latent Power... You can never have too much BP, now can you?"
   },
   {
    "id": "s0188:03b94",
@@ -1074,7 +1074,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "武器　防具は万全か？",
-   "en": ""
+   "en": "Are your weapons and armor in order, ①?"
   },
   {
    "id": "s0188:03c58",
@@ -1088,7 +1088,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この先は天使しかいないんだよね",
-   "en": ""
+   "en": "It's only angels from here on, right? Aww, I wanted to play with the humans a bit more..."
   },
   {
    "id": "s0188:03d46",
@@ -1109,7 +1109,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お前が熱くなるのは分かる",
-   "en": ""
+   "en": "I get why you're all fired up. That's exactly why we gotta keep cool..."
   },
   {
    "id": "s0188:03de8",
@@ -1123,56 +1123,56 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "このまま進む",
-   "en": ""
+   "en": "Press on"
   },
   {
    "id": "s0188:03e30",
    "op": "09/19",
    "kind": "choice",
    "jp": "一度戻る",
-   "en": ""
+   "en": "Go back for now"
   },
   {
    "id": "s0188:03e86",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さあ　行こうか",
-   "en": ""
+   "en": "All right, let's go."
   },
   {
    "id": "s0188:03ef2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0188:03f5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　①",
-   "en": ""
+   "en": "Yes, ①."
   },
   {
    "id": "s0188:03fce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はい　①さん",
-   "en": ""
+   "en": "Yes, ①-san."
   },
   {
    "id": "s0188:04042",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん　①…",
-   "en": ""
+   "en": "Okay, ①..."
   },
   {
    "id": "s0188:040ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さあ　天使との決着を",
-   "en": ""
+   "en": "Come. Let us settle things with the angels."
   },
   {
    "id": "s0188:040e8",
@@ -1186,7 +1186,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この先に天使がいるんだね",
-   "en": ""
+   "en": "So the angels are up ahead, huh? I'm just itching to get at 'em!"
   },
   {
    "id": "s0188:04198",
@@ -1200,21 +1200,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだかワクワクするね",
-   "en": ""
+   "en": "Ooh, this is getting exciting!"
   },
   {
    "id": "s0188:0427e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "真実を　この目に…",
-   "en": ""
+   "en": "The truth, before my very eyes..."
   },
   {
    "id": "s0188:042ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... As long as I'm with you, I can go anywhere."
   },
   {
    "id": "s0188:042f4",
@@ -1235,14 +1235,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ボクも…",
-   "en": ""
+   "en": "I, too..."
   },
   {
    "id": "s0188:04388",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どこまでも",
-   "en": ""
+   "en": "I will follow you, however far you go."
   },
   {
    "id": "s0188:04398",
@@ -1256,7 +1256,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こっちは",
-   "en": ""
+   "en": "Ready whenever you are."
   },
   {
    "id": "s0188:04450",
@@ -1270,7 +1270,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こんな馬鹿な事は",
-   "en": ""
+   "en": "Let's get this foolishness over and done with, eh?"
   },
   {
    "id": "s0188:044d4",
@@ -1291,7 +1291,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　天使との決着を",
-   "en": ""
+   "en": "Yes. Let us settle things with the angels."
   },
   {
    "id": "s0188:0457c",
@@ -1305,7 +1305,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わるいね",
-   "en": ""
+   "en": "Sorry, love. Feels like I've dragged you into this."
   },
   {
    "id": "s0188:045e8",
@@ -1319,7 +1319,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "構わんさ",
-   "en": ""
+   "en": "I do not mind. This is my fight as well."
   },
   {
    "id": "s0188:04638",
@@ -1333,7 +1333,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "イチャつくのは",
-   "en": ""
+   "en": "Save the flirting for later, will ya?"
   },
   {
    "id": "s0188:046d6",
@@ -1347,14 +1347,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "真実を　この目に…",
-   "en": ""
+   "en": "The truth, before my very eyes..."
   },
   {
    "id": "s0188:0483e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この先に天使がいるんだね",
-   "en": ""
+   "en": "So the angels are up ahead, huh? I'm just itching to get at 'em!"
   },
   {
    "id": "s0188:0485c",
@@ -1368,35 +1368,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだかワクワクするね",
-   "en": ""
+   "en": "Ooh, this is getting exciting!"
   },
   {
    "id": "s0188:04942",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いよいよですね",
-   "en": ""
+   "en": "The time has come at last."
   },
   {
    "id": "s0188:049c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これで最後なんですね",
-   "en": ""
+   "en": "So this is the last one, isn't it?"
   },
   {
    "id": "s0188:04a5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "一度　戻ろう",
-   "en": ""
+   "en": "Let's go back for now."
   },
   {
    "id": "s0188:04ade",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうよ",
-   "en": ""
+   "en": "Yes, let us. We can live quietly in the Demon World."
   },
   {
    "id": "s0188:04aea",
@@ -1410,7 +1410,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "体勢を整える為に",
-   "en": ""
+   "en": "We're only going back for a bit, to get ready."
   },
   {
    "id": "s0188:04b44",
@@ -1424,28 +1424,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0188:04bee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "くっくっくっ…",
-   "en": ""
+   "en": "Heh heh heh..."
   },
   {
    "id": "s0188:04c3a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "何かおかしな事を言ったか？",
-   "en": ""
+   "en": "Did I say something funny?"
   },
   {
    "id": "s0188:04c92",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや～",
-   "en": ""
+   "en": "Nah... I was just thinking, she's really got you under her thumb."
   },
   {
    "id": "s0188:04c9e",
@@ -1466,7 +1466,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうですよね",
-   "en": ""
+   "en": "Yes, I think so too. Come, let us go back."
   },
   {
    "id": "s0188:04d40",
@@ -1480,7 +1480,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほ～ら",
-   "en": ""
+   "en": "Seeee? You did forget something!"
   },
   {
    "id": "s0188:04dc2",
@@ -1494,7 +1494,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まあ　失敗は許されない",
-   "en": ""
+   "en": "Well, we can't afford to fail. So yeah, we'd better get ready."
   },
   {
    "id": "s0188:04e56",
@@ -1508,7 +1508,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. I knew you'd understand how I feel..."
   },
   {
    "id": "s0188:04ee0",
@@ -1529,7 +1529,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "失敗は許されない",
-   "en": ""
+   "en": "We can't afford to fail. And for that, we've gotta be ready."
   },
   {
    "id": "s0188:04f2a",
@@ -1543,7 +1543,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "失敗は許されない",
-   "en": ""
+   "en": "We can't afford to fail. That's just why we've gotta be ready. To make sure we see this through..."
   },
   {
    "id": "s0188:04fe8",
@@ -1564,7 +1564,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "失敗は許されない",
-   "en": ""
+   "en": "We can't afford to fail. And for that, we've gotta be ready."
   },
   {
    "id": "s0188:050d8",

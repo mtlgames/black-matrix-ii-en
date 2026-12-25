@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ここは　どこだ{ext2}",
-   "en": ""
+   "en": "...Where are we!?"
   },
   {
    "id": "s0374:00142",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ジーナローズの",
-   "en": ""
+   "en": "...In Jenarose's Mindscape..."
   },
   {
    "id": "s0374:0015a",
@@ -31,21 +31,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんとも……不思議な感じだ",
-   "en": ""
+   "en": "What a... strange feeling."
   },
   {
    "id": "s0374:001d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "恐いか？",
-   "en": ""
+   "en": "Scared?"
   },
   {
    "id": "s0374:0021e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　恐くはない",
-   "en": ""
+   "en": "No, I am not afraid. It feels almost... as if I have missed this place..."
   },
   {
    "id": "s0374:00234",
@@ -66,7 +66,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……なんて　かわいらしい……",
-   "en": ""
+   "en": "...How sweet you are... Now, what would be a good name for you..."
   },
   {
    "id": "s0374:0032a",
@@ -87,7 +87,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……魔王が　",
-   "en": ""
+   "en": "...The Demon Lord is... holding a human baby...?"
   },
   {
    "id": "s0374:00376",
@@ -108,7 +108,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "なぜです{ext2}",
-   "en": ""
+   "en": "Why!? Why would you kill these children!!"
   },
   {
    "id": "s0374:00444",
@@ -129,7 +129,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……なぜ{ext2}　それは失敗作だ",
-   "en": ""
+   "en": "...Why!? They are failures. A botched thing is to be disposed of, nothing more."
   },
   {
    "id": "s0374:004a2",
@@ -150,7 +150,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "でき損ないだなんて{ext1}",
-   "en": ""
+   "en": "How can you call them botched!!"
   },
   {
    "id": "s0374:004fe",
@@ -164,21 +164,21 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "実験は完全に失敗だ",
-   "en": ""
+   "en": "The experiment was a complete failure."
   },
   {
    "id": "s0374:0052c",
    "op": "09/59",
    "kind": "caption",
    "jp": "神に等しい存在を作りだすはずが　",
-   "en": ""
+   "en": "We were to create a being equal to God,"
   },
   {
    "id": "s0374:00556",
    "op": "09/59",
    "kind": "caption",
    "jp": "ただの木偶人形を",
-   "en": ""
+   "en": "and all we have made are mere wooden puppets."
   },
   {
    "id": "s0374:0056c",
@@ -199,7 +199,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "この子たちは　私たちの……",
-   "en": ""
+   "en": "These children are our... They are our own children!"
   },
   {
    "id": "s0374:005be",
@@ -213,7 +213,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "それをどうして……",
-   "en": ""
+   "en": "How could you..."
   },
   {
    "id": "s0374:00602",
@@ -227,21 +227,21 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "子供などではない{ext1}",
-   "en": ""
+   "en": "They are no children!!"
   },
   {
    "id": "s0374:00630",
    "op": "09/59",
    "kind": "caption",
    "jp": "そう……こいつらは木偶人形だ",
-   "en": ""
+   "en": "No... These are wooden puppets."
   },
   {
    "id": "s0374:00656",
    "op": "09/59",
    "kind": "caption",
    "jp": "私が怒鳴ろうとも　",
-   "en": ""
+   "en": "Even when I shout at them, they show no reaction at all."
   },
   {
    "id": "s0374:0066e",
@@ -255,7 +255,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "とにかく　破棄は決定している",
-   "en": ""
+   "en": "In any case, their disposal is decided. You, too, should stop wasting your time on those \"Hito\"."
   },
   {
    "id": "s0374:006b8",
@@ -283,7 +283,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……まちがいない",
-   "en": ""
+   "en": "...There's no mistake. This is Jenarose's memory of the first humans."
   },
   {
    "id": "s0374:0071e",
@@ -311,14 +311,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……そんな…………",
-   "en": ""
+   "en": "...No..."
   },
   {
    "id": "s0374:00866",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……すべて……を……　",
-   "en": ""
+   "en": "...All... of it... ...All... that I... have...!"
   },
   {
    "id": "s0374:00882",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だいじょう…ぶ？",
-   "en": ""
+   "en": "...Are you... okay? ...Does it hurt... somewhere?"
   },
   {
    "id": "s0374:00900",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だいじょぶ……よ",
-   "en": ""
+   "en": "...I'm all... right... ...Only... a little... tired..."
   },
   {
    "id": "s0374:00954",
@@ -374,14 +374,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうなんだ……よかった",
-   "en": ""
+   "en": "Oh... That's good..."
   },
   {
    "id": "s0374:00a7a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……魔王は…………　",
-   "en": ""
+   "en": "...The Demon Lord... loved us... so much... so very much...!"
   },
   {
    "id": "s0374:00a94",
@@ -402,14 +402,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さん……姉さん",
-   "en": ""
+   "en": "Sister... Sister."
   },
   {
    "id": "s0374:00b5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "………………その　声は…………",
-   "en": ""
+   "en": "...That... voice... ①? Go... back... You... must not be here..."
   },
   {
    "id": "s0374:00b7e",
@@ -444,7 +444,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今日は　どうしても姉さんに",
-   "en": ""
+   "en": "There's someone who wants to see you, Sister, no matter what. So today I brought them along."
   },
   {
    "id": "s0374:00c0e",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そいつと会ってくれるまで　",
-   "en": ""
+   "en": "I'm not going home until you meet them."
   },
   {
    "id": "s0374:00c5e",
@@ -479,21 +479,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………人……間……？",
-   "en": ""
+   "en": "...A... human...?"
   },
   {
    "id": "s0374:00d1e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0374:00da2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール・ウィッタードと",
-   "en": ""
+   "en": "My name is Ridiel Wittard."
   },
   {
    "id": "s0374:00dc4",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人は　真実を知りませんでした",
-   "en": ""
+   "en": "We humans did not know the truth. And because of that, we did a terrible wrong."
   },
   {
    "id": "s0374:00df8",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "創造主であるあなたに　",
-   "en": ""
+   "en": "We turned our swords on you, our Creator... and tried to take your life."
   },
   {
    "id": "s0374:00e38",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あなたは　私たちを　",
-   "en": ""
+   "en": "...Though you loved us more than anyone ever has."
   },
   {
    "id": "s0374:00eb0",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ですが　我らは真実を知りました",
-   "en": ""
+   "en": "But now we know the truth. Thanks to your brother... thanks to ①."
   },
   {
    "id": "s0374:00f2a",
@@ -577,14 +577,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……お願いです　我らが母よ",
-   "en": ""
+   "en": "...I beg of you, our Mother."
   },
   {
    "id": "s0374:00f7c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "愚かなる子供たちに　",
-   "en": ""
+   "en": "Grant your love once more to your foolish children."
   },
   {
    "id": "s0374:00f96",
@@ -598,14 +598,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ……！",
-   "en": ""
+   "en": "Aah...!"
   },
   {
    "id": "s0374:0104e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　帰ろう",
-   "en": ""
+   "en": "Come on, let's go home. Back to our world..."
   },
   {
    "id": "s0374:01060",
@@ -619,14 +619,14 @@
    "op": "09/58",
    "kind": "caption_name",
    "jp": "ヴィディア",
-   "en": ""
+   "en": "Vidia"
   },
   {
    "id": "s0374:01166",
    "op": "09/59",
    "kind": "caption",
    "jp": "①！",
-   "en": ""
+   "en": "①!"
   },
   {
    "id": "s0374:01178",
@@ -640,7 +640,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "リディエールに……",
-   "en": ""
+   "en": "Ridiel... and Jenarose-sama!?"
   },
   {
    "id": "s0374:011a2",
@@ -661,28 +661,28 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "みんな……",
-   "en": ""
+   "en": "Everyone..."
   },
   {
    "id": "s0374:011dc",
    "op": "09/59",
    "kind": "caption",
    "jp": "……ただいま",
-   "en": ""
+   "en": "...We're home."
   },
   {
    "id": "s0374:012f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここにいたのか……",
-   "en": ""
+   "en": "So this is where you were..."
   },
   {
    "id": "s0374:0132e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……私は　",
-   "en": ""
+   "en": "①... I... We humans... are such sinful creatures."
   },
   {
    "id": "s0374:01340",
@@ -696,14 +696,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0374:013ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私たちは本当に",
-   "en": ""
+   "en": "Is it truly all right for us to be here?"
   },
   {
    "id": "s0374:013ce",
@@ -717,14 +717,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "当たり前だろ…",
-   "en": ""
+   "en": "Of course it is..."
   },
   {
    "id": "s0374:0143e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんを囲むみんなの",
-   "en": ""
+   "en": "Did you forget how everyone was smiling, gathered around my sister?"
   },
   {
    "id": "s0374:01458",
@@ -738,14 +738,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0374:014ca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これからは種族の壁を越えて　",
-   "en": ""
+   "en": "From now on, we'll get past the walls between our races and build our world, all of us together."
   },
   {
    "id": "s0374:014ec",
@@ -759,7 +759,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……手伝ってくれるだろ？",
-   "en": ""
+   "en": "...You'll help me, won't you, Ridiel?"
   },
   {
    "id": "s0374:01530",
@@ -773,7 +773,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リィ……と　呼んでくれ",
-   "en": ""
+   "en": "Call me... Rie. I would... like that better..."
   },
   {
    "id": "s0374:01582",
@@ -787,7 +787,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リィ　か……",
-   "en": ""
+   "en": "Rie, huh... That's a cute name. It suits you."
   },
   {
    "id": "s0374:015d8",
@@ -801,21 +801,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……バカ",
-   "en": ""
+   "en": "...Idiot."
   },
   {
    "id": "s0374:0165e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リィ　みんなの所に行こう",
-   "en": ""
+   "en": "Rie, let's go join the others."
   },
   {
    "id": "s0374:01680",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえが帰ってくるのを　",
-   "en": ""
+   "en": "They couldn't wait for you to come back. Go and show them that smile."
   },
   {
    "id": "s0374:0169e",
@@ -836,21 +836,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0374:02936",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0374:0296e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0374:0298c",
@@ -864,28 +864,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0374:029c4",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0374:02a02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0374:02a4e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0374:02a58",
@@ -906,7 +906,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0374:02a96",
@@ -927,7 +927,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0374:02c50",
@@ -948,7 +948,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0374:02c94",
@@ -962,35 +962,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0374:02ce0",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0374:02d3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0374:02e02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0374:02e52",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0374:02e66",
@@ -1004,21 +1004,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0374:02ee2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0374:02f1e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0374:02f2c",

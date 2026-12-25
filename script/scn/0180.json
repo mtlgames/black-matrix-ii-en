@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ゲートは　天使によって",
-   "en": ""
+   "en": "The angels are bound to be guarding the Gate."
   },
   {
    "id": "s0180:0015a",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いやがうえでも",
-   "en": ""
+   "en": "Like it or not, we're gonna have a fight on our hands."
   },
   {
    "id": "s0180:00188",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どのみち　天界に乗りこんだら",
-   "en": ""
+   "en": "Once we storm Heaven, we'll be fighting angels till we're sick of them anyway, so who ca--"
   },
   {
    "id": "s0180:00204",
@@ -59,42 +59,42 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あれ……リディエールじゃない{ext2}",
-   "en": ""
+   "en": "Wait... Isn't that Ridiel!?"
   },
   {
    "id": "s0180:0030a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0180:00362",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール……",
-   "en": ""
+   "en": "Ridiel..."
   },
   {
    "id": "s0180:0039e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0180:00442",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "剣を……抜いた{ext2}",
-   "en": ""
+   "en": "She... drew her sword!?"
   },
   {
    "id": "s0180:004e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①　覚悟しろ！",
-   "en": ""
+   "en": "①, prepare yourself! Haaaaaah!!"
   },
   {
    "id": "s0180:004f6",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①{ext1}",
-   "en": ""
+   "en": "①!!"
   },
   {
    "id": "s0180:00636",
@@ -122,7 +122,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0180:00654",
@@ -136,7 +136,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……なぜ　避けなかった{ext2}",
-   "en": ""
+   "en": "...Why did you not dodge!? I was trying to kill you...!"
   },
   {
    "id": "s0180:00684",
@@ -157,7 +157,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "してないのが　わかったからさ",
-   "en": ""
+   "en": "Because I knew you weren't. And besides..."
   },
   {
    "id": "s0180:006d6",
@@ -171,7 +171,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "おまえが",
-   "en": ""
+   "en": "...I believe in you. You'd never kill me."
   },
   {
    "id": "s0180:006f8",
@@ -199,21 +199,21 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0180:00822",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ　殺してくれなかった！",
-   "en": ""
+   "en": "Why would you not kill me!"
   },
   {
    "id": "s0180:00846",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は　大罪人だぞ！",
-   "en": ""
+   "en": "I am a great sinner! I killed your comrades..."
   },
   {
    "id": "s0180:0085e",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "母たる存在である魔王に",
-   "en": ""
+   "en": "I turned my sword on the Demon Lord, who is a mother to us!!"
   },
   {
    "id": "s0180:0089e",
@@ -241,14 +241,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール……",
-   "en": ""
+   "en": "Ridiel..."
   },
   {
    "id": "s0180:00942",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私が生きてる価値など",
-   "en": ""
+   "en": "There is no worth in my being alive, none at all!"
   },
   {
    "id": "s0180:0095c",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　せめて",
-   "en": ""
+   "en": "So I thought, if I could at least die by your hand... That was all I wanted!"
   },
   {
    "id": "s0180:00988",
@@ -283,14 +283,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール……",
-   "en": ""
+   "en": "Ridiel..."
   },
   {
    "id": "s0180:00a1c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたの　生きてる価値が",
-   "en": ""
+   "en": "What your life is worth, or where you'd find it... I don't know about any of that."
   },
   {
    "id": "s0180:00a3a",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　これだけはいえるぜ",
-   "en": ""
+   "en": "But I can tell you this much. ...I'm really happy that you're alive."
   },
   {
    "id": "s0180:00aac",
@@ -332,14 +332,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①！",
-   "en": ""
+   "en": "...①!"
   },
   {
    "id": "s0180:00b56",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに　おれの手に",
-   "en": ""
+   "en": "Besides, dying by my hand was never going to work in the first place."
   },
   {
    "id": "s0180:00b6e",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれに　おまえが",
-   "en": ""
+   "en": "There's no way I could kill you, is there? ...Call it the weakness of a man in love."
   },
   {
    "id": "s0180:00bbc",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①！……",
-   "en": ""
+   "en": "...①! ①!!"
   },
   {
    "id": "s0180:00c44",
@@ -395,14 +395,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "落ちついたか？",
-   "en": ""
+   "en": "Feeling calmer?"
   },
   {
    "id": "s0180:00d8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　すまない",
-   "en": ""
+   "en": "Yes. I am sorry. I lost control of myself..."
   },
   {
    "id": "s0180:00d9e",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえたちは",
-   "en": ""
+   "en": "...Are you all going on ahead, from here?"
   },
   {
    "id": "s0180:00df8",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　ゲートから　天界に乗りこみ",
-   "en": ""
+   "en": "Yeah. We're going through the Gate to storm Heaven, and we'll take down... Meldiez!"
   },
   {
    "id": "s0180:00e68",
@@ -444,7 +444,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "相手は　大天使長だぞ？",
-   "en": ""
+   "en": "You would face the Chief Archangel? Have you any hope of winning?"
   },
   {
    "id": "s0180:00ec6",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わかってねえな",
-   "en": ""
+   "en": "You just don't get it. Hope or no hope, we still gotta fight."
   },
   {
    "id": "s0180:00f7a",
@@ -479,7 +479,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギルの　いう通りだ",
-   "en": ""
+   "en": "Gil's right. We have to fight, to keep this world from being destroyed..."
   },
   {
    "id": "s0180:01062",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わたしも……",
-   "en": ""
+   "en": "Take me... Take me with you, too!"
   },
   {
    "id": "s0180:010e4",
@@ -514,14 +514,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール……",
-   "en": ""
+   "en": "Ridiel..."
   },
   {
    "id": "s0180:01166",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今さら　虫のいい話だとは",
-   "en": ""
+   "en": "I know how selfish it is to ask this now..."
   },
   {
    "id": "s0180:01184",
@@ -535,7 +535,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが……",
-   "en": ""
+   "en": "But... I want to fight, too!"
   },
   {
    "id": "s0180:011aa",
@@ -549,7 +549,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえの勝利を",
-   "en": ""
+   "en": "I do not want to merely pray for your victory. I want to fight at your side, and win it with you!"
   },
   {
    "id": "s0180:011dc",
@@ -570,7 +570,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから……頼む！",
-   "en": ""
+   "en": "So... please! Take me with you!!"
   },
   {
    "id": "s0180:01238",
@@ -584,14 +584,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あぁ　大歓迎だ！",
-   "en": ""
+   "en": "...Yeah. You're more than welcome!"
   },
   {
    "id": "s0180:01346",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたに続いて　２人目の人間だよ",
-   "en": ""
+   "en": "That makes her our second human, after you. Sheesh, you can't even call this a demon army anymore."
   },
   {
    "id": "s0180:0136c",
@@ -612,7 +612,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうだな",
-   "en": ""
+   "en": "...True. A joint army of demons and humans, one might say."
   },
   {
    "id": "s0180:013f8",
@@ -633,7 +633,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズ……",
-   "en": ""
+   "en": "Meldiez... Demons and humans have joined hands. We shall not lose to you!"
   },
   {
    "id": "s0180:01468",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やれやれ　まさか",
-   "en": ""
+   "en": "Good grief. Who'd have thought we'd end up fighting on the same side as that lady?"
   },
   {
    "id": "s0180:01520",
@@ -675,14 +675,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なんか　おもしろくない",
-   "en": ""
+   "en": "...I don't like this one bit."
   },
   {
    "id": "s0180:015f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　そういいなさんなって",
-   "en": ""
+   "en": "Now, now, don't be like that. She's a pain as an enemy, but it's good to have her on our side."
   },
   {
    "id": "s0180:01614",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それじゃ",
-   "en": ""
+   "en": "...Well then, let's go to Heaven together, Ridiel."
   },
   {
    "id": "s0180:016f4",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえを……",
-   "en": ""
+   "en": "Those damned angels kept on deceiving you... and all the humans. Let's go give them hell!"
   },
   {
    "id": "s0180:0173a",
@@ -745,7 +745,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あぁ！",
-   "en": ""
+   "en": "...Yes!"
   },
   {
    "id": "s0180:018d8",
@@ -759,21 +759,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0180:02b1a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0180:02b52",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0180:02b70",
@@ -787,28 +787,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0180:02ba8",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0180:02be6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0180:02c32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0180:02c3c",
@@ -829,7 +829,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0180:02c7a",
@@ -850,7 +850,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0180:02e34",
@@ -871,7 +871,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0180:02e78",
@@ -885,35 +885,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0180:02ec4",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0180:02f22",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0180:02fe6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0180:03036",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0180:0304a",
@@ -927,21 +927,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0180:030c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0180:03102",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0180:03110",

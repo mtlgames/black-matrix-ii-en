@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしの居城を　奪還する？",
-   "en": ""
+   "en": "Take back my castle? Well, I can see we need a base, love, but still..."
   },
   {
    "id": "s0075:001ae",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わざわざ　攻めづらい",
-   "en": ""
+   "en": "Why go out of our way to pick that one, when it's so hard to attack? There must be other good places, eh?"
   },
   {
    "id": "s0075:001fc",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とはいえ　他の城は　だいたいが",
-   "en": ""
+   "en": "That's the thing. Most of the other castles have been torn down, you see."
   },
   {
    "id": "s0075:002a2",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに　あそこには",
-   "en": ""
+   "en": "Besides, you've got a lot of memories of Angela there, don't you?"
   },
   {
    "id": "s0075:00326",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな　大切な場所を",
-   "en": ""
+   "en": "We can't let the Human Army do whatever they please in a place that means that much to you."
   },
   {
    "id": "s0075:0037c",
@@ -108,14 +108,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そりゃ　そうかもしれないけど……",
-   "en": ""
+   "en": "Well, maybe you're right, but..."
   },
   {
    "id": "s0075:00418",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしはこの子といられれば",
-   "en": ""
+   "en": "As long as I can be with this little one, I'm happy. The place doesn't matter. Does it, love?"
   },
   {
    "id": "s0075:00438",
@@ -136,14 +136,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0075:00516",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……帰るべき場所が　あるのなら",
-   "en": ""
+   "en": "...If you have a place to return to, you should treasure it."
   },
   {
    "id": "s0075:0053a",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "失ってから　後悔しても",
-   "en": ""
+   "en": "Once it is lost, it is too late for regret."
   },
   {
    "id": "s0075:00576",
@@ -171,14 +171,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ランガー　あんた……",
-   "en": ""
+   "en": "Langer, you..."
   },
   {
    "id": "s0075:0062a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "へぇ　おっさんも",
-   "en": ""
+   "en": "Whoa, even the old man says something nice once in a while."
   },
   {
    "id": "s0075:00640",
@@ -192,21 +192,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……思ったことを　口にしたまでだ",
-   "en": ""
+   "en": "...I merely said what I thought."
   },
   {
    "id": "s0075:0070e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0075:0076a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラちゃんも",
-   "en": ""
+   "en": "Looks like Angela-chan agrees with Langer."
   },
   {
    "id": "s0075:00782",
@@ -220,14 +220,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ありがとうよ　みんな",
-   "en": ""
+   "en": "...Thank you, all of you."
   },
   {
    "id": "s0075:0084a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　そろそろ　城が見えるわ",
-   "en": ""
+   "en": "Okay, we'll be able to see the castle soon. Everyone, watch out for enemies!"
   },
   {
    "id": "s0075:0086c",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしの居城を　奪還するって……",
-   "en": ""
+   "en": "Take back my castle, you say... There's no one there now, is there?"
   },
   {
    "id": "s0075:00998",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "取り返さなくても",
-   "en": ""
+   "en": "I don't much care if we never get it back."
   },
   {
    "id": "s0075:009ce",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とはいえ　他の城は　だいたいが",
-   "en": ""
+   "en": "That's the thing. Most of the other castles have been torn down, you see."
   },
   {
    "id": "s0075:00a5a",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに　あそこには",
-   "en": ""
+   "en": "Besides, you've got a lot of memories of Angela there, don't you?"
   },
   {
    "id": "s0075:00ade",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな　大切な場所を",
-   "en": ""
+   "en": "We can't let the Human Army do whatever they please in a place that means that much to you."
   },
   {
    "id": "s0075:00b34",
@@ -332,14 +332,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そりゃ　そうかもしれないけど……",
-   "en": ""
+   "en": "Well, maybe you're right, but..."
   },
   {
    "id": "s0075:00bd0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしはこの子といられれば",
-   "en": ""
+   "en": "As long as I can be with this little one, I'm happy. The place doesn't matter. Does it, love?"
   },
   {
    "id": "s0075:00bf0",
@@ -360,14 +360,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0075:00cce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……帰るべき場所が　あるのなら",
-   "en": ""
+   "en": "...If you have a place to return to, you should treasure it."
   },
   {
    "id": "s0075:00cf2",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "失ってから　後悔しても",
-   "en": ""
+   "en": "Once it is lost, it is too late for regret."
   },
   {
    "id": "s0075:00d2e",
@@ -395,14 +395,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ランガー　あんた……",
-   "en": ""
+   "en": "Langer, you..."
   },
   {
    "id": "s0075:00de2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "へぇ　おっさんも",
-   "en": ""
+   "en": "Whoa, even the old man says something nice once in a while."
   },
   {
    "id": "s0075:00df8",
@@ -416,21 +416,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……思ったことを　口にしたまでだ",
-   "en": ""
+   "en": "...I merely said what I thought."
   },
   {
    "id": "s0075:00ec6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0075:00f22",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラちゃんも",
-   "en": ""
+   "en": "Looks like Angela-chan agrees with Langer."
   },
   {
    "id": "s0075:00f3a",
@@ -444,14 +444,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ありがとうよ　みんな",
-   "en": ""
+   "en": "...Thank you, all of you."
   },
   {
    "id": "s0075:01002",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　そろそろ　城が見えるわ",
-   "en": ""
+   "en": "Okay, we'll be able to see the castle soon. Everyone, watch out for enemies!"
   },
   {
    "id": "s0075:01024",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さて　どうやって",
-   "en": ""
+   "en": "Now then, how do we break through the castle gate..."
   },
   {
    "id": "s0075:0138c",
@@ -479,14 +479,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私が行こう",
-   "en": ""
+   "en": "I will go."
   },
   {
    "id": "s0075:0142e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "っておい　おっさん",
-   "en": ""
+   "en": "Whoa, old man, hold on a second! I'm still working on a plan here..."
   },
   {
    "id": "s0075:01446",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私の姿なら　人間たちの目を",
-   "en": ""
+   "en": "With my appearance, I may be able to deceive the humans."
   },
   {
    "id": "s0075:014be",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "城門が開いたら",
-   "en": ""
+   "en": "When the gate opens, charge straight through. You will take them by surprise."
   },
   {
    "id": "s0075:014f8",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そりゃまあ　そうだな",
-   "en": ""
+   "en": "...Well, yeah, I guess so. Okay, let's go with that."
   },
   {
    "id": "s0075:01578",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたんだ？",
-   "en": ""
+   "en": "What's gotten into you? You're awfully keen this time, old man."
   },
   {
    "id": "s0075:015aa",
@@ -577,7 +577,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……この方法が",
-   "en": ""
+   "en": "...This is the most effective method. That is my only reason."
   },
   {
    "id": "s0075:01616",
@@ -591,7 +591,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この城の司令官に",
-   "en": ""
+   "en": "I have come on urgent business with the commander of this castle! Open the gate!"
   },
   {
    "id": "s0075:019e4",
@@ -612,14 +612,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "普段の　伝令の者ではないな！",
-   "en": ""
+   "en": "You're not the usual messenger!"
   },
   {
    "id": "s0075:01aa6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "伝令の者が　出はらっていたので",
-   "en": ""
+   "en": "All the usual messengers were sent out, so I came instead!"
   },
   {
    "id": "s0075:01aca",
@@ -633,7 +633,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール様よりの",
-   "en": ""
+   "en": "It is urgent business from Ridiel-sama! Open the gate at once!"
   },
   {
    "id": "s0075:01b04",
@@ -647,28 +647,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……わかった　今開ける！",
-   "en": ""
+   "en": "...Very well. I'm opening it now!"
   },
   {
    "id": "s0075:01bde",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今だ！",
-   "en": ""
+   "en": "Now!"
   },
   {
    "id": "s0075:01c52",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待ってました！",
-   "en": ""
+   "en": "I've been waiting for this!"
   },
   {
    "id": "s0075:01c8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しまった　ワナか{ext2}",
-   "en": ""
+   "en": "Damn, a trap!? Enemy attack! Enemy attack!!"
   },
   {
    "id": "s0075:01ca2",
@@ -682,7 +682,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とっとと立ち去りなさい　人間ども！",
-   "en": ""
+   "en": "Get out of here right now, humans! This is the castle of Parge-sama, one of the Quartet!"
   },
   {
    "id": "s0075:01d1e",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我らの仲間を脅して",
-   "en": ""
+   "en": "Threatening one of our own and using him in your schemes... You cowards!"
   },
   {
    "id": "s0075:01d96",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おいおい",
-   "en": ""
+   "en": "Hey, hey, don't go giving us a bad name."
   },
   {
    "id": "s0075:01e18",
@@ -738,7 +738,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このおっさんが",
-   "en": ""
+   "en": "It was the old man himself who said he'd do it."
   },
   {
    "id": "s0075:01e4e",
@@ -752,21 +752,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだと{ext2}",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "s0075:01ef2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0075:01f26",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この　裏切り者め！",
-   "en": ""
+   "en": "You traitor! You sold your soul to the demons!"
   },
   {
    "id": "s0075:01f3e",
@@ -780,14 +780,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……言い訳はしない",
-   "en": ""
+   "en": "...I will make no excuses."
   },
   {
    "id": "s0075:01fa2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我が目的を果たすためなら",
-   "en": ""
+   "en": "If it serves my purpose, I am prepared to give this soul to anyone."
   },
   {
    "id": "s0075:01fc0",
@@ -808,14 +808,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0075:02092",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　おしゃべりは終わりよ！",
-   "en": ""
+   "en": "All right, enough chatter! Back off quietly and that'll be that. But if you don't..."
   },
   {
    "id": "s0075:020b4",
@@ -836,7 +836,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ええい　かかれ　かかれぇっ！",
-   "en": ""
+   "en": "Damn you! Get them, get them! Demons and traitor alike, finish them all off!!"
   },
   {
    "id": "s0075:0212c",
@@ -857,7 +857,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この城の司令官に",
-   "en": ""
+   "en": "I have come on urgent business with the commander of this castle! Open the gate!"
   },
   {
    "id": "s0075:02534",
@@ -878,14 +878,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "普段の　伝令の者ではないな！",
-   "en": ""
+   "en": "You're not the usual messenger!"
   },
   {
    "id": "s0075:025f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "伝令の者が　出はらっていたので",
-   "en": ""
+   "en": "All the usual messengers were sent out, so I came instead!"
   },
   {
    "id": "s0075:0261a",
@@ -899,7 +899,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール様よりの",
-   "en": ""
+   "en": "It is urgent business from Ridiel-sama! Open the gate at once!"
   },
   {
    "id": "s0075:02654",
@@ -913,21 +913,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……わかった　今開ける！",
-   "en": ""
+   "en": "...Very well. I'm opening it now!"
   },
   {
    "id": "s0075:02702",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "むっ{ext2}",
-   "en": ""
+   "en": "Hm!?"
   },
   {
    "id": "s0075:02772",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "弓矢{ext2}",
-   "en": ""
+   "en": "Arrows!? They just started shooting at us!"
   },
   {
    "id": "s0075:0277e",
@@ -941,14 +941,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ランガー　無事か{ext2}",
-   "en": ""
+   "en": "Langer, are you all right!?"
   },
   {
    "id": "s0075:02846",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "バカめ！",
-   "en": ""
+   "en": "Fools! We can see right through anything you try!"
   },
   {
    "id": "s0075:02854",
@@ -969,7 +969,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール様の部隊より",
-   "en": ""
+   "en": "We already had a report from Ridiel-sama's unit!"
   },
   {
    "id": "s0075:028a2",
@@ -983,7 +983,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間の姿をした",
-   "en": ""
+   "en": "They told us there's a traitor in human form!!"
   },
   {
    "id": "s0075:028da",
@@ -997,14 +997,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……バレバレって　わけか",
-   "en": ""
+   "en": "...So they were onto us from the start."
   },
   {
    "id": "s0075:02982",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人でありながら",
-   "en": ""
+   "en": "You traitor! A human who sold his soul to the demons! We'll kill you along with them!!"
   },
   {
    "id": "s0075:02996",
@@ -1025,7 +1025,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……私は　死ねん！",
-   "en": ""
+   "en": "...I cannot die! Not until I have fulfilled my purpose!!"
   },
   {
    "id": "s0075:02a3e",
@@ -1039,42 +1039,42 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0075:02b02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "全軍　突撃ーっ{ext1}",
-   "en": ""
+   "en": "All troops, chaaarge!!"
   },
   {
    "id": "s0075:02b66",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こっちもいくわよ　みんな{ext1}",
-   "en": ""
+   "en": "Let's go, everyone! We're charging, too!!"
   },
   {
    "id": "s0075:03d8e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0075:03dbe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0075:03df6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0075:03e14",
@@ -1088,28 +1088,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0075:03e4c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0075:03e8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0075:03ed6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0075:03ee0",
@@ -1130,7 +1130,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0075:03f1e",
@@ -1151,7 +1151,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0075:040d8",
@@ -1172,7 +1172,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0075:0411c",
@@ -1186,35 +1186,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0075:04168",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0075:041c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0075:0428a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0075:042da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0075:042ee",
@@ -1228,21 +1228,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0075:0436a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0075:043a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0075:043b4",

@@ -10,28 +10,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ハァ　ハァ……",
-   "en": ""
+   "en": "Hahh, hahh..."
   },
   {
    "id": "s0064:00142",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ハァ……",
-   "en": ""
+   "en": "Hahh..."
   },
   {
    "id": "s0064:00154",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぁ～　そろそろ休もうぜぇ",
-   "en": ""
+   "en": "Heeey, how about we take a break already?"
   },
   {
    "id": "s0064:001b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だらしないわよ　ギル！",
-   "en": ""
+   "en": "You're pathetic, Gil! Worn out from climbing one little mountain!"
   },
   {
    "id": "s0064:001d2",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえみたいな　体力バカと違って",
-   "en": ""
+   "en": "Unlike some muscle-brained people, I'm the intellectual type!"
   },
   {
    "id": "s0064:00268",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに　人間どもも",
-   "en": ""
+   "en": "Besides, the humans are getting worn out, too."
   },
   {
    "id": "s0064:0029c",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ケガ人がいるってこと",
-   "en": ""
+   "en": "You haven't forgotten we've got wounded with us, have you?"
   },
   {
    "id": "s0064:002ce",
@@ -94,14 +94,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しょうがないわねぇ……",
-   "en": ""
+   "en": "Oh, all right..."
   },
   {
    "id": "s0064:00342",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃ　ここらへんで",
-   "en": ""
+   "en": "Then let's stop around here and have a rest."
   },
   {
    "id": "s0064:0035a",
@@ -115,14 +115,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……神よ……",
-   "en": ""
+   "en": "...O God..."
   },
   {
    "id": "s0064:006e4",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この者たちに",
-   "en": ""
+   "en": "Grant these souls a peaceful rest..."
   },
   {
    "id": "s0064:006f6",
@@ -136,14 +136,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうした　リディエール？",
-   "en": ""
+   "en": "What's wrong, Ridiel?"
   },
   {
    "id": "s0064:007a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジャマをするな！",
-   "en": ""
+   "en": "Do not disturb me! I am in the middle of a prayer!"
   },
   {
    "id": "s0064:007bc",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ　あぁ…",
-   "en": ""
+   "en": "O-Oh... Sorry."
   },
   {
    "id": "s0064:00806",
@@ -171,14 +171,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なにを　祈ってたんだ？",
-   "en": ""
+   "en": "...What were you praying for?"
   },
   {
    "id": "s0064:00882",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここに派遣した小隊が",
-   "en": ""
+   "en": "A platoon that was sent here was wiped out to the last soldier. By the hands of you demons!"
   },
   {
    "id": "s0064:0089c",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……彼らも",
-   "en": ""
+   "en": "...How bitter it must have been for them, to fall in a foreign land like this..."
   },
   {
    "id": "s0064:00916",
@@ -220,28 +220,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "そこまでして　なぜ戦う？",
-   "en": ""
+   "en": "Why go that far just to fight?"
   },
   {
    "id": "s0064:00980",
    "op": "09/19",
    "kind": "choice",
    "jp": "殺さなければ　逆に殺されていた",
-   "en": ""
+   "en": "If we hadn't killed, we'd have died"
   },
   {
    "id": "s0064:009e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なぜ　そこまでして戦うんだ？",
-   "en": ""
+   "en": "...Why do you go that far just to fight?"
   },
   {
    "id": "s0064:00a10",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この世界に攻め込んでこなければ",
-   "en": ""
+   "en": "If you'd never invaded this world, none of this would have happened."
   },
   {
    "id": "s0064:00a34",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜだと……？",
-   "en": ""
+   "en": "You ask why...? Then I shall tell you!"
   },
   {
    "id": "s0064:00ab2",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我らは　貴様たちのように",
-   "en": ""
+   "en": "We do not fight as you do, merely to preserve ourselves."
   },
   {
    "id": "s0064:00b14",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "大義を果たすために",
-   "en": ""
+   "en": "We fight to fulfill a great cause!"
   },
   {
    "id": "s0064:00b8a",
@@ -304,7 +304,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様ら悪魔を　滅ぼすという",
-   "en": ""
+   "en": "The great cause of destroying you demons!"
   },
   {
    "id": "s0064:00bc4",
@@ -318,21 +318,21 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "そのために　命を落としてもか？",
-   "en": ""
+   "en": "Even if it costs you your lives?"
   },
   {
    "id": "s0064:00c14",
    "op": "09/19",
    "kind": "choice",
    "jp": "それは　おれたちも同じさ",
-   "en": ""
+   "en": "It's the same for us"
   },
   {
    "id": "s0064:00c76",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "大義のためには",
-   "en": ""
+   "en": "You'd stake the only life you've got on a great cause..."
   },
   {
    "id": "s0064:00c8a",
@@ -353,14 +353,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そういうことなんだな？",
-   "en": ""
+   "en": "That's what you're saying, right?"
   },
   {
    "id": "s0064:00d16",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたりまえだ！",
-   "en": ""
+   "en": "Of course! I resolved to lay down my life long ago!"
   },
   {
    "id": "s0064:00d2a",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あんたたちの　命ってのは",
-   "en": ""
+   "en": "...Are your lives really worth that little to you?"
   },
   {
    "id": "s0064:00dbc",
@@ -395,14 +395,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なに……{ext2}",
-   "en": ""
+   "en": "What...!?"
   },
   {
    "id": "s0064:00e4a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "大義だか　理想だかに",
-   "en": ""
+   "en": "If someone wants to die for a cause, or an ideal, or whatever it is, sure, that's their business."
   },
   {
    "id": "s0064:00e64",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だが　残された者はどうする？",
-   "en": ""
+   "en": "...But what about the ones left behind? Isn't there anybody who'd grieve to lose them?"
   },
   {
    "id": "s0064:00ebe",
@@ -444,14 +444,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0064:00f7a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "少なくとも　おれにはいる",
-   "en": ""
+   "en": "I've got people like that, at least. Gil, Vidia, all my other friends..."
   },
   {
    "id": "s0064:00f98",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そいつらを　悲しませたくはない",
-   "en": ""
+   "en": "I don't want to make them grieve. That's why I take good care of my life."
   },
   {
    "id": "s0064:00ff2",
@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれには　できないよ",
-   "en": ""
+   "en": "I couldn't do it. I couldn't just resolve to throw my life away."
   },
   {
    "id": "s0064:01068",
@@ -507,14 +507,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0064:0110a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぁ　リディエール",
-   "en": ""
+   "en": "Listen, Ridiel. We're both fighting for what we believe in, and for what we want to protect."
   },
   {
    "id": "s0064:01122",
@@ -535,7 +535,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だが",
-   "en": ""
+   "en": "...But is that really right?"
   },
   {
    "id": "s0064:0119c",
@@ -549,7 +549,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仮に　信念を",
-   "en": ""
+   "en": "Say you stay true to your beliefs to the very end."
   },
   {
    "id": "s0064:011d0",
@@ -563,7 +563,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "守りたいものを",
-   "en": ""
+   "en": "Say you even manage to protect what you wanted to protect..."
   },
   {
    "id": "s0064:01200",
@@ -577,7 +577,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "死んじまったら",
-   "en": ""
+   "en": "If you die, that's the end of it, isn't it?"
   },
   {
    "id": "s0064:01230",
@@ -591,7 +591,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "後には　ただ悲しみしか",
-   "en": ""
+   "en": "All that's left behind is grief..."
   },
   {
    "id": "s0064:01268",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　おれは",
-   "en": ""
+   "en": "That's why I want to stop it."
   },
   {
    "id": "s0064:012b6",
@@ -619,7 +619,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間と悪魔が殺しあうだけの",
-   "en": ""
+   "en": "This war, where humans and demons do nothing but kill each other."
   },
   {
    "id": "s0064:012f2",
@@ -633,14 +633,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえは……",
-   "en": ""
+   "en": "...You..."
   },
   {
    "id": "s0064:0138a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……リディエール",
-   "en": ""
+   "en": "...Ridiel. You've got someone too, don't you?"
   },
   {
    "id": "s0064:013a0",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえを　大切に思って……",
-   "en": ""
+   "en": "Someone who cares about you... who'd grieve if you died."
   },
   {
    "id": "s0064:013e4",
@@ -668,7 +668,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だとしたら　そいつのためにも",
-   "en": ""
+   "en": "Then for their sake, too, you shouldn't be so ready to throw your life away."
   },
   {
    "id": "s0064:0142e",
@@ -689,7 +689,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……私には　そんなものはない",
-   "en": ""
+   "en": "...I have nothing of the kind. There is no one... who would grieve at my death."
   },
   {
    "id": "s0064:014b8",
@@ -710,14 +710,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s0064:0155a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……祈りを　続けたい",
-   "en": ""
+   "en": "...I wish to continue my prayer. Would you leave me?"
   },
   {
    "id": "s0064:01574",
@@ -731,21 +731,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あぁ　わかった",
-   "en": ""
+   "en": "...Yeah. All right."
   },
   {
    "id": "s0064:0160e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0064:01646",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神よ　この地で",
-   "en": ""
+   "en": "O God, grant a peaceful rest to those who fell in this land, their purpose unfulfilled..."
   },
   {
    "id": "s0064:0165a",
@@ -766,7 +766,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔とは　人間を殺し",
-   "en": ""
+   "en": "Demons kill humans and defy God. They are beings that must be destroyed..."
   },
   {
    "id": "s0064:016b0",
@@ -780,7 +780,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　やつは戦いを望まず",
-   "en": ""
+   "en": "And yet he does not want to fight. He says that life matters above all..."
   },
   {
    "id": "s0064:016f6",
@@ -794,7 +794,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったくもって　不思議なやつだ",
-   "en": ""
+   "en": "What a truly strange man. So there are misfits even among demons..."
   },
   {
    "id": "s0064:01740",
@@ -815,7 +815,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だが　私が死んだとして",
-   "en": ""
+   "en": "...But if I were to die, who would grieve for me?"
   },
   {
    "id": "s0064:017be",
@@ -829,7 +829,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔と戦えるほどの",
-   "en": ""
+   "en": "For one with a power so hideous that she can stand against demons..."
   },
   {
    "id": "s0064:017fa",
@@ -850,21 +850,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは　おれたちも同じだ",
-   "en": ""
+   "en": "It's the same for us."
   },
   {
    "id": "s0064:01966",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "同じだと……{ext2}",
-   "en": ""
+   "en": "The same, you say...!?"
   },
   {
    "id": "s0064:019a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おのれの保身と快楽のために",
-   "en": ""
+   "en": "You slaughter again and again to preserve yourselves, and for your own pleasure! You have no great cause!!"
   },
   {
    "id": "s0064:019c2",
@@ -885,7 +885,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確かに　大義なんて",
-   "en": ""
+   "en": "No, it's nothing as grand as a great cause."
   },
   {
    "id": "s0064:01a42",
@@ -899,7 +899,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたちはただ　平和に暮らしたい",
-   "en": ""
+   "en": "We just want to live in peace. That's all we're wishing for, and that's why we keep fighting."
   },
   {
    "id": "s0064:01a86",
@@ -920,7 +920,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　かける想いの大きさは",
-   "en": ""
+   "en": "But it means just as much to us as yours does to you."
   },
   {
    "id": "s0064:01ad6",
@@ -934,7 +934,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "命をかけてもいいとも",
-   "en": ""
+   "en": "Enough that I'd stake my life on it."
   },
   {
    "id": "s0064:01b00",
@@ -948,14 +948,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0064:01bae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "殺さなければ",
-   "en": ""
+   "en": "If we hadn't killed them, we demons would've been the ones who died."
   },
   {
    "id": "s0064:01bc0",
@@ -976,7 +976,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "誰だって",
-   "en": ""
+   "en": "Nobody's going to just stand there and let themselves be killed."
   },
   {
    "id": "s0064:01bfc",
@@ -990,7 +990,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "殺されそうになったなら",
-   "en": ""
+   "en": "If someone's about to kill you, you fight with everything you've got."
   },
   {
    "id": "s0064:01c3a",
@@ -1004,14 +1004,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは　あたりまえのことだろう？",
-   "en": ""
+   "en": "That's only natural, isn't it?"
   },
   {
    "id": "s0064:01cb6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ハン！　それが貴様たちの本性だ！",
-   "en": ""
+   "en": "Hah! There is your true nature! To protect yourselves, you would commit any atrocity!"
   },
   {
    "id": "s0064:01cdc",
@@ -1032,28 +1032,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "守りたいのは　自分だけじゃない",
-   "en": ""
+   "en": "It's not just ourselves we protect"
   },
   {
    "id": "s0064:01d58",
    "op": "09/19",
    "kind": "choice",
    "jp": "おまえたちも　同じだろうが！",
-   "en": ""
+   "en": "You people are no different!"
   },
   {
    "id": "s0064:01dbe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは違う",
-   "en": ""
+   "en": "You're wrong."
   },
   {
    "id": "s0064:01dd2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたちは別に",
-   "en": ""
+   "en": "It's not just our own skins we want to protect."
   },
   {
    "id": "s0064:01de6",
@@ -1067,7 +1067,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "大事なやつがいて",
-   "en": ""
+   "en": "We've got people who matter to us. We fight because we want to protect them."
   },
   {
    "id": "s0064:01e26",
@@ -1081,7 +1081,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "守りたいものだと……？",
-   "en": ""
+   "en": "Something to protect...? Do not make me laugh!"
   },
   {
    "id": "s0064:01ea6",
@@ -1095,7 +1095,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔が他人のために",
-   "en": ""
+   "en": "I have never once heard of a demon doing anything for the sake of another!"
   },
   {
    "id": "s0064:01ed4",
@@ -1109,7 +1109,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "忘れたのか　リディエール",
-   "en": ""
+   "en": "Have you forgotten, Ridiel? What happened at Jenarose's castle?"
   },
   {
    "id": "s0064:01f40",
@@ -1123,7 +1123,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギルとヴィディアは",
-   "en": ""
+   "en": "Gil and Vidia came there to save me, remember?"
   },
   {
    "id": "s0064:01f74",
@@ -1144,14 +1144,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0064:02012",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえが　思ってるほど",
-   "en": ""
+   "en": "We're not as selfish or as violent as you think."
   },
   {
    "id": "s0064:0202e",
@@ -1172,14 +1172,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ……",
-   "en": ""
+   "en": "It's just..."
   },
   {
    "id": "s0064:02072",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "自分の大切なものを",
-   "en": ""
+   "en": "We do everything we can to protect what matters to us. That's all."
   },
   {
    "id": "s0064:0208a",
@@ -1193,28 +1193,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは　おまえたちも　同じだろう？",
-   "en": ""
+   "en": "It's the same for you people, isn't it?"
   },
   {
    "id": "s0064:020fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0064:02162",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえたちも　同じだろう？",
-   "en": ""
+   "en": "It's the same for you people, isn't it?"
   },
   {
    "id": "s0064:02186",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたち一族に",
-   "en": ""
+   "en": "You don't want to be killed by our kind, so you're killing us first, aren't you!?"
   },
   {
    "id": "s0064:0219a",
@@ -1235,7 +1235,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様ら悪魔と　いっしょにするな！",
-   "en": ""
+   "en": "Do not compare us with you demons! We are fighting for a great cause!"
   },
   {
    "id": "s0064:02238",
@@ -1256,7 +1256,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様たち悪魔を滅ぼすという",
-   "en": ""
+   "en": "The great cause of destroying you demons!"
   },
   {
    "id": "s0064:0228a",
@@ -1270,7 +1270,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ　滅ぼす必要がある？",
-   "en": ""
+   "en": "Why do you have to destroy us? Have our kind ever done humans any harm?"
   },
   {
    "id": "s0064:022e4",
@@ -1291,7 +1291,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様らの　存在自体が悪なのだ！",
-   "en": ""
+   "en": "Your very existence is evil! You are creatures tainted from the moment of your birth!"
   },
   {
    "id": "s0064:0237a",
@@ -1312,14 +1312,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……汚れているだと{ext2}",
-   "en": ""
+   "en": "...Tainted!?"
   },
   {
    "id": "s0064:0240c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたちのどこが",
-   "en": ""
+   "en": "What part of us is tainted!?"
   },
   {
    "id": "s0064:02422",
@@ -1333,7 +1333,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "忌まわしい魔王から生まれた",
-   "en": ""
+   "en": "You demons were born of that loathsome Demon Lord. Of course you are tainted!"
   },
   {
    "id": "s0064:02496",
@@ -1354,21 +1354,21 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "……ジーナローズを侮辱するな！",
-   "en": ""
+   "en": "...Don't you insult Jenarose!"
   },
   {
    "id": "s0064:02508",
    "op": "09/19",
    "kind": "choice",
    "jp": "悪魔も神から生まれたじゃないか",
-   "en": ""
+   "en": "Demons were born of God, too"
   },
   {
    "id": "s0064:0256e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……謝れ　リディエール",
-   "en": ""
+   "en": "...Apologize, Ridiel. I won't forgive anyone who insults Jenarose. Not anyone."
   },
   {
    "id": "s0064:0258a",
@@ -1389,7 +1389,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ　私が悪魔に",
-   "en": ""
+   "en": "Why must I bow my head to a demon!? Enough of your nonsense!"
   },
   {
    "id": "s0064:0261c",
@@ -1410,14 +1410,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様……！",
-   "en": ""
+   "en": "Why, you...!"
   },
   {
    "id": "s0064:026c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お～い　①",
-   "en": ""
+   "en": "Heeey, ①! Got something I wanna talk over with you!"
   },
   {
    "id": "s0064:026d6",
@@ -1431,14 +1431,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　今行く",
-   "en": ""
+   "en": "Yeah, I'll be right there."
   },
   {
    "id": "s0064:02772",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……今度　同じことを口にしてみろ",
-   "en": ""
+   "en": "...Say that one more time, and you're dead."
   },
   {
    "id": "s0064:02798",
@@ -1452,7 +1452,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "...You filthy demon!"
   },
   {
    "id": "s0064:02808",
@@ -1466,7 +1466,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは違うぜ　リディエール",
-   "en": ""
+   "en": "You're wrong, Ridiel. We were born of God, too."
   },
   {
    "id": "s0064:02932",
@@ -1487,7 +1487,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにをいう！",
-   "en": ""
+   "en": "What are you saying! You demons were born of the Demon Lord..."
   },
   {
    "id": "s0064:029b0",
@@ -1501,7 +1501,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃあ　仮に",
-   "en": ""
+   "en": "Okay, let's say we were born of the Demon Lord."
   },
   {
    "id": "s0064:02a08",
@@ -1515,7 +1515,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　産みの親である魔王は",
-   "en": ""
+   "en": "Then who was the Demon Lord who gave birth to us born of? It could only be God."
   },
   {
    "id": "s0064:02a4e",
@@ -1536,14 +1536,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "屁理屈を……",
-   "en": ""
+   "en": "You are twisting words..."
   },
   {
    "id": "s0064:02ade",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえのいうとおり",
-   "en": ""
+   "en": "If we're tainted like you say, that means God made a failure."
   },
   {
    "id": "s0064:02af6",
@@ -1564,7 +1564,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "戦いを好み　汚れている存在……",
-   "en": ""
+   "en": "Tainted creatures that love to fight... Would a God who sees everything make a failure like that?"
   },
   {
    "id": "s0064:02b68",
@@ -1585,7 +1585,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だとしたら　神ってやつも",
-   "en": ""
+   "en": "If He did, then this God of yours isn't much to speak of."
   },
   {
    "id": "s0064:02bc8",
@@ -1599,28 +1599,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様！　神を冒涜するか！",
-   "en": ""
+   "en": "You wretch! You dare blaspheme against God!"
   },
   {
    "id": "s0064:02c5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0064:02cca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なぁ　リディエール",
-   "en": ""
+   "en": "...Hey, Ridiel."
   },
   {
    "id": "s0064:02cea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうして神は　おれたちが",
-   "en": ""
+   "en": "Why didn't God make us so that we wouldn't fight each other?"
   },
   {
    "id": "s0064:02d08",
@@ -1641,7 +1641,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにをいいだすかと思えば……",
-   "en": ""
+   "en": "Of all the things to say... You demons are the first to seek out battle!"
   },
   {
    "id": "s0064:02d98",
@@ -1662,7 +1662,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたちは",
-   "en": ""
+   "en": "We've never wanted to fight. Never."
   },
   {
    "id": "s0064:02e02",
@@ -1676,7 +1676,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ　守りたいものがある",
-   "en": ""
+   "en": "We just have things we want to protect. Things we don't want to lose. That's why we fight."
   },
   {
    "id": "s0064:02e46",
@@ -1697,7 +1697,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だが　それはあんたたちも",
-   "en": ""
+   "en": "...But it should be the same for you people."
   },
   {
    "id": "s0064:02e9e",
@@ -1711,7 +1711,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "同じ想いを持ちながら",
-   "en": ""
+   "en": "If we feel the same way, then why do we have to fight each other?"
   },
   {
    "id": "s0064:02ecc",
@@ -1732,7 +1732,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私が　おまえたちと戦うのは",
-   "en": ""
+   "en": "I fight you because it is the will of God! All of it!"
   },
   {
    "id": "s0064:02f5e",
@@ -1746,7 +1746,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神より力を与えられた",
-   "en": ""
+   "en": "It is my mission, as one granted power by God!"
   },
   {
    "id": "s0064:02f96",
@@ -1760,7 +1760,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "使命……　あんたはそれで",
-   "en": ""
+   "en": "Your mission... Maybe that's a good enough answer for you, but it isn't for me."
   },
   {
    "id": "s0064:02fec",
@@ -1781,7 +1781,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もし　いがみあう理由もなく",
-   "en": ""
+   "en": "If we're fighting without even a reason to hate each other... that's just too stupid."
   },
   {
    "id": "s0064:03040",
@@ -1802,7 +1802,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こんな戦いは",
-   "en": ""
+   "en": "We should end this war, and soon."
   },
   {
    "id": "s0064:03096",
@@ -1816,7 +1816,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それが　おれたちにとっても",
-   "en": ""
+   "en": "That'd be best for us, and for you people, too."
   },
   {
    "id": "s0064:030d4",
@@ -1830,7 +1830,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我らにとっても　いいだと？",
-   "en": ""
+   "en": "Best for us, too? What do you mean by that?"
   },
   {
    "id": "s0064:0313e",
@@ -1844,7 +1844,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "戦いがなければ",
-   "en": ""
+   "en": "Without the war, nobody would have to be killed \"in a foreign land like this\"."
   },
   {
    "id": "s0064:0318e",
@@ -1865,7 +1865,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "残された者が",
-   "en": ""
+   "en": "And the ones left behind wouldn't have to offer up prayers with their faces full of grief."
   },
   {
    "id": "s0064:031d6",
@@ -1886,14 +1886,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0064:0328a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたちも　あんたたちも",
-   "en": ""
+   "en": "None of us die, and none of you die. That's what's best."
   },
   {
    "id": "s0064:032a8",
@@ -1907,7 +1907,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……戦いを恐れ　死を恐れるとは",
-   "en": ""
+   "en": "...You fear battle, and you fear death. Are you truly a demon?"
   },
   {
    "id": "s0064:0332a",
@@ -1921,7 +1921,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたりまえだろ？",
-   "en": ""
+   "en": "Of course I am. Look, I've even got the wings."
   },
   {
    "id": "s0064:03380",
@@ -1935,7 +1935,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いっとくが　作り物じゃないぜ",
-   "en": ""
+   "en": "And they're not fake, just so you know. Want to touch them and make sure?"
   },
   {
    "id": "s0064:033c2",
@@ -1956,7 +1956,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔の羽など　さわれるか！",
-   "en": ""
+   "en": "As if I could touch a demon's wings! I would be defiled!"
   },
   {
    "id": "s0064:03432",
@@ -1970,14 +1970,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……はぁ　そうかよ",
-   "en": ""
+   "en": "...Haah. Suit yourself."
   },
   {
    "id": "s0064:034b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "んじゃ　ジャマしたな",
-   "en": ""
+   "en": "Well, sorry I bothered you. Go on with your prayer or whatever it is."
   },
   {
    "id": "s0064:034d0",
@@ -1991,14 +1991,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0064:0356e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神よ　この地で",
-   "en": ""
+   "en": "O God, grant a peaceful rest to those who fell in this land, their purpose unfulfilled..."
   },
   {
    "id": "s0064:03582",
@@ -2019,7 +2019,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔とは　人間を殺し",
-   "en": ""
+   "en": "Demons kill humans and defy God. They are beings that must be destroyed..."
   },
   {
    "id": "s0064:035d8",
@@ -2033,7 +2033,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　やつは",
-   "en": ""
+   "en": "And yet he does not want to fight. He says he does not want to kill humans..."
   },
   {
    "id": "s0064:03612",
@@ -2054,7 +2054,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったくもって　不思議なやつだ",
-   "en": ""
+   "en": "What a truly strange man. So there are misfits even among demons..."
   },
   {
    "id": "s0064:03672",
@@ -2075,7 +2075,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……人間の　はみ出し者と",
-   "en": ""
+   "en": "...A misfit among humans and a misfit among demons, fighting each other... What an absurd tale."
   },
   {
    "id": "s0064:036f0",
@@ -2096,21 +2096,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0064:0497e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0064:049b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0064:049d4",
@@ -2124,28 +2124,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0064:04a0c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0064:04a4a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0064:04a96",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0064:04aa0",
@@ -2166,7 +2166,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0064:04ade",
@@ -2187,7 +2187,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0064:04c98",
@@ -2208,7 +2208,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0064:04cdc",
@@ -2222,35 +2222,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0064:04d28",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0064:04d86",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0064:04e4a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0064:04e9a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0064:04eae",
@@ -2264,21 +2264,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0064:04f2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0064:04f66",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0064:04f74",

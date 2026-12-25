@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "敵陣は　突破したが……",
-   "en": ""
+   "en": "We broke through their lines, but... those guys are still raring to go."
   },
   {
    "id": "s0072:00132",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうするの　①？",
-   "en": ""
+   "en": "What do we do, ①? We're getting nowhere like this!"
   },
   {
    "id": "s0072:001b4",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こりゃ　人間たちを盾に",
-   "en": ""
+   "en": "Looks like all we can do is use the humans as a shield and run for it."
   },
   {
    "id": "s0072:00232",
@@ -66,21 +66,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんなことは　させん！",
-   "en": ""
+   "en": "I shall not allow that!"
   },
   {
    "id": "s0072:002f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール{ext2}",
-   "en": ""
+   "en": "Ridiel!?"
   },
   {
    "id": "s0072:0032a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様らが",
-   "en": ""
+   "en": "While you were caught up in the fighting, I let my comrades escape!"
   },
   {
    "id": "s0072:00338",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もはや　我々を盾に",
-   "en": ""
+   "en": "You can no longer use us as a shield to avoid battle!"
   },
   {
    "id": "s0072:0038c",
@@ -122,14 +122,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつ……いつの間に！",
-   "en": ""
+   "en": "That woman... When did she do that!"
   },
   {
    "id": "s0072:0046a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やれやれ　こんなことになるなら",
-   "en": ""
+   "en": "Good grief. If it was gonna come to this, maybe we shouldn't have treated her wounds, huh?"
   },
   {
    "id": "s0072:0048e",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我らを助けようとする",
-   "en": ""
+   "en": "That act of yours, pretending to save us..."
   },
   {
    "id": "s0072:00534",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえたち悪魔にしては",
-   "en": ""
+   "en": "For demons, it was a fine performance."
   },
   {
    "id": "s0072:00566",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　こんな茶番で",
-   "en": ""
+   "en": "But if you believed you could deceive me with such a farce..."
   },
   {
    "id": "s0072:005ba",
@@ -199,14 +199,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とんだ　お笑いだ！",
-   "en": ""
+   "en": "...then you are a laughingstock!"
   },
   {
    "id": "s0072:0064e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "演技？　茶番？",
-   "en": ""
+   "en": "An act? A farce? What the hell do you mean!?"
   },
   {
    "id": "s0072:00662",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我らを助けるフリをし",
-   "en": ""
+   "en": "You pretended to save us so that we would lower our guard, and then you meant to kill us!"
   },
   {
    "id": "s0072:006c0",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "違う！　おまえたちを",
-   "en": ""
+   "en": "No! That's not why we saved you!"
   },
   {
    "id": "s0072:00738",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ならば",
-   "en": ""
+   "en": "...Then what is that blood on your sword!?"
   },
   {
    "id": "s0072:007a6",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私を　殺すつもりはない",
-   "en": ""
+   "en": "You say you have no intention of killing me, and all the while you are killing humans!"
   },
   {
    "id": "s0072:007fa",
@@ -290,14 +290,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そ　それは……",
-   "en": ""
+   "en": "Th-That's..."
   },
   {
    "id": "s0072:00896",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その血こそ　貴様らの本性だ！",
-   "en": ""
+   "en": "That blood is your true nature! You kill people for your own pleasure, and to preserve yourselves!"
   },
   {
    "id": "s0072:008b8",
@@ -318,14 +318,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……くっ！",
-   "en": ""
+   "en": "...Kh!"
   },
   {
    "id": "s0072:0095a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様の茶番など",
-   "en": ""
+   "en": "I saw through your farce long ago!"
   },
   {
    "id": "s0072:0096e",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール様ーっ！",
-   "en": ""
+   "en": "Ridiel-samaaa! Are you unharmed!!"
   },
   {
    "id": "s0072:00a00",
@@ -353,28 +353,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここだ！",
-   "en": ""
+   "en": "Over here!"
   },
   {
    "id": "s0072:00a78",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔どもも　ここにいるぞ！",
-   "en": ""
+   "en": "The demons are here as well!"
   },
   {
    "id": "s0072:00ae6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おーっ{ext1}",
-   "en": ""
+   "en": "Ohhh!!"
   },
   {
    "id": "s0072:00b3a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やれやれ",
-   "en": ""
+   "en": "Good grief. Now that they've got their commander back, they're more fired up than ever."
   },
   {
    "id": "s0072:00b48",
@@ -395,14 +395,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "逃げ道はないぞ……",
-   "en": ""
+   "en": "There is no way out..."
   },
   {
    "id": "s0072:00be6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　観念しろ",
-   "en": ""
+   "en": "Now, give yourself up, General Tempest!"
   },
   {
    "id": "s0072:00bfa",
@@ -416,14 +416,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①　黙って聞け",
-   "en": ""
+   "en": "①, keep quiet and listen."
   },
   {
    "id": "s0072:00c76",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このままじゃ",
-   "en": ""
+   "en": "At this rate, we're all done for."
   },
   {
    "id": "s0072:00c88",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　みんな別れて",
-   "en": ""
+   "en": "So we split up and scatter, everybody in a different direction. That'll make it harder for 'em to chase us."
   },
   {
    "id": "s0072:00cc0",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……わかった",
-   "en": ""
+   "en": "...All right. I'm leaving it to you."
   },
   {
    "id": "s0072:00d4c",
@@ -472,77 +472,77 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "生きてたら　また会おうぜ",
-   "en": ""
+   "en": "If we live through this, let's meet again."
   },
   {
    "id": "s0072:00de6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "３……",
-   "en": ""
+   "en": "Three..."
   },
   {
    "id": "s0072:00df6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "２……",
-   "en": ""
+   "en": "Two..."
   },
   {
    "id": "s0072:00e06",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "１……",
-   "en": ""
+   "en": "One..."
   },
   {
    "id": "s0072:00e26",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今だっ{ext1}",
-   "en": ""
+   "en": "Now!!"
   },
   {
    "id": "s0072:00e82",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①　こっち！",
-   "en": ""
+   "en": "①, this way!"
   },
   {
    "id": "s0072:00eba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わかった！",
-   "en": ""
+   "en": "Got it!"
   },
   {
    "id": "s0072:00f0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "逃げるぞ！　追え{ext1}",
-   "en": ""
+   "en": "They are getting away! After them!!"
   },
   {
    "id": "s0072:0217a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0072:021aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0072:021e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0072:02200",
@@ -556,28 +556,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0072:02238",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0072:02276",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0072:022c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0072:022cc",
@@ -598,7 +598,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0072:0230a",
@@ -619,7 +619,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0072:024c4",
@@ -640,7 +640,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0072:02508",
@@ -654,35 +654,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0072:02554",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0072:025b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0072:02676",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0072:026c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0072:026da",
@@ -696,21 +696,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0072:02756",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0072:02792",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0072:027a0",

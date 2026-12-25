@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "汚れに満ちた　この魔界に",
-   "en": ""
+   "en": "Brave humans, who fight to see God's will be done in this defiled Demon World!"
   },
   {
    "id": "s0156:0015c",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴公らの善戦もむなしく",
-   "en": ""
+   "en": "You have fought well, yet in vain. The craven and foolish demons are regaining their power!"
   },
   {
    "id": "s0156:001b4",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　案ずるな！",
-   "en": ""
+   "en": "But fear not! Today, on behalf of you all, one maiden goes to God's side!"
   },
   {
    "id": "s0156:00214",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "彼女の高潔なる魂を",
-   "en": ""
+   "en": "When her noble soul is offered up to God,"
   },
   {
    "id": "s0156:00274",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神は　必ずや貴公たちを",
-   "en": ""
+   "en": "God will surely lead you on to victory!"
   },
   {
    "id": "s0156:002a8",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにいってんだ",
-   "en": ""
+   "en": "What's he on about? They're dumping her 'cause she's in the way. Why can't he just say so?"
   },
   {
    "id": "s0156:0033e",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにくわぬ顔をして",
-   "en": ""
+   "en": "With an innocent face, they use us humans up and throw us away without a qualm. ...That is what angels are."
   },
   {
    "id": "s0156:003f2",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "静かに！",
-   "en": ""
+   "en": "Quiet! Looks like she's coming out. The \"sacrifice.\""
   },
   {
    "id": "s0156:00498",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍総指揮官",
-   "en": ""
+   "en": "Supreme commander of the Human Army, Ridiel Wittard! Come forward!"
   },
   {
    "id": "s0156:0052a",
@@ -185,14 +185,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0156:00612",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……この期におよんでも",
-   "en": ""
+   "en": "...Even at this hour, you do not so much as tremble. You are indeed the \"Child of God.\""
   },
   {
    "id": "s0156:0062e",
@@ -213,14 +213,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0156:006aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……リディエールよ",
-   "en": ""
+   "en": "...Ridiel. You are a great sinner, who turned against God and consorted with a demon."
   },
   {
    "id": "s0156:006c2",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「神の御子」として死ねることなど",
-   "en": ""
+   "en": "By rights, you could never have been allowed to die as the \"Child of God.\" Be grateful for it."
   },
   {
    "id": "s0156:0071e",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……私は",
-   "en": ""
+   "en": "...I never meant to turn against God."
   },
   {
    "id": "s0156:0077c",
@@ -276,21 +276,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0156:007de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ですから　私は……",
-   "en": ""
+   "en": "And so, I..."
   },
   {
    "id": "s0156:0080a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私　リディエール・ウィッタードは",
-   "en": ""
+   "en": "I, Ridiel Wittard, am called to Heaven as the Child of God!"
   },
   {
    "id": "s0156:00830",
@@ -304,7 +304,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仲間たちよ　悲しむことはない！",
-   "en": ""
+   "en": "My comrades, do not grieve! One day, we shall meet again at God's side!!"
   },
   {
    "id": "s0156:0087c",
@@ -325,14 +325,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつ……なに考えてるんだ{ext2}",
-   "en": ""
+   "en": "What... is she thinking!?"
   },
   {
    "id": "s0156:0097e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間は　オレたち悪魔と違って",
-   "en": ""
+   "en": "Humans ain't like us demons. Once they die, that's it."
   },
   {
    "id": "s0156:009a0",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それでも　自ら死ににいく……",
-   "en": ""
+   "en": "And they still walk right up to their own deaths... I just don't get 'em."
   },
   {
    "id": "s0156:00a08",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだ……",
-   "en": ""
+   "en": "That's right... If you die, that's the end of you, Ridiel!!"
   },
   {
    "id": "s0156:00a5e",
@@ -381,14 +381,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0156:00b32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "エルラザク様",
-   "en": ""
+   "en": "Elrazak-sama. If you please..."
   },
   {
    "id": "s0156:00b44",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あくまで自分は",
-   "en": ""
+   "en": "So you insist to the last that you are the Child of God..."
   },
   {
    "id": "s0156:00b96",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ならば　望みどおり",
-   "en": ""
+   "en": "Then I shall kill you, just as you wish!"
   },
   {
    "id": "s0156:00bd0",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神よ！",
-   "en": ""
+   "en": "O God! Accept this offering from the humans! Haaaaaaah!!"
   },
   {
    "id": "s0156:00c1a",
@@ -451,28 +451,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待て{ext1}",
-   "en": ""
+   "en": "Stop!!"
   },
   {
    "id": "s0156:00cb2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの声は……",
-   "en": ""
+   "en": "That voice..."
   },
   {
    "id": "s0156:00d46",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエールを放せ！",
-   "en": ""
+   "en": "Let Ridiel go!"
   },
   {
    "id": "s0156:00dca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェネラル・テンペスト……",
-   "en": ""
+   "en": "General Tempest... Why are you here!?"
   },
   {
    "id": "s0156:00dea",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どういうことだ{ext2}",
-   "en": ""
+   "en": "What's going on!? What are demons doing here..."
   },
   {
    "id": "s0156:00e7c",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかも　リディエール様を",
-   "en": ""
+   "en": "And they're trying to save Ridiel-sama!?"
   },
   {
    "id": "s0156:00ebc",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うろたえるな　人間よ！",
-   "en": ""
+   "en": "Do not falter, humans! Those demons have come to defile this sacred ritual!!"
   },
   {
    "id": "s0156:00f56",
@@ -535,7 +535,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神へのいけにえを奪い",
-   "en": ""
+   "en": "They mean to steal the sacrifice meant for God, and your victory with it!"
   },
   {
    "id": "s0156:00fa4",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よくとっさに　オレたちを",
-   "en": ""
+   "en": "He sure thinks fast, making us out to be the bad guys on the spot like that."
   },
   {
    "id": "s0156:01054",
@@ -570,7 +570,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの頭の回転のよさは",
-   "en": ""
+   "en": "I gotta admire a guy with a head that quick."
   },
   {
    "id": "s0156:01092",
@@ -584,7 +584,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "感心してる場合じゃないでしょ？",
-   "en": ""
+   "en": "This is no time to be admiring him! They're going to set the humans on us!"
   },
   {
    "id": "s0156:01106",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "かかれ　人間たちよ！",
-   "en": ""
+   "en": "Attack, humans! Drive the filthy demons from this place!!"
   },
   {
    "id": "s0156:011b4",
@@ -626,21 +626,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0156:02426",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0156:0245e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0156:0247c",
@@ -654,28 +654,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0156:024b4",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0156:024f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0156:0253e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0156:02548",
@@ -696,7 +696,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0156:02586",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0156:02740",
@@ -738,7 +738,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0156:02784",
@@ -752,35 +752,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0156:027d0",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0156:0282e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0156:028f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0156:02942",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0156:02956",
@@ -794,21 +794,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0156:029d2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0156:02a0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0156:02a1c",

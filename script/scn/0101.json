@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔ども！",
-   "en": ""
+   "en": "Demons! I shall not surrender this castle to the likes of you!!"
   },
   {
    "id": "s0101:00136",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪いが　この城は",
-   "en": ""
+   "en": "Sorry, but this castle belongs to us."
   },
   {
    "id": "s0101:001ac",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちょいとばかり　あんたたちに",
-   "en": ""
+   "en": "We've been lending it to you folks a little too long now. It's about time you gave it back."
   },
   {
    "id": "s0101:001e8",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様らには　城など必要ない！",
-   "en": ""
+   "en": "You have no need of a castle! For every last one of you shall return to dust right here!!"
   },
   {
    "id": "s0101:0026c",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "塵に帰するですって{ext2}",
-   "en": ""
+   "en": "Return to dust, you say!? Go ahead and try it, if you think you can!"
   },
   {
    "id": "s0101:00308",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　あんたの手勢は",
-   "en": ""
+   "en": "Thing is, you've sent your troops off all over the place. There's only a handful of 'em left here."
   },
   {
    "id": "s0101:0039c",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "陽動につられて",
-   "en": ""
+   "en": "Falling for a diversion, shipping your army off just like that..."
   },
   {
    "id": "s0101:003ee",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "指揮官失格だぜ",
-   "en": ""
+   "en": "You flunk as a commander, Ridiel-san."
   },
   {
    "id": "s0101:00426",
@@ -150,14 +150,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "き　貴様ぁっ！",
-   "en": ""
+   "en": "Y-You wretch!"
   },
   {
    "id": "s0101:004d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　どうするの？",
-   "en": ""
+   "en": "Well, what'll it be? If you're going to cry and say you're sorry, now's your chance."
   },
   {
    "id": "s0101:004ee",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……もっとも　謝ったとしても",
-   "en": ""
+   "en": "...Not that I'd forgive you even if you did!"
   },
   {
    "id": "s0101:00534",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "誰が　貴様ら悪魔に",
-   "en": ""
+   "en": "Who would ever beg you demons for their life!"
   },
   {
    "id": "s0101:005a2",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我らが　どんなに不利であろうとも",
-   "en": ""
+   "en": "However great the odds against us, so long as we have God's protection, we shall not lose!"
   },
   {
    "id": "s0101:005ea",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "汚らわしき悪魔など",
-   "en": ""
+   "en": "We have nothing to fear from filthy demons!"
   },
   {
    "id": "s0101:00636",
@@ -234,14 +234,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我らは　神の炎ぞ{ext1}",
-   "en": ""
+   "en": "We are the flame of God!!"
   },
   {
    "id": "s0101:0070a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪鬼ども！",
-   "en": ""
+   "en": "You fiends! This place shall be your grave!!"
   },
   {
    "id": "s0101:0071a",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "みんな　ここが正念場だ！",
-   "en": ""
+   "en": "Everyone, this is the moment that counts! Hit them with everything you've got!"
   },
   {
    "id": "s0101:007e0",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして……",
-   "en": ""
+   "en": "And then... we take the Demon Lord's Castle back into our own hands!!"
   },
   {
    "id": "s0101:00824",
@@ -297,35 +297,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "了解！",
-   "en": ""
+   "en": "Got it!"
   },
   {
    "id": "s0101:008ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やってやろうじゃないの！",
-   "en": ""
+   "en": "Let's do this thing!"
   },
   {
    "id": "s0101:01b12",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0101:01b42",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0101:01b7a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0101:01b98",
@@ -339,28 +339,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0101:01bd0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0101:01c0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0101:01c5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0101:01c64",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0101:01ca2",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0101:01e5c",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0101:01ea0",
@@ -437,35 +437,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0101:01eec",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0101:01f4a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0101:0200e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0101:0205e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0101:02072",
@@ -479,21 +479,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0101:020ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0101:0212a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0101:02138",

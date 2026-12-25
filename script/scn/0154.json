@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "遅いな　ギルのやつ",
-   "en": ""
+   "en": "Gil's sure taking his time."
   },
   {
    "id": "s0154:0016e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「部下から情報を仕入れてくる」",
-   "en": ""
+   "en": "He goes and says \"I'll get the news from my men,\" and I bet he's taking a nap somewhere, right?"
   },
   {
    "id": "s0154:00192",
@@ -38,14 +38,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0154:00276",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたの　ギル？",
-   "en": ""
+   "en": "What's wrong, Gil? It's not like you to look so serious... Is it bad news, by any chance?"
   },
   {
    "id": "s0154:0028e",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どっちともいえないから",
-   "en": ""
+   "en": "Can't say if it's good or bad. That's my whole problem."
   },
   {
    "id": "s0154:00326",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どういうことだ　ギル？",
-   "en": ""
+   "en": "What do you mean, Gil? Give us the details."
   },
   {
    "id": "s0154:003a2",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍が",
-   "en": ""
+   "en": "Word is, the Human Army's holding a ritual to pray for victory."
   },
   {
    "id": "s0154:003f0",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いけにえを神にささげ",
-   "en": ""
+   "en": "You know the kind. You offer a sacrifice to God and ask to win."
   },
   {
    "id": "s0154:00430",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それだけ？",
-   "en": ""
+   "en": "...That's it? That's no big deal."
   },
   {
    "id": "s0154:004b6",
@@ -143,14 +143,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "問題は　その「いけにえ」さ",
-   "en": ""
+   "en": "The trouble is who the \"sacrifice\" is."
   },
   {
    "id": "s0154:00532",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "生身の人間だ",
-   "en": ""
+   "en": "It's a flesh-and-blood human. Their own commander, no less, and the Child of God on top of that..."
   },
   {
    "id": "s0154:00544",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール・ウィッタードを",
-   "en": ""
+   "en": "They're gonna offer up Ridiel Wittard as the sacrifice."
   },
   {
    "id": "s0154:005a8",
@@ -185,14 +185,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだって{ext2}",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "s0154:00676",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "総指揮官を　殺すなんて",
-   "en": ""
+   "en": "They're killing their own supreme commander? What's that all about!?"
   },
   {
    "id": "s0154:00692",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もっとも愛するものを",
-   "en": ""
+   "en": "You offer God the thing you love the most."
   },
   {
    "id": "s0154:006e4",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それによって",
-   "en": ""
+   "en": "And that gets you God's protection... That's the official line, anyway."
   },
   {
    "id": "s0154:0070c",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　実際のところは",
-   "en": ""
+   "en": "But what it really comes down to is, she's taking the fall for failing to kill the General over and over."
   },
   {
    "id": "s0154:00756",
@@ -262,14 +262,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0154:00842",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　あの女がいなくなった後",
-   "en": ""
+   "en": "But once that woman's gone, who's going to command the Human Army? I can't think of anyone who could replace her..."
   },
   {
    "id": "s0154:00864",
@@ -290,21 +290,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使だよ",
-   "en": ""
+   "en": "The angels."
   },
   {
    "id": "s0154:0092e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使{ext2}",
-   "en": ""
+   "en": "The angels!?"
   },
   {
    "id": "s0154:0095e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間どもの働きが",
-   "en": ""
+   "en": "The angels are fed up with how slow the humans get the job done,"
   },
   {
    "id": "s0154:00974",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "自分たちで",
-   "en": ""
+   "en": "so now they wanna run the show themselves."
   },
   {
    "id": "s0154:009a6",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そのためには",
-   "en": ""
+   "en": "And for that, they need Ridiel off the stage. She's in their way."
   },
   {
    "id": "s0154:009fe",
@@ -353,14 +353,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それで「いけにえ」か……",
-   "en": ""
+   "en": "Hence the \"sacrifice\"..."
   },
   {
    "id": "s0154:00a9c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神の御子であるリディエールを",
-   "en": ""
+   "en": "If they offer up Ridiel, the Child of God, the Human Army's morale is certain to rise."
   },
   {
    "id": "s0154:00abe",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまけに邪魔者も",
-   "en": ""
+   "en": "And they get rid of a nuisance to boot. Two birds with one stone. Just the kinda thing they'd think up."
   },
   {
    "id": "s0154:00b30",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そのためには",
-   "en": ""
+   "en": "And for that, they need Ridiel off the stage. She's in their way."
   },
   {
    "id": "s0154:00bae",
@@ -423,14 +423,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そこで「いけにえ」だ",
-   "en": ""
+   "en": "And that's where the \"sacrifice\" comes in."
   },
   {
    "id": "s0154:00c0a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いけにえってことにすりゃ",
-   "en": ""
+   "en": "Call it a sacrifice, and the humans' morale goes up, too. Two birds with one stone."
   },
   {
    "id": "s0154:00c28",
@@ -451,21 +451,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やつらの　考えそうなことだ",
-   "en": ""
+   "en": "Just the kinda thing they'd think up."
   },
   {
    "id": "s0154:00cc2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使どもが……",
-   "en": ""
+   "en": "Those damned angels..."
   },
   {
    "id": "s0154:00d0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちにとっちゃ",
-   "en": ""
+   "en": "For us, it's a stroke of luck."
   },
   {
    "id": "s0154:00d26",
@@ -479,7 +479,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエールがいなくなることで",
-   "en": ""
+   "en": "With Ridiel gone, the Human Army's gonna come apart at the seams, a little at least."
   },
   {
    "id": "s0154:00d62",
@@ -500,14 +500,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうせ　いつかは倒す相手",
-   "en": ""
+   "en": "We'd have to take her down someday anyway."
   },
   {
    "id": "s0154:00db4",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使どもが代わりに",
-   "en": ""
+   "en": "If the angels wanna do it for us, the smart move is to sit back and watch."
   },
   {
    "id": "s0154:00dcc",
@@ -528,7 +528,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だが",
-   "en": ""
+   "en": "...But that's just how I see it."
   },
   {
    "id": "s0154:00e38",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうするかを決めるのは",
-   "en": ""
+   "en": "You're the one who decides what we do."
   },
   {
    "id": "s0154:00e78",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエールを助けたいなら",
-   "en": ""
+   "en": "If you wanna save Ridiel, we gotta head for the Human Army Encampment right away."
   },
   {
    "id": "s0154:00eaa",
@@ -577,7 +577,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちなみにいっとくが",
-   "en": ""
+   "en": "And just so you know, it sounds like Ridiel's ritual could start any minute now."
   },
   {
    "id": "s0154:00f1e",
@@ -598,28 +598,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0154:021aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0154:021da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0154:02212",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0154:02230",
@@ -633,28 +633,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0154:02268",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0154:022a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0154:022f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0154:022fc",
@@ -675,7 +675,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0154:0233a",
@@ -696,7 +696,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0154:024f4",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0154:02538",
@@ -731,35 +731,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0154:02584",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0154:025e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0154:026a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0154:026f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0154:0270a",
@@ -773,21 +773,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0154:02786",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0154:027c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0154:027d0",

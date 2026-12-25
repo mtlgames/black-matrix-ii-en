@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どこだ　メルディエズ！",
-   "en": ""
+   "en": "Where are you, Meldiez! Come out!!"
   },
   {
    "id": "s0194:00142",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……騒がしいな",
-   "en": ""
+   "en": "...What a racket. Demons truly have no manners, it seems."
   },
   {
    "id": "s0194:0017e",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここは　神聖なる場所",
-   "en": ""
+   "en": "This is a sacred place. It is not for the likes of you to make a clamor in. Will you not learn your place?"
   },
   {
    "id": "s0194:00268",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あれが",
-   "en": ""
+   "en": "So that's Meldiez, the Chief Archangel..."
   },
   {
    "id": "s0194:0031a",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　そうらしいな",
-   "en": ""
+   "en": "Yeah, looks like it. All we're doing is standing near the guy..."
   },
   {
    "id": "s0194:00376",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とんでもない",
-   "en": ""
+   "en": "and the pressure's just unreal..."
   },
   {
    "id": "s0194:003b0",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "して……",
-   "en": ""
+   "en": "So... what is your business here, demons?"
   },
   {
    "id": "s0194:00434",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様たちは",
-   "en": ""
+   "en": "You are fated to perish before long."
   },
   {
    "id": "s0194:00462",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとわずかの命を",
-   "en": ""
+   "en": "You have so little life left. There was no need to come and throw it away."
   },
   {
    "id": "s0194:00498",
@@ -150,14 +150,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "滅びる運命だと……{ext2}",
-   "en": ""
+   "en": "Fated to perish...!?"
   },
   {
    "id": "s0194:00526",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふざけるな！",
-   "en": ""
+   "en": "Don't screw with me! You're the ones who are going to perish!!"
   },
   {
    "id": "s0194:00538",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう　我らもいずれ",
-   "en": ""
+   "en": "Indeed. We too are fated to perish before long."
   },
   {
    "id": "s0194:00592",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……こいつ",
-   "en": ""
+   "en": "...What the hell's this guy talking about!?"
   },
   {
    "id": "s0194:0060e",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すべての　生きとし生ける者は",
-   "en": ""
+   "en": "Every living thing that draws breath is fated to perish. ...For the sake of God."
   },
   {
    "id": "s0194:00670",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにを　ゴチャゴチャと",
-   "en": ""
+   "en": "Quit babbling! You're not making any sense!!"
   },
   {
    "id": "s0194:0070e",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わからぬか……",
-   "en": ""
+   "en": "You do not understand... No, I suppose you demons would not."
   },
   {
    "id": "s0194:00766",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　これは神の決めたこと",
-   "en": ""
+   "en": "But this was decided by God. It is a vast and far-reaching plan, all for Him."
   },
   {
    "id": "s0194:007c0",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "滅びは　貴様らの運命……",
-   "en": ""
+   "en": "To perish is your fate... Accept it! Accept the great will of God!"
   },
   {
    "id": "s0194:00834",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "滅びが　運命ですって{ext2}",
-   "en": ""
+   "en": "Perishing is our fate!? Don't be stupid!! We're not going to let you kill us!"
   },
   {
    "id": "s0194:008ee",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やっと　やっと手に入れた幸せ……",
-   "en": ""
+   "en": "I've finally, finally found happiness... I won't let the likes of you wreck it!!"
   },
   {
    "id": "s0194:0095c",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やはり　貴様らは",
-   "en": ""
+   "en": "...As I thought. You understand nothing."
   },
   {
    "id": "s0194:00a08",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "真の幸せとは　あの方が",
-   "en": ""
+   "en": "True happiness is that which shall come when He is resurrected."
   },
   {
    "id": "s0194:00a42",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様らのいう幸せなど　まやかし",
-   "en": ""
+   "en": "What you call happiness is an illusion. It is false happiness, nothing more."
   },
   {
    "id": "s0194:00a8a",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "偽りかどうか",
-   "en": ""
+   "en": "I'll show you right now whether it's false or not!!"
   },
   {
    "id": "s0194:00b0c",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ならば　やってみるがいい",
-   "en": ""
+   "en": "...Then let us see you try, you foolish demons!! Follow your fate... and perish!!"
   },
   {
    "id": "s0194:00bb0",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いいか　ヴィディア",
-   "en": ""
+   "en": "...Listen, Vidia. Don't you dare die. We're going home alive, no matter what!"
   },
   {
    "id": "s0194:00c7a",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わかってるわ　①",
-   "en": ""
+   "en": "I know, ①. We'll make it back to the Demon World alive, no matter what."
   },
   {
    "id": "s0194:00d04",
@@ -451,28 +451,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あなたといっしょにね",
-   "en": ""
+   "en": "...You and me, together."
   },
   {
    "id": "s0194:00da2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ！",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "s0194:00df2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いくぞ　メルディエズ{ext1}",
-   "en": ""
+   "en": "Here we come, Meldiez!!"
   },
   {
    "id": "s0194:00ec6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "冗談じゃない！",
-   "en": ""
+   "en": "You've got to be kidding! Like hell we're going to do what you tell us!!"
   },
   {
    "id": "s0194:00eda",
@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル　ヴィディア！",
-   "en": ""
+   "en": "Gil, Vidia! And everyone else, let's go!!"
   },
   {
    "id": "s0194:00f3a",
@@ -507,14 +507,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "了解{ext1}",
-   "en": ""
+   "en": "You got it!!"
   },
   {
    "id": "s0194:00ff2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "愚か者どもが……",
-   "en": ""
+   "en": "Fools, all of you... I shall return you to nothingness!! For the resurrection of God!!"
   },
   {
    "id": "s0194:01008",
@@ -535,21 +535,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0194:0227e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0194:022b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0194:022d4",
@@ -563,28 +563,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0194:0230c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0194:0234a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0194:02396",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0194:023a0",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0194:023de",
@@ -626,7 +626,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0194:02598",
@@ -647,7 +647,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0194:025dc",
@@ -661,35 +661,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0194:02628",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0194:02686",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0194:0274a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0194:0279a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0194:027ae",
@@ -703,21 +703,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0194:0282a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0194:02866",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0194:02874",

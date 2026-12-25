@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！",
-   "en": ""
+   "en": "ERROR! This scenario is never called!"
   },
   {
    "id": "s0294:00030",

@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "結構な数だな……",
-   "en": ""
+   "en": "That's a lot of people..."
   },
   {
    "id": "s0123:00186",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "みんな　あなたの言葉が聞きたくて",
-   "en": ""
+   "en": "They're all waiting because they want to hear what you have to say."
   },
   {
    "id": "s0123:001ac",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "けど……　いったい",
-   "en": ""
+   "en": "But... what am I supposed to say?"
   },
   {
    "id": "s0123:00226",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえの　思ったことを",
-   "en": ""
+   "en": "Just say what's on your mind."
   },
   {
    "id": "s0123:002aa",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これから　おまえがどうしたいのか",
-   "en": ""
+   "en": "What you wanna do from here on, what you're fighting for... Just tell 'em that."
   },
   {
    "id": "s0123:002ea",
@@ -80,14 +80,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……わかった",
-   "en": ""
+   "en": "...All right."
   },
   {
    "id": "s0123:003aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだ　緊張してんのか？",
-   "en": ""
+   "en": "What, are you nervous? Man, what am I gonna do with you. Here, try lying down on the floor."
   },
   {
    "id": "s0123:003c8",
@@ -108,14 +108,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s0123:0046a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだ　知らないのか？",
-   "en": ""
+   "en": "What, you don't know this one? When you're nervous, you get your wings as close to the ground as you can."
   },
   {
    "id": "s0123:00486",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "緊張して舞い上がっちまうのは",
-   "en": ""
+   "en": "When nerves send you up in the air, it's 'cause the wings of your heart are flapping, see."
   },
   {
    "id": "s0123:00514",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　羽を地面に押さえつければ",
-   "en": ""
+   "en": "So if you pin your wings to the ground, your feelings come back down too. Anyway, just try it."
   },
   {
    "id": "s0123:00562",
@@ -171,21 +171,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ　あぁ……",
-   "en": ""
+   "en": "Y-Yeah..."
   },
   {
    "id": "s0123:0060e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こ　こうか？",
-   "en": ""
+   "en": "L-Like this?"
   },
   {
    "id": "s0123:00646",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ん～　もうちょっと",
-   "en": ""
+   "en": "Hmm, you gotta lie a bit flatter. Flat as a pancake. Like, splat."
   },
   {
    "id": "s0123:0065e",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ベターッっとか……",
-   "en": ""
+   "en": "Splat, huh... Is this about right?"
   },
   {
    "id": "s0123:006ca",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ねぇ　ギル",
-   "en": ""
+   "en": "...Say, Gil? I've never heard of any charm like that..."
   },
   {
    "id": "s0123:0073a",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そりゃそうだろ",
-   "en": ""
+   "en": "Well, no, you wouldn't have. I just made it up."
   },
   {
    "id": "s0123:007c6",
@@ -255,14 +255,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s0123:0085e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル！",
-   "en": ""
+   "en": "Gil! You tricked me!!"
   },
   {
    "id": "s0123:0086a",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほら　怒りのあまり",
-   "en": ""
+   "en": "See? You got so mad, your nerves went flying right out the window."
   },
   {
    "id": "s0123:008d2",
@@ -290,14 +290,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s0123:00982",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく　もっと素直に",
-   "en": ""
+   "en": "Honestly! Can't you just help him relax the normal way?"
   },
   {
    "id": "s0123:0099e",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "普通にリラックスさせたら",
-   "en": ""
+   "en": "Where's the fun in relaxing him the normal way?"
   },
   {
    "id": "s0123:00a00",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さ　緊張もほぐれたところで",
-   "en": ""
+   "en": "Okay, now that you've loosened up, go get 'em, ①!"
   },
   {
    "id": "s0123:00a3c",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ！",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "s0123:00b76",
@@ -353,21 +353,21 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……聞いてくれ　みんな",
-   "en": ""
+   "en": "...Everyone, listen to me."
   },
   {
    "id": "s0123:00b9e",
    "op": "09/59",
    "kind": "caption",
    "jp": "おれたちは　魔王城を取り戻した",
-   "en": ""
+   "en": "We have taken back the Demon Lord's Castle."
   },
   {
    "id": "s0123:00bc6",
    "op": "09/59",
    "kind": "caption",
    "jp": "それは　魔王ジーナローズの",
-   "en": ""
+   "en": "We did it to revive the Demon Lord, Jenarose..."
   },
   {
    "id": "s0123:00be6",
@@ -381,7 +381,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "ひいては　混迷する魔界を",
-   "en": ""
+   "en": "...and, through that, to bring this Demon World in turmoil together as one."
   },
   {
    "id": "s0123:00c24",
@@ -395,7 +395,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "そして今",
-   "en": ""
+   "en": "And now, the Demon Lord Jenarose has been revived!"
   },
   {
    "id": "s0123:00c6e",
@@ -409,7 +409,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "これは　おれたち悪魔の",
-   "en": ""
+   "en": "This is the first step toward victory for us demons!"
   },
   {
    "id": "s0123:00cb2",
@@ -423,7 +423,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "ジーナローズの復活は",
-   "en": ""
+   "en": "Sadly, we were not able to revive Jenarose..."
   },
   {
    "id": "s0123:00d0e",
@@ -437,7 +437,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "魔界を　ひとつにまとめることは",
-   "en": ""
+   "en": "...but I believe that we have brought the Demon World together as one!"
   },
   {
    "id": "s0123:00d5a",
@@ -458,14 +458,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "だが　これが最終目的じゃない",
-   "en": ""
+   "en": "But this isn't our final goal."
   },
   {
    "id": "s0123:00dd0",
    "op": "09/59",
    "kind": "caption",
    "jp": "おれたちには　まだ",
-   "en": ""
+   "en": "There is still something we have to do."
   },
   {
    "id": "s0123:00de8",
@@ -479,7 +479,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "それは……",
-   "en": ""
+   "en": "And that is..."
   },
   {
    "id": "s0123:00e46",
@@ -493,42 +493,42 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "この音は……！",
-   "en": ""
+   "en": "That sound...!"
   },
   {
    "id": "s0123:00e6a",
    "op": "09/58",
    "kind": "caption_name",
    "jp": "ヴィディア",
-   "en": ""
+   "en": "Vidia"
   },
   {
    "id": "s0123:00e7a",
    "op": "09/59",
    "kind": "caption",
    "jp": "①　ふせて！",
-   "en": ""
+   "en": "①, get down!"
   },
   {
    "id": "s0123:00f7a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいじょうぶ{ext2}",
-   "en": ""
+   "en": "Are you all right!?"
   },
   {
    "id": "s0123:00fe2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いったい　なにがあったんだ{ext2}",
-   "en": ""
+   "en": "What the hell just happened!?"
   },
   {
    "id": "s0123:01052",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "白い羽をつけた　おバカさんが",
-   "en": ""
+   "en": "Some fools with white wings must've wanted to hear your speech. They popped up outta nowhere."
   },
   {
    "id": "s0123:01074",
@@ -549,7 +549,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっかし　うちの大将の",
-   "en": ""
+   "en": "Man, crashing our boss's big moment. Talk about having no class."
   },
   {
    "id": "s0123:010d2",
@@ -570,7 +570,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "無粋なヤツには",
-   "en": ""
+   "en": "And when someone has no class, we have to thank them the way they deserve."
   },
   {
    "id": "s0123:01166",
@@ -591,7 +591,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そういうこと！",
-   "en": ""
+   "en": "You said it! Let's go, ①!!"
   },
   {
    "id": "s0123:011e2",
@@ -605,21 +605,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0123:025b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0123:025ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0123:0260c",
@@ -633,28 +633,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0123:02644",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0123:02682",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0123:026ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0123:026d8",
@@ -675,7 +675,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0123:02716",
@@ -696,7 +696,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0123:028d0",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0123:02914",
@@ -731,35 +731,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0123:02960",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0123:029be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0123:02a82",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0123:02ad2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0123:02ae6",
@@ -773,21 +773,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0123:02b62",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0123:02b9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0123:02bac",

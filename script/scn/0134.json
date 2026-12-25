@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく",
-   "en": ""
+   "en": "Honestly. Thanks to a certain someone, we walked right into the enemy's trap."
   },
   {
    "id": "s0134:00138",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかも　誰かさんが",
-   "en": ""
+   "en": "And since a certain someone went and slaughtered every last angel, we can't get any answers outta them."
   },
   {
    "id": "s0134:001d6",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なによ！",
-   "en": ""
+   "en": "...Excuse me!? Look who's talking!!"
   },
   {
    "id": "s0134:00268",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とにかく　今回はムダ足だったな",
-   "en": ""
+   "en": "Anyway, this trip was a waste. The enemy tricked us, and we've got nothing to show for it."
   },
   {
    "id": "s0134:002f6",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いんや　収穫ならひとつあったぜ",
-   "en": ""
+   "en": "Nah, we did get one thing out of it. Now we know just how serious those angels are."
   },
   {
    "id": "s0134:0039a",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……天使どもは　本気だ",
-   "en": ""
+   "en": "...They mean business. They went to all this trouble just to try and wipe us out."
   },
   {
    "id": "s0134:00416",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "上等じゃない！",
-   "en": ""
+   "en": "Fine by me! We'll just chase them all the way back to Heaven, like we did in the old days!!"
   },
   {
    "id": "s0134:004be",
@@ -150,14 +150,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "たよりにしてるぜ　姐さん",
-   "en": ""
+   "en": "We're counting on you, boss lady."
   },
   {
    "id": "s0134:0057e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたもよ　ギル！",
-   "en": ""
+   "en": "That goes for you too, Gil! Don't you dare try to take it easy all by yourself!"
   },
   {
    "id": "s0134:00596",
@@ -178,14 +178,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "へいへい",
-   "en": ""
+   "en": "Yeah, yeah."
   },
   {
    "id": "s0134:00672",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さて　これで",
-   "en": ""
+   "en": "Well, now it's just like you said it'd be..."
   },
   {
    "id": "s0134:00684",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちは　天使と",
-   "en": ""
+   "en": "We're gonna run smack into the angels, head-on."
   },
   {
    "id": "s0134:006be",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "見事に　もくろみどおりで",
-   "en": ""
+   "en": "All going just the way you planned. Bet you can't stop laughing, huh?"
   },
   {
    "id": "s0134:00704",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なぜ笑う必要がある？",
-   "en": ""
+   "en": "...Why should I need to laugh? This is the natural result."
   },
   {
    "id": "s0134:00788",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたは",
-   "en": ""
+   "en": "So you saw the whole thing coming."
   },
   {
    "id": "s0134:007e8",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃ　これから先の筋書きも",
-   "en": ""
+   "en": "Then I guess you know the whole script from here on, too?"
   },
   {
    "id": "s0134:0082a",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それは　わからん",
-   "en": ""
+   "en": "...That, I do not know. I will defeat the angels with all my strength. That is all."
   },
   {
    "id": "s0134:00888",
@@ -290,21 +290,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0134:01b66",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0134:01b9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0134:01bbc",
@@ -318,28 +318,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0134:01bf4",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0134:01c32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0134:01c7e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0134:01c88",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0134:01cc6",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0134:01e80",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0134:01ec4",
@@ -416,35 +416,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0134:01f10",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0134:01f6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0134:02032",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0134:02082",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0134:02096",
@@ -458,21 +458,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0134:02112",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0134:0214e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0134:0215c",

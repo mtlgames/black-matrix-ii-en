@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0263:00136",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル",
-   "en": ""
+   "en": "Gil. ...Hey, Gil!"
   },
   {
    "id": "s0263:00140",
@@ -31,14 +31,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ　あぁ　なんだ？",
-   "en": ""
+   "en": "Y-Yeah, what is it?"
   },
   {
    "id": "s0263:001de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "めずらしいな",
-   "en": ""
+   "en": "That's rare. You, spacing out."
   },
   {
    "id": "s0263:001f0",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレだって　たまには",
-   "en": ""
+   "en": "Even I get the urge to be lost in thought now and then, you know."
   },
   {
    "id": "s0263:00264",
@@ -73,14 +73,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……特に　ここではな",
-   "en": ""
+   "en": "...Here most of all."
   },
   {
    "id": "s0263:002fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギルは　この城を",
-   "en": ""
+   "en": "You seem to really like this castle, Gil."
   },
   {
    "id": "s0263:00314",
@@ -101,21 +101,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "キライだよ　こんな城",
-   "en": ""
+   "en": "I hate it, this damn castle."
   },
   {
    "id": "s0263:003ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうか？",
-   "en": ""
+   "en": "You do?"
   },
   {
    "id": "s0263:00416",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "辛気くさくて　湿っぽくて",
-   "en": ""
+   "en": "It's gloomy, it's damp, it stinks of mold, and it's drab."
   },
   {
    "id": "s0263:00434",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまけに　主にまで",
-   "en": ""
+   "en": "And on top of that, even its own master's forgotten it exists. What a lousy castle, I swear."
   },
   {
    "id": "s0263:0046a",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "記憶を　失ったんだから",
-   "en": ""
+   "en": "I lost my memories. What do you expect?"
   },
   {
    "id": "s0263:004ea",
@@ -164,21 +164,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "へいへい　その通りでした",
-   "en": ""
+   "en": "Yeah, yeah, right you are."
   },
   {
    "id": "s0263:0056e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まっ　だからキライなんだよ",
-   "en": ""
+   "en": "Well, that's why I hate it."
   },
   {
    "id": "s0263:005b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "記憶にも　留めてもらえず",
-   "en": ""
+   "en": "It doesn't get remembered. It doesn't get needed..."
   },
   {
    "id": "s0263:005d4",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　しつこく　存在し続ける",
-   "en": ""
+   "en": "But it stubbornly goes on existing, just so that someday its master might notice it's there..."
   },
   {
    "id": "s0263:00614",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……へっ",
-   "en": ""
+   "en": "...Heh. Just like a certain someone."
   },
   {
    "id": "s0263:0068c",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……誰かさん？",
-   "en": ""
+   "en": "...A certain someone? Who do you..."
   },
   {
    "id": "s0263:006fa",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギルー！",
-   "en": ""
+   "en": "Giiil! Where are youuu!!"
   },
   {
    "id": "s0263:007ac",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "武器の手入れ",
-   "en": ""
+   "en": "Don't you go skipping out on weapon maintenance!"
   },
   {
    "id": "s0263:007da",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やれやれ　うるさいのが来たか…",
-   "en": ""
+   "en": "Good grief, here comes the noisy one... ...And so, I leave the rest to you, ①."
   },
   {
    "id": "s0263:008c6",
@@ -290,14 +290,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お　おい　ギル！",
-   "en": ""
+   "en": "H-Hey, Gil!"
   },
   {
    "id": "s0263:00a02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……まったく",
-   "en": ""
+   "en": "...Oh, honestly! Where has that Gil gone and hidden himself!"
   },
   {
    "id": "s0263:00a14",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ねぇ　①",
-   "en": ""
+   "en": "Hey, ①, have you seen Gil?"
   },
   {
    "id": "s0263:00a78",
@@ -332,14 +332,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①？",
-   "en": ""
+   "en": "...①?"
   },
   {
    "id": "s0263:00af2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつ……",
-   "en": ""
+   "en": "What was he... trying to tell me...?"
   },
   {
    "id": "s0263:00b02",
@@ -360,21 +360,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0263:01d5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0263:01d96",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0263:01db4",
@@ -388,28 +388,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0263:01dec",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0263:01e2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0263:01e76",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0263:01e80",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0263:01ebe",
@@ -451,7 +451,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0263:02078",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0263:020bc",
@@ -486,35 +486,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0263:02108",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0263:02166",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0263:0222a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0263:0227a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0263:0228e",
@@ -528,21 +528,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0263:0230a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0263:02346",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0263:02354",

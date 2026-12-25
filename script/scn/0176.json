@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……メルディエズ？",
-   "en": ""
+   "en": "...Meldiez? Who is that?"
   },
   {
    "id": "s0176:00122",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天界に住む　天使たちの長",
-   "en": ""
+   "en": "The boss of all the angels up in Heaven. The mighty Chief Archangel himself."
   },
   {
    "id": "s0176:00194",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ギル",
-   "en": ""
+   "en": "...Gil. What I want to know about is the humans."
   },
   {
    "id": "s0176:001d8",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使のことなど　どうでもいい",
-   "en": ""
+   "en": "I don't care about any angels. Forget them."
   },
   {
    "id": "s0176:0022c",
@@ -73,14 +73,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ずいぶんとまぁ　そっけないことで",
-   "en": ""
+   "en": "Well, ain't you the cold one."
   },
   {
    "id": "s0176:0028c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だが　その大天使長様が",
-   "en": ""
+   "en": "...But what if I told you it's that mighty Chief Archangel who's pulling the strings behind this war?"
   },
   {
    "id": "s0176:002ac",
@@ -101,14 +101,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なに{ext2}",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "s0176:0033a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間どもを焚きつけ",
-   "en": ""
+   "en": "Seems like Meldiez is the one who fired up the humans and had 'em invade this world."
   },
   {
    "id": "s0176:00352",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかも　連中のために",
-   "en": ""
+   "en": "And that ain't all. He even went and opened a Gate between the Human World and this one..."
   },
   {
    "id": "s0176:003ae",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わざわざ開くほどの",
-   "en": ""
+   "en": "...just for them. He's real thorough, I'll give him that."
   },
   {
    "id": "s0176:003fa",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その目的はわからないが……",
-   "en": ""
+   "en": "I don't know what he's after... but it looks like he's dead serious about taking us down."
   },
   {
    "id": "s0176:00456",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でなきゃ　虎の子の",
-   "en": ""
+   "en": "Otherwise he'd never lend the humans something as precious as the Spirit Breaker..."
   },
   {
    "id": "s0176:004d2",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうか　そいつが",
-   "en": ""
+   "en": "...I see. So he is the one who gave Ridiel that spear."
   },
   {
    "id": "s0176:00554",
@@ -227,21 +227,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そのせいで　ヴィディアが……",
-   "en": ""
+   "en": "Because of him, Vidia is..."
   },
   {
    "id": "s0176:005de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0176:005f0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とにかくだ",
-   "en": ""
+   "en": "Anyway, unless we take him down, there's no end to this war."
   },
   {
    "id": "s0176:00600",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　ギル",
-   "en": ""
+   "en": "But Gil, this Meldiez is in Heaven, isn't he?"
   },
   {
    "id": "s0176:0066e",
@@ -283,14 +283,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そのために　ゲートを使う",
-   "en": ""
+   "en": "That's what we use the Gate for."
   },
   {
    "id": "s0176:006e8",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使たちがこの世界に",
-   "en": ""
+   "en": "The angels have a Gate for coming to this world. We just turn it around and use it on them."
   },
   {
    "id": "s0176:00702",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "場所は　すでにつきとめてある",
-   "en": ""
+   "en": "I already tracked down where it is. We're all set to move out, too. All we need is your word."
   },
   {
    "id": "s0176:0075e",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なら　迷うことはない",
-   "en": ""
+   "en": "...Then there's nothing to think about. We're going to the Gate, everyone!!"
   },
   {
    "id": "s0176:007dc",
@@ -346,21 +346,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0176:01a3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0176:01a76",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0176:01a94",
@@ -374,28 +374,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0176:01acc",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0176:01b0a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0176:01b56",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0176:01b60",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0176:01b9e",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0176:01d58",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0176:01d9c",
@@ -472,35 +472,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0176:01de8",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0176:01e46",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0176:01f0a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0176:01f5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0176:01f6e",
@@ -514,21 +514,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0176:01fea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0176:02026",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0176:02034",

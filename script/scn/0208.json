@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さて　あれが我らが魔王城だ",
-   "en": ""
+   "en": "Well, there she is. Our very own Demon Lord's Castle."
   },
   {
    "id": "s0208:00146",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……といっても",
-   "en": ""
+   "en": "...Not that it's ours right now, with the humans squatting in it."
   },
   {
    "id": "s0208:0015a",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "何としても人間たちを",
-   "en": ""
+   "en": "We've got to drive those humans out and take back the Demon Lord's Castle, whatever it takes..."
   },
   {
    "id": "s0208:001e4",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これからどうするか……ね",
-   "en": ""
+   "en": "So, what do we do from here... How about you, ①? Is it starting to make sense?"
   },
   {
    "id": "s0208:00236",
@@ -80,14 +80,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　まだ分からないことだらけだ",
-   "en": ""
+   "en": "No, there's still a whole lot I don't get."
   },
   {
    "id": "s0208:0031e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "知りたいことがあったら",
-   "en": ""
+   "en": "Anything you wanna know, just ask. I'll tell you whatever you like."
   },
   {
    "id": "s0208:0033a",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それで",
-   "en": ""
+   "en": "Who knows, it might even bring your memories back."
   },
   {
    "id": "s0208:00362",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "何としても人間たちを",
-   "en": ""
+   "en": "We've got to drive those humans out and take back the Demon Lord's Castle, whatever it takes..."
   },
   {
    "id": "s0208:004e4",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そのためには",
-   "en": ""
+   "en": "So if there's anything you don't understand, just ask us. That's how we'll get there."
   },
   {
    "id": "s0208:0052a",
@@ -164,77 +164,77 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どの話が聞きたい？",
-   "en": ""
+   "en": "What do you wanna hear about?"
   },
   {
    "id": "s0208:0060a",
    "op": "09/19",
    "kind": "choice",
    "jp": "特に聞くことはない",
-   "en": ""
+   "en": "Nothing in particular."
   },
   {
    "id": "s0208:00648",
    "op": "09/19",
    "kind": "choice",
    "jp": "おれ自身のことを　教えてくれ",
-   "en": ""
+   "en": "Tell me about myself."
   },
   {
    "id": "s0208:006ae",
    "op": "09/19",
    "kind": "choice",
    "jp": "カルテットの　他のメンバーは？",
-   "en": ""
+   "en": "Who else is in the Quartet?"
   },
   {
    "id": "s0208:00716",
    "op": "09/19",
    "kind": "choice",
    "jp": "あの　羽のないやつらは何者だ？",
-   "en": ""
+   "en": "Who are those people with no wings?"
   },
   {
    "id": "s0208:0077e",
    "op": "09/19",
    "kind": "choice",
    "jp": "魔界の現状を　教えてくれ",
-   "en": ""
+   "en": "What's going on in the Demon World?"
   },
   {
    "id": "s0208:007de",
    "op": "09/19",
    "kind": "choice",
    "jp": "ジーナローズについて教えてくれ",
-   "en": ""
+   "en": "Tell me about Jenarose."
   },
   {
    "id": "s0208:00846",
    "op": "09/19",
    "kind": "choice",
    "jp": "ジーナローズを復活させるには？",
-   "en": ""
+   "en": "How do we bring Jenarose back?"
   },
   {
    "id": "s0208:00898",
    "op": "09/19",
    "kind": "choice",
    "jp": "あんたたちは何者なんだ？",
-   "en": ""
+   "en": "Who are you two, anyway?"
   },
   {
    "id": "s0208:008ea",
    "op": "09/19",
    "kind": "choice",
    "jp": "現在の情報について教えてくれ",
-   "en": ""
+   "en": "What's the latest news?"
   },
   {
    "id": "s0208:00952",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それじゃ　①",
-   "en": ""
+   "en": "All right, ①, you decide where we're headed."
   },
   {
    "id": "s0208:00964",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえのことなら",
-   "en": ""
+   "en": "You, huh? I could talk about you all day long..."
   },
   {
    "id": "s0208:00a70",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まずは　オレたち悪魔なら",
-   "en": ""
+   "en": "But let's start with the stuff every last demon knows."
   },
   {
    "id": "s0208:00aae",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえは",
-   "en": ""
+   "en": "You're \"General Tempest\", one of the \"Fear Quartet\"."
   },
   {
    "id": "s0208:00ae0",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フィアー・カルテット？",
-   "en": ""
+   "en": "Fear Quartet? General Tempest?"
   },
   {
    "id": "s0208:00b86",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたち悪魔の中でも",
-   "en": ""
+   "en": "The four with power way beyond the rest of us demons... That's the \"Fear Quartet\"."
   },
   {
    "id": "s0208:00be4",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その中で　おまえは将軍として",
-   "en": ""
+   "en": "And you were the commander, sitting right at the top of the Quartet. That's why you're the \"General\"."
   },
   {
    "id": "s0208:00c50",
@@ -353,14 +353,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃあ「テンペスト」っていうのは？",
-   "en": ""
+   "en": "So what's the \"Tempest\" part?"
   },
   {
    "id": "s0208:00d2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたの　戦いぶりから　ついたの",
-   "en": ""
+   "en": "That comes from the way you fight. A storm that mows down everything near it and makes it rain blood..."
   },
   {
    "id": "s0208:00d50",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それでもって",
-   "en": ""
+   "en": "And so, before anybody knew it, you'd picked up the name \"Tempest\"."
   },
   {
    "id": "s0208:00df4",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえさんは",
-   "en": ""
+   "en": "You, my friend, are \"General Tempest\", one of the \"Fear Quartet\"."
   },
   {
    "id": "s0208:00ec0",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "昔のおまえは　とにかく強かった",
-   "en": ""
+   "en": "The old you was just plain strong. The Quartet's the best in the Demon World, and they called you the strongest of the lot."
   },
   {
    "id": "s0208:00f30",
@@ -444,7 +444,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ま　今じゃ",
-   "en": ""
+   "en": "...Course, these days you've gone so weak, even humans give you a hard time."
   },
   {
    "id": "s0208:00fb2",
@@ -465,14 +465,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル！　それはあんたもでしょ{ext2}",
-   "en": ""
+   "en": "Gil! The same goes for you!"
   },
   {
    "id": "s0208:010d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "羽をもたない者たちは",
-   "en": ""
+   "en": "The ones with no wings are called \"humans\"."
   },
   {
    "id": "s0208:010f0",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "羽がないせいかは　知らないが",
-   "en": ""
+   "en": "Dunno if it's the lack of wings, but they ain't all that strong. It's just... there's a hell of a lot of 'em."
   },
   {
    "id": "s0208:01134",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "殺しても殺しても　キリがない",
-   "en": ""
+   "en": "Kill 'em and kill 'em, and there's always more. They're a real pain to deal with, I tell ya..."
   },
   {
    "id": "s0208:0119e",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "殺されると　わかっているのに",
-   "en": ""
+   "en": "They know they'll be killed. So why do the humans want to fight us?"
   },
   {
    "id": "s0208:01228",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは　あたしたちが　悪魔だからよ",
-   "en": ""
+   "en": "Because we're demons. Humans won't forgive demons for that. And they do as the angels say..."
   },
   {
    "id": "s0208:012d6",
@@ -563,7 +563,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おいおい　「天使」って",
-   "en": ""
+   "en": "Hey, hey, you can't just spring \"angels\" on him. He's not gonna know what you mean."
   },
   {
    "id": "s0208:0137a",
@@ -584,7 +584,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「白き羽を持つもの」のことを",
-   "en": ""
+   "en": "\"Those with white wings\". That's who the humans call angels."
   },
   {
    "id": "s0208:013f8",
@@ -598,7 +598,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間も　天使も　なぜかオレたちを",
-   "en": ""
+   "en": "Humans, angels, they've all got it in for us for some reason. What that reason is, I haven't got a clue."
   },
   {
    "id": "s0208:01444",
@@ -619,7 +619,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "理由もわからず　ただ襲われる……",
-   "en": ""
+   "en": "We just get attacked, and we don't even know why... Sounds like a weird story to me."
   },
   {
    "id": "s0208:014cc",
@@ -633,7 +633,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "羽を持たない者は「人間」",
-   "en": ""
+   "en": "The ones with no wings are called \"humans\", and the ones with white wings are called \"angels\"."
   },
   {
    "id": "s0208:01580",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間や天使のやつらが",
-   "en": ""
+   "en": "Why the humans and angels come after us demons... Truth is, nobody really knows."
   },
   {
    "id": "s0208:015d0",
@@ -675,7 +675,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "理由もわからず　ただ襲われる……",
-   "en": ""
+   "en": "We just get attacked, and we don't even know why... Sounds like a weird story to me."
   },
   {
    "id": "s0208:01678",
@@ -689,7 +689,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　これだけはいえるわ",
-   "en": ""
+   "en": "But I can tell you this much. We are never, ever going to just lie down and take it."
   },
   {
    "id": "s0208:016fc",
@@ -710,7 +710,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "売られたケンカは買う！",
-   "en": ""
+   "en": "If they want a fight, they've got one! And we'll win it, too! We're taking back the Demon World, no matter what!"
   },
   {
    "id": "s0208:01752",
@@ -731,7 +731,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔界の現状ねぇ……",
-   "en": ""
+   "en": "The state of the Demon World, huh... In a word, it's hopeless."
   },
   {
    "id": "s0208:0182a",
@@ -752,7 +752,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちの力の源であり",
-   "en": ""
+   "en": "Jenarose-sama, who gives us our power and keeps our spirits up, still hasn't come back to life..."
   },
   {
    "id": "s0208:0189a",
@@ -773,7 +773,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仲間たちは",
-   "en": ""
+   "en": "And our people just keep falling to the Human Army and its numbers."
   },
   {
    "id": "s0208:018ec",
@@ -794,7 +794,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　悪いことばかりじゃないわ",
-   "en": ""
+   "en": "But it's not all bad. I mean... you came back to us."
   },
   {
    "id": "s0208:0197e",
@@ -815,7 +815,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔界最強といわれる",
-   "en": ""
+   "en": "You're supposed to be the strongest in the Demon World. You coming back oughta give the others some heart, too."
   },
   {
    "id": "s0208:01a02",
@@ -836,7 +836,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　どんよりした曇り空だけど",
-   "en": ""
+   "en": "So, yeah, the sky's still full of clouds, but one ray of light's finally broken through... Something like that."
   },
   {
    "id": "s0208:01a62",
@@ -857,7 +857,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今の魔界は　人間たちに",
-   "en": ""
+   "en": "Right now, the Demon World is under the humans' rule."
   },
   {
    "id": "s0208:01b3a",
@@ -871,7 +871,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　あなたが復活した",
-   "en": ""
+   "en": "But you've come back to life. Nothing could be more encouraging. I'm sure the other demons feel the same."
   },
   {
    "id": "s0208:01b96",
@@ -892,7 +892,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とはいえ　きれいさっぱり",
-   "en": ""
+   "en": "Still, I sure didn't see you losing your memory, wiped clean like that."
   },
   {
    "id": "s0208:01c34",
@@ -913,7 +913,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう！　すぐそうやって",
-   "en": ""
+   "en": "Oh, honestly! You always have to go and spoil it!"
   },
   {
    "id": "s0208:01cbe",
@@ -927,7 +927,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえに",
-   "en": ""
+   "en": "...Never thought I'd see the day I'd have to introduce myself to you."
   },
   {
    "id": "s0208:01d74",
@@ -948,7 +948,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレの名は　ギルヴァイス",
-   "en": ""
+   "en": "The name's Gilvise. This here's Vidia. We're both your subordinates."
   },
   {
    "id": "s0208:01df8",
@@ -969,14 +969,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "部下？",
-   "en": ""
+   "en": "Subordinates?"
   },
   {
    "id": "s0208:01ec6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　部下っていうより",
-   "en": ""
+   "en": "Well, we're more like friends than subordinates, really."
   },
   {
    "id": "s0208:01ee2",
@@ -990,7 +990,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "覚えてないと　思うけど……",
-   "en": ""
+   "en": "I don't suppose you remember, but... you and me and Gil, we were always together."
   },
   {
    "id": "s0208:01f2a",
@@ -1011,7 +1011,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにせ　生まれた時から",
-   "en": ""
+   "en": "I mean, we've known each other's faces since the day we were born. We're stuck with each other, you might say."
   },
   {
    "id": "s0208:01fd6",
@@ -1032,7 +1032,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいたい　腐れ縁でもなかったら",
-   "en": ""
+   "en": "If I wasn't stuck with her, you think I'd be hanging around with a violent woman like this? No way."
   },
   {
    "id": "s0208:02056",
@@ -1053,14 +1053,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちょっと　ギル！",
-   "en": ""
+   "en": "Hey, Gil!"
   },
   {
    "id": "s0208:02166",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレとヴィディア",
-   "en": ""
+   "en": "Me, Vidia and you, we've known each other since the day we were born."
   },
   {
    "id": "s0208:0217c",
@@ -1081,7 +1081,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "記憶を持った時から",
-   "en": ""
+   "en": "We've been running around together as far back as I can remember. Guess we're just stuck with each other."
   },
   {
    "id": "s0208:021fa",
@@ -1102,7 +1102,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえの他に　カルテットは３人",
-   "en": ""
+   "en": "There's three others in the Quartet. Every one of 'em's way out of our league... or, well, so strong it ain't even funny."
   },
   {
    "id": "s0208:022e2",
@@ -1123,7 +1123,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "近寄る者すべての生命力を",
-   "en": ""
+   "en": "There's Parge-sama. She's got the \"Squeeze\", a power that sucks the life out of anyone who gets close."
   },
   {
    "id": "s0208:0234e",
@@ -1144,7 +1144,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "不老不死のオートマータたちの軍",
-   "en": ""
+   "en": "There's Forester-sama. He's got the \"Immortal Force\", an army of automata that never age and never die."
   },
   {
    "id": "s0208:023b0",
@@ -1165,7 +1165,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その外見と裏腹に",
-   "en": ""
+   "en": "There's Uni-sama, the \"Feathercide\". Don't let the looks fool you, he's one terrifying fighter."
   },
   {
    "id": "s0208:02404",
@@ -1186,7 +1186,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして……それらをまとめるのが",
-   "en": ""
+   "en": "And then... there's the one who leads the lot of 'em, \"General Tempest\". In other words, you."
   },
   {
    "id": "s0208:02466",
@@ -1207,7 +1207,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いずれも　一騎当千の強者ぞろい",
-   "en": ""
+   "en": "Each one's worth a thousand men. Get the Quartet together, back at full power, and they'd chase off the Human Army easy."
   },
   {
    "id": "s0208:024c6",
@@ -1228,7 +1228,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちょっと待てよ",
-   "en": ""
+   "en": "Hang on. If we've got people that strong, then couldn't we have driven the humans back..."
   },
   {
    "id": "s0208:02562",
@@ -1249,14 +1249,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それが　できなかったのよ",
-   "en": ""
+   "en": "That's just it. We couldn't."
   },
   {
    "id": "s0208:02662",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "カルテットのメンバーは",
-   "en": ""
+   "en": "See, everyone in the Quartet's got a strong personality... Or, well, they're all just selfish."
   },
   {
    "id": "s0208:0267e",
@@ -1277,7 +1277,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "全員がそろうなんてことは",
-   "en": ""
+   "en": "All of 'em getting together in one place? It's never happened, not once."
   },
   {
    "id": "s0208:026d0",
@@ -1291,7 +1291,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間どもは　そこを狙った",
-   "en": ""
+   "en": "And that's just what the humans went for. Pick 'em off one by one. Oldest trick in the book."
   },
   {
    "id": "s0208:0270e",
@@ -1312,7 +1312,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やつら　力はないが",
-   "en": ""
+   "en": "They ain't strong, but they've got some brains in their heads."
   },
   {
    "id": "s0208:02752",
@@ -1326,7 +1326,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今や　ユーニ様は　行方知れず",
-   "en": ""
+   "en": "Now nobody knows where Uni-sama's got to. ...Not that he wasn't always one for wandering off."
   },
   {
    "id": "s0208:0279c",
@@ -1347,7 +1347,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様とフォレスター様の",
-   "en": ""
+   "en": "Parge-sama and Forester-sama both have their hands full just defending their own castles, from what I hear."
   },
   {
    "id": "s0208:0285e",
@@ -1368,7 +1368,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様は",
-   "en": ""
+   "en": "Forester-sama has his hands full just defending his own castle, from what I hear."
   },
   {
    "id": "s0208:028b2",
@@ -1389,7 +1389,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まずは　この３人の協力を",
-   "en": ""
+   "en": "First off, we've gotta get these three on our side, or we can't even put up a decent fight against the humans."
   },
   {
    "id": "s0208:02966",
@@ -1410,7 +1410,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "のこる２人の協力を仰がないと",
-   "en": ""
+   "en": "We've gotta get the other two on our side, or we can't even put up a decent fight against the humans."
   },
   {
    "id": "s0208:029d2",
@@ -1431,7 +1431,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター　ユーニ　パージュ",
-   "en": ""
+   "en": "Forester, Uni, Parge. Those three are the rest of the Quartet, besides you."
   },
   {
    "id": "s0208:02ab2",
@@ -1452,7 +1452,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちの　とりあえずの目的は",
-   "en": ""
+   "en": "For now, what we're after is getting them to lend us a hand."
   },
   {
    "id": "s0208:02b08",
@@ -1466,7 +1466,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でないと　魔王城を落とすどころか",
-   "en": ""
+   "en": "Without 'em, forget taking the Demon Lord's Castle. We couldn't even give the humans a decent fight."
   },
   {
    "id": "s0208:02b54",
@@ -1487,7 +1487,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様のことは……",
-   "en": ""
+   "en": "How much do you remember... about Jenarose-sama?"
   },
   {
    "id": "s0208:02c36",
@@ -1501,7 +1501,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほとんど　覚えてないんだ……",
-   "en": ""
+   "en": "Hardly anything... Just her face and her voice."
   },
   {
    "id": "s0208:02cb8",
@@ -1515,7 +1515,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレ達や　魔界の記憶を失くしても",
-   "en": ""
+   "en": "You lose every memory of us and the Demon World, but you hang on to the ones of Jenarose-sama, huh..."
   },
   {
    "id": "s0208:02d4c",
@@ -1536,28 +1536,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえらしいぜ　まったく",
-   "en": ""
+   "en": "That's you all over, I swear."
   },
   {
    "id": "s0208:02df2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……どういうことだ？",
-   "en": ""
+   "en": "...What do you mean?"
   },
   {
    "id": "s0208:02e46",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　なんでもないよ",
-   "en": ""
+   "en": "Nah, it's nothing."
   },
   {
    "id": "s0208:02e8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様の記憶が",
-   "en": ""
+   "en": "If you remember Jenarose-sama, it's probably because she's your elder sister."
   },
   {
    "id": "s0208:02ea6",
@@ -1578,14 +1578,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉上{ext2}",
-   "en": ""
+   "en": "My sister!?"
   },
   {
    "id": "s0208:02f5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたが　誰よりも",
-   "en": ""
+   "en": "The sister you've always cared about more than anyone... That's Jenarose-sama."
   },
   {
    "id": "s0208:02f76",
@@ -1606,7 +1606,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "つまりおまえは",
-   "en": ""
+   "en": "Which means you're from the Demon Lord's own bloodline."
   },
   {
    "id": "s0208:03016",
@@ -1620,7 +1620,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉弟という　血のつながりが",
-   "en": ""
+   "en": "So because we're brother and sister, tied by blood, that memory stayed with me..."
   },
   {
    "id": "s0208:03076",
@@ -1641,7 +1641,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それだけじゃ",
-   "en": ""
+   "en": "...I don't think that's the only reason, though..."
   },
   {
    "id": "s0208:03108",
@@ -1655,14 +1655,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……今　なにかいったか？",
-   "en": ""
+   "en": "...Did you say something just now?"
   },
   {
    "id": "s0208:031a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "う　ううん！",
-   "en": ""
+   "en": "N-No! It's nothing."
   },
   {
    "id": "s0208:031b4",
@@ -1676,7 +1676,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔界を奪取するためには",
-   "en": ""
+   "en": "If we're gonna win back the Demon World, we need Jenarose-sama's power, no two ways about it."
   },
   {
    "id": "s0208:0325e",
@@ -1697,7 +1697,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんせ　オレたち悪魔の力は",
-   "en": ""
+   "en": "After all, us demons get our power from Jenarose-sama in the first place."
   },
   {
    "id": "s0208:032b6",
@@ -1718,7 +1718,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "前にも　話したとおり",
-   "en": ""
+   "en": "Like I told you before, how long you take to come back to life depends on how much magic you've got."
   },
   {
    "id": "s0208:03394",
@@ -1739,7 +1739,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それからいくと　無尽蔵ともいえる",
-   "en": ""
+   "en": "Going by that, Jenarose-sama's got so much magic you could call it bottomless, so..."
   },
   {
    "id": "s0208:03420",
@@ -1760,7 +1760,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とっくに復活していて",
-   "en": ""
+   "en": "She oughta have come back ages ago, but..."
   },
   {
    "id": "s0208:0346e",
@@ -1774,7 +1774,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　人間どもが",
-   "en": ""
+   "en": "That's why I'm saying the humans must be up to something in the Demon Lord's Castle!"
   },
   {
    "id": "s0208:034e2",
@@ -1795,7 +1795,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃ　その「なにか」って",
-   "en": ""
+   "en": "Okay, so what is this \"something\", exactly?"
   },
   {
    "id": "s0208:0356c",
@@ -1809,14 +1809,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そ　それは……",
-   "en": ""
+   "en": "W-Well, that's..."
   },
   {
    "id": "s0208:03602",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それを調べるのも",
-   "en": ""
+   "en": "Finding that out is supposed to be your job, isn't it!?"
   },
   {
    "id": "s0208:03618",
@@ -1830,14 +1830,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そういうだろうと　思った",
-   "en": ""
+   "en": "...I had a feeling you'd say that."
   },
   {
    "id": "s0208:036b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　ヴィディアのいうことは",
-   "en": ""
+   "en": "Still, I do think Vidia's on the right track."
   },
   {
    "id": "s0208:036d2",
@@ -1851,7 +1851,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間たちは　魔王城に",
-   "en": ""
+   "en": "The humans have gotta have something rigged up in the Demon Lord's Castle. What it is, I couldn't tell you."
   },
   {
    "id": "s0208:03716",
@@ -1872,7 +1872,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わからない以上",
-   "en": ""
+   "en": "And as long as we don't know, there's nothing definite we can do about it..."
   },
   {
    "id": "s0208:037b2",
@@ -1893,7 +1893,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "大丈夫！　魔王城を取りもどせば",
-   "en": ""
+   "en": "It'll be fine! Once we take back the Demon Lord's Castle, we can get rid of whatever they've rigged up, too!"
   },
   {
    "id": "s0208:03852",
@@ -1907,7 +1907,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　そういうわけだ",
-   "en": ""
+   "en": "So there you have it. If we want Jenarose-sama back, we've gotta take back that castle."
   },
   {
    "id": "s0208:038da",
@@ -1928,7 +1928,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……とはいえ",
-   "en": ""
+   "en": "...That said, we need to build up our strength first, or we're not even in the running."
   },
   {
    "id": "s0208:03958",
@@ -1949,7 +1949,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様の",
-   "en": ""
+   "en": "To bring Jenarose-sama back, retaking the Demon Lord's Castle is an absolute must."
   },
   {
    "id": "s0208:03a20",
@@ -1970,14 +1970,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城にほどこされた仕掛け……",
-   "en": ""
+   "en": "Whatever they've got rigged up in the Demon Lord's Castle..."
   },
   {
    "id": "s0208:03a7e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おそらくは　結界かなにかだろうが",
-   "en": ""
+   "en": "It's probably some kinda barrier, but we've gotta undo it."
   },
   {
    "id": "s0208:03aa4",
@@ -1998,7 +1998,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そのためには　まず",
-   "en": ""
+   "en": "And for that, we need to gather our forces first."
   },
   {
    "id": "s0208:03b2a",
@@ -2012,7 +2012,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まずは　あなた以外の",
-   "en": ""
+   "en": "We should start by getting the rest of the Quartet to help us."
   },
   {
    "id": "s0208:03b6a",
@@ -2033,7 +2033,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうね……",
-   "en": ""
+   "en": "Let's see... Finding more allies has to come first, doesn't it?"
   },
   {
    "id": "s0208:03c52",
@@ -2054,7 +2054,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様や",
-   "en": ""
+   "en": "I'd love to borrow Parge-sama's and Forester-sama's strength, but..."
   },
   {
    "id": "s0208:03c94",
@@ -2075,7 +2075,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様は最近",
-   "en": ""
+   "en": "They say Parge-sama hasn't been willing to help us lately, for some reason."
   },
   {
    "id": "s0208:03cea",
@@ -2096,7 +2096,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まあ　昔から協力的とは",
-   "en": ""
+   "en": "Well, she never was what you'd call the helpful type."
   },
   {
    "id": "s0208:03d72",
@@ -2110,7 +2110,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "特に今は　無駄足は避けたい処だ",
-   "en": ""
+   "en": "And right now we can't afford a wasted trip. Course, if you wanna go, I ain't gonna stop you."
   },
   {
    "id": "s0208:03dba",
@@ -2131,7 +2131,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　まずは",
-   "en": ""
+   "en": "Anyway, how about we start by getting a read on what the humans are up to?"
   },
   {
    "id": "s0208:03e2e",
@@ -2152,7 +2152,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ドレスト山地に向かうか",
-   "en": ""
+   "en": "So it's either the Dorest Mountains or the ruins, then."
   },
   {
    "id": "s0208:03ebe",
@@ -2173,7 +2173,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まずは",
-   "en": ""
+   "en": "How about we start by getting a read on what the humans are up to?"
   },
   {
    "id": "s0208:03f72",
@@ -2194,7 +2194,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ドレスト山地に向かうか…",
-   "en": ""
+   "en": "So it's either the Dorest Mountains... or the ruins, then."
   },
   {
    "id": "s0208:0400c",
@@ -2215,7 +2215,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんでも",
-   "en": ""
+   "en": "I hear a human army is throwing everything it has at Parge-sama's castle."
   },
   {
    "id": "s0208:040e8",
@@ -2236,7 +2236,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まあ　パージュ様が",
-   "en": ""
+   "en": "Well, I can't see Parge-sama losing to a bunch of humans."
   },
   {
    "id": "s0208:0417a",
@@ -2250,7 +2250,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "手伝って",
-   "en": ""
+   "en": "But we could lend a hand, and then she'd owe us one. Not a bad idea, huh?"
   },
   {
    "id": "s0208:041d4",
@@ -2264,7 +2264,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　もし行くとしたら",
-   "en": ""
+   "en": "But if we do go, we'd better be ready for some serious danger."
   },
   {
    "id": "s0208:0424e",
@@ -2285,7 +2285,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確かに　人間軍と",
-   "en": ""
+   "en": "True, we'd be running right into the Human Army, so it's dangerous, but..."
   },
   {
    "id": "s0208:042dc",
@@ -2306,7 +2306,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　ちがうちがう",
-   "en": ""
+   "en": "Oh, no, no, no. The real danger is Parge-sama."
   },
   {
    "id": "s0208:0436e",
@@ -2327,7 +2327,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "本気になった　パージュ様と",
-   "en": ""
+   "en": "If we run into Parge-sama when she's fighting in earnest... we won't get off lightly."
   },
   {
    "id": "s0208:04402",
@@ -2348,7 +2348,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただじゃ　すまないって……",
-   "en": ""
+   "en": "Won't get off lightly...? Is she really that scary?"
   },
   {
    "id": "s0208:0448e",
@@ -2362,14 +2362,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　行ってみたらわかるぜ",
-   "en": ""
+   "en": "Heh, go and you'll find out."
   },
   {
    "id": "s0208:04586",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様の居城が",
-   "en": ""
+   "en": "With Parge-sama's castle under attack, I'd say that's the place to go and help."
   },
   {
    "id": "s0208:0459e",
@@ -2390,7 +2390,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ　パージュ様と会う以上は",
-   "en": ""
+   "en": "Only, if you're gonna meet Parge-sama, you'd better be ready for the danger that comes with it."
   },
   {
    "id": "s0208:04628",
@@ -2411,7 +2411,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの様子じゃ",
-   "en": ""
+   "en": "The way she was acting, I'd say we can forget about getting any help from Parge-sama."
   },
   {
    "id": "s0208:04710",
@@ -2432,7 +2432,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だとしたら　フォレスター様か",
-   "en": ""
+   "en": "Then that leaves Forester-sama or Uni-sama..."
   },
   {
    "id": "s0208:047a4",
@@ -2446,7 +2446,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうやら　その両方に",
-   "en": ""
+   "en": "Looks like the Human Army's sent troops after both of 'em."
   },
   {
    "id": "s0208:04814",
@@ -2460,7 +2460,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様は",
-   "en": ""
+   "en": "Word is, Forester-sama's been seen a lot around the ruins lately."
   },
   {
    "id": "s0208:0484c",
@@ -2481,7 +2481,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様を　助けるなら",
-   "en": ""
+   "en": "If we're gonna help Forester-sama, that means heading for the ruins."
   },
   {
    "id": "s0208:048a6",
@@ -2495,7 +2495,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーニ様が　居城にいるとは",
-   "en": ""
+   "en": "Uni-sama, at home in his castle? Honestly, I can't picture it."
   },
   {
    "id": "s0208:04926",
@@ -2509,7 +2509,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーニ様は",
-   "en": ""
+   "en": "Uni-sama treats the Dorest Mountains like his own backyard, so..."
   },
   {
    "id": "s0208:04952",
@@ -2530,7 +2530,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ドレスト山地に向かうのも",
-   "en": ""
+   "en": "Maybe we should try the Dorest Mountains."
   },
   {
    "id": "s0208:049a8",
@@ -2544,7 +2544,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの方の　放浪癖は",
-   "en": ""
+   "en": "Once a wanderer, always a wanderer, that one."
   },
   {
    "id": "s0208:04a0a",
@@ -2558,7 +2558,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様を助けるなら",
-   "en": ""
+   "en": "If we're helping Forester-sama, it's the ruins."
   },
   {
    "id": "s0208:04abe",
@@ -2572,7 +2572,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーニ様を助けるなら",
-   "en": ""
+   "en": "If we're helping Uni-sama, it's off to the Dorest Mountains."
   },
   {
    "id": "s0208:04ae8",
@@ -2593,7 +2593,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どっちに行くかは　おまえに任せる",
-   "en": ""
+   "en": "Which way we go is up to you. We'll be running smack into the Human Army either way."
   },
   {
    "id": "s0208:04b3e",
@@ -2614,7 +2614,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちょいと面白い話を仕入れたぜ",
-   "en": ""
+   "en": "Picked up an interesting story. And get this, it comes courtesy of old man Langer."
   },
   {
    "id": "s0208:04c38",
@@ -2635,7 +2635,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ランガーが？",
-   "en": ""
+   "en": "Langer? What kind of story?"
   },
   {
    "id": "s0208:04cc0",
@@ -2649,7 +2649,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヘイホスの森で　天使が",
-   "en": ""
+   "en": "It seems the angels are looking into something in Heihos Forest."
   },
   {
    "id": "s0208:04d4a",
@@ -2663,14 +2663,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……天使が？",
-   "en": ""
+   "en": "...The angels?"
   },
   {
    "id": "s0208:04dee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このおっさんが　いったとおり",
-   "en": ""
+   "en": "It's like the old man here says. Seems there's angels waiting for us up ahead."
   },
   {
    "id": "s0208:04e10",
@@ -2691,7 +2691,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……まさかあんた",
-   "en": ""
+   "en": "...You wouldn't be feeding us false information..."
   },
   {
    "id": "s0208:04ea8",
@@ -2705,7 +2705,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしたちを",
-   "en": ""
+   "en": "...to lead us into a trap, would you!?"
   },
   {
    "id": "s0208:04ed6",
@@ -2719,7 +2719,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "信じる　信じないは",
-   "en": ""
+   "en": "Believe me or do not. That is for you to decide."
   },
   {
    "id": "s0208:04f66",
@@ -2733,7 +2733,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使の動きが",
-   "en": ""
+   "en": "If what the angels do is of no concern to you, so be it."
   },
   {
    "id": "s0208:04fb8",
@@ -2754,7 +2754,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いずれ",
-   "en": ""
+   "en": "...Sooner or later, they will appear before you in any case."
   },
   {
    "id": "s0208:04ffe",
@@ -2775,7 +2775,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今のオレたちの戦力で",
-   "en": ""
+   "en": "With the forces we've got now, taking on angels ain't a smart move."
   },
   {
    "id": "s0208:050cc",
@@ -2789,7 +2789,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　天使の動きが",
-   "en": ""
+   "en": "But I'd be lying if I said I wasn't curious what they're up to."
   },
   {
    "id": "s0208:05132",
@@ -2803,7 +2803,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やつら",
-   "en": ""
+   "en": "What the hell are they plotting..."
   },
   {
    "id": "s0208:05168",
@@ -2817,7 +2817,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　どうするかは　任せる",
-   "en": ""
+   "en": "Anyway, it's your call. Just go wherever you wanna go."
   },
   {
    "id": "s0208:051d0",
@@ -2838,7 +2838,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "現状は",
-   "en": ""
+   "en": "Right now, the humans are pushing us back on every front."
   },
   {
    "id": "s0208:05296",
@@ -2859,7 +2859,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やれやれ",
-   "en": ""
+   "en": "Good grief. So the road back to the Demon Lord's Castle is a long and rocky one, huh?"
   },
   {
    "id": "s0208:05308",
@@ -2880,7 +2880,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほら　ギル！　どんなに　大変でも",
-   "en": ""
+   "en": "Come on, Gil! We decided we'd see this through, however hard it gets, didn't we!?"
   },
   {
    "id": "s0208:053a8",
@@ -2901,7 +2901,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だったら　グチらない！",
-   "en": ""
+   "en": "So quit whining! If you've got time to whine, you've got time to get moving!"
   },
   {
    "id": "s0208:0541a",
@@ -2922,7 +2922,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……はいはい",
-   "en": ""
+   "en": "...Yeah, yeah. I hear you."
   },
   {
    "id": "s0208:05484",
@@ -2936,7 +2936,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "現状は",
-   "en": ""
+   "en": "Right now, the humans are pushing us back on every front."
   },
   {
    "id": "s0208:054fa",
@@ -2957,21 +2957,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0208:066f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0208:0672a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0208:06748",
@@ -2985,28 +2985,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0208:06780",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0208:067be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0208:0680a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0208:06814",
@@ -3027,7 +3027,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0208:06852",
@@ -3048,7 +3048,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0208:06a0c",
@@ -3069,7 +3069,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0208:06a50",
@@ -3083,35 +3083,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0208:06a9c",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0208:06afa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0208:06bbe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0208:06c0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0208:06c22",
@@ -3125,21 +3125,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0208:06c9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0208:06cda",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0208:06ce8",

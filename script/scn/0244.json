@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ねぇねぇ　①",
-   "en": ""
+   "en": "Hey, hey, ①! Let's play together!"
   },
   {
    "id": "s0244:000f8",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "遊ぶって……",
-   "en": ""
+   "en": "Play...? There's nothing here. What are we supposed to play with?"
   },
   {
    "id": "s0244:00164",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいじょうぶだよ",
-   "en": ""
+   "en": "It's okay! I brought something to play with!"
   },
   {
    "id": "s0244:001e8",
@@ -59,14 +59,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……連れてきた？",
-   "en": ""
+   "en": "...You brought something?"
   },
   {
    "id": "s0244:0027a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん！",
-   "en": ""
+   "en": "Yep! See, I was playing with a human just a minute ago..."
   },
   {
    "id": "s0244:00286",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そいつが　でかい声だしたら",
-   "en": ""
+   "en": "...and it made this great big noise, and then lots of them came out."
   },
   {
    "id": "s0244:002e4",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "たくさん　出てきたって",
-   "en": ""
+   "en": "Lots of them came out? You don't mean..."
   },
   {
    "id": "s0244:00352",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①　敵よ！",
-   "en": ""
+   "en": "①, enemies! It's the Human Army!!"
   },
   {
    "id": "s0244:00406",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつら　やる気だわ！",
-   "en": ""
+   "en": "They're spoiling for a fight! ①, hurry!!"
   },
   {
    "id": "s0244:00434",
@@ -143,21 +143,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ね？",
-   "en": ""
+   "en": "See?"
   },
   {
    "id": "s0244:00506",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……頼む　ユーニ",
-   "en": ""
+   "en": "...Uni, I'm begging you."
   },
   {
    "id": "s0244:00520",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今度から遊ぶときは",
-   "en": ""
+   "en": "Next time you want to play, say something to me first."
   },
   {
    "id": "s0244:00538",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん　わかった！",
-   "en": ""
+   "en": "Okay, got it! You wanna play too, right, ①?"
   },
   {
    "id": "s0244:005a0",
@@ -199,14 +199,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いや　そうじゃなくてだな",
-   "en": ""
+   "en": "...No, that's not what I meant."
   },
   {
    "id": "s0244:0068e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はいはい　グチはあとにしておけ",
-   "en": ""
+   "en": "All right, all right, save the griping for later. We've got humans coming to call."
   },
   {
    "id": "s0244:006b2",
@@ -220,21 +220,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0244:0190a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0244:01942",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0244:01960",
@@ -248,28 +248,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0244:01998",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0244:019d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0244:01a22",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0244:01a2c",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0244:01a6a",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0244:01c24",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0244:01c68",
@@ -346,35 +346,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0244:01cb4",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0244:01d12",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0244:01dd6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0244:01e26",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0244:01e3a",
@@ -388,21 +388,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0244:01eb6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0244:01ef2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0244:01f00",

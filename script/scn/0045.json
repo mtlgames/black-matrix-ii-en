@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここ　ドレスト山地って所は",
-   "en": ""
+   "en": "These Dorest Mountains are pretty much the far edge of the world."
   },
   {
    "id": "s0045:0012a",
@@ -31,14 +31,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "辺境だからこそ　壁になる",
-   "en": ""
+   "en": "And because they're out on the edge, they make a good wall."
   },
   {
    "id": "s0045:00186",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちと　ユーニ様を隔て",
-   "en": ""
+   "en": "One that keeps us and Uni-sama apart, so there's no needless slaughter..."
   },
   {
    "id": "s0045:001a6",
@@ -52,14 +52,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……しかし……",
-   "en": ""
+   "en": "...But, man..."
   },
   {
    "id": "s0045:0020a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こんなところまで　来るのは",
-   "en": ""
+   "en": "I figured we were the only ones who'd ever come out this far..."
   },
   {
    "id": "s0045:0022a",
@@ -80,21 +80,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……人間たちが　ここまで……",
-   "en": ""
+   "en": "...The humans, all the way out here..."
   },
   {
    "id": "s0045:002f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s0045:00300",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "つまりは",
-   "en": ""
+   "en": "Which just goes to show how far their army has pushed in."
   },
   {
    "id": "s0045:0030e",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……しっかし　ここに来た連中は",
-   "en": ""
+   "en": "...Man, the bunch that came out here sure had rotten luck..."
   },
   {
    "id": "s0045:0036c",
@@ -129,14 +129,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんせ相手は　あのユーニ様だ",
-   "en": ""
+   "en": "I mean, they were up against Uni-sama, of all people."
   },
   {
    "id": "s0045:003b0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーニ様の力が",
-   "en": ""
+   "en": "Even with Uni-sama's power down a bit..."
   },
   {
    "id": "s0045:003c4",
@@ -150,21 +150,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間じゃ　話にならないみたいだな",
-   "en": ""
+   "en": "humans don't stand a chance, looks like."
   },
   {
    "id": "s0045:00410",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "一方的な戦闘だったのか……",
-   "en": ""
+   "en": "Must've been totally one-sided..."
   },
   {
    "id": "s0045:0045a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やつらの態度を見てたら",
-   "en": ""
+   "en": "Seeing the state they were in kinda kills my urge to go on... seriously..."
   },
   {
    "id": "s0045:00476",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それだけ",
-   "en": ""
+   "en": "...Even if he's as terrifying as all that..."
   },
   {
    "id": "s0045:004f8",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今の　あたしたちには",
-   "en": ""
+   "en": "right now, we need Uni-sama's power..."
   },
   {
    "id": "s0045:00530",
@@ -213,42 +213,42 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "味方になっていただけるのか？",
-   "en": ""
+   "en": "Is he gonna be so kind as to join us?"
   },
   {
    "id": "s0045:005b8",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "敵にまわしてしまうのか？",
-   "en": ""
+   "en": "Or are we gonna end up making an enemy of him?"
   },
   {
    "id": "s0045:005da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やれやれ　気乗りしないよ……",
-   "en": ""
+   "en": "Good grief. I'm really not keen on this..."
   },
   {
    "id": "s0045:01872",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0045:018a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0045:018da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0045:018f8",
@@ -262,28 +262,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0045:01930",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0045:0196e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0045:019ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0045:019c4",
@@ -304,7 +304,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0045:01a02",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0045:01bbc",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0045:01c00",
@@ -360,35 +360,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0045:01c4c",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0045:01caa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0045:01d6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0045:01dbe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0045:01dd2",
@@ -402,21 +402,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0045:01e4e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0045:01e8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0045:01e98",

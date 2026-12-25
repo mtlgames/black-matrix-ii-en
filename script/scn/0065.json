@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お疲れさん",
-   "en": ""
+   "en": "Good work. I'll take over the watch."
   },
   {
    "id": "s0065:00106",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　ギル",
-   "en": ""
+   "en": "Yeah. It's all yours, Gil. Good night."
   },
   {
    "id": "s0065:0016e",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふわぁ……",
-   "en": ""
+   "en": "*Yawn*... Better get to sleep."
   },
   {
    "id": "s0065:004ca",
@@ -59,21 +59,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0065:00566",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ことですか！",
-   "en": ""
+   "en": "...the meaning of this!"
   },
   {
    "id": "s0065:00580",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ　あなたが",
-   "en": ""
+   "en": "Why are you with these demons!?"
   },
   {
    "id": "s0065:00594",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うぅん……なんだ？",
-   "en": ""
+   "en": "Mmgh... What's that? Who'd be up at this hour...?"
   },
   {
    "id": "s0065:0065e",
@@ -101,14 +101,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お答えください　ランガー様！",
-   "en": ""
+   "en": "Please answer me, Langer-sama!"
   },
   {
    "id": "s0065:009a8",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ　あなたが",
-   "en": ""
+   "en": "I am asking you why you are with the demons!!"
   },
   {
    "id": "s0065:009bc",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール{ext2}",
-   "en": ""
+   "en": "Ridiel!? And that's..."
   },
   {
    "id": "s0065:00cee",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……リディエールよ",
-   "en": ""
+   "en": "...Ridiel. Do you know what this place is?"
   },
   {
    "id": "s0065:01002",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "話を　はぐらかさないでください！",
-   "en": ""
+   "en": "Please do not evade the question! I am..."
   },
   {
    "id": "s0065:0108c",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この場所こそ",
-   "en": ""
+   "en": "This very place is where humans were born. It is the homeland of all humankind."
   },
   {
    "id": "s0065:010d0",
@@ -192,14 +192,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なッ……",
-   "en": ""
+   "en": "Wha..."
   },
   {
    "id": "s0065:01144",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふざけないでください！",
-   "en": ""
+   "en": "Please do not toy with me! You cannot put me off with such talk!"
   },
   {
    "id": "s0065:01160",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やはり　おまえもそうなのだな",
-   "en": ""
+   "en": "...So you are the same as the rest. I suppose it is only to be expected... Humans are far too ignorant."
   },
   {
    "id": "s0065:011e4",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ランガー……様？",
-   "en": ""
+   "en": "Langer... -sama? What are you saying!?"
   },
   {
    "id": "s0065:0126c",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエールよ　仮に真実が",
-   "en": ""
+   "en": "Ridiel. Even if the truth lay before you, it would mean nothing unless you opened your eyes."
   },
   {
    "id": "s0065:012ea",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "眼を閉じたままの　今のおまえに",
-   "en": ""
+   "en": "As you are now, with your eyes still closed, I have nothing to tell you."
   },
   {
    "id": "s0065:0134e",
@@ -283,14 +283,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……もう寝ろ",
-   "en": ""
+   "en": "...Go to sleep."
   },
   {
    "id": "s0065:013b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お　お待ちください",
-   "en": ""
+   "en": "P-Please wait, Langer-sama!"
   },
   {
    "id": "s0065:013ca",
@@ -304,7 +304,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "せめて",
-   "en": ""
+   "en": "At the very least, tell me your reason for being with the demons...!"
   },
   {
    "id": "s0065:013ec",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……今の私の目的は",
-   "en": ""
+   "en": "...My purpose now is revenge against the angels."
   },
   {
    "id": "s0065:0145e",
@@ -339,14 +339,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………な……",
-   "en": ""
+   "en": "...Wha..."
   },
   {
    "id": "s0065:014c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神に……",
-   "en": ""
+   "en": "Against God... You would defy God Himself!?"
   },
   {
    "id": "s0065:014d4",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神の御使いである天使に",
-   "en": ""
+   "en": "The angels are the messengers of God! To defy them is to rebel against God!"
   },
   {
    "id": "s0065:01514",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……たとえ　その罪ゆえに",
-   "en": ""
+   "en": "...Even if the flame of God should burn my flesh for that sin, I must see it through."
   },
   {
    "id": "s0065:01590",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエールよ",
-   "en": ""
+   "en": "Ridiel. The man called Langer Lansford is no longer of this world."
   },
   {
    "id": "s0065:0160e",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここにいるのは",
-   "en": ""
+   "en": "The one who stands here is merely a foolish man, burning with revenge."
   },
   {
    "id": "s0065:0166a",
@@ -444,7 +444,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな男に",
-   "en": ""
+   "en": "You need not concern yourself with such a man. ...That is all."
   },
   {
    "id": "s0065:016ae",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お待ちください　ランガー様{ext1}",
-   "en": ""
+   "en": "Please wait, Langer-sama!! Why? Why would you...!"
   },
   {
    "id": "s0065:01748",
@@ -479,14 +479,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0065:01a8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こりゃ　退散したほうが",
-   "en": ""
+   "en": "Looks like I'd better make myself scarce..."
   },
   {
    "id": "s0065:01aa6",
@@ -500,28 +500,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "誰だ{ext2}",
-   "en": ""
+   "en": "Who is there!?"
   },
   {
    "id": "s0065:01b22",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "！",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s0065:01e16",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0065:01e26",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……すまない　リディエール",
-   "en": ""
+   "en": "...Sorry, Ridiel. I didn't mean to listen in, but..."
   },
   {
    "id": "s0065:01e46",
@@ -535,14 +535,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェネラル……",
-   "en": ""
+   "en": "General..."
   },
   {
    "id": "s0065:01ee6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうだ",
-   "en": ""
+   "en": "...Yes. This is your doing..."
   },
   {
    "id": "s0065:01ef6",
@@ -556,14 +556,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s0065:01f76",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様らのせいで　ランガー様は",
-   "en": ""
+   "en": "It is because of you demons that Langer-sama has changed! What have you done to him!!"
   },
   {
    "id": "s0065:01f98",
@@ -584,14 +584,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お　おいおい　ちょっと待てよ！",
-   "en": ""
+   "en": "H-Hey, hey, hold on a second!"
   },
   {
    "id": "s0065:02052",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いったい　どんな手を使って",
-   "en": ""
+   "en": "What trick did you use to lure him away!? Honeyed words!? Threats!?"
   },
   {
    "id": "s0065:02072",
@@ -612,7 +612,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……かどわかしてなんて　いない",
-   "en": ""
+   "en": "...We didn't lure anybody away. He's the one who said he wanted to come with us."
   },
   {
    "id": "s0065:020f2",
@@ -633,7 +633,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ウソをつくな！",
-   "en": ""
+   "en": "Do not lie to me! It is because you lured him away that Langer-sama...!"
   },
   {
    "id": "s0065:02166",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……じゃあ聞くが",
-   "en": ""
+   "en": "...Then let me ask you this. Would Langer, of all people, bend his beliefs because of what somebody else said?"
   },
   {
    "id": "s0065:021dc",
@@ -675,7 +675,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...! Th-That is..."
   },
   {
    "id": "s0065:02262",
@@ -689,7 +689,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やつは",
-   "en": ""
+   "en": "The look in his eyes was so serious it scared us. And he said it."
   },
   {
    "id": "s0065:022a6",
@@ -710,14 +710,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「天使に　復讐をする」と",
-   "en": ""
+   "en": "That he'd \"take revenge on the angels\"."
   },
   {
    "id": "s0065:0230e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたには",
-   "en": ""
+   "en": "Maybe that's hard for you to accept..."
   },
   {
    "id": "s0065:0231e",
@@ -738,28 +738,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それが　真実さ",
-   "en": ""
+   "en": "But it's the truth."
   },
   {
    "id": "s0065:0239a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな……そんな言葉で……",
-   "en": ""
+   "en": "That... Mere words like that..."
   },
   {
    "id": "s0065:023be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "納得ができるか！",
-   "en": ""
+   "en": "How could I ever accept that!"
   },
   {
    "id": "s0065:023d8",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……天使に",
-   "en": ""
+   "en": "...To turn his blade against the angels...!"
   },
   {
    "id": "s0065:023e8",
@@ -773,7 +773,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの方は…{ext1}",
-   "en": ""
+   "en": "He...!! He is not that kind of man..."
   },
   {
    "id": "s0065:02440",
@@ -794,14 +794,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえ　泣いているのか？",
-   "en": ""
+   "en": "Are you crying?"
   },
   {
    "id": "s0065:024d2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なっ　泣いてなどいない！",
-   "en": ""
+   "en": "I-I am not crying! I am not..."
   },
   {
    "id": "s0065:024f0",
@@ -815,7 +815,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あの　おれ",
-   "en": ""
+   "en": "...Um, look. I don't really know what to say at times like this..."
   },
   {
    "id": "s0065:02552",
@@ -836,7 +836,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ランガーって　そんなに",
-   "en": ""
+   "en": "But I don't think Langer's such a bad guy."
   },
   {
    "id": "s0065:025b4",
@@ -850,14 +850,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたりまえだ…",
-   "en": ""
+   "en": "Of course he is not..."
   },
   {
    "id": "s0065:02642",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　そうじゃなくって……",
-   "en": ""
+   "en": "No, that's not what I mean... I think he's got his reasons for not telling you anything."
   },
   {
    "id": "s0065:02662",
@@ -878,7 +878,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつなりに　いろいろ考えて",
-   "en": ""
+   "en": "I think he put a lot of thought into it, in his own way, before he said what he did."
   },
   {
    "id": "s0065:026c8",
@@ -892,7 +892,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　なんていうか……",
-   "en": ""
+   "en": "So, how do I put this... Cheer up, okay?"
   },
   {
    "id": "s0065:0272c",
@@ -906,14 +906,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえ……",
-   "en": ""
+   "en": "You..."
   },
   {
    "id": "s0065:02796",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたが　元気がないと",
-   "en": ""
+   "en": "When you're down like this, you don't put up a fight, and that's no fun."
   },
   {
    "id": "s0065:027b2",
@@ -934,7 +934,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だっ…　だれが",
-   "en": ""
+   "en": "Wh-Who is down? I am not the least bit dejected!"
   },
   {
    "id": "s0065:0282e",
@@ -955,7 +955,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえが　勝手に",
-   "en": ""
+   "en": "You merely decided that for yourself, did you not!?"
   },
   {
    "id": "s0065:02882",
@@ -969,7 +969,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ったく　かわいげがない女だな",
-   "en": ""
+   "en": "Sheesh, there's nothing cute about you. The second you cheer up, this is what I get."
   },
   {
    "id": "s0065:028f8",
@@ -990,14 +990,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだと　だいたい……！",
-   "en": ""
+   "en": "What did you say!? In the first place, you...!"
   },
   {
    "id": "s0065:029a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はいはい　続きは明日な",
-   "en": ""
+   "en": "Yeah, yeah, save the rest for tomorrow. I'm tired, so I'm going to bed."
   },
   {
    "id": "s0065:029c2",
@@ -1011,7 +1011,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "んじゃ　お休み",
-   "en": ""
+   "en": "Well, good night. You get to sleep, too. We've got an early start tomorrow."
   },
   {
    "id": "s0065:029f6",
@@ -1032,7 +1032,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おい　待て！",
-   "en": ""
+   "en": "Hey, wait! I am not finished with...!"
   },
   {
    "id": "s0065:02a70",
@@ -1046,14 +1046,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく　悪魔というやつは！",
-   "en": ""
+   "en": "Honestly, these demons!"
   },
   {
    "id": "s0065:02ac0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいたい私は　ランガー様と",
-   "en": ""
+   "en": "I was in the middle of speaking with Langer-sama, and thanks to him, I completely..."
   },
   {
    "id": "s0065:02ae0",
@@ -1074,14 +1074,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0065:02b56",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……一瞬とはいえ　やつのせいで",
-   "en": ""
+   "en": "...If only for a moment, thanks to him, I had completely forgotten..."
   },
   {
    "id": "s0065:02b7a",
@@ -1095,7 +1095,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まさかやつは",
-   "en": ""
+   "en": "Could it be that he provoked me on purpose...?"
   },
   {
    "id": "s0065:02bae",
@@ -1109,21 +1109,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0065:03e22",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0065:03e5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0065:03e78",
@@ -1137,28 +1137,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0065:03eb0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0065:03eee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0065:03f3a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0065:03f44",
@@ -1179,7 +1179,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0065:03f82",
@@ -1200,7 +1200,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0065:0413c",
@@ -1221,7 +1221,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0065:04180",
@@ -1235,35 +1235,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0065:041cc",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0065:0422a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0065:042ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0065:0433e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0065:04352",
@@ -1277,21 +1277,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0065:043ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0065:0440a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0065:04418",

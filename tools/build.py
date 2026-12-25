@@ -17,6 +17,7 @@ if str(ROOT / "tools") not in sys.path:
 
 import check_rom  # noqa: E402
 import dat  # noqa: E402
+import gfx  # noqa: E402
 import insert  # noqa: E402
 
 ORIG_BIN = ROOT / "rom" / "Black-Matrix II (Japan).bin"
@@ -71,15 +72,20 @@ def build(out_dir=DEFAULT_OUT, name=DEFAULT_NAME, patch_fn=None, repack_dats=Fal
     return out_bin, out_cue
 
 
+def english(files_dir):
+    insert.apply(files_dir)
+    gfx.apply(files_dir)
+
+
 def main():
-    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap =argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out-dir", type=Path, default=DEFAULT_OUT, help="output directory (default: build/)")
     ap.add_argument("--name", default=DEFAULT_NAME, help="output base name (default: black_matrix_ii_en)")
     ap.add_argument("--repack-dats", action="store_true", help="recursively unpack and repack all .DAT archives")
     ap.add_argument("--text", choices=("en", "marker", "ruler", "torture", "jp"), default="en",
                     help="what to insert (tools/insert.py); jp = the untouched disc")
     args = ap.parse_args()
-    patch_fn = None if args.text == "jp" else functools.partial(insert.apply, mode=args.text)
+    patch_fn = {"jp": None, "en": english}.get(args.text, functools.partial(insert.apply, mode=args.text))
     out_bin, out_cue = build(out_dir=args.out_dir, name=args.name, patch_fn=patch_fn, repack_dats=args.repack_dats)
     print(f"built {out_bin} + {out_cue}")
 

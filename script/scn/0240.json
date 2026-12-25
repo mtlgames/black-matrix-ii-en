@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様　復活のために",
-   "en": ""
+   "en": "I get that we're taking back the Demon Lord's Castle so we can revive Jenarose-sama..."
   },
   {
    "id": "s0240:00250",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城には",
-   "en": ""
+   "en": "But the Demon Lord's Castle is crawling with humans, you know. What exactly are we going to do?"
   },
   {
    "id": "s0240:002a4",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なに　魔王城にいる連中には",
-   "en": ""
+   "en": "No problem. We'll just get the folks in the Demon Lord's Castle to go on a little outing."
   },
   {
    "id": "s0240:00346",
@@ -66,14 +66,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お出かけ？",
-   "en": ""
+   "en": "An outing?"
   },
   {
    "id": "s0240:003c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "連中は　兵を多方面に",
-   "en": ""
+   "en": "They've got their troops spread out all over the place."
   },
   {
    "id": "s0240:003dc",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いたるところで",
-   "en": ""
+   "en": "The way we keep bumping into the Human Army everywhere we go proves it."
   },
   {
    "id": "s0240:00406",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "展開している場所で",
-   "en": ""
+   "en": "If we stir up a skirmish in one of those places, they're bound to concentrate their forces there."
   },
   {
    "id": "s0240:0044c",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それを　３ヶ所ほどやってやれば",
-   "en": ""
+   "en": "Do that in about three places, and half the folks in the Demon Lord's Castle should come on out."
   },
   {
    "id": "s0240:004b2",
@@ -150,14 +150,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なるほどね！",
-   "en": ""
+   "en": "Oh, I see!"
   },
   {
    "id": "s0240:0056e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……とはいえ　この方法には",
-   "en": ""
+   "en": "...That said, this plan's got one fatal flaw."
   },
   {
    "id": "s0240:0058e",
@@ -171,14 +171,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "致命的な欠点？",
-   "en": ""
+   "en": "A fatal flaw?"
   },
   {
    "id": "s0240:00632",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちは",
-   "en": ""
+   "en": "We don't have enough troops to go splitting up."
   },
   {
    "id": "s0240:00642",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　全員で",
-   "en": ""
+   "en": "So all of us have to run around the whole Demon World together, fighting the enemy."
   },
   {
    "id": "s0240:0067a",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　他に方法がないんだったら",
-   "en": ""
+   "en": "But if there's no other way, then we'll just have to do it!"
   },
   {
    "id": "s0240:0072a",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まずは　現状の分析だな",
-   "en": ""
+   "en": "First we take stock of where things stand. Then we decide what to do."
   },
   {
    "id": "s0240:0080a",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにか",
-   "en": ""
+   "en": "Is there anything you want to ask?"
   },
   {
    "id": "s0240:00892",
@@ -262,49 +262,49 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "いや　特にないよ",
-   "en": ""
+   "en": "No, nothing in particular."
   },
   {
    "id": "s0240:0090c",
    "op": "09/19",
    "kind": "choice",
    "jp": "魔王城にいる敵の戦力は？",
-   "en": ""
+   "en": "Enemy forces at the Demon Lord's Castle?"
   },
   {
    "id": "s0240:00964",
    "op": "09/19",
    "kind": "choice",
    "jp": "我が軍の戦力は？",
-   "en": ""
+   "en": "Our own forces?"
   },
   {
    "id": "s0240:009b4",
    "op": "09/19",
    "kind": "choice",
    "jp": "攻撃する場所の情報は？",
-   "en": ""
+   "en": "Any information on where to attack?"
   },
   {
    "id": "s0240:00a08",
    "op": "09/19",
    "kind": "choice",
    "jp": "最初から",
-   "en": ""
+   "en": "Start from the beginning."
   },
   {
    "id": "s0240:00a66",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "んじゃ　行くとしますか！",
-   "en": ""
+   "en": "Welp, guess we'd better get going!"
   },
   {
    "id": "s0240:00b72",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城には",
-   "en": ""
+   "en": "There's still a good-sized chunk of the Human Army in the Demon Lord's Castle."
   },
   {
    "id": "s0240:00b82",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とりあえずは　こいつらを",
-   "en": ""
+   "en": "For now, our job is to get those guys scattered all over the map."
   },
   {
    "id": "s0240:00bc2",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そのためには",
-   "en": ""
+   "en": "And to do that, we've gotta run around all over the place..."
   },
   {
    "id": "s0240:00c14",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いたるところで",
-   "en": ""
+   "en": "...and pick fights everywhere we go. That's how it works."
   },
   {
    "id": "s0240:00c46",
@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "多少は魔王城にいる人間の数も",
-   "en": ""
+   "en": "There's a few less humans in the Demon Lord's Castle now, but we've still got a long way to go."
   },
   {
    "id": "s0240:00d00",
@@ -388,7 +388,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あと１ヶ所……",
-   "en": ""
+   "en": "I'd like to hit one more place... no, make that two."
   },
   {
    "id": "s0240:00d34",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城にいる人間の数も",
-   "en": ""
+   "en": "The humans in the Demon Lord's Castle have thinned out quite a bit."
   },
   {
    "id": "s0240:00dee",
@@ -423,14 +423,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あと１ヶ所叩けば……",
-   "en": ""
+   "en": "Hit one more place, and..."
   },
   {
    "id": "s0240:00e24",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちだけで",
-   "en": ""
+   "en": "...there should be few enough left for us to storm it on our own."
   },
   {
    "id": "s0240:00e38",
@@ -451,7 +451,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城にいる人間の数も",
-   "en": ""
+   "en": "The humans in the Demon Lord's Castle have really thinned out!"
   },
   {
    "id": "s0240:00ef2",
@@ -465,21 +465,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今がチャンスだ！",
-   "en": ""
+   "en": "Now's our chance!"
   },
   {
    "id": "s0240:00fae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こっちの戦力は　完璧よ！",
-   "en": ""
+   "en": "Our side's in perfect shape!"
   },
   {
    "id": "s0240:00fd0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんてたって",
-   "en": ""
+   "en": "After all, we've got every last member of the Quartet together!"
   },
   {
    "id": "s0240:00fe2",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　後は人間軍を叩いて",
-   "en": ""
+   "en": "Now we just hit the Human Army and peel as many humans as we can off the Demon Lord's Castle, and we'll be fine."
   },
   {
    "id": "s0240:0107a",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーニ様　パージュ様",
-   "en": ""
+   "en": "Uni-sama, Parge-sama, and you."
   },
   {
    "id": "s0240:01164",
@@ -535,7 +535,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "カルテットが",
-   "en": ""
+   "en": "That's three of the Quartet right there. As fighting strength goes, we're not doing too bad."
   },
   {
    "id": "s0240:0118e",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "後はフォレスター様に",
-   "en": ""
+   "en": "Now if only Forester-sama would lend us his strength..."
   },
   {
    "id": "s0240:01220",
@@ -570,7 +570,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの様子じゃ　完全に",
-   "en": ""
+   "en": "The way he was acting, it's strictly \"no concern of mine\" with him."
   },
   {
    "id": "s0240:01294",
@@ -584,7 +584,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "カルテットのうち３人までは",
-   "en": ""
+   "en": "That's three of the Quartet together."
   },
   {
    "id": "s0240:01332",
@@ -598,7 +598,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとは　フォレスター様を",
-   "en": ""
+   "en": "Now if we could just get Forester-sama on our side..."
   },
   {
    "id": "s0240:01366",
@@ -612,14 +612,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "といっても　どこにいるのやら……",
-   "en": ""
+   "en": "Yeah, but who knows where he is..."
   },
   {
    "id": "s0240:013ec",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様の居城跡に",
-   "en": ""
+   "en": "Wanna try the ruins of Forester-sama's castle? We might find some kind of clue."
   },
   {
    "id": "s0240:0140a",
@@ -640,7 +640,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様が",
-   "en": ""
+   "en": "Having Forester-sama join us sure is a load off my mind, but..."
   },
   {
    "id": "s0240:014f4",
@@ -661,7 +661,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様は",
-   "en": ""
+   "en": "Parge-sama was no good, was she..."
   },
   {
    "id": "s0240:01588",
@@ -675,7 +675,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "話をするどころか",
-   "en": ""
+   "en": "It doesn't look like we can even get near her, let alone talk to her..."
   },
   {
    "id": "s0240:015ba",
@@ -696,7 +696,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あきらめて",
-   "en": ""
+   "en": "Guess we'd better give up on her and focus on scattering the Human Army's forces."
   },
   {
    "id": "s0240:01632",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様が",
-   "en": ""
+   "en": "Having Forester-sama join us sure is a load off my mind, but..."
   },
   {
    "id": "s0240:016f4",
@@ -738,7 +738,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "できれば",
-   "en": ""
+   "en": "I'd like to get Parge-sama to help us too, if we can."
   },
   {
    "id": "s0240:01746",
@@ -759,7 +759,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうね……",
-   "en": ""
+   "en": "You're right... Maybe we should go to Parge-sama's castle."
   },
   {
    "id": "s0240:017ce",
@@ -780,7 +780,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちの戦力は",
-   "en": ""
+   "en": "We haven't gotten much stronger at all. ...But..."
   },
   {
    "id": "s0240:018bc",
@@ -801,7 +801,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様は",
-   "en": ""
+   "en": "It doesn't look like we can even get near Parge-sama, let alone talk to her."
   },
   {
    "id": "s0240:0193c",
@@ -822,7 +822,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様は",
-   "en": ""
+   "en": "And with Forester-sama, it's all \"no concern of mine\"."
   },
   {
    "id": "s0240:019c8",
@@ -836,7 +836,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おふたりのことは　あきらめて",
-   "en": ""
+   "en": "Guess we'd better give up on those two and just think about scattering the Human Army's forces."
   },
   {
    "id": "s0240:01a2c",
@@ -857,7 +857,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちの戦力は",
-   "en": ""
+   "en": "We haven't gotten much stronger at all."
   },
   {
    "id": "s0240:01af8",
@@ -871,7 +871,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様は",
-   "en": ""
+   "en": "Parge-sama was no good, was she..."
   },
   {
    "id": "s0240:01b68",
@@ -885,7 +885,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "話をするどころか",
-   "en": ""
+   "en": "It doesn't look like we can even get near her, let alone talk to her..."
   },
   {
    "id": "s0240:01b9a",
@@ -906,7 +906,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こうなったら　なんとしても",
-   "en": ""
+   "en": "At this point, we've gotta track down Forester-sama and ask for his help, whatever it takes..."
   },
   {
    "id": "s0240:01c22",
@@ -927,7 +927,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様の居城跡に",
-   "en": ""
+   "en": "Wanna try the ruins of Forester-sama's castle? We might find some kind of clue."
   },
   {
    "id": "s0240:01cac",
@@ -948,7 +948,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちの戦力は",
-   "en": ""
+   "en": "We haven't gotten much stronger at all."
   },
   {
    "id": "s0240:01d78",
@@ -962,7 +962,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかし　フォレスター様は",
-   "en": ""
+   "en": "But Forester-sama seemed pretty \"no concern of mine\" about the whole thing."
   },
   {
    "id": "s0240:01ddc",
@@ -976,7 +976,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "後は　パージュ様を訪ねて",
-   "en": ""
+   "en": "Then all we can do is go see Parge-sama and somehow get her to lend us her strength."
   },
   {
    "id": "s0240:01e60",
@@ -997,7 +997,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーニ様が",
-   "en": ""
+   "en": "Now that Uni-sama's been good enough to join us, we're starting to shape up, but..."
   },
   {
    "id": "s0240:01f3a",
@@ -1018,7 +1018,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにせ　相手は数が多い",
-   "en": ""
+   "en": "Thing is, there's a whole lot of them. The more strength we've got on our side, the better."
   },
   {
    "id": "s0240:01f9c",
@@ -1039,7 +1039,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だとすると……　やっぱり",
-   "en": ""
+   "en": "In that case... I guess it has to be Parge-sama and Forester-sama."
   },
   {
    "id": "s0240:0202c",
@@ -1060,7 +1060,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "カルテットが　全員そろえば",
-   "en": ""
+   "en": "With the whole Quartet together, we'd have all the strength we could ask for!"
   },
   {
    "id": "s0240:020a2",
@@ -1074,7 +1074,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とはいえ　パージュ様は",
-   "en": ""
+   "en": "Trouble is, word has it Parge-sama's still holed up in her castle..."
   },
   {
    "id": "s0240:0211a",
@@ -1088,7 +1088,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様に至っては",
-   "en": ""
+   "en": "...and as for Forester-sama, nobody even knows where he is. What are we gonna do, huh?"
   },
   {
    "id": "s0240:02162",
@@ -1109,7 +1109,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様のほうは",
-   "en": ""
+   "en": "With Parge-sama, we can go to her castle and beg..."
   },
   {
    "id": "s0240:021d2",
@@ -1123,7 +1123,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "問題は　フォレスター様よね",
-   "en": ""
+   "en": "The problem is Forester-sama. The Human Army's already wrecked his castle..."
   },
   {
    "id": "s0240:0221c",
@@ -1144,7 +1144,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　居城跡に行けば",
-   "en": ""
+   "en": "Well, if we go to what's left of his castle, we might at least pick up a clue."
   },
   {
    "id": "s0240:022aa",
@@ -1165,7 +1165,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様とフォレスター様の",
-   "en": ""
+   "en": "We've gotta get Parge-sama and Forester-sama to help us, whatever it takes."
   },
   {
    "id": "s0240:02398",
@@ -1186,7 +1186,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まずは　それぞれの居城に",
-   "en": ""
+   "en": "Looks like we'd best start by paying a visit to each of their castles."
   },
   {
    "id": "s0240:023f0",
@@ -1200,7 +1200,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ひとつ　吉報があるぜ",
-   "en": ""
+   "en": "Got one piece of good news. I found out where the Human Army's massing."
   },
   {
    "id": "s0240:024c4",
@@ -1221,7 +1221,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここを叩けば　人間軍のやつらを",
-   "en": ""
+   "en": "Hit them there, and we should be able to scare the Human Army half to death."
   },
   {
    "id": "s0240:0251e",
@@ -1242,7 +1242,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とはいえ　敵陣の",
-   "en": ""
+   "en": "But that means charging right into the middle of the enemy camp, doesn't it?"
   },
   {
    "id": "s0240:025a0",
@@ -1256,7 +1256,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なに",
-   "en": ""
+   "en": "Relax, we don't have to fight them for real."
   },
   {
    "id": "s0240:025f0",
@@ -1270,7 +1270,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「あちこちに悪魔が出没している」",
-   "en": ""
+   "en": "We just have to make them believe \"there are demons popping up everywhere\"."
   },
   {
    "id": "s0240:0263a",
@@ -1291,7 +1291,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも",
-   "en": ""
+   "en": "But it's such a good chance, so..."
   },
   {
    "id": "s0240:026c0",
@@ -1305,7 +1305,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここで一気に叩いておくのも",
-   "en": ""
+   "en": "...why not go all out and crush them there and then?"
   },
   {
    "id": "s0240:02706",
@@ -1319,7 +1319,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それが　できればいいがな",
-   "en": ""
+   "en": "That'd be great if we could. But I don't wanna chase them too far and get burned for it."
   },
   {
    "id": "s0240:02774",
@@ -1340,7 +1340,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍の駐屯地",
-   "en": ""
+   "en": "The Human Army's encampment. Hit them there, and they'll be scared half to death."
   },
   {
    "id": "s0240:02866",
@@ -1361,7 +1361,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あせって　駐屯地に",
-   "en": ""
+   "en": "They'll panic and pull their forces in to the encampment. Then we've got them right where we want them."
   },
   {
    "id": "s0240:028b2",
@@ -1382,7 +1382,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城は　手うすになって",
-   "en": ""
+   "en": "And the Demon Lord's Castle is left short-handed and easy to attack!"
   },
   {
    "id": "s0240:02950",
@@ -1396,7 +1396,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "攻めるところか……",
-   "en": ""
+   "en": "Places to attack... Nope, nothing else in particular."
   },
   {
    "id": "s0240:02a12",
@@ -1410,7 +1410,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふーん",
-   "en": ""
+   "en": "Hmm. Then do you have any information besides places to attack?"
   },
   {
    "id": "s0240:02a76",
@@ -1431,7 +1431,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ　いや　そうだな",
-   "en": ""
+   "en": "Huh? Uh, let's see... Come to think of it, I'd forgotten, but there's this hideout I built way back."
   },
   {
    "id": "s0240:02af0",
@@ -1452,7 +1452,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "隠れ家？",
-   "en": ""
+   "en": "A hideout? You're kidding, right? I never heard a thing about it."
   },
   {
    "id": "s0240:02b78",
@@ -1473,7 +1473,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレがいないと",
-   "en": ""
+   "en": "You'd never even find it without me."
   },
   {
    "id": "s0240:02bf6",
@@ -1487,7 +1487,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "行きたいんだったら",
-   "en": ""
+   "en": "If you wanna go, I'll show you the way."
   },
   {
    "id": "s0240:02c5a",
@@ -1501,7 +1501,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "攻めるところか……",
-   "en": ""
+   "en": "Places to attack... Nope, nothing else in particular."
   },
   {
    "id": "s0240:02d1a",
@@ -1515,7 +1515,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな……",
-   "en": ""
+   "en": "Let's see... Nope, nothing in particular."
   },
   {
    "id": "s0240:02db8",
@@ -1529,7 +1529,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル　情報収集は",
-   "en": ""
+   "en": "Gil, gathering information is your job, isn't it? Are you actually doing it!?"
   },
   {
    "id": "s0240:02e20",
@@ -1550,7 +1550,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あのなぁ",
-   "en": ""
+   "en": "Now look here. There's no point attacking the Human Army just for the sake of it, is there?"
   },
   {
    "id": "s0240:02e9c",
@@ -1571,7 +1571,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "叩く場所は　数ヶ所でいいんだよ",
-   "en": ""
+   "en": "We only need to hit a few places. What we're really after is taking back the Demon Lord's Castle."
   },
   {
    "id": "s0240:02efc",
@@ -1592,7 +1592,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "けが人を人間軍に",
-   "en": ""
+   "en": "We're handing the wounded over to the Human Army, right? Then let's get a move on and go somewhere else."
   },
   {
    "id": "s0240:03014",
@@ -1613,21 +1613,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0240:0428e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0240:042c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0240:042e4",
@@ -1641,28 +1641,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0240:0431c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0240:0435a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0240:043a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0240:043b0",
@@ -1683,7 +1683,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0240:043ee",
@@ -1704,7 +1704,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0240:045a8",
@@ -1725,7 +1725,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0240:045ec",
@@ -1739,35 +1739,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0240:04638",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0240:04696",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0240:0475a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0240:047aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0240:047be",
@@ -1781,21 +1781,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0240:0483a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0240:04876",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0240:04884",

@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうだい　姉さん",
-   "en": ""
+   "en": "What do you think, Sister? This place hasn't changed, has it?"
   },
   {
    "id": "s0282:00104",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "昔のまま……",
-   "en": ""
+   "en": "It's just the way it was... back when you and I used to come here."
   },
   {
    "id": "s0282:0013a",
@@ -38,14 +38,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えぇ……本当に　そうね",
-   "en": ""
+   "en": "Yes... It truly is."
   },
   {
    "id": "s0282:001c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……本当に",
-   "en": ""
+   "en": "...Truly, nothing has changed. Nothing at all, since that time..."
   },
   {
    "id": "s0282:001d6",
@@ -66,14 +66,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さん……",
-   "en": ""
+   "en": "Sister..."
   },
   {
    "id": "s0282:0032a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "戦いは　まだ続いていて",
-   "en": ""
+   "en": "The fighting still goes on, and I can see no end to it."
   },
   {
    "id": "s0282:00346",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして　あなたたちと人間は",
-   "en": ""
+   "en": "And you and the humans go on battling, and wounding one another..."
   },
   {
    "id": "s0282:00382",
@@ -101,28 +101,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やめてくれ！",
-   "en": ""
+   "en": "Stop it!"
   },
   {
    "id": "s0282:00448",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……人間の話なんて　やめてくれ",
-   "en": ""
+   "en": "...Stop talking about the humans."
   },
   {
    "id": "s0282:004f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0282:0058a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜだ……",
-   "en": ""
+   "en": "Why... Why, Sister!?"
   },
   {
    "id": "s0282:0059a",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんには　おれが",
-   "en": ""
+   "en": "You have me, don't you!?"
   },
   {
    "id": "s0282:005d0",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれなら　姉さんを愛せる！",
-   "en": ""
+   "en": "I can love you, Sister! I can love you with everything I am!!"
   },
   {
    "id": "s0282:0060a",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……どうして　姉さんは",
-   "en": ""
+   "en": "...So why is it always them you...!"
   },
   {
    "id": "s0282:00658",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ひどいこと　いわないで",
-   "en": ""
+   "en": "Do not say such cruel things, ①!"
   },
   {
    "id": "s0282:00726",
@@ -199,14 +199,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さん……",
-   "en": ""
+   "en": "Sister..."
   },
   {
    "id": "s0282:00852",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……お願い　①",
-   "en": ""
+   "en": "...Please, ①. Do not say any more..."
   },
   {
    "id": "s0282:00866",
@@ -220,28 +220,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さん……",
-   "en": ""
+   "en": "Sister..."
   },
   {
    "id": "s0282:01ad6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0282:01b06",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0282:01b3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0282:01b5c",
@@ -255,28 +255,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0282:01b94",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0282:01bd2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0282:01c1e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0282:01c28",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0282:01c66",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0282:01e20",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0282:01e64",
@@ -353,35 +353,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0282:01eb0",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0282:01f0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0282:01fd2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0282:02022",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0282:02036",
@@ -395,21 +395,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0282:020b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0282:020ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0282:020fc",

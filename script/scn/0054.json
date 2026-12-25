@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "くっ！　退け！　退けぇっ{ext1}",
-   "en": ""
+   "en": "Kh! Fall back! Fall back!! ...I shall repay this debt one day, without fail!!"
   },
   {
    "id": "s0054:0017e",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "返さなくて　結構！",
-   "en": ""
+   "en": "No need to repay us! And don't bother coming back!"
   },
   {
    "id": "s0054:0021a",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さて　やつらを",
-   "en": ""
+   "en": "Well, it's great that we chased 'em off and all, but we never did find out what happened here, huh."
   },
   {
    "id": "s0054:0029a",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使がいるって話も　ガセか？",
-   "en": ""
+   "en": "Was that talk about an angel bogus, too? We never saw so much as a feather."
   },
   {
    "id": "s0054:00330",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに　手当てをされた",
-   "en": ""
+   "en": "And then there's the bodies, humans and demons, all patched up... Nothing about this makes sense."
   },
   {
    "id": "s0054:00370",
@@ -108,14 +108,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍の　残党か{ext2}",
-   "en": ""
+   "en": "Human Army stragglers!?"
   },
   {
    "id": "s0054:00452",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "誰{ext2}",
-   "en": ""
+   "en": "Who's there!? Come out quietly!"
   },
   {
    "id": "s0054:0045c",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①！",
-   "en": ""
+   "en": "①! I knew it! It is you, ①!!"
   },
   {
    "id": "s0054:004d4",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh? You're..."
   },
   {
    "id": "s0054:00542",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユ　ユーニ様{ext2}",
-   "en": ""
+   "en": "U-Uni-sama!? What are you doing in a place like this!?"
   },
   {
    "id": "s0054:005b6",
@@ -171,14 +171,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さっき　ここで遊んでたんだ！",
-   "en": ""
+   "en": "I was playing here just a little while ago!"
   },
   {
    "id": "s0054:00620",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "で　飽きちゃったから",
-   "en": ""
+   "en": "Then I got tired of it, so I was gonna go off somewhere else..."
   },
   {
    "id": "s0054:0063a",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①と",
-   "en": ""
+   "en": "...but then I heard you and some humans, ①, so I came right back!"
   },
   {
    "id": "s0054:00676",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "遊んでたってことは……",
-   "en": ""
+   "en": "Playing? You mean... all these bodies here, that was you, Uni-sama?"
   },
   {
    "id": "s0054:00716",
@@ -241,14 +241,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだよ",
-   "en": ""
+   "en": "Yep."
   },
   {
    "id": "s0054:00790",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　つまんなかったよ",
-   "en": ""
+   "en": "It was boring, though. They were hurt, so they didn't run away at all."
   },
   {
    "id": "s0054:007ac",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "逃げまわるやつを　殺すほうが",
-   "en": ""
+   "en": "It's way more fun killing the ones who run around!"
   },
   {
    "id": "s0054:00820",
@@ -283,7 +283,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ね　ね　今度はさ",
-   "en": ""
+   "en": "So, so, this time there's some healthy humans, right? Where? Where are they?"
   },
   {
    "id": "s0054:0085a",
@@ -304,14 +304,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　その……",
-   "en": ""
+   "en": "Well, uh..."
   },
   {
    "id": "s0054:00932",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……もしかして",
-   "en": ""
+   "en": "...Don't tell me you beat them all already, ①?"
   },
   {
    "id": "s0054:00946",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ずるいなぁ！　ボクの分も",
-   "en": ""
+   "en": "No fair! You should've left some for me!"
   },
   {
    "id": "s0054:009b8",
@@ -353,14 +353,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ　あぁ……すまない",
-   "en": ""
+   "en": "Y-Yeah... Sorry."
   },
   {
    "id": "s0054:00a5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　いいや",
-   "en": ""
+   "en": "Oh well! From now on, I'm coming with you, ①!"
   },
   {
    "id": "s0054:00a6e",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　これからは",
-   "en": ""
+   "en": "So from now on, we go halfsies on all the humans and angels!"
   },
   {
    "id": "s0054:00ab8",
@@ -395,14 +395,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はんぶんこって……",
-   "en": ""
+   "en": "Halfsies...?"
   },
   {
    "id": "s0054:00b6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "戦力増強になるとはいえ",
-   "en": ""
+   "en": "Sure, it's more muscle for our side, but I can't say I'm jumping for joy here..."
   },
   {
    "id": "s0054:00b8a",
@@ -423,21 +423,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0054:01f32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0054:01f6a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0054:01f88",
@@ -451,28 +451,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0054:01fc0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0054:01ffe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0054:0204a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0054:02054",
@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0054:02092",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0054:0224c",
@@ -535,7 +535,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0054:02290",
@@ -549,35 +549,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0054:022dc",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0054:0233a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0054:023fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0054:0244e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0054:02462",
@@ -591,21 +591,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0054:024de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0054:0251a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0054:02528",
@@ -619,21 +619,21 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "……来て……",
-   "en": ""
+   "en": "...Come..."
   },
   {
    "id": "s0054:02d0a",
    "op": "09/64",
    "kind": "narration",
    "jp": "……抱き…しめて……",
-   "en": ""
+   "en": "...Hold... me close..."
   },
   {
    "id": "s0054:02ed6",
    "op": "09/64",
    "kind": "narration",
    "jp": "…………",
-   "en": ""
+   "en": "...Why... W-Why... say..."
   },
   {
    "id": "s0054:02ee4",
@@ -654,7 +654,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "……も…　心も………",
-   "en": ""
+   "en": "...and... my heart... all of it..."
   },
   {
    "id": "s0054:031ac",
@@ -668,91 +668,91 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "…あなたの…のモノ…………",
-   "en": ""
+   "en": "...is yours... yours..."
   },
   {
    "id": "s0054:033be",
    "op": "09/64",
    "kind": "narration",
    "jp": "なぜ{ext2}　なぜだ{ext1}",
-   "en": ""
+   "en": "Why!? Why!!"
   },
   {
    "id": "s0054:03402",
    "op": "09/64",
    "kind": "narration",
    "jp": "……………どうして",
-   "en": ""
+   "en": "...Why..."
   },
   {
    "id": "s0054:03446",
    "op": "09/64",
    "kind": "narration",
    "jp": "……その言葉を……",
-   "en": ""
+   "en": "...say those words..."
   },
   {
    "id": "s0054:0348a",
    "op": "09/64",
    "kind": "narration",
    "jp": "………オレに………",
-   "en": ""
+   "en": "...to me..."
   },
   {
    "id": "s0054:0371e",
    "op": "09/64",
    "kind": "narration",
    "jp": "……そう……その剣で……",
-   "en": ""
+   "en": "...Yes... With that sword..."
   },
   {
    "id": "s0054:038ee",
    "op": "09/64",
    "kind": "narration",
    "jp": "……やめろ……",
-   "en": ""
+   "en": "...Stop it..."
   },
   {
    "id": "s0054:0392a",
    "op": "09/64",
    "kind": "narration",
    "jp": "…やめてくれ{ext1}",
-   "en": ""
+   "en": "...Please, stop!!"
   },
   {
    "id": "s0054:03bf6",
    "op": "09/64",
    "kind": "narration",
    "jp": "……さぁ……",
-   "en": ""
+   "en": "...Now..."
   },
   {
    "id": "s0054:03efa",
    "op": "09/64",
    "kind": "narration",
    "jp": "…ど　どうして……",
-   "en": ""
+   "en": "...W-Why..."
   },
   {
    "id": "s0054:040ca",
    "op": "09/64",
    "kind": "narration",
    "jp": "……どうして　オレを……",
-   "en": ""
+   "en": "...Why won't you..."
   },
   {
    "id": "s0054:04122",
    "op": "09/64",
    "kind": "narration",
    "jp": "愛してくれないんだ{ext1}",
-   "en": ""
+   "en": "love me!!"
   },
   {
    "id": "s0054:042ea",
    "op": "09/64",
    "kind": "narration",
    "jp": "…今　目の前に広がるモノ…",
-   "en": ""
+   "en": "...All that lies before my eyes now...\\n...It all feels hollow..."
   },
   {
    "id": "s0054:0430a",
@@ -766,7 +766,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "記憶が欠けているからなのか…？",
-   "en": ""
+   "en": "Is it because my memory is missing...?\\nIs it because I'm the one they attack...?"
   },
   {
    "id": "s0054:04386",
@@ -780,119 +780,119 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "…それでも…",
-   "en": ""
+   "en": "...Even so..."
   },
   {
    "id": "s0054:0442e",
    "op": "09/64",
    "kind": "narration",
    "jp": "意志は…周りから記憶のパーツを探そうと…",
-   "en": ""
+   "en": "My will... looks all around for pieces of memory..."
   },
   {
    "id": "s0054:04496",
    "op": "09/64",
    "kind": "narration",
    "jp": "身体は…出来事を在るがままに受け入れて…",
-   "en": ""
+   "en": "My body... accepts what happens, just as it is..."
   },
   {
    "id": "s0054:044fe",
    "op": "09/64",
    "kind": "narration",
    "jp": "…これから　オレは…",
-   "en": ""
+   "en": "...From here on..."
   },
   {
    "id": "s0054:04532",
    "op": "09/64",
    "kind": "narration",
    "jp": "…オレ自身を…",
-   "en": ""
+   "en": "...my own self..."
   },
   {
    "id": "s0054:0457e",
    "op": "09/64",
    "kind": "narration",
    "jp": "…取り戻すのか…",
-   "en": ""
+   "en": "...do I get it back..."
   },
   {
    "id": "s0054:045ba",
    "op": "09/64",
    "kind": "narration",
    "jp": "…創り出すのか…",
-   "en": ""
+   "en": "...or do I create it..."
   },
   {
    "id": "s0054:0464e",
    "op": "09/64",
    "kind": "narration",
    "jp": "ヴィディア",
-   "en": ""
+   "en": "Vidia"
   },
   {
    "id": "s0054:04682",
    "op": "09/64",
    "kind": "narration",
    "jp": "ギル",
-   "en": ""
+   "en": "Gil"
   },
   {
    "id": "s0054:046c6",
    "op": "09/64",
    "kind": "narration",
    "jp": "今までの事",
-   "en": ""
+   "en": "All that's happened until now"
   },
   {
    "id": "s0054:0470a",
    "op": "09/64",
    "kind": "narration",
    "jp": "そしてこれからの事",
-   "en": ""
+   "en": "And all that's still to come"
   },
   {
    "id": "s0054:04756",
    "op": "09/64",
    "kind": "narration",
    "jp": "少しずつ理解できるようになってきたよ…",
-   "en": ""
+   "en": "Little by little, I'm starting to understand..."
   },
   {
    "id": "s0054:047ba",
    "op": "09/64",
    "kind": "narration",
    "jp": "でも…理解できない何かが…",
-   "en": ""
+   "en": "But... something I can't understand..."
   },
   {
    "id": "s0054:047f2",
    "op": "09/64",
    "kind": "narration",
    "jp": "何かが…目覚めそうなんだ…",
-   "en": ""
+   "en": "Something... is about to wake up..."
   },
   {
    "id": "s0054:0484a",
    "op": "09/64",
    "kind": "narration",
    "jp": "慕う者と襲う者",
-   "en": ""
+   "en": "Those who love me and those who attack me"
   },
   {
    "id": "s0054:04882",
    "op": "09/64",
    "kind": "narration",
    "jp": "彼らの影響なのか…",
-   "en": ""
+   "en": "Is it their influence..."
   },
   {
    "id": "s0054:048d2",
    "op": "09/64",
    "kind": "narration",
    "jp": "それとも",
-   "en": ""
+   "en": "Or is it something\\nI want myself..."
   },
   {
    "id": "s0054:048e0",
@@ -906,77 +906,77 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "…悪魔…",
-   "en": ""
+   "en": "...Demons..."
   },
   {
    "id": "s0054:049a2",
    "op": "09/64",
    "kind": "narration",
    "jp": "…人間…",
-   "en": ""
+   "en": "...Humans..."
   },
   {
    "id": "s0054:049b8",
    "op": "09/64",
    "kind": "narration",
    "jp": "…天使…",
-   "en": ""
+   "en": "...Angels..."
   },
   {
    "id": "s0054:049f2",
    "op": "09/64",
    "kind": "narration",
    "jp": "…自由…",
-   "en": ""
+   "en": "...Freedom..."
   },
   {
    "id": "s0054:04a16",
    "op": "09/64",
    "kind": "narration",
    "jp": "…崇拝…",
-   "en": ""
+   "en": "...Worship..."
   },
   {
    "id": "s0054:04a2c",
    "op": "09/64",
    "kind": "narration",
    "jp": "…統率…",
-   "en": ""
+   "en": "...Order..."
   },
   {
    "id": "s0054:04a66",
    "op": "09/64",
    "kind": "narration",
    "jp": "確固たる自分の無いオレは",
-   "en": ""
+   "en": "I have no firm self of my own"
   },
   {
    "id": "s0054:04a9a",
    "op": "09/64",
    "kind": "narration",
    "jp": "全てにおいてバランスをと思う",
-   "en": ""
+   "en": "So I want a balance in all things"
   },
   {
    "id": "s0054:04aea",
    "op": "09/64",
    "kind": "narration",
    "jp": "理想か？",
-   "en": ""
+   "en": "Is that just an ideal?"
   },
   {
    "id": "s0054:04b32",
    "op": "09/64",
    "kind": "narration",
    "jp": "やはりどれか１つなのか？",
-   "en": ""
+   "en": "Does it have to be only one of them after all?"
   },
   {
    "id": "s0054:04b8a",
    "op": "09/64",
    "kind": "narration",
    "jp": "「正解など有りはしない」と思うのは…",
-   "en": ""
+   "en": "Thinking \"there is no right answer\"...\\n...or wishing it..."
   },
   {
    "id": "s0054:04bb4",
@@ -990,56 +990,56 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "やはり自分がないからなのか？",
-   "en": ""
+   "en": "Is that because I have no self after all?"
   },
   {
    "id": "s0054:04c9e",
    "op": "09/64",
    "kind": "narration",
    "jp": "眠りから目覚めて　ここまで…",
-   "en": ""
+   "en": "Since I woke from that sleep, all the way here..."
   },
   {
    "id": "s0054:04ce6",
    "op": "09/64",
    "kind": "narration",
    "jp": "仲間と向かう先に見える真実…",
-   "en": ""
+   "en": "The truth I see where my friends and I are headed..."
   },
   {
    "id": "s0054:04d42",
    "op": "09/64",
    "kind": "narration",
    "jp": "…みんな…",
-   "en": ""
+   "en": "...Everyone..."
   },
   {
    "id": "s0054:04d8a",
    "op": "09/64",
    "kind": "narration",
    "jp": "…姉さん…",
-   "en": ""
+   "en": "...Sister..."
   },
   {
    "id": "s0054:04dd2",
    "op": "09/64",
    "kind": "narration",
    "jp": "…そして　メルディエズ…",
-   "en": ""
+   "en": "...And Meldiez..."
   },
   {
    "id": "s0054:04e2a",
    "op": "09/64",
    "kind": "narration",
    "jp": "これからが　オレの本当の答えだ",
-   "en": ""
+   "en": "My real answer starts from here"
   },
   {
    "id": "s0054:04e86",
    "op": "09/64",
    "kind": "narration",
    "jp": "…もうすぐ…あと少しで…",
-   "en": ""
+   "en": "...Soon... Just a little more..."
   }
  ]
 }

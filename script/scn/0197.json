@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズ　どこにいる！",
-   "en": ""
+   "en": "Meldiez, where are you! Show yourself!!"
   },
   {
    "id": "s0197:00146",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……悪魔よ",
-   "en": ""
+   "en": "...Demon, this is a sacred place. It is no place for shouting and clamor."
   },
   {
    "id": "s0197:0017e",
@@ -45,14 +45,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……来る！",
-   "en": ""
+   "en": "...He comes!"
   },
   {
    "id": "s0197:002c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ようこそ　我らが大聖堂へ",
-   "en": ""
+   "en": "Welcome to our Great Cathedral. I am glad to receive you, brother of Jenarose."
   },
   {
    "id": "s0197:002e0",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして……",
-   "en": ""
+   "en": "And... the traitor who defied God. Ridiel Wittard."
   },
   {
    "id": "s0197:0031c",
@@ -94,14 +94,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0197:003b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにも知らぬまま",
-   "en": ""
+   "en": "If only you could have died as the Child of God, knowing nothing. It would have been better so. A pity."
   },
   {
    "id": "s0197:003c8",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが……　もう手遅れだ",
-   "en": ""
+   "en": "But... it is too late now. Be erased as a traitor who defied God, Ridiel."
   },
   {
    "id": "s0197:0042e",
@@ -143,35 +143,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……けるな",
-   "en": ""
+   "en": "...nough..."
   },
   {
    "id": "s0197:004e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふざけるな　メルディエズ{ext1}",
-   "en": ""
+   "en": "Enough of your nonsense, Meldiez!!"
   },
   {
    "id": "s0197:0052a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なに{ext2}",
-   "en": ""
+   "en": "...What!?"
   },
   {
    "id": "s0197:00572",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この世界を……",
-   "en": ""
+   "en": "This world..."
   },
   {
    "id": "s0197:005ae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このすばらしい世界を",
-   "en": ""
+   "en": "The God who created this wonderful world would never wish to see it erased!!"
   },
   {
    "id": "s0197:005c8",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……すばらしい世界だと？",
-   "en": ""
+   "en": "...A wonderful world, you say? You understand nothing."
   },
   {
    "id": "s0197:00644",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "不完全な天使と悪魔",
-   "en": ""
+   "en": "Imperfect angels and demons, and you humans, botched from the start..."
   },
   {
    "id": "s0197:00684",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これらがはびこる世界の",
-   "en": ""
+   "en": "A world overrun with such things... What part of it is wonderful!?"
   },
   {
    "id": "s0197:006d6",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえには　なにも見えてはいない",
-   "en": ""
+   "en": "You are the one who sees nothing. You do not see this world as it truly is... a world filled with love."
   },
   {
    "id": "s0197:00758",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確かに我らは　愚かだ",
-   "en": ""
+   "en": "It is true that we are foolish. At times we make war. At times we kill one another..."
   },
   {
    "id": "s0197:007b2",
@@ -283,7 +283,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　我らは",
-   "en": ""
+   "en": "But we can also come to understand one another, and we can love one another!"
   },
   {
    "id": "s0197:0081c",
@@ -304,14 +304,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール……",
-   "en": ""
+   "en": "Ridiel..."
   },
   {
    "id": "s0197:00926",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "忌まわしい力を持ち",
-   "en": ""
+   "en": "I bear a loathsome power. Even my own parents abandoned me..."
   },
   {
    "id": "s0197:0093e",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こんな私にも　愛をそそぎ",
-   "en": ""
+   "en": "Yet there are those who give their love even to one such as me, who hold out their hands to me."
   },
   {
    "id": "s0197:009a8",
@@ -339,14 +339,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0197:00a92",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな者たちを　守るため",
-   "en": ""
+   "en": "To protect them, and to protect this world we live in..."
   },
   {
    "id": "s0197:00ab0",
@@ -367,14 +367,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は　戦う{ext1}",
-   "en": ""
+   "en": "I will fight!!"
   },
   {
    "id": "s0197:00b3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "勇ましいな　リディエール",
-   "en": ""
+   "en": "How brave of you, Ridiel. ...But do you truly believe that you can defeat me?"
   },
   {
    "id": "s0197:00b5c",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様のような失敗作が",
-   "en": ""
+   "en": "That a failure such as you can defeat me, your Creator?"
   },
   {
    "id": "s0197:00bb2",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただで済むとは　思っていない",
-   "en": ""
+   "en": "I do not expect to come through this unscathed. But even if I must die to take you with me...!"
   },
   {
    "id": "s0197:00c20",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "違うだろ　リディエール",
-   "en": ""
+   "en": "That's not it, Ridiel. We're going home alive, no matter what. That's what we promised, isn't it?"
   },
   {
    "id": "s0197:00cb6",
@@ -444,14 +444,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0197:00d82",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ならば",
-   "en": ""
+   "en": "...Then I shall teach you your place!"
   },
   {
    "id": "s0197:00d92",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まとめて　消滅するがいい{ext1}",
-   "en": ""
+   "en": "Be erased, one and all!! You rebels who defy God!!"
   },
   {
    "id": "s0197:00dd4",
@@ -479,7 +479,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "消滅するのは　貴様のほうだ",
-   "en": ""
+   "en": "You're the one who's going to be erased, Meldiez!!"
   },
   {
    "id": "s0197:00e6a",
@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この世界に住む",
-   "en": ""
+   "en": "For the sake of every living thing that dwells in this world, I shall... strike you down!!"
   },
   {
    "id": "s0197:00ef6",
@@ -514,21 +514,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0197:0215e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0197:02196",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0197:021b4",
@@ -542,28 +542,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0197:021ec",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0197:0222a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0197:02276",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0197:02280",
@@ -584,7 +584,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0197:022be",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0197:02478",
@@ -626,7 +626,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0197:024bc",
@@ -640,35 +640,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0197:02508",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0197:02566",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0197:0262a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0197:0267a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0197:0268e",
@@ -682,21 +682,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0197:0270a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0197:02746",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0197:02754",

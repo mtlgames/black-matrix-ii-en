@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仲間たちが集まっているって",
-   "en": ""
+   "en": "Is it true our people are gathering!?"
   },
   {
    "id": "s0115:00276",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えぇ　この城の奪還に",
-   "en": ""
+   "en": "Yes. Taking back this castle seems to have given everyone courage."
   },
   {
    "id": "s0115:002e0",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "カルテットの長である　おまえが",
-   "en": ""
+   "en": "You're the leader of the Quartet, and you're back in this castle. 'Course they're all excited."
   },
   {
    "id": "s0115:00376",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それと　人間軍は",
-   "en": ""
+   "en": "And I hear it's the opposite for the Human Army. Their morale is dropping."
   },
   {
    "id": "s0115:003e8",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　当然だろ",
-   "en": ""
+   "en": "Well, sure it is. They lost this castle. It'd be weird if it didn't drop."
   },
   {
    "id": "s0115:00440",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それよりも",
-   "en": ""
+   "en": "Never mind that. What worries me is what the angels are up to."
   },
   {
    "id": "s0115:00492",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍に代わって",
-   "en": ""
+   "en": "More and more of those damned angels are taking over from the Human Army."
   },
   {
    "id": "s0115:004d0",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使たちが……",
-   "en": ""
+   "en": "The angels...? But why?"
   },
   {
    "id": "s0115:00556",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さあな　そこまではわからないさ",
-   "en": ""
+   "en": "Who knows. I couldn't find out that much. We've got way too little to go on to make a call."
   },
   {
    "id": "s0115:005ca",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　遅かれ早かれ",
-   "en": ""
+   "en": "But sooner or later, we're gonna run smack into the angels. That much is certain."
   },
   {
    "id": "s0115:00632",
@@ -171,14 +171,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0115:006c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今のが　おおざっぱな報告だ",
-   "en": ""
+   "en": "So that's the rough report. Now let's get down to the details."
   },
   {
    "id": "s0115:006e2",
@@ -192,42 +192,42 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "人間たちの動向を　教えてくれ",
-   "en": ""
+   "en": "Tell me what the humans are up to."
   },
   {
    "id": "s0115:007a4",
    "op": "09/19",
    "kind": "choice",
    "jp": "おれたちの仲間の動向は？",
-   "en": ""
+   "en": "What about our own people?"
   },
   {
    "id": "s0115:007fc",
    "op": "09/19",
    "kind": "choice",
    "jp": "天使たちは　なにをしている？",
-   "en": ""
+   "en": "What are the angels doing?"
   },
   {
    "id": "s0115:00840",
    "op": "09/19",
    "kind": "choice",
    "jp": "状況は　だいたいわかった",
-   "en": ""
+   "en": "I've got the general picture."
   },
   {
    "id": "s0115:0087c",
    "op": "09/19",
    "kind": "choice",
    "jp": "最初から",
-   "en": ""
+   "en": "Start from the beginning."
   },
   {
    "id": "s0115:008e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間たちは　駐屯地で",
-   "en": ""
+   "en": "Seems the humans are trying to get their army back on its feet at the encampment."
   },
   {
    "id": "s0115:008fc",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それと　各地に散らばる軍の中には",
-   "en": ""
+   "en": "And some of their units scattered around the place have gone under the angels' command, from the look of it."
   },
   {
    "id": "s0115:0094c",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使と人間が　手を組んだ……",
-   "en": ""
+   "en": "So the angels and the humans have joined hands... That's what it comes down to."
   },
   {
    "id": "s0115:009e8",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "手を組んだというより",
-   "en": ""
+   "en": "Less joined hands, more like the angels made the humans their underlings, I'd say."
   },
   {
    "id": "s0115:00a50",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ってことは",
-   "en": ""
+   "en": "So then their commander, Ridiel, is..."
   },
   {
    "id": "s0115:00ae6",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さあな",
-   "en": ""
+   "en": "Who knows. Ever since she lost to you..."
   },
   {
    "id": "s0115:00b52",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんまり",
-   "en": ""
+   "en": "...she hasn't shown herself in public much, it seems."
   },
   {
    "id": "s0115:00b7c",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうか",
-   "en": ""
+   "en": "...I see. If Ridiel is still the one in charge..."
   },
   {
    "id": "s0115:00bce",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①",
-   "en": ""
+   "en": "...①. What're you thinking?"
   },
   {
    "id": "s0115:00c3e",
@@ -374,14 +374,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "和平の　交渉だ",
-   "en": ""
+   "en": "Peace talks."
   },
   {
    "id": "s0115:00cda",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "和平って……",
-   "en": ""
+   "en": "Peace...? You mean you want us to join hands with the humans!?"
   },
   {
    "id": "s0115:00cec",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "手を結ぶわけじゃない",
-   "en": ""
+   "en": "Not join hands. Just an armistice, nothing more."
   },
   {
    "id": "s0115:00d6c",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使どもが台頭してきた今",
-   "en": ""
+   "en": "Now that the angels are on the rise, taking on both them and the humans isn't a smart move."
   },
   {
    "id": "s0115:00da8",
@@ -437,14 +437,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そりゃムリだ",
-   "en": ""
+   "en": "...No way that'll work."
   },
   {
    "id": "s0115:00e48",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間は",
-   "en": ""
+   "en": "The humans do whatever the angels tell 'em."
   },
   {
    "id": "s0115:00e54",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "けど　リディエールなら",
-   "en": ""
+   "en": "But Ridiel would understand. I know she would."
   },
   {
    "id": "s0115:00eb6",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "正直　人間を相手に戦うのは",
-   "en": ""
+   "en": "To be honest, I want to avoid fighting the humans as much as I can."
   },
   {
    "id": "s0115:00ef4",
@@ -486,14 +486,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0115:00fba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……はぁ　好きにしろよ",
-   "en": ""
+   "en": "...Haah. Do what you want. Just remember, I tried to stop you."
   },
   {
    "id": "s0115:00fd6",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さっきもいったとおり",
-   "en": ""
+   "en": "Like I said before, our folks who got scattered all over are gathering at this castle."
   },
   {
    "id": "s0115:01084",
@@ -528,7 +528,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そこでだ……",
-   "en": ""
+   "en": "Which brings me to this... I've got a little job for you."
   },
   {
    "id": "s0115:010d8",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕事？",
-   "en": ""
+   "en": "A job? ...What is it? You look awfully happy about this."
   },
   {
    "id": "s0115:01146",
@@ -563,7 +563,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえには　集まった連中の前で",
-   "en": ""
+   "en": "You're gonna give a speech in front of everybody who's gathered here."
   },
   {
    "id": "s0115:011be",
@@ -577,7 +577,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "演説って　おれがか{ext2}",
-   "en": ""
+   "en": "A speech? Me!? But that's..."
   },
   {
    "id": "s0115:01214",
@@ -591,14 +591,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "できないとは　いわせないぜ",
-   "en": ""
+   "en": "I ain't letting you say you can't."
   },
   {
    "id": "s0115:0126e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様が",
-   "en": ""
+   "en": "Now, with Jenarose-sama not revived... you're the one holding the Demon World together."
   },
   {
    "id": "s0115:01284",
@@ -619,7 +619,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえには　魔界の代表者として",
-   "en": ""
+   "en": "You're gonna stand up in front of everybody and talk, as the representative of the Demon World."
   },
   {
    "id": "s0115:012e2",
@@ -640,7 +640,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やりなよ　①！",
-   "en": ""
+   "en": "Go on, ①! You'll be fine. I just know it'll go well!"
   },
   {
    "id": "s0115:01372",
@@ -661,14 +661,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……カンベンしてくれよ",
-   "en": ""
+   "en": "...Give me a break."
   },
   {
    "id": "s0115:0145a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "各地の人間軍の元に",
-   "en": ""
+   "en": "Seems they're showing up at Human Army units all over the place."
   },
   {
    "id": "s0115:01472",
@@ -682,7 +682,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今の根城は",
-   "en": ""
+   "en": "Their den right now is supposedly the Human Army Encampment, but we never did find out for sure."
   },
   {
    "id": "s0115:0149c",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使たちの",
-   "en": ""
+   "en": "So we don't even know for sure what the angels are after?"
   },
   {
    "id": "s0115:0152e",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さっぱりだ",
-   "en": ""
+   "en": "Not a clue. We've got way too little to go on."
   },
   {
    "id": "s0115:015a6",
@@ -738,14 +738,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "唯一　つかめてるのは",
-   "en": ""
+   "en": "The one thing we do know..."
   },
   {
    "id": "s0115:015e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍に対して",
-   "en": ""
+   "en": "...is that they seem to be working on the Human Army in all sorts of ways."
   },
   {
    "id": "s0115:015fa",
@@ -766,7 +766,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "働きかける？",
-   "en": ""
+   "en": "Working on them? To do what?"
   },
   {
    "id": "s0115:0167c",
@@ -780,14 +780,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それがわかりゃ　苦労しないよ",
-   "en": ""
+   "en": "If I knew that, I wouldn't be having such a hard time."
   },
   {
    "id": "s0115:01706",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この城にいて",
-   "en": ""
+   "en": "There's only so much I can do sitting in this castle and sending my men out to look."
   },
   {
    "id": "s0115:01718",
@@ -808,7 +808,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だとすると",
-   "en": ""
+   "en": "Then I guess we've got no choice but to go and look into it ourselves..."
   },
   {
    "id": "s0115:01796",
@@ -829,7 +829,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　今わかってるのは",
-   "en": ""
+   "en": "Well, that's about all we know right now."
   },
   {
    "id": "s0115:01858",
@@ -843,7 +843,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これから　どう動くかは",
-   "en": ""
+   "en": "What we do from here, I leave up to you."
   },
   {
    "id": "s0115:01890",
@@ -857,21 +857,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0115:02b0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0115:02b46",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0115:02b64",
@@ -885,28 +885,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0115:02b9c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0115:02bda",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0115:02c26",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0115:02c30",
@@ -927,7 +927,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0115:02c6e",
@@ -948,7 +948,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0115:02e28",
@@ -969,7 +969,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0115:02e6c",
@@ -983,35 +983,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0115:02eb8",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0115:02f16",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0115:02fda",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0115:0302a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0115:0303e",
@@ -1025,21 +1025,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0115:030ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0115:030f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0115:03104",

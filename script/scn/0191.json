@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ……なぜですか……神よ{ext1}",
-   "en": ""
+   "en": "Why... Why, O God!! ...Why... will You not... ...save... me...!!"
   },
   {
    "id": "s0191:00138",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あなたの……望む世界を……",
-   "en": ""
+   "en": "...The world... You desire... ...The only one... who could make it... ...was... I..."
   },
   {
    "id": "s0191:001a0",
@@ -52,14 +52,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズ様……",
-   "en": ""
+   "en": "Meldiez-sama..."
   },
   {
    "id": "s0191:0023a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神がこの世界を",
-   "en": ""
+   "en": "God created this world so that we could live in it."
   },
   {
    "id": "s0191:0024e",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたのいうとおり",
-   "en": ""
+   "en": "It may be, as you say, that this world is imperfect."
   },
   {
    "id": "s0191:002a4",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも……この世界には",
-   "en": ""
+   "en": "But... there are so many living beings in it."
   },
   {
    "id": "s0191:002ec",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "笑い　泣き",
-   "en": ""
+   "en": "Beings who laugh, who cry, who live with all their might..."
   },
   {
    "id": "s0191:00326",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私たちが生きること",
-   "en": ""
+   "en": "That we live, and that we go on living in this world..."
   },
   {
    "id": "s0191:0035c",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それこそが",
-   "en": ""
+   "en": "That is the very world God wished for."
   },
   {
    "id": "s0191:00394",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "認めん……認めんぞ……{ext1}",
-   "en": ""
+   "en": "I will not... I will not accept it...!! ...Such an... imperfect... world... as this..."
   },
   {
    "id": "s0191:003f4",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "………………神よ{ext1}",
-   "en": ""
+   "en": "...O God!! ..."
   },
   {
    "id": "s0191:00444",
@@ -192,35 +192,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やった……の？",
-   "en": ""
+   "en": "Did we... do it?"
   },
   {
    "id": "s0191:0056e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　そうらしいな",
-   "en": ""
+   "en": "Yeah, looks that way."
   },
   {
    "id": "s0191:005ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やったな　サファエル",
-   "en": ""
+   "en": "We did it, Saphael."
   },
   {
    "id": "s0191:00646",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……サファエル？",
-   "en": ""
+   "en": "...Saphael?"
   },
   {
    "id": "s0191:0069e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……兄……さま……",
-   "en": ""
+   "en": "...Bro... ther... We did it..."
   },
   {
    "id": "s0191:006b6",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "見てて……くださってますよね？",
-   "en": ""
+   "en": "You are... watching over me, aren't you? Bro... ther..."
   },
   {
    "id": "s0191:006f2",
@@ -248,21 +248,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……もちろん　見てるさ",
-   "en": ""
+   "en": "...Of course he's watching."
   },
   {
    "id": "s0191:0077e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①さん……",
-   "en": ""
+   "en": "①-san..."
   },
   {
    "id": "s0191:007b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの心配性の　兄貴のことだ",
-   "en": ""
+   "en": "You know what a worrier that brother of yours is. He'll be watching over you the whole way."
   },
   {
    "id": "s0191:007d2",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえが目指した世界が",
-   "en": ""
+   "en": "Until the world you've been striving for is here."
   },
   {
    "id": "s0191:0080c",
@@ -290,14 +290,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使も悪魔も人間も関係ない",
-   "en": ""
+   "en": "Angel, demon, human, none of that will matter."
   },
   {
    "id": "s0191:00844",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "みんなが　本当に",
-   "en": ""
+   "en": "Until there's a world where everyone can live and be truly happy."
   },
   {
    "id": "s0191:0085a",
@@ -318,14 +318,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……はい！",
-   "en": ""
+   "en": "...Yes!"
   },
   {
    "id": "s0191:008f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　これからが大変だぞ？",
-   "en": ""
+   "en": "But the hard part starts now, you know? Treating the wounded, rebuilding each of the worlds..."
   },
   {
    "id": "s0191:00912",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "気の遠くなるような時間が",
-   "en": ""
+   "en": "It's bound to take so long it makes your head spin."
   },
   {
    "id": "s0191:0096e",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいじょうぶ……です",
-   "en": ""
+   "en": "I will be... all right. I am... my brother's sister, after all. And besides..."
   },
   {
    "id": "s0191:009c0",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①さんも……",
-   "en": ""
+   "en": "I have you with me too, ①-san..."
   },
   {
    "id": "s0191:00a18",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あぁ",
-   "en": ""
+   "en": "...Yeah. We'll always be together!"
   },
   {
    "id": "s0191:00a7c",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　行こうぜ",
-   "en": ""
+   "en": "Come on, let's go. Everyone's waiting."
   },
   {
    "id": "s0191:00aae",
@@ -423,28 +423,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……はい！",
-   "en": ""
+   "en": "...Yes!"
   },
   {
    "id": "s0191:01d12",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0191:01d42",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0191:01d7a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0191:01d98",
@@ -458,28 +458,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0191:01dd0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0191:01e0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0191:01e5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0191:01e64",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0191:01ea2",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0191:0205c",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0191:020a0",
@@ -556,35 +556,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0191:020ec",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0191:0214a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0191:0220e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0191:0225e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0191:02272",
@@ -598,21 +598,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0191:022ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0191:0232a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0191:02338",

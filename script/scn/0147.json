@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんか　きな臭いわね……",
-   "en": ""
+   "en": "Does something smell like smoke to you...?"
   },
   {
    "id": "s0147:0018a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さっき　火を放っといたんだ",
-   "en": ""
+   "en": "I set the place on fire a minute ago. It'll burn to the ground any time now."
   },
   {
    "id": "s0147:001aa",
@@ -31,14 +31,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ええっ{ext2}",
-   "en": ""
+   "en": "You what!?"
   },
   {
    "id": "s0147:00246",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここを　燃やしちまうのは惜しいが",
-   "en": ""
+   "en": "It's a shame to torch the place, but we gotta shake off those angels. What else can we do?"
   },
   {
    "id": "s0147:0026c",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それより　とっとと逃げるぞ",
-   "en": ""
+   "en": "Never mind that, let's get the heck out. I'll take you to the back door, so don't get lost."
   },
   {
    "id": "s0147:002e6",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待ってくれ　ギル！",
-   "en": ""
+   "en": "Wait, Gil! What about Saphael..."
   },
   {
    "id": "s0147:00376",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんな裏切り者のことなんか",
-   "en": ""
+   "en": "Who cares about a traitor like her!"
   },
   {
    "id": "s0147:003fa",
@@ -108,14 +108,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "違うんだ！　あいつは……",
-   "en": ""
+   "en": "You've got it wrong! She..."
   },
   {
    "id": "s0147:004aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "頼むから　ケンカは後にしてくれ",
-   "en": ""
+   "en": "Do me a favor and fight about it later. You wanna get tossed in that cell again?"
   },
   {
    "id": "s0147:004ce",
@@ -136,14 +136,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんとか　逃げれたわね",
-   "en": ""
+   "en": "We managed to get away, didn't we?"
   },
   {
    "id": "s0147:00892",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "結構　苦労して建てたってのに",
-   "en": ""
+   "en": "I sweated blood building that place, and this is how I gotta let it go..."
   },
   {
    "id": "s0147:008b4",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "苦労して建てたっていうわりには",
-   "en": ""
+   "en": "For a place you sweated blood over, the lock on the cell door was sure broken."
   },
   {
    "id": "s0147:00936",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　おかげで",
-   "en": ""
+   "en": "Not that I'm complaining. Thanks to that, we got out nice and easy."
   },
   {
    "id": "s0147:00998",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "バカいうなよ",
-   "en": ""
+   "en": "Don't be dumb. You think I'd botch a thing like that?"
   },
   {
    "id": "s0147:009f4",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確かに　閉じこめられた当初は",
-   "en": ""
+   "en": "It is true. When we were first shut in, the door should have been locked."
   },
   {
    "id": "s0147:00a80",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃ　誰が",
-   "en": ""
+   "en": "Then who unlocked it? You're not going to tell me it was an angel..."
   },
   {
    "id": "s0147:00b02",
@@ -234,21 +234,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……サファエルだ",
-   "en": ""
+   "en": "...It was Saphael."
   },
   {
    "id": "s0147:00c0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s0147:00c52",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつ",
-   "en": ""
+   "en": "She did it to let us get away..."
   },
   {
    "id": "s0147:00c5e",
@@ -262,14 +262,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……サファエル！",
-   "en": ""
+   "en": "...Saphael!"
   },
   {
    "id": "s0147:00fe6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ごめんなさい",
-   "en": ""
+   "en": "...I'm sorry, ①-san."
   },
   {
    "id": "s0147:00ffc",
@@ -283,7 +283,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも……私はやっぱり……",
-   "en": ""
+   "en": "But... after all... I am... an angel..."
   },
   {
    "id": "s0147:0102a",
@@ -297,21 +297,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0147:0228e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0147:022c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0147:022e4",
@@ -325,28 +325,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0147:0231c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0147:0235a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0147:023a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0147:023b0",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0147:023ee",
@@ -388,7 +388,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0147:025a8",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0147:025ec",
@@ -423,35 +423,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0147:02638",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0147:02696",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0147:0275a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0147:027aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0147:027be",
@@ -465,21 +465,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0147:0283a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0147:02876",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0147:02884",

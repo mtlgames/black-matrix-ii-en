@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もうすぐだ……",
-   "en": ""
+   "en": "Soon now... With this, the perfect being will be complete."
   },
   {
    "id": "s0142:00106",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これで　私は神と並ぶ",
-   "en": ""
+   "en": "With this, I shall stand beside God. No, I shall surpass even God..."
   },
   {
    "id": "s0142:00146",
@@ -38,14 +38,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター　いるか{ext2}",
-   "en": ""
+   "en": "Forester! Are you in here!?"
   },
   {
    "id": "s0142:0020a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェネラルか……",
-   "en": ""
+   "en": "General... You have come at a good time. The experiment is just about to begin."
   },
   {
    "id": "s0142:00220",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪いが　あたしたちは",
-   "en": ""
+   "en": "Sorry, but we've no mind to stay long in a gloomy place like this."
   },
   {
    "id": "s0142:002c4",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さ　アンジェラを　とっとと出しな！",
-   "en": ""
+   "en": "Now hand over Angela, and be quick about it! Or else..."
   },
   {
    "id": "s0142:00328",
@@ -101,14 +101,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お待ちください　パージュ様！",
-   "en": ""
+   "en": "Please wait, Parge-sama!"
   },
   {
    "id": "s0142:003b0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まだ　フォレスター様が",
-   "en": ""
+   "en": "We don't know for certain yet that it was Forester-sama who took her..."
   },
   {
    "id": "s0142:003cc",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの娘を　渡すわけにはいかん",
-   "en": ""
+   "en": "I cannot hand over that girl. She is my vital \"catalyst\", after all."
   },
   {
    "id": "s0142:00468",
@@ -143,14 +143,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター　おまえ……！",
-   "en": ""
+   "en": "Forester, you...!"
   },
   {
    "id": "s0142:0053e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラを　どこへやった{ext2}",
-   "en": ""
+   "en": "What have you done with Angela!? Answer me, Forester!"
   },
   {
    "id": "s0142:00560",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんなに会いたいなら",
-   "en": ""
+   "en": "If you want to see her so badly, I shall show her to you now."
   },
   {
    "id": "s0142:005dc",
@@ -185,7 +185,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0142:006e8",
@@ -199,21 +199,21 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "アンジェラ{ext2}",
-   "en": ""
+   "en": "Angela!?"
   },
   {
    "id": "s0142:0070c",
    "op": "09/59",
    "kind": "caption",
    "jp": "あんた……",
-   "en": ""
+   "en": "You..."
   },
   {
    "id": "s0142:00720",
    "op": "09/59",
    "kind": "caption",
    "jp": "あの子に",
-   "en": ""
+   "en": "What are you going to do to that child!?"
   },
   {
    "id": "s0142:0072e",
@@ -234,14 +234,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "あの娘は恵まれている",
-   "en": ""
+   "en": "That girl is blessed."
   },
   {
    "id": "s0142:00784",
    "op": "09/59",
    "kind": "caption",
    "jp": "なにせ　すべてを超越した至高の",
-   "en": ""
+   "en": "She is to become the supreme being, one that transcends all things."
   },
   {
    "id": "s0142:007a8",
@@ -255,7 +255,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "感謝されることはあっても",
-   "en": ""
+   "en": "I might expect thanks, but I see no reason to be reviled."
   },
   {
    "id": "s0142:007e8",
@@ -276,7 +276,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "至高の存在だと{ext2}",
-   "en": ""
+   "en": "The supreme being!? What does that mean, Forester!"
   },
   {
    "id": "s0142:0082e",
@@ -297,7 +297,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "あの娘に　天使と悪魔の",
-   "en": ""
+   "en": "I shall pour the factors of angel and demon into that girl..."
   },
   {
    "id": "s0142:00888",
@@ -311,7 +311,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "神にも等しい",
-   "en": ""
+   "en": "...and create a perfect being, the equal of God Himself!"
   },
   {
    "id": "s0142:008b2",
@@ -332,7 +332,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "なん……だって{ext2}",
-   "en": ""
+   "en": "You'll... what!?"
   },
   {
    "id": "s0142:00900",
@@ -346,14 +346,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "神にも等しい存在だって{ext2}",
-   "en": ""
+   "en": "A being equal to God!?"
   },
   {
    "id": "s0142:0092a",
    "op": "09/59",
    "kind": "caption",
    "jp": "バカな！",
-   "en": ""
+   "en": "That's crazy! There's no way you could make something like..."
   },
   {
    "id": "s0142:00938",
@@ -374,7 +374,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "「神は　自らの持ちし",
-   "en": ""
+   "en": "\"God took the factors of light and darkness that He held..."
   },
   {
    "id": "s0142:0098e",
@@ -388,7 +388,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "羽持つ者に　それぞれ",
-   "en": ""
+   "en": "...and shared them out, one to each of those who bear wings...\""
   },
   {
    "id": "s0142:009c0",
@@ -402,7 +402,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "誰でも知っている",
-   "en": ""
+   "en": "The myth of creation. Everyone knows it."
   },
   {
    "id": "s0142:009f0",
@@ -416,7 +416,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "これが　なにを",
-   "en": ""
+   "en": "Do you understand what it means?"
   },
   {
    "id": "s0142:00a1a",
@@ -430,7 +430,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "光と闇　両方の因子を",
-   "en": ""
+   "en": "One who holds both factors, light and darkness..."
   },
   {
    "id": "s0142:00a56",
@@ -444,7 +444,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "神たる存在ということだ！",
-   "en": ""
+   "en": "...is a being who is God!"
   },
   {
    "id": "s0142:00aa8",
@@ -458,14 +458,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……だが　なぜアンジェラなんだ{ext2}",
-   "en": ""
+   "en": "...But why does it have to be Angela!?"
   },
   {
    "id": "s0142:00ada",
    "op": "09/59",
    "kind": "caption",
    "jp": "人間は　その因子とやらを",
-   "en": ""
+   "en": "Humans don't have either one of these factors of yours!"
   },
   {
    "id": "s0142:00af8",
@@ -486,7 +486,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "無知とは悲しいものだな",
-   "en": ""
+   "en": "Ignorance is a sad thing, General."
   },
   {
    "id": "s0142:00b54",
@@ -500,7 +500,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "人間こそ両方の因子を",
-   "en": ""
+   "en": "It is humans who are able to hold both factors."
   },
   {
    "id": "s0142:00b84",
@@ -521,7 +521,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "なにを……なにをいってるんだ{ext2}",
-   "en": ""
+   "en": "What... What are you talking about!?"
   },
   {
    "id": "s0142:00c5a",
@@ -535,14 +535,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "はるかな昔……",
-   "en": ""
+   "en": "Long, long ago..."
   },
   {
    "id": "s0142:00c84",
    "op": "09/59",
    "kind": "caption",
    "jp": "天使と悪魔が　同じ世界で",
-   "en": ""
+   "en": "...when angels and demons lived together in the same world..."
   },
   {
    "id": "s0142:00ca2",
@@ -563,14 +563,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "ある天使と悪魔が",
-   "en": ""
+   "en": "...a certain angel and a certain demon..."
   },
   {
    "id": "s0142:00d72",
    "op": "09/59",
    "kind": "caption",
    "jp": "いなくなった神を",
-   "en": ""
+   "en": "...sought to make, with their own hands, the God who was gone."
   },
   {
    "id": "s0142:00d88",
@@ -591,7 +591,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "神から与えられた",
-   "en": ""
+   "en": "The factors of angel and demon, which God had granted them..."
   },
   {
    "id": "s0142:00e56",
@@ -605,14 +605,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "その両方をかけあわせれば……",
-   "en": ""
+   "en": "If those two were crossed with one another..."
   },
   {
    "id": "s0142:00e96",
    "op": "09/59",
    "kind": "caption",
    "jp": "神を作ることができる…",
-   "en": ""
+   "en": "...they could create God... or so it should have been."
   },
   {
    "id": "s0142:00eb2",
@@ -626,14 +626,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "だが！　その存在は…",
-   "en": ""
+   "en": "But! The being they made..."
   },
   {
    "id": "s0142:00ee6",
    "op": "09/59",
    "kind": "caption",
    "jp": "知恵を持たない",
-   "en": ""
+   "en": "...was nothing more than a botched thing without wisdom!!"
   },
   {
    "id": "s0142:00efa",
@@ -654,7 +654,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "それを　我らは「神に似せしモノ」",
-   "en": ""
+   "en": "We named it \"Hito\", which means \"that which resembles God\"."
   },
   {
    "id": "s0142:00fb2",
@@ -668,14 +668,14 @@
    "op": "09/58",
    "kind": "caption_name",
    "jp": "ヴィディア",
-   "en": ""
+   "en": "Vidia"
   },
   {
    "id": "s0142:00fec",
    "op": "09/59",
    "kind": "caption",
    "jp": "「ヒト」って　まさか……！",
-   "en": ""
+   "en": "\"Hito\"... You can't mean...!"
   },
   {
    "id": "s0142:01096",
@@ -689,7 +689,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "そう　それこそが　人間よ！",
-   "en": ""
+   "en": "Yes. That is precisely what humans are!"
   },
   {
    "id": "s0142:010d0",
@@ -703,14 +703,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "それじゃ　人間は",
-   "en": ""
+   "en": "Then humans..."
   },
   {
    "id": "s0142:010f2",
    "op": "09/59",
    "kind": "caption",
    "jp": "天使と　おれたち悪魔によって",
-   "en": ""
+   "en": "...were created by the angels and by us demons!?"
   },
   {
    "id": "s0142:01114",
@@ -731,7 +731,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "それが　神を作りだす計画……",
-   "en": ""
+   "en": "That was the plan to create God... \"Project Matrix\"."
   },
   {
    "id": "s0142:0116c",
@@ -745,7 +745,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "人間などという失敗作を",
-   "en": ""
+   "en": "But because it brought forth a failure such as humans..."
   },
   {
    "id": "s0142:011b0",
@@ -759,14 +759,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "その計画は　中止に追いこまれた",
-   "en": ""
+   "en": "...the plan was forced to a halt."
   },
   {
    "id": "s0142:011f8",
    "op": "09/59",
    "kind": "caption",
    "jp": "だが　今度は違う！器たりえる",
-   "en": ""
+   "en": "But this time is different! I have a human with a pure soul, fit to be the vessel!!"
   },
   {
    "id": "s0142:0121a",
@@ -780,7 +780,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "天使と悪魔　両方の因子を持った",
-   "en": ""
+   "en": "A perfect being, with the factors of both angel and demon..."
   },
   {
    "id": "s0142:01264",
@@ -794,7 +794,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "神でさえもなしえなかった偉業を",
-   "en": ""
+   "en": "I shall achieve the great work that not even God could accomplish!!"
   },
   {
    "id": "s0142:012a2",
@@ -808,14 +808,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "くく……アハハハハハハッ{ext1}",
-   "en": ""
+   "en": "Khh, khh... Ahahahahahaha!!"
   },
   {
    "id": "s0142:013b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "完全なる存在って……",
-   "en": ""
+   "en": "A perfect being...? If that happens, what'll become of Angela!?"
   },
   {
    "id": "s0142:013d0",
@@ -836,7 +836,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さあな",
-   "en": ""
+   "en": "Who knows? All I can say is that her original consciousness will be blown away."
   },
   {
    "id": "s0142:01452",
@@ -857,7 +857,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの娘は",
-   "en": ""
+   "en": "That girl will become a perfect being."
   },
   {
    "id": "s0142:014cc",
@@ -871,7 +871,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "矮小なる人間の意識などは",
-   "en": ""
+   "en": "The consciousness of a puny human will no longer be needed!"
   },
   {
    "id": "s0142:0150a",
@@ -885,7 +885,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なっ……",
-   "en": ""
+   "en": "What...! Forester, you... You knew that, and you still...!"
   },
   {
    "id": "s0142:01580",
@@ -906,7 +906,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ　貴様らは喜ばんのだ？",
-   "en": ""
+   "en": "Why do you not rejoice? That girl can become God, do you hear!?"
   },
   {
    "id": "s0142:0160e",
@@ -920,7 +920,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ふざけるんじゃないよ！",
-   "en": ""
+   "en": "...Don't you play games with me! That child never wished for any such thing!!"
   },
   {
    "id": "s0142:0169e",
@@ -941,7 +941,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "実験体の意思など",
-   "en": ""
+   "en": "Before this great experiment, the will of a test subject is worth no more than dust."
   },
   {
    "id": "s0142:01708",
@@ -962,7 +962,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　説明はこれで終わりだ",
-   "en": ""
+   "en": "Now, that is the end of the explanation. The experiment begins."
   },
   {
    "id": "s0142:01786",
@@ -976,14 +976,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やめろ　フォレスター{ext1}",
-   "en": ""
+   "en": "Stop it, Forester!!"
   },
   {
    "id": "s0142:01826",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "誕生するぞ　あらたな生命……",
-   "en": ""
+   "en": "It is about to be born! A new life... No, a truly perfect life!!"
   },
   {
    "id": "s0142:01848",
@@ -997,35 +997,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "みんな　やつをとめろ{ext1}",
-   "en": ""
+   "en": "Everyone, stop him!!"
   },
   {
    "id": "s0142:018ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とめられん……とめられはせん！",
-   "en": ""
+   "en": "It cannot be stopped... I will not let it be stopped!"
   },
   {
    "id": "s0142:02afa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0142:02b2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0142:02b62",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0142:02b80",
@@ -1039,28 +1039,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0142:02bb8",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0142:02bf6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0142:02c42",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0142:02c4c",
@@ -1081,7 +1081,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0142:02c8a",
@@ -1102,7 +1102,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0142:02e44",
@@ -1123,7 +1123,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0142:02e88",
@@ -1137,35 +1137,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0142:02ed4",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0142:02f32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0142:02ff6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0142:03046",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0142:0305a",
@@ -1179,21 +1179,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0142:030d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0142:03112",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0142:03120",

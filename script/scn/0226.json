@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いいか　①",
-   "en": ""
+   "en": "Listen, ①. Whatever it takes, we've gotta win back the Demon Lord's Castle."
   },
   {
    "id": "s0226:0010e",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ジーナローズを",
-   "en": ""
+   "en": "...So we can bring Jenarose back."
   },
   {
    "id": "s0226:001a6",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とはいっても　このまま攻めるには",
-   "en": ""
+   "en": "That said, there's way too many humans in there for us to attack right now."
   },
   {
    "id": "s0226:0021c",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まずは　各地の人間軍を叩いて",
-   "en": ""
+   "en": "First we've gotta hit the Human Army all over, so the troops in the Demon Lord's Castle get spread thin."
   },
   {
    "id": "s0226:0025e",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして　同時にあたしたちの戦力も",
-   "en": ""
+   "en": "And while we're at it, we build up our own forces, too. Right?"
   },
   {
    "id": "s0226:002fc",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城にいる人間どもの数も",
-   "en": ""
+   "en": "The humans in the Demon Lord's Castle have thinned out a little, but..."
   },
   {
    "id": "s0226:0039e",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まぁ　まだまだだな",
-   "en": ""
+   "en": "Eh, we've still got a ways to go. We'll have to hit the Human Army in a lot more places than this."
   },
   {
    "id": "s0226:00412",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが……",
-   "en": ""
+   "en": "But... someday, we'll take it back. No matter what."
   },
   {
    "id": "s0226:004a4",
@@ -143,14 +143,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……姉さん　待っていてくれ",
-   "en": ""
+   "en": "...Wait for me, Sister."
   },
   {
    "id": "s0226:0057e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして　一刻も早く",
-   "en": ""
+   "en": "And then let's bring Jenarose back, as soon as we can, and end this war."
   },
   {
    "id": "s0226:00596",
@@ -171,14 +171,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……はい　①さん",
-   "en": ""
+   "en": "...Yes, ①-san."
   },
   {
    "id": "s0226:0068e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　このまま行けば",
-   "en": ""
+   "en": "But if things go on like this, then somewhere along the way, Ridiel and I will probably..."
   },
   {
    "id": "s0226:006a8",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城にいる　人間たちも",
-   "en": ""
+   "en": "Looks like there are a lot fewer humans in the Demon Lord's Castle now!"
   },
   {
    "id": "s0226:0076c",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　ひと押しってところだな",
-   "en": ""
+   "en": "One more push oughta do it. Let's see... Just one more place. We hit that, and then..."
   },
   {
    "id": "s0226:007f0",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いよいよ　魔王城の",
-   "en": ""
+   "en": "And then it's finally time to take back the Demon Lord's Castle!"
   },
   {
    "id": "s0226:0087a",
@@ -248,14 +248,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さん……もうすぐ会えるよ",
-   "en": ""
+   "en": "Sister... I'll see you soon."
   },
   {
    "id": "s0226:0097a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サファエル……あと少しだ",
-   "en": ""
+   "en": "Saphael... Just a little longer. Let's bring back the Demon Lord and end this war."
   },
   {
    "id": "s0226:00998",
@@ -276,14 +276,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……はい　①さん",
-   "en": ""
+   "en": "...Yes, ①-san."
   },
   {
    "id": "s0226:00a86",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　このまま行けば",
-   "en": ""
+   "en": "But if things go on like this, then somewhere along the way, Ridiel and I will probably..."
   },
   {
    "id": "s0226:00aa0",
@@ -304,21 +304,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0226:01d02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0226:01d3a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0226:01d58",
@@ -332,28 +332,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0226:01d90",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0226:01dce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0226:01e1a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0226:01e24",
@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0226:01e62",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0226:0201c",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0226:02060",
@@ -430,35 +430,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0226:020ac",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0226:0210a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0226:021ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0226:0221e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0226:02232",
@@ -472,21 +472,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0226:022ae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0226:022ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0226:022f8",

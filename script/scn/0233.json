@@ -10,21 +10,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "失礼します　ユーニ様",
-   "en": ""
+   "en": "Pardon the intrusion, Uni-sama."
   },
   {
    "id": "s0233:0015e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーニ　いるか？",
-   "en": ""
+   "en": "Uni, are you in here?"
   },
   {
    "id": "s0233:001be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ　①！",
-   "en": ""
+   "en": "Oh, ①! You came to my room to play? You never do that!"
   },
   {
    "id": "s0233:001cc",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　遊びに来たわけじゃないんだ",
-   "en": ""
+   "en": "No, I'm not here to play. We're leaving soon, so you need to get ready..."
   },
   {
    "id": "s0233:00250",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ユーニ　どうしたんだ？",
-   "en": ""
+   "en": "...Uni, what is it? Is there something on my wings?"
   },
   {
    "id": "s0233:0029e",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あのね",
-   "en": ""
+   "en": "Umm, I was just thinking how much I want your wings, ①."
   },
   {
    "id": "s0233:002f6",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だからユーニ",
-   "en": ""
+   "en": "...Uni, I told you. Give me a break with that."
   },
   {
    "id": "s0233:0036c",
@@ -122,21 +122,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちぇっ　ケチんぼ……",
-   "en": ""
+   "en": "Tch, stingy..."
   },
   {
    "id": "s0233:00402",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ケチんぼって　おまえなぁ",
-   "en": ""
+   "en": "Stingy? Now, look here..."
   },
   {
    "id": "s0233:0045a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃあ　そっちの羽でいいや",
-   "en": ""
+   "en": "Then I'll take those wings over there! Those are pretty, too!"
   },
   {
    "id": "s0233:0047a",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あの　ユーニ様",
-   "en": ""
+   "en": "...Um, Uni-sama. As I've said before, these are..."
   },
   {
    "id": "s0233:004fe",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あのな　ユーニ",
-   "en": ""
+   "en": "Look, Uni. Could you ease up on all this talk about wanting wings and tearing them off?"
   },
   {
    "id": "s0233:0057e",
@@ -185,14 +185,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "え～！　なんで？",
-   "en": ""
+   "en": "Awww! Why?"
   },
   {
    "id": "s0233:00636",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "他の連中が　おびえて困るんだ",
-   "en": ""
+   "en": "It's scaring the others, and that's a problem. Besides, these are your own friends' wings, and..."
   },
   {
    "id": "s0233:00658",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "欲しいもの　欲しいっていっちゃ",
-   "en": ""
+   "en": "If I want something, why can't I say I want it?"
   },
   {
    "id": "s0233:006ce",
@@ -227,21 +227,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0233:007aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんでっていわれても……",
-   "en": ""
+   "en": "Why? Well, I mean..."
   },
   {
    "id": "s0233:00802",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんなの　ヘンだよね？",
-   "en": ""
+   "en": "That's weird, right? If I want it, I want it! You think so too, don't you?"
   },
   {
    "id": "s0233:0081e",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ユーニ様の",
-   "en": ""
+   "en": "...Perhaps it's just as you say, Uni-sama."
   },
   {
    "id": "s0233:008be",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "欲しいものは",
-   "en": ""
+   "en": "When you want something, there's no helping it."
   },
   {
    "id": "s0233:008f2",
@@ -290,14 +290,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おいおい　ギル！",
-   "en": ""
+   "en": "Hey, come on, Gil!"
   },
   {
    "id": "s0233:009f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ですがそれが　欲しても",
-   "en": ""
+   "en": "But if it's something you can never have, however much you want it... then to go on wanting it only hurts."
   },
   {
    "id": "s0233:00a0e",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でもさ　手に入らなかったら",
-   "en": ""
+   "en": "But if you can't have it, that's still no fun!"
   },
   {
    "id": "s0233:00a9a",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だからオレは　ながめるだけです",
-   "en": ""
+   "en": "That's why I only look. Even while I'm wanting it, I just look, and that's all..."
   },
   {
    "id": "s0233:00b1a",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "意気地なしのオレには",
-   "en": ""
+   "en": "For a coward like me, that's about the right distance."
   },
   {
    "id": "s0233:00bac",
@@ -367,28 +367,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル　おまえ……",
-   "en": ""
+   "en": "Gil, you..."
   },
   {
    "id": "s0233:01e3a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0233:01e6a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0233:01ea2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0233:01ec0",
@@ -402,28 +402,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0233:01ef8",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0233:01f36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0233:01f82",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0233:01f8c",
@@ -444,7 +444,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0233:01fca",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0233:02184",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0233:021c8",
@@ -500,35 +500,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0233:02214",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0233:02272",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0233:02336",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0233:02386",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0233:0239a",
@@ -542,21 +542,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0233:02416",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0233:02452",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0233:02460",

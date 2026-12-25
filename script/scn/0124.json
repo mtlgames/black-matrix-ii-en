@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やった！　やったぞ{ext1}",
-   "en": ""
+   "en": "We did it! We did it!! Not even the angels are a match for us!"
   },
   {
    "id": "s0124:0012c",
@@ -24,14 +24,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①様　バンザイ！",
-   "en": ""
+   "en": "Hooray for ①-sama!"
   },
   {
    "id": "s0124:001a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使たちが　やってきた時は",
-   "en": ""
+   "en": "When the angels showed up, I didn't know what would happen, but..."
   },
   {
    "id": "s0124:001c2",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "逆に　盛りあがっちまったな",
-   "en": ""
+   "en": "It only got the crowd more fired up. Those guys set the stage for us real nice."
   },
   {
    "id": "s0124:00242",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……話の続きをしたい",
-   "en": ""
+   "en": "...I want to go on with what I was saying. Will you hear me out, everyone?"
   },
   {
    "id": "s0124:002d8",
@@ -87,14 +87,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "さっきもいいかけた通り",
-   "en": ""
+   "en": "As I started to say before..."
   },
   {
    "id": "s0124:003e6",
    "op": "09/59",
    "kind": "caption",
    "jp": "おれたちの　目的は",
-   "en": ""
+   "en": "...our goal is not to take back the Demon Lord's Castle."
   },
   {
    "id": "s0124:003fe",
@@ -108,7 +108,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "おれたちの　目指すものは……",
-   "en": ""
+   "en": "What we are aiming for... is to take back the Demon World!"
   },
   {
    "id": "s0124:0043e",
@@ -122,21 +122,21 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "人間どもから　魔界をとり戻す{ext1}",
-   "en": ""
+   "en": "We'll take the Demon World back from the humans!!"
   },
   {
    "id": "s0124:00480",
    "op": "09/59",
    "kind": "caption",
    "jp": "もちろん　この機に乗じて",
-   "en": ""
+   "en": "And of course, those who jumped at this chance..."
   },
   {
    "id": "s0124:004a2",
    "op": "09/59",
    "kind": "caption",
    "jp": "のこのこと魔界にやってきた",
-   "en": ""
+   "en": "...and came strolling into the Demon World, the angels, won't get it either!!"
   },
   {
    "id": "s0124:004c2",
@@ -150,14 +150,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "この魔界は　おれたちのものだ！",
-   "en": ""
+   "en": "This Demon World is ours!"
   },
   {
    "id": "s0124:00514",
    "op": "09/59",
    "kind": "caption",
    "jp": "たとえ　誰が相手であろうと",
-   "en": ""
+   "en": "No matter who we're up against, we can't let them have it!!"
   },
   {
    "id": "s0124:00534",
@@ -178,7 +178,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "イヤがっていたわりには",
-   "en": ""
+   "en": "For a guy who didn't wanna do this..."
   },
   {
    "id": "s0124:0059c",
@@ -192,21 +192,21 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "ずいぶんノッてるじゃんか",
-   "en": ""
+   "en": "...he's sure getting into it."
   },
   {
    "id": "s0124:005d2",
    "op": "09/58",
    "kind": "caption_name",
    "jp": "ヴィディア",
-   "en": ""
+   "en": "Vidia"
   },
   {
    "id": "s0124:005e2",
    "op": "09/59",
    "kind": "caption",
    "jp": "ホント",
-   "en": ""
+   "en": "He really is! Your plan was a huge success, Gil!"
   },
   {
    "id": "s0124:005ee",
@@ -227,7 +227,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "だが　魔界をとり戻すには",
-   "en": ""
+   "en": "But my strength alone isn't enough to take back the Demon World."
   },
   {
    "id": "s0124:0063a",
@@ -241,7 +241,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "ここにいる……",
-   "en": ""
+   "en": "Everyone here... No, everyone in the Demon World..."
   },
   {
    "id": "s0124:0066e",
@@ -255,7 +255,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "すべての悪魔の力が",
-   "en": ""
+   "en": "I need the strength of every single demon!"
   },
   {
    "id": "s0124:006a0",
@@ -269,14 +269,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "おれに　協力してくれ！",
-   "en": ""
+   "en": "Lend me your help!"
   },
   {
    "id": "s0124:006d6",
    "op": "09/59",
    "kind": "caption",
    "jp": "この魔界を　おれたちの手に",
-   "en": ""
+   "en": "To take this Demon World back into our own hands!!"
   },
   {
    "id": "s0124:006f6",
@@ -297,14 +297,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "①様　バンザイ！",
-   "en": ""
+   "en": "Hooray for ①-sama!"
   },
   {
    "id": "s0124:0074e",
    "op": "09/59",
    "kind": "caption",
    "jp": "ジェネラル・テンペスト",
-   "en": ""
+   "en": "Hooray for General Tempest!!"
   },
   {
    "id": "s0124:0076a",
@@ -318,42 +318,42 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……こんなもんで　どうだ？",
-   "en": ""
+   "en": "...So, how was that?"
   },
   {
    "id": "s0124:008be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……うん！",
-   "en": ""
+   "en": "...Yeah!"
   },
   {
    "id": "s0124:0091a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "上出来だ　①！",
-   "en": ""
+   "en": "Nicely done, ①!"
   },
   {
    "id": "s0124:01b9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0124:01bce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0124:01c06",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0124:01c24",
@@ -367,28 +367,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0124:01c5c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0124:01c9a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0124:01ce6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0124:01cf0",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0124:01d2e",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0124:01ee8",
@@ -451,7 +451,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0124:01f2c",
@@ -465,35 +465,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0124:01f78",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0124:01fd6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0124:0209a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0124:020ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0124:020fe",
@@ -507,21 +507,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0124:0217a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0124:021b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0124:021c4",

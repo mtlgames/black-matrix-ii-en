@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よし　こっちは片づいたな",
-   "en": ""
+   "en": "Okay, that's this side cleaned up. Good grief..."
   },
   {
    "id": "s0080:00154",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おい　おっさん",
-   "en": ""
+   "en": "Hey, old man, it ain't like you to go charging off on your own. What's the deal with that kid?"
   },
   {
    "id": "s0080:0017e",
@@ -45,14 +45,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……すまない",
-   "en": ""
+   "en": "...I am sorry."
   },
   {
    "id": "s0080:00262",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "正直　おどろいたぜ",
-   "en": ""
+   "en": "I've got to say, I was surprised. I didn't think you could get that worked up."
   },
   {
    "id": "s0080:0027a",
@@ -73,49 +73,49 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いったい……",
-   "en": ""
+   "en": "What on earth..."
   },
   {
    "id": "s0080:00302",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラ！　来ちゃダメ{ext1}",
-   "en": ""
+   "en": "Angela! Don't come here!!"
   },
   {
    "id": "s0080:0036e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうした　パージュ！",
-   "en": ""
+   "en": "What's wrong, Parge!?"
   },
   {
    "id": "s0080:003d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラ　来ちゃダメだよ！",
-   "en": ""
+   "en": "Angela, you mustn't come here!"
   },
   {
    "id": "s0080:00446",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:0047e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:004da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "バカ！　ダメだって　いってるだろ{ext1}",
-   "en": ""
+   "en": "Silly girl! I told you, no! If you come near me now, I'll..."
   },
   {
    "id": "s0080:00502",
@@ -136,14 +136,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:005aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「スクイーズ」の力で",
-   "en": ""
+   "en": "I'll kill you with my \"Squeeze\"! Go on, get away from me!!"
   },
   {
    "id": "s0080:005c4",
@@ -164,14 +164,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:0066e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "と……止めないと",
-   "en": ""
+   "en": "Sh-Shouldn't we stop her!?"
   },
   {
    "id": "s0080:00684",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "止めるったってよぉ",
-   "en": ""
+   "en": "Stop her, you say... How the heck are you supposed to handle a human brat!?"
   },
   {
    "id": "s0080:006f6",
@@ -206,21 +206,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……私に　任せろ",
-   "en": ""
+   "en": "...Leave this to me."
   },
   {
    "id": "s0080:007de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ランガー{ext2}",
-   "en": ""
+   "en": "Langer!?"
   },
   {
    "id": "s0080:00832",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラといったな",
-   "en": ""
+   "en": "Angela, was it? Wait."
   },
   {
    "id": "s0080:0084c",
@@ -234,14 +234,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:008ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえの　お母さんは",
-   "en": ""
+   "en": "Your mother is having a hard time just now. You must not go near her."
   },
   {
    "id": "s0080:008e8",
@@ -262,14 +262,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:0098e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "代わりに　おじさんが",
-   "en": ""
+   "en": "I will play with you instead. Will that do?"
   },
   {
    "id": "s0080:009a8",
@@ -290,14 +290,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:00a42",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いい子だ",
-   "en": ""
+   "en": "Good girl. Now, come over here."
   },
   {
    "id": "s0080:00a50",
@@ -311,28 +311,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:00ae2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ランガーが……笑ってる",
-   "en": ""
+   "en": "Langer's... smiling."
   },
   {
    "id": "s0080:00b4a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラ……",
-   "en": ""
+   "en": "Angela..."
   },
   {
    "id": "s0080:00b86",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よか……た……",
-   "en": ""
+   "en": "Thank... goodness... I didn't... kill..."
   },
   {
    "id": "s0080:00b9a",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様！",
-   "en": ""
+   "en": "Parge-sama! Please, hold on! Parge-sama!!"
   },
   {
    "id": "s0080:00c44",
@@ -367,14 +367,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいじょうぶか？",
-   "en": ""
+   "en": "You okay?"
   },
   {
    "id": "s0080:00dba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　もう平気だよ",
-   "en": ""
+   "en": "Aye, I'm fine now. Sorry for all the trouble."
   },
   {
    "id": "s0080:00dd2",
@@ -388,21 +388,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……この子のこともさ",
-   "en": ""
+   "en": "...And about this little one, too."
   },
   {
    "id": "s0080:00e5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:00eb6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "礼なら　おれじゃなくて",
-   "en": ""
+   "en": "Don't thank me, thank Langer. It was all his doing."
   },
   {
    "id": "s0080:00ed2",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……助けたいから助けた",
-   "en": ""
+   "en": "...I saved her because I wished to. That is all."
   },
   {
    "id": "s0080:00f72",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかし　止めるためとはいえ",
-   "en": ""
+   "en": "Still, even if it was to stop the kid, calling Parge-sama her \"mother\"? That's a good one."
   },
   {
    "id": "s0080:00ff6",
@@ -458,14 +458,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "違うのか？",
-   "en": ""
+   "en": "Is she not?"
   },
   {
    "id": "s0080:010be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしは　バケモノみたいな",
-   "en": ""
+   "en": "I'm a demon with a power like some monster's, you know? I'm nothing of the sort."
   },
   {
    "id": "s0080:010de",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "では　なぜ　あの子といるのだ？",
-   "en": ""
+   "en": "Then why are you with that child? Demons and humans are at war, are they not?"
   },
   {
    "id": "s0080:0115a",
@@ -507,14 +507,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そ　それは……",
-   "en": ""
+   "en": "W-Well, that's..."
   },
   {
    "id": "s0080:0121e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれも　理由が知りたい",
-   "en": ""
+   "en": "I want to know, too. Why are you so attached to a human child?"
   },
   {
    "id": "s0080:0123a",
@@ -535,14 +535,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:012c0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……この子は　森で拾ったんだ",
-   "en": ""
+   "en": "...I found her in the forest, all on her own."
   },
   {
    "id": "s0080:012e2",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "別に　人間の子供になんて",
-   "en": ""
+   "en": "It's not as if I had any interest in human children."
   },
   {
    "id": "s0080:01328",
@@ -570,14 +570,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でもね……",
-   "en": ""
+   "en": "But, you see..."
   },
   {
    "id": "s0080:0137a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この子　あたしの元に近寄ってきて",
-   "en": ""
+   "en": "This little one came right up to me and gave me a great big smile."
   },
   {
    "id": "s0080:013a0",
@@ -591,14 +591,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:0143e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう　この笑顔だよ",
-   "en": ""
+   "en": "Yes, this very smile. One look at that face and I couldn't help myself."
   },
   {
    "id": "s0080:01456",
@@ -612,7 +612,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "次の瞬間　あたしは衝動的に",
-   "en": ""
+   "en": "The next moment, without even thinking, I'd hugged her."
   },
   {
    "id": "s0080:014a2",
@@ -626,7 +626,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ{ext2}　そんなことをしたら",
-   "en": ""
+   "en": "What!? But if you did that, she'd..."
   },
   {
    "id": "s0080:0152a",
@@ -640,7 +640,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしも　あんたたちと同じように",
-   "en": ""
+   "en": "I'd lost my power, same as you lot. That's why she was all right."
   },
   {
    "id": "s0080:01588",
@@ -661,7 +661,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして",
-   "en": ""
+   "en": "And the moment I hugged her, I thought, \"She's warm.\""
   },
   {
    "id": "s0080:015d8",
@@ -682,7 +682,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "昔から　ずっと考えてたんだ",
-   "en": ""
+   "en": "I'd always wondered, you see, ever since long ago. What's it like to hug someone?"
   },
   {
    "id": "s0080:01638",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして……",
-   "en": ""
+   "en": "And then... I found out."
   },
   {
    "id": "s0080:01686",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "抱きしめるってことを",
-   "en": ""
+   "en": "What it is to hug someone. What it is to be \"warm\"."
   },
   {
    "id": "s0080:016c0",
@@ -731,7 +731,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これが手に入るなら",
-   "en": ""
+   "en": "If I could have this, I didn't need anything else."
   },
   {
    "id": "s0080:016fa",
@@ -745,7 +745,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう思ったあたしは　城に閉じこもり",
-   "en": ""
+   "en": "So I shut myself up in my castle and spent my days there, just Angela and me. Oh, it was such fun..."
   },
   {
    "id": "s0080:01742",
@@ -766,14 +766,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:0181e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……でも　そうやって",
-   "en": ""
+   "en": "...But I kept running from what was real, and it was Angela who had to pay for it."
   },
   {
    "id": "s0080:01838",
@@ -794,7 +794,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ごめんよ　アンジェラ",
-   "en": ""
+   "en": "I'm sorry, Angela. I put you in danger..."
   },
   {
    "id": "s0080:01898",
@@ -808,14 +808,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:01952",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ジェネラル　あんたの目的は",
-   "en": ""
+   "en": "...General, you're out to revive Jenarose-sama, aren't you? Take me along, will you?"
   },
   {
    "id": "s0080:01976",
@@ -836,7 +836,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それと……　この子も",
-   "en": ""
+   "en": "And... can I bring this little one, too? I'll do all the looking after her myself."
   },
   {
    "id": "s0080:019d6",
@@ -857,7 +857,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは　かまわないが……",
-   "en": ""
+   "en": "I don't mind, but... if we revive Jenarose and your power comes back, you'll..."
   },
   {
    "id": "s0080:01a80",
@@ -878,7 +878,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確かに　アンジェラは",
-   "en": ""
+   "en": "True, I won't be able to hug Angela any more."
   },
   {
    "id": "s0080:01afc",
@@ -892,7 +892,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さっきの　スクイーズの力は",
-   "en": ""
+   "en": "That burst of Squeeze just now didn't last, but once I get my power back, I'll be like that all the time."
   },
   {
    "id": "s0080:01b3c",
@@ -913,7 +913,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……わかってるさ",
-   "en": ""
+   "en": "...I know that. But you see, that's all right."
   },
   {
    "id": "s0080:01bbc",
@@ -927,7 +927,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さっき　この子が殺されかけた時",
-   "en": ""
+   "en": "When they nearly killed her just now, I thought I'd go mad... I never want to feel like that again."
   },
   {
    "id": "s0080:01c26",
@@ -948,7 +948,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　あたしは力を手に入れる",
-   "en": ""
+   "en": "So I'll get my power back. Enough power to protect Angela."
   },
   {
    "id": "s0080:01c94",
@@ -962,14 +962,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ……",
-   "en": ""
+   "en": "Parge..."
   },
   {
    "id": "s0080:01d3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュとやら",
-   "en": ""
+   "en": "Parge, was it? You are this child's mother after all."
   },
   {
    "id": "s0080:01d52",
@@ -990,7 +990,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにバカなこと　いってんだい！",
-   "en": ""
+   "en": "Don't talk such nonsense! There's no way I'm her mother..."
   },
   {
    "id": "s0080:01dda",
@@ -1004,14 +1004,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "子供のことを　第一に考え",
-   "en": ""
+   "en": "One who thinks of the child before all else..."
   },
   {
    "id": "s0080:01e3c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その子を守るためなら",
-   "en": ""
+   "en": "...and who, to protect that child, would cast aside their own wishes, and even their life."
   },
   {
    "id": "s0080:01e56",
@@ -1032,7 +1032,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その子を",
-   "en": ""
+   "en": "The one who loves and cherishes that child most of all... That is a parent."
   },
   {
    "id": "s0080:01e92",
@@ -1053,7 +1053,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "親というのは　産んだ者ではない",
-   "en": ""
+   "en": "A parent is not the one who gives birth. It is the one who loves the child and raises them."
   },
   {
    "id": "s0080:01eec",
@@ -1074,14 +1074,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "愛し　育てる……",
-   "en": ""
+   "en": "Loves and raises..."
   },
   {
    "id": "s0080:01f82",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あは……あはははっ！",
-   "en": ""
+   "en": "Ha... ahahaha! Did you hear that, Angela!? He says I'm your mother!"
   },
   {
    "id": "s0080:01f9c",
@@ -1102,14 +1102,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:02062",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あはは……　おかしいねぇ",
-   "en": ""
+   "en": "Ahaha... Isn't that funny? Me, a demon, the parent of a human like you!"
   },
   {
    "id": "s0080:02080",
@@ -1130,7 +1130,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんまり　おかしいから……",
-   "en": ""
+   "en": "It's so funny... it's bringing tears... to my eyes..."
   },
   {
    "id": "s0080:020da",
@@ -1144,7 +1144,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よい母親を持ったな",
-   "en": ""
+   "en": "You have a good mother, Angela."
   },
   {
    "id": "s0080:0215e",
@@ -1158,14 +1158,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:021e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やれやれ　パージュ様を",
-   "en": ""
+   "en": "Good grief. He's gone and turned Parge-sama into a real mother."
   },
   {
    "id": "s0080:02202",
@@ -1179,7 +1179,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ホント",
-   "en": ""
+   "en": "Honestly! What is he thinking!?"
   },
   {
    "id": "s0080:02272",
@@ -1193,21 +1193,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0080:02362",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラが　どうかしたのかい？",
-   "en": ""
+   "en": "What is it you want with Angela, eh?"
   },
   {
    "id": "s0080:023ae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いやなに",
-   "en": ""
+   "en": "Oh, nothing. I merely thought her quite an interesting specimen."
   },
   {
    "id": "s0080:023bc",
@@ -1228,7 +1228,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いっとくけと　この子には",
-   "en": ""
+   "en": "...I'm telling you now, I'll not let you lay a finger on her!"
   },
   {
    "id": "s0080:02434",
@@ -1242,7 +1242,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おかしなものだ",
-   "en": ""
+   "en": "How odd. Parge of the \"Squeeze\", going about with a human child."
   },
   {
    "id": "s0080:0248a",
@@ -1263,7 +1263,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいたい",
-   "en": ""
+   "en": "Besides, once Jenarose is revived..."
   },
   {
    "id": "s0080:024e0",
@@ -1277,7 +1277,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "指１本ふれられなくなるのは",
-   "en": ""
+   "en": "...will it not be you who cannot lay a finger on her?"
   },
   {
    "id": "s0080:02524",
@@ -1291,28 +1291,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "大きなお世話だよ！",
-   "en": ""
+   "en": "Mind your own business!"
   },
   {
    "id": "s0080:038de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0080:0390e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0080:03946",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0080:03964",
@@ -1326,28 +1326,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0080:0399c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0080:039da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0080:03a26",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0080:03a30",
@@ -1368,7 +1368,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0080:03a6e",
@@ -1389,7 +1389,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0080:03c28",
@@ -1410,7 +1410,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0080:03c6c",
@@ -1424,35 +1424,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0080:03cb8",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0080:03d16",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0080:03dda",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0080:03e2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0080:03e3e",
@@ -1466,21 +1466,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0080:03eba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0080:03ef6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0080:03f04",

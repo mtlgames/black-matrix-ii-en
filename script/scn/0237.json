@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あら　あそこにいるのは……",
-   "en": ""
+   "en": "Oh, over there... Isn't that Mariage?"
   },
   {
    "id": "s0237:00112",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんなに本を抱えて",
-   "en": ""
+   "en": "What's she up to, lugging all those books around?"
   },
   {
    "id": "s0237:00186",
@@ -38,14 +38,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "マリアージュ　何してるの？",
-   "en": ""
+   "en": "Mariage, what are you doing?"
   },
   {
    "id": "s0237:002d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あっ　みなさん",
-   "en": ""
+   "en": "Oh, everyone! Hello!"
   },
   {
    "id": "s0237:002ea",
@@ -59,14 +59,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "本が……",
-   "en": ""
+   "en": "The books..."
   },
   {
    "id": "s0237:003dc",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "別にわざわざ",
-   "en": ""
+   "en": "You didn't have to go and bow to us..."
   },
   {
    "id": "s0237:003ee",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふえぇ……",
-   "en": ""
+   "en": "Fweeeh... I've done it again..."
   },
   {
    "id": "s0237:004c2",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほら　泣かない泣かない",
-   "en": ""
+   "en": "There, there, don't cry. We'll pick them up for you, okay?"
   },
   {
    "id": "s0237:0054a",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それにしても……",
-   "en": ""
+   "en": "But really... where were you taking such a huge pile of books?"
   },
   {
    "id": "s0237:005a4",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "元にあった所に",
-   "en": ""
+   "en": "I'm taking them back where they came from."
   },
   {
    "id": "s0237:00632",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "マスターに",
-   "en": ""
+   "en": "Master told me to bring him only the books he needs for his research..."
   },
   {
    "id": "s0237:0065c",
@@ -171,14 +171,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いわれたんですけど……",
-   "en": ""
+   "en": "That's what he said, but..."
   },
   {
    "id": "s0237:006b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうも",
-   "en": ""
+   "en": "It seems I brought him only the books he doesn't need for his research..."
   },
   {
    "id": "s0237:006c2",
@@ -199,14 +199,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "本当にドジだな……",
-   "en": ""
+   "en": "You really are a klutz..."
   },
   {
    "id": "s0237:0079e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふえぇ……",
-   "en": ""
+   "en": "Fweeeh... I'm a klutz...?"
   },
   {
    "id": "s0237:007ae",
@@ -220,21 +220,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギ～～ル！",
-   "en": ""
+   "en": "Giiiil!"
   },
   {
    "id": "s0237:008e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふえぇ……",
-   "en": ""
+   "en": "Fweeeh..."
   },
   {
    "id": "s0237:0093a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいじょうぶ",
-   "en": ""
+   "en": "It's all right. You're trying as hard as you can, Mariage."
   },
   {
    "id": "s0237:0094c",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター様も",
-   "en": ""
+   "en": "I'm sure Forester-sama can see how hard you're trying, too, Mariage."
   },
   {
    "id": "s0237:009c0",
@@ -276,21 +276,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ホントかねぇ……",
-   "en": ""
+   "en": "I wonder about that..."
   },
   {
    "id": "s0237:00ae2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル！",
-   "en": ""
+   "en": "Gil!"
   },
   {
    "id": "s0237:00b6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わたし　もっともっとがんばって",
-   "en": ""
+   "en": "I'll try much, much harder, so that I can be useful to Master! I'll do my best!"
   },
   {
    "id": "s0237:00b92",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それじゃあ　わたしはこれで",
-   "en": ""
+   "en": "Well, I'll be going now. Thank you for picking up the books for me, everyone!"
   },
   {
    "id": "s0237:00bea",
@@ -332,14 +332,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふえぇ……",
-   "en": ""
+   "en": "Fweeeh..."
   },
   {
    "id": "s0237:00d02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……はぁ",
-   "en": ""
+   "en": "...*sigh* I feel for Forester-sama, I really do..."
   },
   {
    "id": "s0237:00d10",
@@ -360,21 +360,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0237:01f6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0237:01fa6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0237:01fc4",
@@ -388,28 +388,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0237:01ffc",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0237:0203a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0237:02086",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0237:02090",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0237:020ce",
@@ -451,7 +451,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0237:02288",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0237:022cc",
@@ -486,35 +486,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0237:02318",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0237:02376",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0237:0243a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0237:0248a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0237:0249e",
@@ -528,21 +528,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0237:0251a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0237:02556",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0237:02564",

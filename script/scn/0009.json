@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0009:000be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じょうけんぶんエラー",
-   "en": ""
+   "en": "Conditional error. FP check."
   },
   {
    "id": "s0009:000d8",
@@ -31,14 +31,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0009:00182",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じょうけんぶんエラー",
-   "en": ""
+   "en": "Conditional error. FP check."
   },
   {
    "id": "s0009:0019c",
@@ -52,14 +52,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0009:0027e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じょうけんぶんエラー",
-   "en": ""
+   "en": "Conditional error. FP check."
   },
   {
    "id": "s0009:00298",
@@ -73,14 +73,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0009:003e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この時は傷病者キャンプでの",
-   "en": ""
+   "en": "At this point there is a forced battle at the Relief Camp."
   },
   {
    "id": "s0009:00402",
@@ -94,14 +94,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0009:00522",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じょうけんぶんエラー",
-   "en": ""
+   "en": "Conditional error. FP check."
   },
   {
    "id": "s0009:0053c",
@@ -115,14 +115,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0009:00662",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じょうけんぶんエラー",
-   "en": ""
+   "en": "Conditional error. FP check."
   },
   {
    "id": "s0009:0067c",
@@ -136,14 +136,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0009:00ae2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じょうけんぶんエラー",
-   "en": ""
+   "en": "Conditional error. FP check."
   },
   {
    "id": "s0009:00afc",
@@ -157,14 +157,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0009:0118a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じょうけんぶんエラー",
-   "en": ""
+   "en": "Conditional error. FP check."
   },
   {
    "id": "s0009:011a4",
@@ -178,14 +178,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0009:01216",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この時は大聖堂での",
-   "en": ""
+   "en": "At this point there is a forced battle at the Great Cathedral."
   },
   {
    "id": "s0009:0122e",
@@ -199,14 +199,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0009:0129e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この時は大聖堂での",
-   "en": ""
+   "en": "At this point there is a forced battle at the Great Cathedral."
   },
   {
    "id": "s0009:012b6",

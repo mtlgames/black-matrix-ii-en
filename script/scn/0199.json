@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どこだ　メルディエズ！",
-   "en": ""
+   "en": "Where are you, Meldiez! Where are you hiding!!"
   },
   {
    "id": "s0199:00132",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえの弟は",
-   "en": ""
+   "en": "...Your brother has no manners whatsoever, Jenarose."
   },
   {
    "id": "s0199:00174",
@@ -45,14 +45,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズ……",
-   "en": ""
+   "en": "Meldiez..."
   },
   {
    "id": "s0199:002b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここにいるということは……",
-   "en": ""
+   "en": "If you are here... then you have struck down the humans who were at the Gate."
   },
   {
    "id": "s0199:002d6",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちがうわ！",
-   "en": ""
+   "en": "You are wrong! That was...!"
   },
   {
    "id": "s0199:00352",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それでいい",
-   "en": ""
+   "en": "It is well. Humans are nothing but failures. You need only leave them be."
   },
   {
    "id": "s0199:0039a",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえの想いなど　なにも知らず",
-   "en": ""
+   "en": "They know nothing of your love. They only turn their swords on you... They deserve to die."
   },
   {
    "id": "s0199:00402",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうじゃない！",
-   "en": ""
+   "en": "That is not so! ...That is not so at all..."
   },
   {
    "id": "s0199:00472",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これで理解しただろう？",
-   "en": ""
+   "en": "Now do you understand? This love of yours is a mistake."
   },
   {
    "id": "s0199:004d2",
@@ -164,14 +164,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……違う……ちがうわ……",
-   "en": ""
+   "en": "...No... You are wrong..."
   },
   {
    "id": "s0199:0056a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　我が元に来い　ジーナローズよ",
-   "en": ""
+   "en": "Now, come to me, Jenarose. With your power and mine, the world shall..."
   },
   {
    "id": "s0199:00592",
@@ -192,14 +192,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "黙れ　メルディエズ",
-   "en": ""
+   "en": "Shut up, Meldiez."
   },
   {
    "id": "s0199:00652",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…我は",
-   "en": ""
+   "en": "...It is Jenarose I wish to speak with. This is no place for her little brother."
   },
   {
    "id": "s0199:0065e",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんが　人間に",
-   "en": ""
+   "en": "You knew my sister can't lay a hand on humans. That's why you had them guard the Gate..."
   },
   {
    "id": "s0199:006d0",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいにくだったな",
-   "en": ""
+   "en": "Too bad for you. I struck them down."
   },
   {
    "id": "s0199:00732",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "聞こえないのか？",
-   "en": ""
+   "en": "Did you not hear me? I said that this is no place for you."
   },
   {
    "id": "s0199:00788",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出る幕じゃないのは",
-   "en": ""
+   "en": "You're the one who has no place here, Meldiez."
   },
   {
    "id": "s0199:007f2",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれは誓った",
-   "en": ""
+   "en": "I swore an oath. That I would love my sister, even if I had to cast everything else aside..."
   },
   {
    "id": "s0199:00828",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　決して姉さんから離れない",
-   "en": ""
+   "en": "So I will never leave her side. I will protect my sister."
   },
   {
    "id": "s0199:00884",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "勇ましいことだな",
-   "en": ""
+   "en": "How brave of you, brother of Jenarose. ...But you are not worth my words."
   },
   {
    "id": "s0199:008d8",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　貴様らは用なしなのだ",
-   "en": ""
+   "en": "I have no more use for any of you. All that matters is the two of us."
   },
   {
    "id": "s0199:00936",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使と悪魔を司る",
-   "en": ""
+   "en": "Jenarose and I, who preside over demons and angels. No one else."
   },
   {
    "id": "s0199:0096c",
@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……人間が　誰から",
-   "en": ""
+   "en": "...I have no use for one like you, who did not even know from whom the humans were born."
   },
   {
    "id": "s0199:009a2",
@@ -395,14 +395,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズ　貴様っ……{ext1}",
-   "en": ""
+   "en": "Meldiez, you...!!"
   },
   {
    "id": "s0199:00a5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "安心しろ　貴様の仲間もいっしょだ",
-   "en": ""
+   "en": "Do not fret. Your friends shall go with you. ...Be erased, all of you, and return to God."
   },
   {
    "id": "s0199:00a84",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズ",
-   "en": ""
+   "en": "Meldiez, what are you going to..."
   },
   {
    "id": "s0199:00b20",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁジーナローズ",
-   "en": ""
+   "en": "Now, Jenarose. The time has come for our dearest wish. The Second Coming of God..."
   },
   {
    "id": "s0199:00b90",
@@ -458,14 +458,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんに近づくな{ext1}",
-   "en": ""
+   "en": "Get away from my sister!!"
   },
   {
    "id": "s0199:00c76",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……貴様の出る幕ではない",
-   "en": ""
+   "en": "...This is no place for you. I believe I gave you that warning already?"
   },
   {
    "id": "s0199:00c94",
@@ -479,7 +479,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんに近づくものは",
-   "en": ""
+   "en": "Anyone who comes near my sister, I will not forgive, no matter who they are. ...I'll cut them down!!"
   },
   {
    "id": "s0199:00cf8",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんなにまでして　消滅したいか",
-   "en": ""
+   "en": "Are you so very eager to be erased? Very well..."
   },
   {
    "id": "s0199:00d6a",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "全員まとめて",
-   "en": ""
+   "en": "Return to God, each and every one of you!!"
   },
   {
    "id": "s0199:00d92",
@@ -528,21 +528,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0199:01fe2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0199:0201a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0199:02038",
@@ -556,28 +556,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0199:02070",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0199:020ae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0199:020fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0199:02104",
@@ -598,7 +598,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0199:02142",
@@ -619,7 +619,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0199:022fc",
@@ -640,7 +640,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0199:02340",
@@ -654,35 +654,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0199:0238c",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0199:023ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0199:024ae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0199:024fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0199:02512",
@@ -696,21 +696,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0199:0258e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0199:025ca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0199:025d8",

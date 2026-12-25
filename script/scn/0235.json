@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すごい書物の数だな……",
-   "en": ""
+   "en": "That's a hell of a lot of books... What is all this?"
   },
   {
    "id": "s0235:00102",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "研究用のに　決まっているだろう",
-   "en": ""
+   "en": "For my research, obviously. And this is not even half of them."
   },
   {
    "id": "s0235:0018e",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これで　半分もない{ext2}",
-   "en": ""
+   "en": "This ain't even half!? Now that's something..."
   },
   {
    "id": "s0235:0020c",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴重な書物もある",
-   "en": ""
+   "en": "Some of these volumes are precious. I would prefer that you kept your hands off them."
   },
   {
    "id": "s0235:00288",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これは一体",
-   "en": ""
+   "en": "So what kind of research are these books for?"
   },
   {
    "id": "s0235:0031e",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうだな",
-   "en": ""
+   "en": "...Let me see. Research to return the world to its rightful form, you might say."
   },
   {
    "id": "s0235:00378",
@@ -108,14 +108,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "世界を　あるべき姿に戻す？",
-   "en": ""
+   "en": "Return the world to its rightful form?"
   },
   {
    "id": "s0235:00432",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今は　知る必要はない",
-   "en": ""
+   "en": "You have no need to know for now. The results will take shape before you soon enough."
   },
   {
    "id": "s0235:0044c",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それに",
-   "en": ""
+   "en": "...Besides, this time I shall not fail."
   },
   {
    "id": "s0235:00498",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ってことは",
-   "en": ""
+   "en": "Meaning you failed once before."
   },
   {
    "id": "s0235:004e6",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それで　その失敗したものを",
-   "en": ""
+   "en": "And now you're trying to finish the thing you failed at... That's it, isn't it?"
   },
   {
    "id": "s0235:0052a",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……貴様の頭にしては",
-   "en": ""
+   "en": "...Well reasoned, for a head like yours."
   },
   {
    "id": "s0235:005a4",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　失敗作を",
-   "en": ""
+   "en": "But I do not intend to do anything about the failure itself. It is a medium, nothing more."
   },
   {
    "id": "s0235:005d2",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……どういう意味だ？",
-   "en": ""
+   "en": "...What's that supposed to mean? You've completely lost me."
   },
   {
    "id": "s0235:00654",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なに　時が来ればわかることだ",
-   "en": ""
+   "en": "Oh, you will understand when the time comes. ...When the time comes."
   },
   {
    "id": "s0235:006d8",
@@ -248,21 +248,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0235:01922",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0235:0195a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0235:01978",
@@ -276,28 +276,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0235:019b0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0235:019ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0235:01a3a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0235:01a44",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0235:01a82",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0235:01c3c",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0235:01c80",
@@ -374,35 +374,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0235:01ccc",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0235:01d2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0235:01dee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0235:01e3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0235:01e52",
@@ -416,21 +416,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0235:01ece",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0235:01f0a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0235:01f18",

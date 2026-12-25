@@ -16,3 +16,6 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D8 | 2026-12-25 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high` through `review_agent.py` (the harness's setting). |
 | D9 | 2026-12-25 | Prequels | - | Our Black/Matrix + (`../black-matrix-en`) and Black/Matrix Zero (`../black-matrix-00`) are the reference for shared terms and context. Where the two disagree, record the pick in `glossary.md`. |
 | D10 | 2026-12-25 | Publishing | - | The run stops at a built, verified release zip. No `gh release create`, no change to the repo's visibility. |
+| D11 | 2026-12-25 | Names without an official spelling | Hepburn, reconstruct | No earlier patch exists. Spellings that Wikipedia's article gives are used, the rest reconstructed as Western names (agent's pick, pre-approved by D6). All in `glossary.md`. |
+| D12 | 2026-12-25 | Terms where the prequels and this game meet | - | 魔王 Demon Lord (not King); 剣血 Sword-Blood as in Black/Matrix +; 待機型 Stance; 自由戦闘 Free Battle (agent's picks, D6). |
+| D13 | 2026-12-25 | Artwork | overlay English, redraw | Redraw in the game's own style with free fonts, moving pieces of an atlas where English is wider (`tools/gfx_atlas.py`). Two-letter badges (Sp, Se, St, Pa, Po, Sl) only on the 20 px ailment tiles: no room for a word, the status window spells it out. |

@@ -10,21 +10,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "不甲斐ないな　エルラザク",
-   "en": ""
+   "en": "How pathetic, Elrazak."
   },
   {
    "id": "s0163:00182",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そ　そのお声は……",
-   "en": ""
+   "en": "T-That voice is..."
   },
   {
    "id": "s0163:001e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そ　そのお声は……",
-   "en": ""
+   "en": "T-That voice is... M-Meldiez-sama."
   },
   {
    "id": "s0163:001fa",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "筋書きが　多少違ったとはいえ",
-   "en": ""
+   "en": "The script may have changed somewhat, yet was it not all within what we foresaw?"
   },
   {
    "id": "s0163:002d4",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間どもを　滅ぼす前に",
-   "en": ""
+   "en": "Before I destroy the humans, shall I send you to God's side first?"
   },
   {
    "id": "s0163:0031e",
@@ -80,14 +80,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "も　申し訳ございません！",
-   "en": ""
+   "en": "M-My deepest apologies!"
   },
   {
    "id": "s0163:003ca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様には",
-   "en": ""
+   "en": "There is work I would have you do yet. Return to your post!"
   },
   {
    "id": "s0163:003d8",
@@ -108,28 +108,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ハッ",
-   "en": ""
+   "en": "At once."
   },
   {
    "id": "s0163:0046a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0163:004fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だ　大天使長様……？",
-   "en": ""
+   "en": "C-Chief Archangel...?"
   },
   {
    "id": "s0163:0059e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだって{ext2}",
-   "en": ""
+   "en": "What!? Then he's..."
   },
   {
    "id": "s0163:005b0",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう　すべての天使をおさめる",
-   "en": ""
+   "en": "Yes. The one who rules over all the angels, Chief Archangel Meldiez."
   },
   {
    "id": "s0163:00640",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やっと　会えたな",
-   "en": ""
+   "en": "...At last, we meet. How long I have waited for this day to come..."
   },
   {
    "id": "s0163:0067c",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうやらあいつが",
-   "en": ""
+   "en": "Looks like that's the big boss of the angels."
   },
   {
    "id": "s0163:0072c",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうりで",
-   "en": ""
+   "en": "No wonder I got chills running down my spine."
   },
   {
    "id": "s0163:0075c",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "シャレにならないほどの",
-   "en": ""
+   "en": "The pressure coming off this guy's no joke..."
   },
   {
    "id": "s0163:0079a",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔が人間を助けるとは",
-   "en": ""
+   "en": "A demon, come to save humans. What a farce."
   },
   {
    "id": "s0163:0085a",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フッ……　血は争えんか",
-   "en": ""
+   "en": "Heh... Blood will tell. That you and Jenarose both should go so far for a worthless failure..."
   },
   {
    "id": "s0163:0088e",
@@ -255,14 +255,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……失敗作だと{ext2}",
-   "en": ""
+   "en": "...A failure!?"
   },
   {
    "id": "s0163:00934",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使ってのは　人間のことを",
-   "en": ""
+   "en": "Are you angels so high and mighty that you get to look down on humans like that!?"
   },
   {
    "id": "s0163:00954",
@@ -283,7 +283,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我らが作りだした存在を",
-   "en": ""
+   "en": "What we choose to call the beings we made is our own affair, is it not?"
   },
   {
    "id": "s0163:009be",
@@ -297,21 +297,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………え？……",
-   "en": ""
+   "en": "...What?"
   },
   {
    "id": "s0163:00b0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……作りだした　存在{ext2}",
-   "en": ""
+   "en": "...Beings... you made!?"
   },
   {
    "id": "s0163:00b4e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こやつらのような失敗作を",
-   "en": ""
+   "en": "As if God in His greatness would ever create such a failure as these."
   },
   {
    "id": "s0163:00b6c",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こやつらは　塵より作ったのだ",
-   "en": ""
+   "en": "These were made from dust. From dust was shaped a form like God's, and into it was breathed power, and life..."
   },
   {
    "id": "s0163:00bc4",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それじゃ人間は",
-   "en": ""
+   "en": "So you're saying it was the angels who made humans?"
   },
   {
    "id": "s0163:00c3e",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……笑わせるな",
-   "en": ""
+   "en": "...Do not make me laugh. Had the power of us angels alone been poured in, no such failure would have come of it."
   },
   {
    "id": "s0163:00c92",
@@ -388,7 +388,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう……できたのは",
-   "en": ""
+   "en": "Yes... What came of it was a monstrous failure."
   },
   {
    "id": "s0163:00cee",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その上　あの女が",
-   "en": ""
+   "en": "And on top of that, that woman had to go and give them wisdom..."
   },
   {
    "id": "s0163:00d26",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ますます",
-   "en": ""
+   "en": "It grows all the more unbearable..."
   },
   {
    "id": "s0163:00d58",
@@ -430,14 +430,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0163:00e9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様の顔を見た時に",
-   "en": ""
+   "en": "I should have realized it the moment I saw your face."
   },
   {
    "id": "s0163:00eb6",
@@ -451,7 +451,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様は　あの女に似ていた",
-   "en": ""
+   "en": "You resembled that woman. That was the very proof that her factor had come out strongly in you..."
   },
   {
    "id": "s0163:00eee",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人並み外れた力を",
-   "en": ""
+   "en": "and the reason you came to hold power beyond that of other humans."
   },
   {
    "id": "s0163:00f42",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だ　大天使長様",
-   "en": ""
+   "en": "C-Chief Archangel, what... What are you saying?"
   },
   {
    "id": "s0163:00f9e",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズの弟よ",
-   "en": ""
+   "en": "Brother of Jenarose. The reason you shield this girl..."
   },
   {
    "id": "s0163:01012",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　人間をかばうのも",
-   "en": ""
+   "en": "No, the reason you shield humans at all. Is it not the same?"
   },
   {
    "id": "s0163:0104a",
@@ -535,7 +535,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そこに　姉の力の残滓を",
-   "en": ""
+   "en": "Is it not because you see in them the remnants of your sister's power?"
   },
   {
    "id": "s0163:01080",
@@ -549,14 +549,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズの……力？",
-   "en": ""
+   "en": "Jenarose's... power?"
   },
   {
    "id": "s0163:01132",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なにせ　人間の半分は",
-   "en": ""
+   "en": "...After all, half of what makes a human is power your own sister bestowed."
   },
   {
    "id": "s0163:01150",
@@ -577,28 +577,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0163:01232",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なん……だって{ext2}",
-   "en": ""
+   "en": "She... what!?"
   },
   {
    "id": "s0163:01296",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな……",
-   "en": ""
+   "en": "But that's..."
   },
   {
    "id": "s0163:012f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間創生に　ジーナローズ様が",
-   "en": ""
+   "en": "Jenarose-sama had a hand in creating the humans!?"
   },
   {
    "id": "s0163:01314",
@@ -612,7 +612,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王ジーナローズは　いわば",
-   "en": ""
+   "en": "Then the Demon Lord Jenarose is, in a sense, the mother of humanity."
   },
   {
    "id": "s0163:013e2",
@@ -626,7 +626,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　我ら人間が",
-   "en": ""
+   "en": "And yet, what we humans have done to her..."
   },
   {
    "id": "s0163:01412",
@@ -640,7 +640,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "聞け！　すべての人間たちよ{ext1}",
-   "en": ""
+   "en": "Hear me, all you humans!! Only two paths remain to you!!"
   },
   {
    "id": "s0163:01520",
@@ -661,7 +661,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ひとつは　貴様らの創造主である",
-   "en": ""
+   "en": "One: obey the word of the angels, your Creators, and return your lives to God!"
   },
   {
    "id": "s0163:01578",
@@ -682,7 +682,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ひとつは　貴様らの",
-   "en": ""
+   "en": "The other: go crawling to the demons, who are your Creators as well!"
   },
   {
    "id": "s0163:015ca",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔よりさずけられし",
-   "en": ""
+   "en": "Ponder it as best you can, with what paltry wisdom the demons granted you!"
   },
   {
    "id": "s0163:01622",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが……",
-   "en": ""
+   "en": "But... let me tell you this much!"
   },
   {
    "id": "s0163:01668",
@@ -738,7 +738,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "塵より生まれし貴様らは",
-   "en": ""
+   "en": "You who were born of dust shall never have the blessing of God!"
   },
   {
    "id": "s0163:016a4",
@@ -759,7 +759,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "余計なことなど考えず",
-   "en": ""
+   "en": "You would be wise to waste no thought on it, and choose death!"
   },
   {
    "id": "s0163:016ee",
@@ -773,21 +773,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "くくく……はははははっ！",
-   "en": ""
+   "en": "Khh, khh, khh... Hahahahaha!"
   },
   {
    "id": "s0163:017d2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様……！",
-   "en": ""
+   "en": "You bastard...!"
   },
   {
    "id": "s0163:0184a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様らの答えを",
-   "en": ""
+   "en": "I shall await your answer in Heaven, and with pleasure. Farewell..."
   },
   {
    "id": "s0163:0185e",
@@ -808,7 +808,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "消えた{ext2}",
-   "en": ""
+   "en": "He's gone!? Then what we just saw was..."
   },
   {
    "id": "s0163:0197c",
@@ -822,7 +822,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔力によって作りだした　虚像だな",
-   "en": ""
+   "en": "An illusion he whipped up with magic. I'd say we got lucky it wasn't the real one... but I don't think we did."
   },
   {
    "id": "s0163:019fc",
@@ -843,7 +843,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やつらの目的は",
-   "en": ""
+   "en": "What they're after is \"returning all things to nothing.\""
   },
   {
    "id": "s0163:01a52",
@@ -857,7 +857,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どのみち",
-   "en": ""
+   "en": "We're gonna end up fighting 'em one way or the other."
   },
   {
    "id": "s0163:01a86",
@@ -871,14 +871,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ついに　天使と全面対決か……",
-   "en": ""
+   "en": "So it's finally all-out war with the angels..."
   },
   {
    "id": "s0163:01b42",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　その前に……",
-   "en": ""
+   "en": "But before that... we gotta do something about that lady over there."
   },
   {
    "id": "s0163:01b5a",
@@ -899,7 +899,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな……",
-   "en": ""
+   "en": "No... All this time, we have been fighting the very ones who gave us life...?"
   },
   {
    "id": "s0163:01c1a",
@@ -920,14 +920,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんと……なんと愚かな……！",
-   "en": ""
+   "en": "How... How foolish we have been...!"
   },
   {
    "id": "s0163:01cea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間と悪魔を　争わせ",
-   "en": ""
+   "en": "Set humans and demons against each other, thin the numbers of both, then kill whoever is left with their own hands."
   },
   {
    "id": "s0163:01d04",
@@ -948,7 +948,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すべては　仕組まれていたのだ",
-   "en": ""
+   "en": "It was all arranged, long before any of us were born. Ever since the age of myth..."
   },
   {
    "id": "s0163:01d64",
@@ -969,7 +969,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やっちまったことを悔いても",
-   "en": ""
+   "en": "...It's no use regretting what's already done, Ridiel. What matters is what we do from here on."
   },
   {
    "id": "s0163:01e1a",
@@ -990,14 +990,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェネラル……",
-   "en": ""
+   "en": "General..."
   },
   {
    "id": "s0163:01eb6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズのやつは",
-   "en": ""
+   "en": "Meldiez is going to try to destroy every living thing."
   },
   {
    "id": "s0163:01ed0",
@@ -1018,7 +1018,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたち悪魔も",
-   "en": ""
+   "en": "Us demons, and the humans too..."
   },
   {
    "id": "s0163:01f16",
@@ -1032,7 +1032,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　おれたちは",
-   "en": ""
+   "en": "But we don't plan on doing what the angels tell us. We'll fight them to the very end!"
   },
   {
    "id": "s0163:01f46",
@@ -1053,7 +1053,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "たぶん人間も",
-   "en": ""
+   "en": "I think the humans will choose the same path."
   },
   {
    "id": "s0163:01fa0",
@@ -1067,7 +1067,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わざわざ死にたがるヤツなんて",
-   "en": ""
+   "en": "Nobody goes out of their way to die, after all."
   },
   {
    "id": "s0163:01fde",
@@ -1081,14 +1081,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0163:0204e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いっしょに戦おう　リディエール",
-   "en": ""
+   "en": "Fight alongside us, Ridiel. Now that we know everything, we should be able to do it."
   },
   {
    "id": "s0163:02072",
@@ -1109,21 +1109,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……できない…………",
-   "en": ""
+   "en": "...I cannot..."
   },
   {
    "id": "s0163:0212a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール……",
-   "en": ""
+   "en": "Ridiel..."
   },
   {
    "id": "s0163:02166",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は……貴様ら悪魔と戦い",
-   "en": ""
+   "en": "I have fought you demons, and slain so many of you! ...How could I beg forgiveness now..."
   },
   {
    "id": "s0163:02184",
@@ -1144,7 +1144,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あのなぁ　許すとか許さないとか",
-   "en": ""
+   "en": "Look, this ain't the time to be fussing over who forgives who."
   },
   {
    "id": "s0163:02242",
@@ -1165,7 +1165,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "戦わなかったら",
-   "en": ""
+   "en": "If we don't fight, everybody gets killed, you know? You okay with that?"
   },
   {
    "id": "s0163:0228c",
@@ -1186,7 +1186,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "...No. I can't do it..."
   },
   {
    "id": "s0163:022f0",
@@ -1200,7 +1200,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やれやれ",
-   "en": ""
+   "en": "...Good grief. What now, ①? We could always grab her by the scruff of the neck and..."
   },
   {
    "id": "s0163:02348",
@@ -1221,7 +1221,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　これは",
-   "en": ""
+   "en": "No. This is for Ridiel to decide. I don't want to force her."
   },
   {
    "id": "s0163:023e4",
@@ -1242,7 +1242,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……リディエール",
-   "en": ""
+   "en": "...Ridiel. We'll be waiting for you, whenever you're ready to come."
   },
   {
    "id": "s0163:02436",
@@ -1263,21 +1263,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ジェネラル…………",
-   "en": ""
+   "en": "...General..."
   },
   {
    "id": "s0163:024ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "みんな　行くぞ！",
-   "en": ""
+   "en": "Let's go, everyone!"
   },
   {
    "id": "s0163:0253a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……わたしは…………",
-   "en": ""
+   "en": "...I... What am I... supposed to do...?"
   },
   {
    "id": "s0163:02554",
@@ -1291,21 +1291,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0163:037ca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0163:03802",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0163:03820",
@@ -1319,28 +1319,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0163:03858",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0163:03896",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0163:038e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0163:038ec",
@@ -1361,7 +1361,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0163:0392a",
@@ -1382,7 +1382,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0163:03ae4",
@@ -1403,7 +1403,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0163:03b28",
@@ -1417,35 +1417,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0163:03b74",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0163:03bd2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0163:03c96",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0163:03ce6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0163:03cfa",
@@ -1459,21 +1459,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0163:03d76",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0163:03db2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0163:03dc0",

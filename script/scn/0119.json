@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター！　おれだ！",
-   "en": ""
+   "en": "Forester! It's me! It's ①!"
   },
   {
    "id": "s0119:00110",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "話があるんだ",
-   "en": ""
+   "en": "I need to talk to you. Open up!"
   },
   {
    "id": "s0119:00158",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "返事なし",
-   "en": ""
+   "en": "No answer. ...Is he pretending to be out?"
   },
   {
    "id": "s0119:001d4",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスター！　いるんだろ{ext2}",
-   "en": ""
+   "en": "Forester! You're in there, aren't you!? It's no use trying to hide!!"
   },
   {
    "id": "s0119:00268",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラは……",
-   "en": ""
+   "en": "Angela... That child's in here, isn't she!?"
   },
   {
    "id": "s0119:002b8",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そっちが　そのつもりなら",
-   "en": ""
+   "en": "...If that's how you want it, I've got ideas of my own!! Haaaaah..."
   },
   {
    "id": "s0119:00310",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちょ　ちょっと！",
-   "en": ""
+   "en": "W-Wait a minute! Please calm down, Parge-sama!!"
   },
   {
    "id": "s0119:003b0",
@@ -122,14 +122,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やあぁっ！",
-   "en": ""
+   "en": "Yaaah!"
   },
   {
    "id": "s0119:0065a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうするよ？　①",
-   "en": ""
+   "en": "What do we do, ①? Forget talking, it don't look like he'll even let us in."
   },
   {
    "id": "s0119:00670",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ようは",
-   "en": ""
+   "en": "So all we have to do is get this door open, right? Everyone, stand back a bit."
   },
   {
    "id": "s0119:006f2",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まさか……",
-   "en": ""
+   "en": "You're not gonna... Hey, wait, Vidia!"
   },
   {
    "id": "s0119:0077a",
@@ -185,14 +185,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はぁーーーーーっ！",
-   "en": ""
+   "en": "Haaaaaaaah!"
   },
   {
    "id": "s0119:008d2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あちゃ……",
-   "en": ""
+   "en": "Yikes... The door's in pieces."
   },
   {
    "id": "s0119:008e2",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "警告",
-   "en": ""
+   "en": "Warning. Unidentified intruders have entered the laboratory."
   },
   {
    "id": "s0119:0092c",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "全オートマータは",
-   "en": ""
+   "en": "All automata are to eliminate the intruders. Repeat..."
   },
   {
    "id": "s0119:00964",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちは",
-   "en": ""
+   "en": "So we're the ones getting eliminated, huh? Good grief..."
   },
   {
    "id": "s0119:009c2",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほら　グチるのは後！",
-   "en": ""
+   "en": "Come on, gripe about it later! Here they come!!"
   },
   {
    "id": "s0119:00a48",
@@ -276,21 +276,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0119:01c86",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0119:01cbe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0119:01cdc",
@@ -304,28 +304,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0119:01d14",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0119:01d52",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0119:01d9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0119:01da8",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0119:01de6",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0119:01fa0",
@@ -388,7 +388,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0119:01fe4",
@@ -402,35 +402,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0119:02030",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0119:0208e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0119:02152",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0119:021a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0119:021b6",
@@ -444,21 +444,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0119:02232",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0119:0226e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0119:0227c",

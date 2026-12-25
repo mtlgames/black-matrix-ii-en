@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やった！　やったぞ{ext1}",
-   "en": ""
+   "en": "We did it! We did it!! Not even the angels are a match for us!"
   },
   {
    "id": "s0125:0013c",
@@ -24,14 +24,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①様　バンザイ！",
-   "en": ""
+   "en": "Hooray for ①-sama!"
   },
   {
    "id": "s0125:001b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使たちが　やってきた時は",
-   "en": ""
+   "en": "When the angels showed up, I didn't know what would happen, but..."
   },
   {
    "id": "s0125:001d2",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "逆に　盛り上がっちまったな",
-   "en": ""
+   "en": "It only got the crowd more fired up. Those guys set the stage for us real nice."
   },
   {
    "id": "s0125:00252",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……話の続きをしたい",
-   "en": ""
+   "en": "...I want to go on with what I was saying. Will you hear me out, everyone?"
   },
   {
    "id": "s0125:002e8",
@@ -87,14 +87,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "さっきもいいかけた通り",
-   "en": ""
+   "en": "As I started to say before..."
   },
   {
    "id": "s0125:0040a",
    "op": "09/59",
    "kind": "caption",
    "jp": "おれたちの　目的は",
-   "en": ""
+   "en": "...our goal is not to take back the Demon Lord's Castle."
   },
   {
    "id": "s0125:00422",
@@ -108,7 +108,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "おれたちの　目指すものは……",
-   "en": ""
+   "en": "What we are aiming for... is to take back the Demon World!"
   },
   {
    "id": "s0125:00462",
@@ -122,14 +122,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……だが　それは",
-   "en": ""
+   "en": "...But that..."
   },
   {
    "id": "s0125:00496",
    "op": "09/59",
    "kind": "caption",
    "jp": "人間と戦い",
-   "en": ""
+   "en": "...does not mean fighting the humans, and killing one another."
   },
   {
    "id": "s0125:004a6",
@@ -150,14 +150,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……あのバカ",
-   "en": ""
+   "en": "...That idiot."
   },
   {
    "id": "s0125:00516",
    "op": "09/59",
    "kind": "caption",
    "jp": "そこまで　ストレートに",
-   "en": ""
+   "en": "He didn't have to come right out and say it."
   },
   {
    "id": "s0125:00532",
@@ -178,14 +178,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "おれは　考えつづけてきた",
-   "en": ""
+   "en": "I have been thinking, all this time..."
   },
   {
    "id": "s0125:00598",
    "op": "09/59",
    "kind": "caption",
    "jp": "なぜ　おれたち悪魔と",
-   "en": ""
+   "en": "...about why we demons and the humans go on fighting."
   },
   {
    "id": "s0125:005b2",
@@ -199,14 +199,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……そして　結論は出なかった",
-   "en": ""
+   "en": "...And I never found an answer."
   },
   {
    "id": "s0125:005fa",
    "op": "09/59",
    "kind": "caption",
    "jp": "悪魔と人間が戦い続けることに",
-   "en": ""
+   "en": "I couldn't find any meaning at all in demons and humans fighting on and on."
   },
   {
    "id": "s0125:0061c",
@@ -227,7 +227,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "先に襲ってきたのは",
-   "en": ""
+   "en": "They're the ones who attacked us first!"
   },
   {
    "id": "s0125:0066a",
@@ -241,14 +241,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "そうだ　そうだ！",
-   "en": ""
+   "en": "Yeah! That's right!"
   },
   {
    "id": "s0125:0069e",
    "op": "09/59",
    "kind": "caption",
    "jp": "元はといえば",
-   "en": ""
+   "en": "It was the humans who started all this!!"
   },
   {
    "id": "s0125:006b0",
@@ -269,14 +269,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "思い出してくれ！",
-   "en": ""
+   "en": "Remember!"
   },
   {
    "id": "s0125:006fc",
    "op": "09/59",
    "kind": "caption",
    "jp": "人間が　おれたちを",
-   "en": ""
+   "en": "Remember why the humans see us as their mortal enemies!"
   },
   {
    "id": "s0125:00714",
@@ -290,14 +290,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "それは「神」だ！",
-   "en": ""
+   "en": "It's because of \"God\"!"
   },
   {
    "id": "s0125:0074c",
    "op": "09/59",
    "kind": "caption",
    "jp": "あいつらは　神に命ぜられ",
-   "en": ""
+   "en": "They believe they are fighting because God commanded it!"
   },
   {
    "id": "s0125:0076a",
@@ -311,21 +311,21 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "だが　人間の誰も神を見ちゃいない",
-   "en": ""
+   "en": "But not one human has ever seen God."
   },
   {
    "id": "s0125:007b8",
    "op": "09/59",
    "kind": "caption",
    "jp": "人間が知っているのは…",
-   "en": ""
+   "en": "All the humans know..."
   },
   {
    "id": "s0125:007d8",
    "op": "09/59",
    "kind": "caption",
    "jp": "神の御使いと称する",
-   "en": ""
+   "en": "...are the angels, who call themselves the messengers of God!"
   },
   {
    "id": "s0125:007f0",
@@ -346,7 +346,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "天使は",
-   "en": ""
+   "en": "The angels set us demons and the humans to fight each other..."
   },
   {
    "id": "s0125:00832",
@@ -360,14 +360,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "魔界を　せしめようとしている！",
-   "en": ""
+   "en": "...so that they can take the Demon World for themselves!"
   },
   {
    "id": "s0125:00880",
    "op": "09/59",
    "kind": "caption",
    "jp": "それが　かないそうもないと",
-   "en": ""
+   "en": "And once they saw it wasn't going to work, they made their own move..."
   },
   {
    "id": "s0125:008a0",
@@ -381,14 +381,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "さっきの襲撃が　なによりの証拠だ！",
-   "en": ""
+   "en": "That attack just now is the best proof of all!"
   },
   {
    "id": "s0125:008f6",
    "op": "09/59",
    "kind": "caption",
    "jp": "おれたちが　本当に戦うべき相手は",
-   "en": ""
+   "en": "The ones we should really be fighting are not the humans!"
   },
   {
    "id": "s0125:0091c",
@@ -402,14 +402,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "その後ろに隠れている　天使なんだ{ext1}",
-   "en": ""
+   "en": "It's the angels hiding behind them!!"
   },
   {
    "id": "s0125:00960",
    "op": "09/59",
    "kind": "caption",
    "jp": "このまま　人間と戦い続ければ",
-   "en": ""
+   "en": "If we go on fighting the humans, the angels will strike when we're worn out."
   },
   {
    "id": "s0125:00982",
@@ -423,14 +423,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "それこそ　やつらの思うつぼだ！",
-   "en": ""
+   "en": "That's exactly what they want!"
   },
   {
    "id": "s0125:009d2",
    "op": "09/59",
    "kind": "caption",
    "jp": "このまま　天使の手のひらの上で",
-   "en": ""
+   "en": "Are we going to keep on dancing in the palm of the angels' hands!?"
   },
   {
    "id": "s0125:009f6",
@@ -444,21 +444,21 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "それが　おれたちの運命なのか{ext2}",
-   "en": ""
+   "en": "Is that our fate!?"
   },
   {
    "id": "s0125:00a44",
    "op": "09/59",
    "kind": "caption",
    "jp": "そんな運命なんて　クソ食らえだ！",
-   "en": ""
+   "en": "To hell with a fate like that!"
   },
   {
    "id": "s0125:00a6e",
    "op": "09/59",
    "kind": "caption",
    "jp": "長きにわたる　無意味な戦いに",
-   "en": ""
+   "en": "This long, pointless fighting... It's time for us to put an end to it!!"
   },
   {
    "id": "s0125:00a90",
@@ -472,14 +472,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "これで　最後だ……",
-   "en": ""
+   "en": "This will be the last time..."
   },
   {
    "id": "s0125:00ad2",
    "op": "09/59",
    "kind": "caption",
    "jp": "天使どもを倒し",
-   "en": ""
+   "en": "We beat the angels, and cut off all this misery at the root!!"
   },
   {
    "id": "s0125:00ae6",
@@ -493,21 +493,21 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……仲間を",
-   "en": ""
+   "en": "...Some of you..."
   },
   {
    "id": "s0125:00b18",
    "op": "09/59",
    "kind": "caption",
    "jp": "人間に殺された者もいるだろう",
-   "en": ""
+   "en": "...must have had friends killed by the humans."
   },
   {
    "id": "s0125:00b3e",
    "op": "09/59",
    "kind": "caption",
    "jp": "許せない気持ちは　よくわかる",
-   "en": ""
+   "en": "I know very well you can't forgive them. So I won't force anyone."
   },
   {
    "id": "s0125:00b60",
@@ -521,14 +521,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "戦いたいやつだけ　戦ってくれ",
-   "en": ""
+   "en": "Only those who want to fight, fight with me."
   },
   {
    "id": "s0125:00c96",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……まったく",
-   "en": ""
+   "en": "...Sheesh. There's such a thing as being too honest, y'know."
   },
   {
    "id": "s0125:00ca8",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すまない",
-   "en": ""
+   "en": "Sorry. I started saying what I think, and that's how it came out..."
   },
   {
    "id": "s0125:00d14",
@@ -563,7 +563,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しょうがないわよ",
-   "en": ""
+   "en": "What else could you do? That's what you really feel, ①, the way you are now."
   },
   {
    "id": "s0125:00db4",
@@ -584,7 +584,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　安心して",
-   "en": ""
+   "en": "But don't worry. We'll follow you to the very end, ①."
   },
   {
    "id": "s0125:00dfe",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえたちだけでは",
-   "en": ""
+   "en": "...And not only you, it would seem."
   },
   {
    "id": "s0125:00eae",
@@ -619,7 +619,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ちょっと待て",
-   "en": ""
+   "en": "...Hold on a sec. You hear voices?"
   },
   {
    "id": "s0125:00f44",
@@ -633,14 +633,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s0125:00fee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やるぞ！　この戦いを",
-   "en": ""
+   "en": "Let's do it! Let's put an end to this fighting!!"
   },
   {
    "id": "s0125:01008",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使どもに",
-   "en": ""
+   "en": "Like hell we'll let those angels do as they please! This Demon World is ours!"
   },
   {
    "id": "s0125:01032",
@@ -675,7 +675,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェネラル様！",
-   "en": ""
+   "en": "General! Show yourself to us once more!!"
   },
   {
    "id": "s0125:0108c",
@@ -689,7 +689,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "真実は　人を動かす……",
-   "en": ""
+   "en": "The truth moves people... And it is no different for demons, I see."
   },
   {
    "id": "s0125:01116",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほら　①",
-   "en": ""
+   "en": "Hear that, ①? They're calling for you. Go show 'em your face."
   },
   {
    "id": "s0125:011a0",
@@ -724,28 +724,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あぁ！",
-   "en": ""
+   "en": "...Yeah!"
   },
   {
    "id": "s0125:02446",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0125:02476",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0125:024ae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0125:024cc",
@@ -759,28 +759,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0125:02504",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0125:02542",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0125:0258e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0125:02598",
@@ -801,7 +801,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0125:025d6",
@@ -822,7 +822,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0125:02790",
@@ -843,7 +843,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0125:027d4",
@@ -857,35 +857,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0125:02820",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0125:0287e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0125:02942",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0125:02992",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0125:029a6",
@@ -899,21 +899,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0125:02a22",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0125:02a5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0125:02a6c",

@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "へぇ……",
-   "en": ""
+   "en": "Huh... This mansion of yours is awful pretty, Uni-sama."
   },
   {
    "id": "s0086:00118",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……でも　なんか",
-   "en": ""
+   "en": "...But it feels kind of lonely, you know? It doesn't have that lived-in feel..."
   },
   {
    "id": "s0086:001a8",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「セイカツカン」って",
-   "en": ""
+   "en": "\"Livdin Feel\"? What's that?"
   },
   {
    "id": "s0086:00248",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そこに　誰かが住んでいるっていう",
-   "en": ""
+   "en": "It's the sort of mood a place has when somebody lives there... more or less."
   },
   {
    "id": "s0086:002b8",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "う～ん……　じゃあ　たぶん",
-   "en": ""
+   "en": "Hmmm... Then I guess there isn't any of that \"Livdin Feel\" here."
   },
   {
    "id": "s0086:0031e",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だってボク　ここには",
-   "en": ""
+   "en": "'Cause I hardly ever come back to this place!"
   },
   {
    "id": "s0086:00364",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "帰ってこないって……",
-   "en": ""
+   "en": "Hardly ever come back...? This is your home, isn't it?"
   },
   {
    "id": "s0086:003e8",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だってさ　ここにいたって",
-   "en": ""
+   "en": "Well, when I'm here, I'm all by myself the whole time. It's boring!"
   },
   {
    "id": "s0086:0044c",
@@ -143,14 +143,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ひとりぼっち……？",
-   "en": ""
+   "en": "All by yourself...?"
   },
   {
    "id": "s0086:004de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここには　誰も遊びに来ないんだ",
-   "en": ""
+   "en": "Nobody ever comes here to play. Not the Demon Lord, not anyone in the Quartet, nobody..."
   },
   {
    "id": "s0086:00502",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんなところに　ひとりでいたって",
-   "en": ""
+   "en": "It's no fun being all alone in a place like that, right?"
   },
   {
    "id": "s0086:0055e",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だからボク",
-   "en": ""
+   "en": "So I went outside to play instead."
   },
   {
    "id": "s0086:0058a",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうか　ユーニ様に",
-   "en": ""
+   "en": "...I get it. So that's why Uni-sama's always wandering off..."
   },
   {
    "id": "s0086:0060e",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でもね",
-   "en": ""
+   "en": "But you know what? ① was different."
   },
   {
    "id": "s0086:0067e",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①は",
-   "en": ""
+   "en": "① did come here to see me!"
   },
   {
    "id": "s0086:006a2",
@@ -248,14 +248,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれが？",
-   "en": ""
+   "en": "I did?"
   },
   {
    "id": "s0086:00746",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん！",
-   "en": ""
+   "en": "Yeah! See, I was here all by myself, and then..."
   },
   {
    "id": "s0086:00752",
@@ -269,21 +269,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーニはいるか？",
-   "en": ""
+   "en": "Is Uni here?"
   },
   {
    "id": "s0086:008aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "キミは……①？",
-   "en": ""
+   "en": "You're... ①?"
   },
   {
    "id": "s0086:008e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーニ　天使と",
-   "en": ""
+   "en": "Uni. Would you like to play with some angels?"
   },
   {
    "id": "s0086:008f6",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使と？",
-   "en": ""
+   "en": "With angels? But the Demon Lord said I'm not allowed to leave here..."
   },
   {
    "id": "s0086:00940",
@@ -318,14 +318,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれが　許してやる",
-   "en": ""
+   "en": "I give you permission."
   },
   {
    "id": "s0086:009b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえだって",
-   "en": ""
+   "en": "You want to play with the angels too, do you not? You want to pluck those wings of theirs?"
   },
   {
    "id": "s0086:009c8",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……うん！",
-   "en": ""
+   "en": "...Yeah! I wanna play!!"
   },
   {
    "id": "s0086:00a4e",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃ　決まりだ",
-   "en": ""
+   "en": "Then it is settled. Get ready at once. The battle will begin soon!"
   },
   {
    "id": "s0086:00a9e",
@@ -381,14 +381,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん！",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "s0086:00bf6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それからだよ　ボクが",
-   "en": ""
+   "en": "And ever since then, ① and I have played together!"
   },
   {
    "id": "s0086:00c10",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使と遊ぶのも　楽しいけど",
-   "en": ""
+   "en": "Playing with angels is fun and all, but getting to be with ①..."
   },
   {
    "id": "s0086:00c62",
@@ -430,14 +430,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ボク　ずっとうれしかったな",
-   "en": ""
+   "en": "That's what always made me really happy."
   },
   {
    "id": "s0086:00d06",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーニ様　魔王城をとり戻すまで",
-   "en": ""
+   "en": "You'll get to play with ① plenty more before we take back the Demon Lord's Castle, Uni-sama."
   },
   {
    "id": "s0086:00d2a",
@@ -458,14 +458,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん！",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "s0086:00d9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだ！　あのね　①",
-   "en": ""
+   "en": "Oh, I know! Hey, ①, there's something I wanna show you! It's my treasure!"
   },
   {
    "id": "s0086:00db8",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いつも　遊びに来てくれても",
-   "en": ""
+   "en": "Even when you came to play, you always left right away, so I never got to show you."
   },
   {
    "id": "s0086:00e14",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "宝物？",
-   "en": ""
+   "en": "Treasure? What on earth could that b..."
   },
   {
    "id": "s0086:00eae",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "敵襲！",
-   "en": ""
+   "en": "Enemy attack! The Human Army is here!"
   },
   {
    "id": "s0086:00f26",
@@ -535,7 +535,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく　いいところで",
-   "en": ""
+   "en": "Sheesh, just when it was getting good. Way to butt in."
   },
   {
    "id": "s0086:00fae",
@@ -549,7 +549,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーニ　見せてもらうのは後だ",
-   "en": ""
+   "en": "You can show me later, Uni. First, let's go play with those humans!"
   },
   {
    "id": "s0086:01028",
@@ -570,7 +570,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えー！",
-   "en": ""
+   "en": "Awww! But..."
   },
   {
    "id": "s0086:010b2",
@@ -584,7 +584,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もちろん　それが終わったら",
-   "en": ""
+   "en": "Of course, once that's done, I'll come and see your treasure."
   },
   {
    "id": "s0086:0111a",
@@ -605,28 +605,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん！　わかった！",
-   "en": ""
+   "en": "Yeah! Okay!"
   },
   {
    "id": "s0086:0239e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0086:023ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0086:02406",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0086:02424",
@@ -640,28 +640,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0086:0245c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0086:0249a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0086:024e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0086:024f0",
@@ -682,7 +682,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0086:0252e",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0086:026e8",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0086:0272c",
@@ -738,35 +738,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0086:02778",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0086:027d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0086:0289a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0086:028ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0086:028fe",
@@ -780,21 +780,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0086:0297a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0086:029b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0086:029c4",

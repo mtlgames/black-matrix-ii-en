@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さすがは　魔界最強の悪魔",
-   "en": ""
+   "en": "As one would expect of the strongest demon in the Demon World. You have regained far more of your power than before."
   },
   {
    "id": "s0118:00134",
@@ -31,14 +31,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0118:001da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "本来ならば",
-   "en": ""
+   "en": "By rights, I would wish to settle this with the sword, but..."
   },
   {
    "id": "s0118:001ea",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "妹の前で",
-   "en": ""
+   "en": "...I would not show my sister a bloody battle. I shall finish this in one blow."
   },
   {
    "id": "s0118:00228",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "兄さま　やめて！",
-   "en": ""
+   "en": "Brother, stop! Please, stop it!!"
   },
   {
    "id": "s0118:002c4",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "下がっていろ　サファエル！",
-   "en": ""
+   "en": "Stand back, Saphael! Haaaaaaah!!"
   },
   {
    "id": "s0118:00346",
@@ -108,14 +108,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんて　力なの……",
-   "en": ""
+   "en": "What incredible power..."
   },
   {
    "id": "s0118:006f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヤバイぞ　①！",
-   "en": ""
+   "en": "This is bad, ①! Run!!"
   },
   {
    "id": "s0118:0070a",
@@ -129,35 +129,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "遅いわあっ{ext1}",
-   "en": ""
+   "en": "Too slow!!"
   },
   {
    "id": "s0118:00d7e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "イヤァァァァァッ！",
-   "en": ""
+   "en": "Nooooooo!"
   },
   {
    "id": "s0118:01fa2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0118:01fd2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0118:0200a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0118:02028",
@@ -171,28 +171,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0118:02060",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0118:0209e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0118:020ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0118:020f4",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0118:02132",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0118:022ec",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0118:02330",
@@ -269,35 +269,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0118:0237c",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0118:023da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0118:0249e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0118:024ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0118:02502",
@@ -311,21 +311,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0118:0257e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0118:025ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0118:025c8",

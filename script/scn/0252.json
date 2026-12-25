@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ねぇ　ちょっと！",
-   "en": ""
+   "en": "...Hey, wait! Look over there!"
   },
   {
    "id": "s0252:000f8",
@@ -24,21 +24,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人影？",
-   "en": ""
+   "en": "Is that a person?"
   },
   {
    "id": "s0252:001a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まさか……待ち伏せ{ext2}",
-   "en": ""
+   "en": "It can't be... an ambush!?"
   },
   {
    "id": "s0252:001e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　どうやら",
-   "en": ""
+   "en": "Nah, looks like he's all alone."
   },
   {
    "id": "s0252:001f6",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに　よく見たら",
-   "en": ""
+   "en": "And now that I get a good look, ain't that the old man we met at the ruins?"
   },
   {
    "id": "s0252:00228",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうする？　①",
-   "en": ""
+   "en": "What do we do, ①? There's a whole lot I'd like to ask that old man..."
   },
   {
    "id": "s0252:0026a",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "考えるよりも　行動よ！",
-   "en": ""
+   "en": "Less thinking, more doing! He hasn't noticed us yet!"
   },
   {
    "id": "s0252:002de",
@@ -108,35 +108,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待て　ヴィディア！",
-   "en": ""
+   "en": "Wait, Vidia!"
   },
   {
    "id": "s0252:0043a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……よし！",
-   "en": ""
+   "en": "...Right!"
   },
   {
    "id": "s0252:00472",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はあぁぁぁぁぁぁっ！",
-   "en": ""
+   "en": "Haaaaaaaaah!"
   },
   {
    "id": "s0252:004f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0252:0054e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしの　不意打ちを",
-   "en": ""
+   "en": "He blocked my sneak attack!? This guy..."
   },
   {
    "id": "s0252:00568",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "剣を引け　娘",
-   "en": ""
+   "en": "Draw back your sword, girl. I have no intention of fighting you."
   },
   {
    "id": "s0252:005d4",
@@ -171,49 +171,49 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにを……！",
-   "en": ""
+   "en": "Why, you...!"
   },
   {
    "id": "s0252:006c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア　やめろ！",
-   "en": ""
+   "en": "Vidia, stop!"
   },
   {
    "id": "s0252:00772",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0252:007a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フンッ！",
-   "en": ""
+   "en": "Hmph!"
   },
   {
    "id": "s0252:007fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あっ",
-   "en": ""
+   "en": "Ah!"
   },
   {
    "id": "s0252:008b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえは……",
-   "en": ""
+   "en": "You are..."
   },
   {
    "id": "s0252:0090a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "部下が　すまないことをした",
-   "en": ""
+   "en": "I'm sorry about what my subordinate did. Will you put away your sword?"
   },
   {
    "id": "s0252:0092a",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よかろう",
-   "en": ""
+   "en": "Very well. However... I have a condition."
   },
   {
    "id": "s0252:0097c",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おいおい　おっさん　どう見たって",
-   "en": ""
+   "en": "Hey now, old man. Any way you look at it, you're in no position to be setting conditions, are you?"
   },
   {
    "id": "s0252:00a64",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア",
-   "en": ""
+   "en": "Can you stand, Vidia?"
   },
   {
    "id": "s0252:00aa8",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "な　なんとか…",
-   "en": ""
+   "en": "J-Just about... Ow, ow, ow..."
   },
   {
    "id": "s0252:00ae6",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こっちは",
-   "en": ""
+   "en": "We've got you surrounded here. If we felt like it, we could..."
   },
   {
    "id": "s0252:00b28",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やめろ　ギル",
-   "en": ""
+   "en": "Drop it, Gil. You saw him at the ruins too, right? This human's seriously good."
   },
   {
    "id": "s0252:00c18",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここで戦って",
-   "en": ""
+   "en": "There's no point wearing down our forces in a fight here. ...So, what's your condition?"
   },
   {
    "id": "s0252:00c66",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このあたりで",
-   "en": ""
+   "en": "I heard that angels have been appearing in this area."
   },
   {
    "id": "s0252:00cdc",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえたち",
-   "en": ""
+   "en": "Have you seen anything?"
   },
   {
    "id": "s0252:00d10",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……天使？",
-   "en": ""
+   "en": "...Angels? No, we haven't seen a thing."
   },
   {
    "id": "s0252:00d5e",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍なら",
-   "en": ""
+   "en": "Now, the Human Army, we've seen more than enough of them."
   },
   {
    "id": "s0252:00e32",
@@ -409,14 +409,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうか……　わかった",
-   "en": ""
+   "en": "I see... Understood."
   },
   {
    "id": "s0252:00f32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待ってくれ",
-   "en": ""
+   "en": "Wait. I've got one question for you, too. Why do you want to know about the angels?"
   },
   {
    "id": "s0252:00f42",
@@ -437,21 +437,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……復讐だ",
-   "en": ""
+   "en": "...Revenge."
   },
   {
    "id": "s0252:01012",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "復讐？",
-   "en": ""
+   "en": "Revenge?"
   },
   {
    "id": "s0252:0105a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は　天使に復讐をする",
-   "en": ""
+   "en": "I will take revenge on the angels. That is why I search for them."
   },
   {
    "id": "s0252:01076",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間が　天使に復讐だって？",
-   "en": ""
+   "en": "A human, taking revenge on the angels? But why would you..."
   },
   {
    "id": "s0252:010da",
@@ -479,21 +479,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "質問は　ひとつだけだったはずだ",
-   "en": ""
+   "en": "You said one question."
   },
   {
    "id": "s0252:01162",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0252:01196",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……機会があればまた会おう",
-   "en": ""
+   "en": "...If the chance comes, we shall meet again, General Tempest."
   },
   {
    "id": "s0252:011b6",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh? Hey, wait a minute! How do you know my name...!?"
   },
   {
    "id": "s0252:01248",
@@ -528,7 +528,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いっちまったな",
-   "en": ""
+   "en": "...And he's gone. What the heck is with that old man?"
   },
   {
    "id": "s0252:012fa",
@@ -549,7 +549,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「天使に復讐する」なんて",
-   "en": ""
+   "en": "He goes on about \"taking revenge on the angels\"..."
   },
   {
    "id": "s0252:0134a",
@@ -563,7 +563,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①のことを",
-   "en": ""
+   "en": "...and he knows who you are, ①..."
   },
   {
    "id": "s0252:0136e",
@@ -577,14 +577,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0252:013e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アィタタタ……",
-   "en": ""
+   "en": "Ow, ow, ow... Oh, honestly, what is with that old man?"
   },
   {
    "id": "s0252:013f6",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほれ　いくぜ",
-   "en": ""
+   "en": "Come on, Vidia, let's go."
   },
   {
    "id": "s0252:01458",
@@ -619,21 +619,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0252:026d2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0252:0270a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0252:02728",
@@ -647,28 +647,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0252:02760",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0252:0279e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0252:027ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0252:027f4",
@@ -689,7 +689,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0252:02832",
@@ -710,7 +710,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0252:029ec",
@@ -731,7 +731,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0252:02a30",
@@ -745,35 +745,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0252:02a7c",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0252:02ada",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0252:02b9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0252:02bee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0252:02c02",
@@ -787,21 +787,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0252:02c7e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0252:02cba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0252:02cc8",

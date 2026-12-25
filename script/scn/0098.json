@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ついに　戻ってきたんだな",
-   "en": ""
+   "en": "We're finally back. Back at the Demon Lord's Castle... where my sister sleeps."
   },
   {
    "id": "s0098:00140",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待っててくれよ　姉さん",
-   "en": ""
+   "en": "Wait for me, Sister. I'm coming to get you."
   },
   {
    "id": "s0098:00190",
@@ -45,28 +45,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0098:001fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おい　①！",
-   "en": ""
+   "en": "Hey, ①!"
   },
   {
    "id": "s0098:0022e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ん？　どうした？",
-   "en": ""
+   "en": "Hm? What is it?"
   },
   {
    "id": "s0098:0027e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「どうした？」じゃないぜ　魔王城を",
-   "en": ""
+   "en": "Don't you \"What is it?\" me. We're about to take back the Demon Lord's Castle, and you're spacing out?"
   },
   {
    "id": "s0098:002a6",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ……　すまない",
-   "en": ""
+   "en": "Oh... Sorry. I just had a lot on my mind."
   },
   {
    "id": "s0098:00330",
@@ -101,14 +101,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0098:003f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まだ　感傷にひたるのは早いぜ",
-   "en": ""
+   "en": "It's too soon to get all sentimental. If we don't take back the Demon Lord's Castle..."
   },
   {
    "id": "s0098:00418",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今までの苦労も",
-   "en": ""
+   "en": "...then everything we went through goes right down the drain."
   },
   {
    "id": "s0098:0044e",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ついに　ここまで来たのね",
-   "en": ""
+   "en": "We've finally made it this far. It feels like it took such a long time..."
   },
   {
    "id": "s0098:00588",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "時間ねぇ……",
-   "en": ""
+   "en": "Time, huh... Well, way too much has happened along the way."
   },
   {
    "id": "s0098:00610",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どれぐらい　時間が経ったかなんて",
-   "en": ""
+   "en": "I've lost track of how long it's been."
   },
   {
    "id": "s0098:00678",
@@ -192,14 +192,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それも　そうね",
-   "en": ""
+   "en": "I guess you're right."
   },
   {
    "id": "s0098:006ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに",
-   "en": ""
+   "en": "Besides, it's too soon to get all sentimental."
   },
   {
    "id": "s0098:006f6",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城を取り戻さなくちゃ",
-   "en": ""
+   "en": "If we don't take back the Demon Lord's Castle, everything we went through goes right down the drain."
   },
   {
    "id": "s0098:00738",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして　ジーナローズ様を",
-   "en": ""
+   "en": "And then we revive Jenarose-sama and get our power back. That's what we're here for."
   },
   {
    "id": "s0098:00900",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうすれば……",
-   "en": ""
+   "en": "Once that's done... I'll have the strength I need to protect Angela."
   },
   {
    "id": "s0098:00956",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……パージュ様",
-   "en": ""
+   "en": "...Parge-sama. But if that happens, you won't be able to..."
   },
   {
    "id": "s0098:009de",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なに辛気くさい顔してるんだい？",
-   "en": ""
+   "en": "What's that gloomy face for, eh? I'll be all right."
   },
   {
    "id": "s0098:00a66",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラを　守れるのなら",
-   "en": ""
+   "en": "As long as I can protect Angela, I don't mind if I can't hold her in these arms anymore."
   },
   {
    "id": "s0098:00aa4",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたたちの　仲間になった時から",
-   "en": ""
+   "en": "I made my peace with that the day I joined up with you lot. All right, love?"
   },
   {
    "id": "s0098:00afe",
@@ -346,14 +346,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0098:00bb6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とにかく　この戦いは",
-   "en": ""
+   "en": "Anyway, this is one battle we can't afford to lose. Put some spirit into it!"
   },
   {
    "id": "s0098:00bd0",
@@ -374,14 +374,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　そうだな！",
-   "en": ""
+   "en": "Yeah, you're right!"
   },
   {
    "id": "s0098:00cba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ところでギル",
-   "en": ""
+   "en": "By the way, Gil, about how things stand at the Demon Lord's Castle..."
   },
   {
    "id": "s0098:00ccc",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほどよく",
-   "en": ""
+   "en": "It's just about ripe for the picking."
   },
   {
    "id": "s0098:00d40",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちが　あちこちで暴れたから",
-   "en": ""
+   "en": "We went wild all over the place, so they got swamped with calls for reinforcements from every corner."
   },
   {
    "id": "s0098:00d84",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おかげで　魔王城の警備に",
-   "en": ""
+   "en": "Thanks to that, the troops guarding the Demon Lord's Castle are scattered all over."
   },
   {
    "id": "s0098:00dd6",
@@ -451,14 +451,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今は　相当手薄だ",
-   "en": ""
+   "en": "Right now, it's pretty thinly defended."
   },
   {
    "id": "s0098:00e20",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とはいえ　人間どもは",
-   "en": ""
+   "en": "Then again, if there's one thing humans have got, it's numbers."
   },
   {
    "id": "s0098:00e3a",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "手薄になったとはいっても",
-   "en": ""
+   "en": "Thin or not, we can't go letting our guard down."
   },
   {
    "id": "s0098:00e6e",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それもこれも　ジーナローズを",
-   "en": ""
+   "en": "And all of it was groundwork for reviving Jenarose, I take it."
   },
   {
    "id": "s0098:00ef4",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズが復活すれば",
-   "en": ""
+   "en": "If Jenarose is revived, she can settle the chaos in the Demon World and gather our forces as well."
   },
   {
    "id": "s0098:00f44",
@@ -528,14 +528,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その通りです　フォレスター様",
-   "en": ""
+   "en": "Exactly right, Forester-sama."
   },
   {
    "id": "s0098:0100a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こう魔界が　混乱していては",
-   "en": ""
+   "en": "With the Demon World in such chaos, I cannot do my research in peace either. I shall cooperate."
   },
   {
    "id": "s0098:0102a",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "本当は　このような",
-   "en": ""
+   "en": "Though in truth, I would rather not waste my time and effort on this sort of thing."
   },
   {
    "id": "s0098:01082",
@@ -577,7 +577,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そういわないでくれよ　フォレスター",
-   "en": ""
+   "en": "Don't be like that, Forester. We need that brain of yours."
   },
   {
    "id": "s0098:0112a",
@@ -591,7 +591,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ところでギル",
-   "en": ""
+   "en": "By the way, Gil, about how things stand at the Demon Lord's Castle..."
   },
   {
    "id": "s0098:011a8",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほどよく",
-   "en": ""
+   "en": "It's just about ripe for the picking."
   },
   {
    "id": "s0098:0121c",
@@ -619,7 +619,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城の警備に当たってた軍は",
-   "en": ""
+   "en": "The troops guarding the Demon Lord's Castle are scattered all over. Right now, it's pretty thinly defended."
   },
   {
    "id": "s0098:0125c",
@@ -640,7 +640,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "特に　人間軍の駐屯地を",
-   "en": ""
+   "en": "Looks like hitting the Human Army's encampment paid off big time."
   },
   {
    "id": "s0098:012aa",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あれで",
-   "en": ""
+   "en": "That put a real scare into 'em. They've sent most of their forces over that way."
   },
   {
    "id": "s0098:012dc",
@@ -675,7 +675,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とはいえ　人間どもは",
-   "en": ""
+   "en": "Then again, if there's one thing humans have got, it's numbers."
   },
   {
    "id": "s0098:0133e",
@@ -689,7 +689,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "手薄になったとはいっても",
-   "en": ""
+   "en": "Thin or not, we can't go letting our guard down."
   },
   {
    "id": "s0098:01372",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとは　こっちの戦力か……",
-   "en": ""
+   "en": "That just leaves our own forces... Is everyone ready?"
   },
   {
    "id": "s0098:013f6",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ねぇ　①",
-   "en": ""
+   "en": "Hey, ①! Quit standing around talking and let's go fight already!"
   },
   {
    "id": "s0098:01478",
@@ -738,7 +738,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やるなら　早くしろ",
-   "en": ""
+   "en": "If you mean to do it, do it quickly. I will not stand for any delay to my research."
   },
   {
    "id": "s0098:0153e",
@@ -759,7 +759,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここで　あれこれ心配したって",
-   "en": ""
+   "en": "Fretting about this and that here won't get us anywhere."
   },
   {
    "id": "s0098:01608",
@@ -773,7 +773,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "覚悟は　決まってんだろ？",
-   "en": ""
+   "en": "You've made up your minds, haven't you? Then all that's left is to do it!"
   },
   {
    "id": "s0098:01642",
@@ -787,7 +787,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……魔王城か",
-   "en": ""
+   "en": "...The Demon Lord's Castle. I never thought the day would come when I would set foot here again..."
   },
   {
    "id": "s0098:016e0",
@@ -808,7 +808,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうした　おっさん？",
-   "en": ""
+   "en": "What's up, old man? That's one heavy look you've got on your face."
   },
   {
    "id": "s0098:01778",
@@ -822,7 +822,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なに　運命というのは",
-   "en": ""
+   "en": "It is nothing. I was only thinking how ironic fate can be."
   },
   {
    "id": "s0098:017cc",
@@ -843,7 +843,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえとこうして　共に並び",
-   "en": ""
+   "en": "That I should stand side by side with you like this, to attack the Demon Lord's Castle..."
   },
   {
    "id": "s0098:0181c",
@@ -857,14 +857,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……？",
-   "en": ""
+   "en": "...?"
   },
   {
    "id": "s0098:018e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "相変わらず　いってることが",
-   "en": ""
+   "en": "Same as ever, I got no idea what you're talking about."
   },
   {
    "id": "s0098:01906",
@@ -878,7 +878,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいじょうぶよ　①",
-   "en": ""
+   "en": "It'll be all right, ①. This is the day we've all been fighting for."
   },
   {
    "id": "s0098:0198e",
@@ -899,7 +899,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そーそー　ここまで来ちまったんだ",
-   "en": ""
+   "en": "Yep, yep. We've come this far. All that's left is to do it!"
   },
   {
    "id": "s0098:01a28",
@@ -913,14 +913,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　そうだな",
-   "en": ""
+   "en": "Yeah, good point."
   },
   {
    "id": "s0098:01aca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それで　ギル",
-   "en": ""
+   "en": "So, Gil, what's the plan for getting in?"
   },
   {
    "id": "s0098:01adc",
@@ -934,7 +934,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そりゃあ　正面突破あるのみよ！",
-   "en": ""
+   "en": "A frontal assault, of course! If they're short on men, we just force our way through!"
   },
   {
    "id": "s0098:01b3e",
@@ -955,14 +955,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0098:01ba6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……どうしたの　ギル？",
-   "en": ""
+   "en": "...What's wrong, Gil? Aren't you going to hit me with \"What are you, an idiot?\""
   },
   {
    "id": "s0098:01bc2",
@@ -983,7 +983,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレも　ヴィディアの意見に",
-   "en": ""
+   "en": "I'm with Vidia on this one. Let's go with a frontal assault."
   },
   {
    "id": "s0098:01c62",
@@ -997,7 +997,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……めずらしいわね",
-   "en": ""
+   "en": "...That's rare. Gil, picking a frontal assault?"
   },
   {
    "id": "s0098:01cd6",
@@ -1011,7 +1011,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディアよ",
-   "en": ""
+   "en": "Vidia, what is the Demon Lord's Castle? It's our home base, ain't it?"
   },
   {
    "id": "s0098:01d44",
@@ -1032,7 +1032,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちの城に入るのに",
-   "en": ""
+   "en": "It's our own castle. Who do we gotta be shy about when we walk in?"
   },
   {
    "id": "s0098:01dc2",
@@ -1046,7 +1046,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "城の主が戻ってきたんだ",
-   "en": ""
+   "en": "The masters of the castle are back. Let's go in through the front with our heads held high!"
   },
   {
    "id": "s0098:01e04",
@@ -1060,21 +1060,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル……　うん！",
-   "en": ""
+   "en": "Gil... Yeah!"
   },
   {
    "id": "s0098:01ec2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "決まりだな！",
-   "en": ""
+   "en": "Then it's settled!"
   },
   {
    "id": "s0098:01f0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それじゃ　①",
-   "en": ""
+   "en": "All right, ①, give everyone the order!"
   },
   {
    "id": "s0098:01f20",
@@ -1088,14 +1088,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ！",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "s0098:01fa2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "目指すは　魔王城！",
-   "en": ""
+   "en": "To the Demon Lord's Castle! We're breaking straight through the main gate!! Everyone, follow me!!"
   },
   {
    "id": "s0098:01fba",
@@ -1116,7 +1116,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待っててくれ　姉さん",
-   "en": ""
+   "en": "Wait for me, Sister. I'm coming... I'm coming for you now!"
   },
   {
    "id": "s0098:0208c",
@@ -1130,21 +1130,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0098:032e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0098:0331e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0098:0333c",
@@ -1158,28 +1158,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0098:03374",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0098:033b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0098:033fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0098:03408",
@@ -1200,7 +1200,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0098:03446",
@@ -1221,7 +1221,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0098:03600",
@@ -1242,7 +1242,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0098:03644",
@@ -1256,35 +1256,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0098:03690",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0098:036ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0098:037b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0098:03802",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0098:03816",
@@ -1298,21 +1298,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0098:03892",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0098:038ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0098:038dc",

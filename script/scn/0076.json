@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔に魂を売った男……",
-   "en": ""
+   "en": "The man who sold his soul to the demons... A fitting name for what I am now."
   },
   {
    "id": "s0076:00152",
@@ -24,21 +24,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ランガー？",
-   "en": ""
+   "en": "...Langer?"
   },
   {
    "id": "s0076:00202",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえは……",
-   "en": ""
+   "en": "You are..."
   },
   {
    "id": "s0076:0023a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたのさ　こんなところで",
-   "en": ""
+   "en": "What are you doing out here, eh? Can't you sleep?"
   },
   {
    "id": "s0076:0025c",
@@ -52,14 +52,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0076:002f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃあさ　あたしと",
-   "en": ""
+   "en": "Then how about you and me have a bit of fun, just the two of us?"
   },
   {
    "id": "s0076:0030a",
@@ -73,14 +73,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いいこと……？",
-   "en": ""
+   "en": "A bit of fun...?"
   },
   {
    "id": "s0076:0039e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう　①たちには",
-   "en": ""
+   "en": "That's right. And not a word to ① and the rest, eh?"
   },
   {
    "id": "s0076:003b4",
@@ -94,14 +94,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0076:004fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ひさしぶりだよ",
-   "en": ""
+   "en": "It's been ages since I opened one of these."
   },
   {
    "id": "s0076:0050e",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえたち悪魔は",
-   "en": ""
+   "en": "I thought you demons had no need to eat or drink."
   },
   {
    "id": "s0076:0057c",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これは別！",
-   "en": ""
+   "en": "This is different! This is purely for pleasure, you see."
   },
   {
    "id": "s0076:005e6",
@@ -157,21 +157,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0076:0066a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それじゃ　かんぱ～い！",
-   "en": ""
+   "en": "Right then, cheers!"
   },
   {
    "id": "s0076:006ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ん～　おいしい！",
-   "en": ""
+   "en": "Mmm, that's good! Nothing beats a drop of this before bed!"
   },
   {
    "id": "s0076:006d0",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なぜ　私を誘った？",
-   "en": ""
+   "en": "...Why did you invite me? You must have others to drink with."
   },
   {
    "id": "s0076:00742",
@@ -206,21 +206,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あら　あたしじゃ　ご不満？",
-   "en": ""
+   "en": "Oh? Am I not good enough for you?"
   },
   {
    "id": "s0076:007e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0076:0082e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "冗談よ",
-   "en": ""
+   "en": "Just teasing, love. There's something I want to ask you."
   },
   {
    "id": "s0076:0083a",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なんで",
-   "en": ""
+   "en": "...Why are you so set on killing angels?"
   },
   {
    "id": "s0076:00874",
@@ -248,21 +248,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえには　関係ない",
-   "en": ""
+   "en": "...That is no concern of yours."
   },
   {
    "id": "s0076:00902",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そういうと思った",
-   "en": ""
+   "en": "I thought you'd say that."
   },
   {
    "id": "s0076:0091c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でもダメよ　あんたは",
-   "en": ""
+   "en": "But it's no use. You're going to tell me, like it or not."
   },
   {
    "id": "s0076:00936",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "実は　これ飲むとね",
-   "en": ""
+   "en": "Truth is, once you drink this, you get drunk and want to tell people everything."
   },
   {
    "id": "s0076:00992",
@@ -297,14 +297,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0076:00a4e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに　聞いたあたしのほうも",
-   "en": ""
+   "en": "And me, the one who hears it, I'll be drunk, too. Come tomorrow, I won't remember a single thing."
   },
   {
    "id": "s0076:00a70",
@@ -325,21 +325,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ね　これなら　話せるだろ？",
-   "en": ""
+   "en": "There. Now you can talk, can't you?"
   },
   {
    "id": "s0076:00b02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……かなわないな　おまえには",
-   "en": ""
+   "en": "...I am no match for you."
   },
   {
    "id": "s0076:010ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私には　娘がひとりいた",
-   "en": ""
+   "en": "I had a daughter. A lively girl, always laughing, always crying..."
   },
   {
    "id": "s0076:01106",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "娘と妻と　３人で",
-   "en": ""
+   "en": "The three of us, my daughter, my wife and I, lived a quiet life. We were... very happy."
   },
   {
    "id": "s0076:0114c",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やつが現れる",
-   "en": ""
+   "en": "...Until the day he appeared."
   },
   {
    "id": "s0076:01198",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ある時　娘と遊んでいると",
-   "en": ""
+   "en": "One day, as I played with my daughter, there was a sudden light before my eyes, and an angel appeared."
   },
   {
    "id": "s0076:011f0",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "４枚の羽を持ち",
-   "en": ""
+   "en": "He had four wings and a majestic bearing. He was an angel among angels."
   },
   {
    "id": "s0076:01786",
@@ -437,14 +437,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "４枚の羽って　まさか……",
-   "en": ""
+   "en": "Four wings? You don't mean..."
   },
   {
    "id": "s0076:01802",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう　大天使長メルディエズだ",
-   "en": ""
+   "en": "Yes. Chief Archangel Meldiez. He had come to grant us a revelation from God. I knelt on the spot."
   },
   {
    "id": "s0076:01824",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが……　娘は",
-   "en": ""
+   "en": "But... my daughter walked up to Meldiez..."
   },
   {
    "id": "s0076:0188a",
@@ -479,14 +479,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その羽に……　触った",
-   "en": ""
+   "en": "...and touched... his wing."
   },
   {
    "id": "s0076:01912",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パパ　すごいよ！",
-   "en": ""
+   "en": "Papa, look! The angel's wings are sooo fluffy!!"
   },
   {
    "id": "s0076:01928",
@@ -507,21 +507,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0076:019e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "た　大変　申し訳ありません！",
-   "en": ""
+   "en": "P-Please, accept my deepest apologies!"
   },
   {
    "id": "s0076:01a08",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにも知らぬ",
-   "en": ""
+   "en": "She is only a small child who knows no better! I beg you to forgive her rudeness!"
   },
   {
    "id": "s0076:01a1a",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神の御使いたる天使の羽に",
-   "en": ""
+   "en": "That a mere human should touch the wing of an angel, a messenger of God..."
   },
   {
    "id": "s0076:01a98",
@@ -556,14 +556,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その不敬　死をもって償うがいい",
-   "en": ""
+   "en": "Atone for that insolence with death."
   },
   {
    "id": "s0076:01b1a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お　お待ちください！",
-   "en": ""
+   "en": "P-Please, wait! This child knows nothing! I beg you, I beg you, have mercy!!"
   },
   {
    "id": "s0076:01b34",
@@ -584,7 +584,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "かばいだてするか",
-   "en": ""
+   "en": "You would shield her? In that case..."
   },
   {
    "id": "s0076:01bb4",
@@ -598,7 +598,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにが起きたのか　わからなかった",
-   "en": ""
+   "en": "I did not know what had happened. For an instant, all went white. The next, my body had fallen."
   },
   {
    "id": "s0076:01ec8",
@@ -619,7 +619,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もうろうとする意識の中",
-   "en": ""
+   "en": "As my mind grew dim, I heard my daughter's cries from far away."
   },
   {
    "id": "s0076:01f2e",
@@ -633,7 +633,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パパァ！　パパァ{ext1}",
-   "en": ""
+   "en": "Papa! Papa!! Open your eyes, Papa!"
   },
   {
    "id": "s0076:01ff2",
@@ -647,7 +647,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえは　天使様じゃない！",
-   "en": ""
+   "en": "...You're no angel! You're being mean to my papa! You're just a fake angel!!"
   },
   {
    "id": "s0076:02046",
@@ -668,7 +668,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...! You talking ape!! Begone from my sight!!"
   },
   {
    "id": "s0076:020fa",
@@ -689,7 +689,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それから先のことは",
-   "en": ""
+   "en": "I do not remember well what came after."
   },
   {
    "id": "s0076:025ea",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「このまま死を選ぶか　生きて",
-   "en": ""
+   "en": "\"Will you choose death here and now, or will you live and take revenge on the angels? Choose one.\""
   },
   {
    "id": "s0076:02626",
@@ -724,14 +724,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "誰かにいわれた",
-   "en": ""
+   "en": "Those words were spoken to me by someone."
   },
   {
    "id": "s0076:02678",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は　迷わず選んだ",
-   "en": ""
+   "en": "I chose without hesitation. I chose to live."
   },
   {
    "id": "s0076:02690",
@@ -745,14 +745,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "生きて　復讐を遂げる道を……",
-   "en": ""
+   "en": "To live, and to have my revenge..."
   },
   {
    "id": "s0076:02732",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ようやく　わかったよ",
-   "en": ""
+   "en": "...Now I finally see why you've been on my mind."
   },
   {
    "id": "s0076:02750",
@@ -773,21 +773,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……？",
-   "en": ""
+   "en": "...?"
   },
   {
    "id": "s0076:027ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "似てるんだね　あたしたちは…",
-   "en": ""
+   "en": "We're alike, you and me..."
   },
   {
    "id": "s0076:02810",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すべてを失った　あんたと",
-   "en": ""
+   "en": "You, who lost everything, and me, who can't have anything..."
   },
   {
    "id": "s0076:0282e",
@@ -808,7 +808,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえには",
-   "en": ""
+   "en": "You have Angela, do you not?"
   },
   {
    "id": "s0076:0288e",
@@ -822,7 +822,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様が　復活されて",
-   "en": ""
+   "en": "Once Jenarose-sama is revived and my power comes back, I won't be able to hug her any more."
   },
   {
    "id": "s0076:02904",
@@ -843,7 +843,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "抱きしめたら",
-   "en": ""
+   "en": "If I did, my \"Squeeze\" would take her life, you see."
   },
   {
    "id": "s0076:02956",
@@ -864,7 +864,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "………",
-   "en": ""
+   "en": "... ...I am sorry."
   },
   {
    "id": "s0076:029da",
@@ -878,7 +878,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あやまることない",
-   "en": ""
+   "en": "No need to apologize. It's only the truth."
   },
   {
    "id": "s0076:02a3c",
@@ -892,7 +892,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに　あたしのほうこそ",
-   "en": ""
+   "en": "Besides, I'm the one who made you remember something painful."
   },
   {
    "id": "s0076:02a7e",
@@ -913,7 +913,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえのせいではない",
-   "en": ""
+   "en": "It is not your fault. It is the fault of this drink."
   },
   {
    "id": "s0076:02b04",
@@ -927,14 +927,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうだね　こいつのせいだ",
-   "en": ""
+   "en": "...Right you are. This stuff's to blame."
   },
   {
    "id": "s0076:02b7c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃ　この憎らしいやつを",
-   "en": ""
+   "en": "Then what do you say we drink the hateful thing dry?"
   },
   {
    "id": "s0076:02b9a",
@@ -948,21 +948,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0076:03f36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0076:03f6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0076:03f8c",
@@ -976,28 +976,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0076:03fc4",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0076:04002",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0076:0404e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0076:04058",
@@ -1018,7 +1018,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0076:04096",
@@ -1039,7 +1039,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0076:04250",
@@ -1060,7 +1060,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0076:04294",
@@ -1074,35 +1074,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0076:042e0",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0076:0433e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0076:04402",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0076:04452",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0076:04466",
@@ -1116,21 +1116,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0076:044e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0076:0451e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0076:0452c",

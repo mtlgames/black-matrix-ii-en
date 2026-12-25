@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "んーっ！　いい風！",
-   "en": ""
+   "en": "Mmm! What a nice breeze! Coming here always makes me feel so calm."
   },
   {
    "id": "s0214:00126",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな……",
-   "en": ""
+   "en": "Yeah... I could stay like this forever."
   },
   {
    "id": "s0214:001b0",
@@ -52,14 +52,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ホント……",
-   "en": ""
+   "en": "Me, too..."
   },
   {
    "id": "s0214:0024e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ　でも",
-   "en": ""
+   "en": "Oh, but if I stay in the wind too long, I'll have an awful time doing my hair later."
   },
   {
    "id": "s0214:0025c",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これだけ長いと",
-   "en": ""
+   "en": "When it's this long, looking after it is actually quite a chore, you know."
   },
   {
    "id": "s0214:002b4",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも……",
-   "en": ""
+   "en": "But... your hair's really pretty, Vidia."
   },
   {
    "id": "s0214:00314",
@@ -122,14 +122,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s0214:003be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　キレイだなって……",
-   "en": ""
+   "en": "No, I just meant it's pretty... Did I, uh, say something wrong?"
   },
   {
    "id": "s0214:003dc",
@@ -150,14 +150,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "う　ううん　そうじゃないの",
-   "en": ""
+   "en": "N-No, it's not that."
   },
   {
    "id": "s0214:0048e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ……",
-   "en": ""
+   "en": "It's just... my hair's only an imitation."
   },
   {
    "id": "s0214:0049c",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様の……",
-   "en": ""
+   "en": "An imitation... of Jenarose-sama's."
   },
   {
    "id": "s0214:00504",
@@ -192,14 +192,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズの……？",
-   "en": ""
+   "en": "Of Jenarose's...?"
   },
   {
    "id": "s0214:0057e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様の髪は",
-   "en": ""
+   "en": "Jenarose-sama's hair was truly beautiful."
   },
   {
    "id": "s0214:00598",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたは　いっつもその髪を",
-   "en": ""
+   "en": "You were always following it with your eyes. ...Do you remember?"
   },
   {
    "id": "s0214:005d6",
@@ -234,21 +234,21 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "そう……なのか？",
-   "en": ""
+   "en": "Did I... really?"
   },
   {
    "id": "s0214:00630",
    "op": "09/19",
    "kind": "choice",
    "jp": "そういえば……そうだったな",
-   "en": ""
+   "en": "Come to think of it... I did."
   },
   {
    "id": "s0214:0069e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう……なのか？",
-   "en": ""
+   "en": "Did I... really? I don't remember it all that well..."
   },
   {
    "id": "s0214:006b4",
@@ -262,14 +262,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうだったのよ",
-   "en": ""
+   "en": "...You did."
   },
   {
    "id": "s0214:00716",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　あたしもマネして",
-   "en": ""
+   "en": "So I copied her, and tried growing mine out."
   },
   {
    "id": "s0214:00734",
@@ -283,7 +283,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ちょっとは",
-   "en": ""
+   "en": "...I thought maybe you'd look at me a little, too."
   },
   {
    "id": "s0214:00764",
@@ -297,21 +297,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でもね……　ダメだった",
-   "en": ""
+   "en": "But, you know... it didn't work."
   },
   {
    "id": "s0214:007c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア……",
-   "en": ""
+   "en": "Vidia..."
   },
   {
    "id": "s0214:0080e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あははっ！　しょうがないよね！",
-   "en": ""
+   "en": "Ahaha! Well, what did I expect! With a messy mop like mine, it's not pretty even when it's long."
   },
   {
    "id": "s0214:00832",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そろそろ切ろうかなって",
-   "en": ""
+   "en": "I've been thinking it's about time I cut it. It gets in the way when I'm fighting, too..."
   },
   {
    "id": "s0214:00890",
@@ -346,28 +346,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0214:00922",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……切るなよ",
-   "en": ""
+   "en": "...Don't cut it."
   },
   {
    "id": "s0214:00986",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s0214:009ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれは　キレイだと思うよ",
-   "en": ""
+   "en": "I think it's pretty. Your hair, Vidia."
   },
   {
    "id": "s0214:009ec",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すっごく似合ってるし",
-   "en": ""
+   "en": "It really suits you, and... well... I think it'd be a shame to cut it."
   },
   {
    "id": "s0214:00a1e",
@@ -402,21 +402,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0214:00aaa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ありがと",
-   "en": ""
+   "en": "...Thanks."
   },
   {
    "id": "s0214:00ae6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん　決めた！",
-   "en": ""
+   "en": "Okay, I've made up my mind! I'm not cutting it after all! I'm keeping it like this forever and ever!"
   },
   {
    "id": "s0214:00afa",
@@ -437,49 +437,49 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　そうしろよ",
-   "en": ""
+   "en": "Yeah, you do that."
   },
   {
    "id": "s0214:00bfa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そういえば　そうだったな",
-   "en": ""
+   "en": "...Come to think of it, I did."
   },
   {
    "id": "s0214:00c42",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0214:00c8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここにも　よくみんなで来て……",
-   "en": ""
+   "en": "We all used to come here a lot, too..."
   },
   {
    "id": "s0214:00d7a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いい風ね",
-   "en": ""
+   "en": "...What a lovely breeze."
   },
   {
    "id": "s0214:00db6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なに　①？",
-   "en": ""
+   "en": "...What is it, ①?"
   },
   {
    "id": "s0214:00dce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……また　髪を見ていたの？",
-   "en": ""
+   "en": "...Were you looking at my hair again? Do you find it so very interesting?"
   },
   {
    "id": "s0214:00dee",
@@ -500,14 +500,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……さわってみる？",
-   "en": ""
+   "en": "...Would you like to touch it?"
   },
   {
    "id": "s0214:00e5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なにを　怒ってるの？",
-   "en": ""
+   "en": "...Why are you cross with me? What a funny one you are, ①..."
   },
   {
    "id": "s0214:00e78",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう……おれは",
-   "en": ""
+   "en": "That's right... I... ...Jenarose, I..."
   },
   {
    "id": "s0214:00f8a",
@@ -535,28 +535,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0214:021f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0214:02226",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0214:0225e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0214:0227c",
@@ -570,28 +570,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0214:022b4",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0214:022f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0214:0233e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0214:02348",
@@ -612,7 +612,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0214:02386",
@@ -633,7 +633,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0214:02540",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0214:02584",
@@ -668,35 +668,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0214:025d0",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0214:0262e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0214:026f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0214:02742",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0214:02756",
@@ -710,21 +710,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0214:027d2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0214:0280e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0214:0281c",

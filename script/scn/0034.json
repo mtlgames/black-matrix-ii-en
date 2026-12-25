@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ウワサには　聞いてたけど",
-   "en": ""
+   "en": "I'd heard the rumors, but it's true... The closer we get to Parge-sama's castle, the fewer trees there are..."
   },
   {
    "id": "s0034:00134",
@@ -31,14 +31,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの方の能力ゆえ　か……",
-   "en": ""
+   "en": "On account of that power of hers, huh..."
   },
   {
    "id": "s0034:00206",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかし　ここまで影響が出るとは",
-   "en": ""
+   "en": "Still, for it to reach all the way out here... I dunno if that's impressive or just plain scary."
   },
   {
    "id": "s0034:0022a",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュの能力と",
-   "en": ""
+   "en": "What does Parge's power have to do with these trees?"
   },
   {
    "id": "s0034:002b4",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁそっか",
-   "en": ""
+   "en": "Oh, right. You've forgotten all about her, haven't you..."
   },
   {
    "id": "s0034:00326",
@@ -94,14 +94,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…じゃあ　ひとつ問題だ",
-   "en": ""
+   "en": "...Okay, pop quiz."
   },
   {
    "id": "s0034:0038a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様の城はな",
-   "en": ""
+   "en": "Parge-sama's castle is one of the most solid fortresses in the whole Demon World."
   },
   {
    "id": "s0034:003a2",
@@ -122,14 +122,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…なぜだか　わかるか？",
-   "en": ""
+   "en": "...Know why?"
   },
   {
    "id": "s0034:00416",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "城を堅牢にするのは",
-   "en": ""
+   "en": "You build a castle solid to keep enemies out..."
   },
   {
    "id": "s0034:0042e",
@@ -143,14 +143,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "普通はな",
-   "en": ""
+   "en": "Normally, yeah."
   },
   {
    "id": "s0034:0047c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　パージュ様には",
-   "en": ""
+   "en": "But \"normally\" doesn't work with Parge-sama..."
   },
   {
    "id": "s0034:00496",
@@ -164,14 +164,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "正解は…",
-   "en": ""
+   "en": "The right answer is..."
   },
   {
    "id": "s0034:004c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様の力を",
-   "en": ""
+   "en": "to keep Parge-sama's power from leaking out."
   },
   {
    "id": "s0034:004dc",
@@ -192,14 +192,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "？？？？",
-   "en": ""
+   "en": "????"
   },
   {
    "id": "s0034:00572",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ようは　力を漏らさない為の",
-   "en": ""
+   "en": "Basically, it's one great big box to hold her power in."
   },
   {
    "id": "s0034:00592",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それでも　わずかに漏れちまう",
-   "en": ""
+   "en": "Even so, a little bit leaks out. And what you get..."
   },
   {
    "id": "s0034:005ce",
@@ -227,21 +227,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この　枯れた木なんだよ",
-   "en": ""
+   "en": "is dead trees like these."
   },
   {
    "id": "s0034:00626",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……パージュの力って……",
-   "en": ""
+   "en": "...What is this power of Parge's...?"
   },
   {
    "id": "s0034:00692",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "近づくものすべての",
-   "en": ""
+   "en": "It's called \"Squeeze\". It wrings the life out of everything that comes near her."
   },
   {
    "id": "s0034:006aa",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その力は　草木だけじゃない",
-   "en": ""
+   "en": "And not only plants. It affects every living thing."
   },
   {
    "id": "s0034:006f6",
@@ -269,14 +269,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……もちろん　あたしたちにも……",
-   "en": ""
+   "en": "...Including us, of course..."
   },
   {
    "id": "s0034:0078e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うかつに近よれば　あっという間に",
-   "en": ""
+   "en": "Get too close without thinking, and before you know it you're wrung dry, just like this tree."
   },
   {
    "id": "s0034:007b4",
@@ -297,14 +297,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0034:0086a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ほら　見えてきたわよ",
-   "en": ""
+   "en": "...Look, there it is. That's Parge-sama's..."
   },
   {
    "id": "s0034:00888",
@@ -318,28 +318,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この声は……",
-   "en": ""
+   "en": "Those voices..."
   },
   {
    "id": "s0034:0092c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍！！！",
-   "en": ""
+   "en": "The Human Army!!!"
   },
   {
    "id": "s0034:0097e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "急ぎましょう！！　①！！",
-   "en": ""
+   "en": "We have to hurry, ①!!"
   },
   {
    "id": "s0034:00cea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちぃっ！　あいつら",
-   "en": ""
+   "en": "Tch! They're already in the courtyard!"
   },
   {
    "id": "s0034:00d02",
@@ -353,14 +353,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル！　あれ！！！",
-   "en": ""
+   "en": "Gil! Look!!!"
   },
   {
    "id": "s0034:00dbe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これより　城内に攻めこむ！",
-   "en": ""
+   "en": "We now storm the castle! Squads one through three, take the front! Squad four, circle around the back!"
   },
   {
    "id": "s0034:00dde",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつら　城に乗りこむ気よ！",
-   "en": ""
+   "en": "They're going to force their way in! If they break down the gate, and then \"Squeeze\" goes off..."
   },
   {
    "id": "s0034:00e88",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　オレたちも　やばい！！",
-   "en": ""
+   "en": "Yeah, then we're in deep trouble, too!! No time to dither, ①!?"
   },
   {
    "id": "s0034:00f34",
@@ -423,28 +423,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "敵を追い払おう！",
-   "en": ""
+   "en": "Let's drive the enemy off!"
   },
   {
    "id": "s0034:00f84",
    "op": "09/19",
    "kind": "choice",
    "jp": "敵より先に　本城にたどり着こう！",
-   "en": ""
+   "en": "Let's reach the keep before they do!"
   },
   {
    "id": "s0034:00fb0",
    "op": "09/19",
    "kind": "choice",
    "jp": "敵を混乱させ　スキをつこう！",
-   "en": ""
+   "en": "Let's throw them into confusion!"
   },
   {
    "id": "s0034:01016",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "突撃あるのみってわけね！",
-   "en": ""
+   "en": "So it's a head-on charge or nothing! Got it!"
   },
   {
    "id": "s0034:01034",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確かに　城にたどりついたほうが",
-   "en": ""
+   "en": "True, it might be easier to defend once we're at the castle..."
   },
   {
    "id": "s0034:01146",
@@ -472,14 +472,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よし　やってやるぜ！！",
-   "en": ""
+   "en": "All right, let's do this!!"
   },
   {
    "id": "s0034:01262",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "混乱させるとなると…",
-   "en": ""
+   "en": "If we want 'em confused... we go for the commander."
   },
   {
    "id": "s0034:0127c",
@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "指揮系統が　なくなっちまえば",
-   "en": ""
+   "en": "With nobody giving orders, they'll be nothing but a disorderly mob."
   },
   {
    "id": "s0034:012b6",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よし　狙いは　やつらの指揮官だ！",
-   "en": ""
+   "en": "All right, their commander's our target! Let's hit 'em hard and fast!!"
   },
   {
    "id": "s0034:012fe",
@@ -521,21 +521,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0034:02572",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0034:025aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0034:025c8",
@@ -549,28 +549,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0034:02600",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0034:0263e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0034:0268a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0034:02694",
@@ -591,7 +591,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0034:026d2",
@@ -612,7 +612,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0034:0288c",
@@ -633,7 +633,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0034:028d0",
@@ -647,35 +647,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0034:0291c",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0034:0297a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0034:02a3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0034:02a8e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0034:02aa2",
@@ -689,21 +689,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0034:02b1e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0034:02b5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0034:02b68",

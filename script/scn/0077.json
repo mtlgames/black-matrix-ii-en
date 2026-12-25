@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "前に来た時よりも",
-   "en": ""
+   "en": "The trees are even more withered than last time we came. And on top of that..."
   },
   {
    "id": "s0077:0014c",
@@ -31,14 +31,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この　むせ返るほどの血の匂い……",
-   "en": ""
+   "en": "This stench of blood... It's enough to choke on..."
   },
   {
    "id": "s0077:001ec",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうやら　パージュ様が",
-   "en": ""
+   "en": "Looks like it's true, then. Parge-sama's still putting up a fight."
   },
   {
    "id": "s0077:00208",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　おかしいわ",
-   "en": ""
+   "en": "But that's strange. Jenarose-sama hasn't been revived yet, has she?"
   },
   {
    "id": "s0077:00280",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様のお力も",
-   "en": ""
+   "en": "So Parge-sama's power should still be gone, too."
   },
   {
    "id": "s0077:002ce",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おひとりで戦うなんて",
-   "en": ""
+   "en": "Fighting all on her own is way too reckless."
   },
   {
    "id": "s0077:0030c",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　誘いに来たんだろ？",
-   "en": ""
+   "en": "That's why we came to invite her, ain't it? To ask her to fight alongside us."
   },
   {
    "id": "s0077:00376",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……とはいえ",
-   "en": ""
+   "en": "...Though I ain't so sure we'll even get to see her."
   },
   {
    "id": "s0077:003e0",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "例の　人間の子供のことよね",
-   "en": ""
+   "en": "You mean because of that human child. Parge-sama had lost all hope back then..."
   },
   {
    "id": "s0077:0046a",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……どうやら",
-   "en": ""
+   "en": "...Looks like we don't have time for a nice, polite knock on the door."
   },
   {
    "id": "s0077:0051c",
@@ -185,14 +185,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "急ぐわよ　みんな！",
-   "en": ""
+   "en": "Let's hurry, everyone!"
   },
   {
    "id": "s0077:00902",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なんてこった",
-   "en": ""
+   "en": "...You gotta be kidding me. They've already been wiped out."
   },
   {
    "id": "s0077:00918",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな……",
-   "en": ""
+   "en": "No way... From those voices just now, there had to be quite a few humans here..."
   },
   {
    "id": "s0077:0098e",
@@ -227,14 +227,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なんの用だい　あんたたち",
-   "en": ""
+   "en": "...What do you lot want?"
   },
   {
    "id": "s0077:00a5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様{ext2}",
-   "en": ""
+   "en": "Parge-sama!? Are you all right!?"
   },
   {
    "id": "s0077:00a70",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ご無事もなにも　ピンピンしてるよ",
-   "en": ""
+   "en": "All right? I'm in fine fettle. I've squeezed so much out of these humans, I've got power to spare."
   },
   {
    "id": "s0077:00ad0",
@@ -269,14 +269,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "う　うぅ……",
-   "en": ""
+   "en": "U-Ugh..."
   },
   {
    "id": "s0077:00bae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "チッ！　しぶといね！",
-   "en": ""
+   "en": "Tch! You're a stubborn one! Then how about..."
   },
   {
    "id": "s0077:00bc8",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……が……はあっ！",
-   "en": ""
+   "en": "...Gh... haah! ...He... Help... me..."
   },
   {
    "id": "s0077:00ee2",
@@ -304,7 +304,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだい　悲鳴もあがらないのかい",
-   "en": ""
+   "en": "What, can't you even scream? How dull! Come on, come on, let me hear you squeal!"
   },
   {
    "id": "s0077:00f4c",
@@ -325,14 +325,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "………………が……あぁ……",
-   "en": ""
+   "en": "...Gh... aah..."
   },
   {
    "id": "s0077:0101a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こんなので　くたばるのかい{ext2}",
-   "en": ""
+   "en": "Dying already, from a little thing like this!? That child suffered far worse than this!!"
   },
   {
    "id": "s0077:0103c",
@@ -353,14 +353,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0077:01106",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの子の……",
-   "en": ""
+   "en": "What that child... What Angela suffered was far... far worse...!"
   },
   {
    "id": "s0077:01118",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ",
-   "en": ""
+   "en": "Parge, that's enough..."
   },
   {
    "id": "s0077:016e0",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うるさい！",
-   "en": ""
+   "en": "Shut up! Don't you tell me what to do!"
   },
   {
    "id": "s0077:01742",
@@ -409,35 +409,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0077:017ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま、魔女め！",
-   "en": ""
+   "en": "Y-You witch!"
   },
   {
    "id": "s0077:01800",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我が同胞をよくも！",
-   "en": ""
+   "en": "How dare you do this to our brothers!"
   },
   {
    "id": "s0077:0181c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仲間の仇　討ち取ってくれる！",
-   "en": ""
+   "en": "We'll avenge our comrades!"
   },
   {
    "id": "s0077:01882",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "また来たか……",
-   "en": ""
+   "en": "More of you, eh... Come on, as many as you like. I'll squeeze the whole lot of you dry!"
   },
   {
    "id": "s0077:01896",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お待ちください！",
-   "en": ""
+   "en": "Please wait! Parge-sama, you must be tired from that last battle!"
   },
   {
    "id": "s0077:01930",
@@ -479,14 +479,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここは　我々に任せて……",
-   "en": ""
+   "en": "Kindly leave this one to us..."
   },
   {
    "id": "s0077:019aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジャマするんじゃないよ！",
-   "en": ""
+   "en": "Don't get in my way! I'm the one who'll take them down! Every last one of them!!"
   },
   {
    "id": "s0077:019c8",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　死にたいヤツから",
-   "en": ""
+   "en": "Now, whoever wants to die first, come and get it! I'll give you the worst agony there is!!"
   },
   {
    "id": "s0077:01a42",
@@ -528,7 +528,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうするの　ギル{ext2}",
-   "en": ""
+   "en": "What do we do, Gil!? There's no way we can stop Parge-sama..."
   },
   {
    "id": "s0077:01ae2",
@@ -549,7 +549,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とりあえず",
-   "en": ""
+   "en": "For now, let's just cut down as many enemies as we can. Beats doing nothing, right?"
   },
   {
    "id": "s0077:01b42",
@@ -570,7 +570,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん……わかった！",
-   "en": ""
+   "en": "Yeah... Got it!"
   },
   {
    "id": "s0077:01cbc",
@@ -584,21 +584,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0077:02ede",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0077:02f16",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0077:02f34",
@@ -612,28 +612,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0077:02f6c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0077:02faa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0077:02ff6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0077:03000",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0077:0303e",
@@ -675,7 +675,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0077:031f8",
@@ -696,7 +696,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0077:0323c",
@@ -710,35 +710,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0077:03288",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0077:032e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0077:033aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0077:033fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0077:0340e",
@@ -752,21 +752,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0077:0348a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0077:034c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0077:034d4",

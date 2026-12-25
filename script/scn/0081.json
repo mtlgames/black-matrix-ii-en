@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様　おひとりで",
-   "en": ""
+   "en": "They say Parge-sama's fighting all by herself... Do you think she's okay?"
   },
   {
    "id": "s0081:0010e",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様がいない今",
-   "en": ""
+   "en": "With Jenarose-sama gone, even the mighty Quartet must've lost their power."
   },
   {
    "id": "s0081:001ac",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「スクイーズ」のお力があるとはいえ",
-   "en": ""
+   "en": "She's got her \"Squeeze\", sure, but if we don't go get her soon, even she's gonna have a rough time."
   },
   {
    "id": "s0081:00210",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様の",
-   "en": ""
+   "en": "That came from Parge-sama's castle!"
   },
   {
    "id": "s0081:002bc",
@@ -87,21 +87,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "急ぎましょう　みんな！",
-   "en": ""
+   "en": "Let's hurry, everyone!"
   },
   {
    "id": "s0081:00692",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちっ！　もう戦闘が始まってやがる！",
-   "en": ""
+   "en": "Tch! They've already started fighting!"
   },
   {
    "id": "s0081:006fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様が",
-   "en": ""
+   "en": "We have to reach Parge-sama somehow before she unleashes the power of her \"Squeeze\"..."
   },
   {
    "id": "s0081:0070c",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その「スクイーズ」ってのは",
-   "en": ""
+   "en": "Is this \"Squeeze\" thing really that bad?"
   },
   {
    "id": "s0081:007c2",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「スクイーズ」の力ってのはな",
-   "en": ""
+   "en": "The power of \"Squeeze\" is a real piece of work. It wrings the life out of everything that comes near Parge-sama."
   },
   {
    "id": "s0081:0084c",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やっかいなのは　敵味方関係なく",
-   "en": ""
+   "en": "The nasty part is, it doesn't care about friend or foe. It works on \"everything that comes near\"."
   },
   {
    "id": "s0081:008bc",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その力を　本気で発動したら",
-   "en": ""
+   "en": "If she lets it loose for real, it'll suck up every life in the area. We won't get off lightly, either!"
   },
   {
    "id": "s0081:00912",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ちょっと　みんな！",
-   "en": ""
+   "en": "...Hey, everyone! Look at that! Over there!"
   },
   {
    "id": "s0081:009c2",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだぁ？",
-   "en": ""
+   "en": "What the? Ain't that a human brat? Where'd that kid come from?"
   },
   {
    "id": "s0081:00a22",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お　おい……",
-   "en": ""
+   "en": "H-Hey... What the hell is with this kid!?"
   },
   {
    "id": "s0081:00d9c",
@@ -248,14 +248,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0081:00e36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "近寄ってくるぞ！",
-   "en": ""
+   "en": "She's coming closer! Hey, what do we do!?"
   },
   {
    "id": "s0081:00e4c",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　待て！　ワナだ！",
-   "en": ""
+   "en": "W-Wait! It's a trap! This is a trap set by the demons! Don't go near it!!"
   },
   {
    "id": "s0081:00e9c",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "近づくなって　いったって",
-   "en": ""
+   "en": "What do you mean, don't go near it? It's coming right at us!!"
   },
   {
    "id": "s0081:00f18",
@@ -304,14 +304,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0081:00fae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わ　笑った……",
-   "en": ""
+   "en": "I-It smiled... Stay away! You monster!"
   },
   {
    "id": "s0081:00fc2",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラ！",
-   "en": ""
+   "en": "Angela! What are you doing!? Run, quickly!!"
   },
   {
    "id": "s0081:01038",
@@ -346,14 +346,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "も　もうひとり出たぞぉっ！",
-   "en": ""
+   "en": "A-Another one's come out!"
   },
   {
    "id": "s0081:010fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたたち……",
-   "en": ""
+   "en": "You lot... I'll not let you lay a finger on Angela!!"
   },
   {
    "id": "s0081:01112",
@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ええい　殺せ！",
-   "en": ""
+   "en": "...Damn it, kill them! Kill the both of them!!"
   },
   {
    "id": "s0081:01182",
@@ -388,7 +388,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様　いけません！",
-   "en": ""
+   "en": "Parge-sama, you mustn't! The power of \"Squeeze\" will...!"
   },
   {
    "id": "s0081:014c4",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ちょっと待て",
-   "en": ""
+   "en": "...Hang on. Something's off here!"
   },
   {
    "id": "s0081:0153c",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうして　パージュ様の",
-   "en": ""
+   "en": "How come, with Parge-sama right there next to them, those humans are still alive and kicking!?"
   },
   {
    "id": "s0081:01574",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あたしたちと　同じなんだわ！",
-   "en": ""
+   "en": "...She's just like us! Parge-sama's power has gotten weaker, too!!"
   },
   {
    "id": "s0081:0160c",
@@ -458,14 +458,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ぐはぁっ！",
-   "en": ""
+   "en": "Gwah!"
   },
   {
    "id": "s0081:01b2e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……はぁ　はぁ……",
-   "en": ""
+   "en": "...Hah, hah... To think I'd have such a hard time with mere humans..."
   },
   {
    "id": "s0081:01b46",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "敵は　弱ってきているぞ！",
-   "en": ""
+   "en": "The enemy is weakening! Press the attack, all at once!!"
   },
   {
    "id": "s0081:01bd8",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの子供の悪魔も",
-   "en": ""
+   "en": "Kill that demon child along with her!"
   },
   {
    "id": "s0081:01c0e",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神の鉄槌を",
-   "en": ""
+   "en": "Bring God's iron hammer down upon the demons!"
   },
   {
    "id": "s0081:01c38",
@@ -528,28 +528,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やめろ……",
-   "en": ""
+   "en": "...Stop it..."
   },
   {
    "id": "s0081:01ca2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラに手を……出すなぁッ！",
-   "en": ""
+   "en": "Get your hands... off Angela!"
   },
   {
    "id": "s0081:01d0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0081:01d5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔め　覚悟しろぉっ！",
-   "en": ""
+   "en": "Prepare to die, demon! Uoooooh!!"
   },
   {
    "id": "s0081:01d7a",
@@ -563,7 +563,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラ！",
-   "en": ""
+   "en": "Angela! Run!!"
   },
   {
    "id": "s0081:01de4",
@@ -577,7 +577,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おい　ヤバいぞ　①！",
-   "en": ""
+   "en": "Hey, this is bad, ①! What do we do!?"
   },
   {
    "id": "s0081:0211c",
@@ -591,21 +591,21 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ふたりを助けろ！",
-   "en": ""
+   "en": "Save them both!"
   },
   {
    "id": "s0081:02160",
    "op": "09/19",
    "kind": "choice",
    "jp": "まだ　様子を見守ろう",
-   "en": ""
+   "en": "Let's wait and see a little longer."
   },
   {
    "id": "s0081:021be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "了解！",
-   "en": ""
+   "en": "Got it! Gil, let's draw the enemy's attention over here!"
   },
   {
    "id": "s0081:021ca",
@@ -626,7 +626,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様！",
-   "en": ""
+   "en": "Parge-sama! Vidia, the \"Killing Dust\", is here to fight at your side!!"
   },
   {
    "id": "s0081:02212",
@@ -647,7 +647,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほらほら　人間さんよ",
-   "en": ""
+   "en": "Hey, hey, humans! There are demons over here, too!"
   },
   {
    "id": "s0081:022b4",
@@ -661,14 +661,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "べ　別の悪魔が　現れたぞぉっ！",
-   "en": ""
+   "en": "M-More demons have shown up!"
   },
   {
    "id": "s0081:0231a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ええい　殺せ！",
-   "en": ""
+   "en": "Damn you, kill them! Slaughter them all!"
   },
   {
    "id": "s0081:0232e",
@@ -682,7 +682,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "逃げて　アンジェラ！",
-   "en": ""
+   "en": "Run, Angela! Hurry!!"
   },
   {
    "id": "s0081:02684",
@@ -696,28 +696,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0081:0272e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "死ねえぇぇっ！",
-   "en": ""
+   "en": "Diiiie!!"
   },
   {
    "id": "s0081:02b9a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラァァァァァッ！",
-   "en": ""
+   "en": "Angelaaaaaaa!"
   },
   {
    "id": "s0081:02bfa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……次は　貴様だ",
-   "en": ""
+   "en": "...You're next. Die, demon!"
   },
   {
    "id": "s0081:02c10",
@@ -731,7 +731,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "様子を見るのも　ここまでだな",
-   "en": ""
+   "en": "That's enough waiting and seeing. If she dies on us..."
   },
   {
    "id": "s0081:02f5c",
@@ -745,7 +745,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここまで来た意味が",
-   "en": ""
+   "en": "...there was no point in coming all this way."
   },
   {
    "id": "s0081:02f92",
@@ -759,7 +759,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まずは　敵の目を",
-   "en": ""
+   "en": "First we have to draw their attention over here!"
   },
   {
    "id": "s0081:03008",
@@ -773,7 +773,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間ども！",
-   "en": ""
+   "en": "Humans! I'll take you on!! Come and get me!"
   },
   {
    "id": "s0081:0304a",
@@ -794,14 +794,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "別の悪魔が　現れたぞぉっ！",
-   "en": ""
+   "en": "Another demon's shown up!"
   },
   {
    "id": "s0081:030ca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ええい　殺せ！",
-   "en": ""
+   "en": "Damn you, kill them! Slaughter them all!"
   },
   {
    "id": "s0081:030de",
@@ -822,21 +822,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0081:04406",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0081:0443e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0081:0445c",
@@ -850,28 +850,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0081:04494",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0081:044d2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0081:0451e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0081:04528",
@@ -892,7 +892,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0081:04566",
@@ -913,7 +913,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0081:04720",
@@ -934,7 +934,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0081:04764",
@@ -948,35 +948,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0081:047b0",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0081:0480e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0081:048d2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0081:04922",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0081:04936",
@@ -990,21 +990,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0081:049b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0081:049ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0081:049fc",

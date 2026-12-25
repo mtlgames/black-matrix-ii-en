@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いったい　ここは何なんだ？",
-   "en": ""
+   "en": "...What the heck is this place? Tents, beds, bandages... A Human Army field hospital?"
   },
   {
    "id": "s0050:0017a",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　みんなボロボロ……",
-   "en": ""
+   "en": "But it's all in tatters... It looks like some of our friends attacked it."
   },
   {
    "id": "s0050:00214",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……でも　なさそうだぜ",
-   "en": ""
+   "en": "...I dunno about that. Take a look at this body. See? Somebody patched it up."
   },
   {
    "id": "s0050:0028a",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにいってるのよ　ギル",
-   "en": ""
+   "en": "What are you talking about, Gil? If this is a field hospital, then of course they--"
   },
   {
    "id": "s0050:00316",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh? Black wings... You mean this is one of our own!?"
   },
   {
    "id": "s0050:0037a",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍の　野戦病院なら",
-   "en": ""
+   "en": "If this was a Human Army field hospital, they wouldn't be patching up demons."
   },
   {
    "id": "s0050:003f6",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使の影を追って",
-   "en": ""
+   "en": "So we chase after the shadow of an angel, and what's waiting for us?"
   },
   {
    "id": "s0050:00452",
@@ -150,28 +150,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "治療された悪魔の死体……",
-   "en": ""
+   "en": "Dead demons that somebody treated..."
   },
   {
    "id": "s0050:004be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく　なにがなにやら……",
-   "en": ""
+   "en": "Man, I can't make heads or tails of this..."
   },
   {
    "id": "s0050:0053e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そこの悪魔ども　動くな！",
-   "en": ""
+   "en": "You demons there! Do not move!"
   },
   {
    "id": "s0050:005ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍！",
-   "en": ""
+   "en": "The Human Army! And that's... the woman commander from the Demon Lord's Castle!"
   },
   {
    "id": "s0050:005c8",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様たちは{ext2}",
-   "en": ""
+   "en": "You!? ...I see. So this is your doing!"
   },
   {
    "id": "s0050:00654",
@@ -213,14 +213,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おれたちが　やっただと{ext2}",
-   "en": ""
+   "en": "...Our doing!?"
   },
   {
    "id": "s0050:00722",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "違う！　おれたちが来たときは",
-   "en": ""
+   "en": "You're wrong! It was already like this when we got here!"
   },
   {
    "id": "s0050:00744",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よせよせ",
-   "en": ""
+   "en": "Drop it. They ain't the type you can talk sense into."
   },
   {
    "id": "s0050:007b8",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やつら　悪いことは全部",
-   "en": ""
+   "en": "Anything bad happens, they wanna pin it on us. You can talk till you're blue in the face, it's no use."
   },
   {
    "id": "s0050:0081e",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "動けぬケガ人を",
-   "en": ""
+   "en": "Tormenting wounded who cannot even move, then killing them... How very like you demons!"
   },
   {
    "id": "s0050:008b6",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんなこと　いわれてるけどよ",
-   "en": ""
+   "en": "That's what the lady says. So what're you gonna do, ①?"
   },
   {
    "id": "s0050:0093c",
@@ -304,21 +304,21 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "説得してみる！",
-   "en": ""
+   "en": "I'll try to persuade her!"
   },
   {
    "id": "s0050:0097c",
    "op": "09/19",
    "kind": "choice",
    "jp": "もういい　やつらを黙らせろ！",
-   "en": ""
+   "en": "Enough. Shut them up!"
   },
   {
    "id": "s0050:00a12",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　それが妥当な選択だ",
-   "en": ""
+   "en": "Well, that's the sensible choice. Can't see us settling this one by talking."
   },
   {
    "id": "s0050:00a2e",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あの女指揮官",
-   "en": ""
+   "en": "...That woman commander is mine to kill. I failed to finish her at the Demon Lord's Castle."
   },
   {
    "id": "s0050:00ab4",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おー　女の執念ってのは恐いねぇ",
-   "en": ""
+   "en": "Ooh, a woman's grudge sure is scary. She's all yours."
   },
   {
    "id": "s0050:00b36",
@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにを　ゴチャゴチャと！",
-   "en": ""
+   "en": "What are you muttering about!? Begone, you filthy demons!"
   },
   {
    "id": "s0050:00bb0",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神聖騎士団が指揮官",
-   "en": ""
+   "en": "Commander of the Order of Holy Knights, Ridiel Wittard! Have at you!"
   },
   {
    "id": "s0050:00bfa",
@@ -416,21 +416,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0050:01e66",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0050:01e9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0050:01ebc",
@@ -444,28 +444,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0050:01ef4",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0050:01f32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0050:01f7e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0050:01f88",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0050:01fc6",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0050:02180",
@@ -528,7 +528,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0050:021c4",
@@ -542,35 +542,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0050:02210",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0050:0226e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0050:02332",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0050:02382",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0050:02396",
@@ -584,21 +584,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0050:02412",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0050:0244e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0050:0245c",

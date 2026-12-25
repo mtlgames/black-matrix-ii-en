@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おー　いるいる",
-   "en": ""
+   "en": "Ooh, there they are. It's their main camp, so those humans have really let their guard down."
   },
   {
    "id": "s0090:0013e",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "本当に　こんなことをする必要が",
-   "en": ""
+   "en": "Is it truly necessary to do something like this...?"
   },
   {
    "id": "s0090:001d6",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いったろ？",
-   "en": ""
+   "en": "I told you, didn't I? We're only going to scare them."
   },
   {
    "id": "s0090:0024e",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城を　攻めている最中に",
-   "en": ""
+   "en": "It'd be trouble if reinforcements showed up while we're attacking the Demon Lord's Castle."
   },
   {
    "id": "s0090:00294",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　足止めをして",
-   "en": ""
+   "en": "So we pin them down and make sure they don't move from here."
   },
   {
    "id": "s0090:002d6",
@@ -94,14 +94,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes..."
   },
   {
    "id": "s0090:0038a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いやなら　ついてくるのやめて",
-   "en": ""
+   "en": "If you don't like it, why don't you stop following us and go home to Heaven?"
   },
   {
    "id": "s0090:003ac",
@@ -115,14 +115,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア　いいすぎだぞ",
-   "en": ""
+   "en": "Vidia, that's going too far."
   },
   {
    "id": "s0090:00456",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ずいぶんと",
-   "en": ""
+   "en": "You're awfully quick to take the angel's side, aren't you, ①?"
   },
   {
    "id": "s0090:00466",
@@ -143,14 +143,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうじゃない　おれはただ……",
-   "en": ""
+   "en": "That's not it. I just..."
   },
   {
    "id": "s0090:0051a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はいはい　ケンカなら",
-   "en": ""
+   "en": "All right, all right. You wanna fight, go fight the Human Army."
   },
   {
    "id": "s0090:00534",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いくら　むしゃくしゃするからって",
-   "en": ""
+   "en": "And I don't care how ticked off you are, don't kill too many. We're only here to..."
   },
   {
    "id": "s0090:005a0",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おどかすのが目的だ　でしょ？",
-   "en": ""
+   "en": "To scare them, right? I know that much, honestly!"
   },
   {
    "id": "s0090:00608",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……せっかく　敵の数を減らす",
-   "en": ""
+   "en": "...Even though it's such a good chance to thin out the enemy..."
   },
   {
    "id": "s0090:00684",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確かに　敵の数を減らしておくのは",
-   "en": ""
+   "en": "Indeed, I too think it would be no bad thing to reduce the enemy's numbers."
   },
   {
    "id": "s0090:00710",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "重要なのは　魔王城であって",
-   "en": ""
+   "en": "What matters is the Demon Lord's Castle, not this place. All we need to do is pin them down."
   },
   {
    "id": "s0090:00796",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここで　貴重な戦力を減らすより",
-   "en": ""
+   "en": "I'd rather save our strength for the Demon Lord's Castle than lose good fighters here."
   },
   {
    "id": "s0090:007f4",
@@ -255,14 +255,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だってよ　ヴィディア",
-   "en": ""
+   "en": "You heard the man, Vidia."
   },
   {
    "id": "s0090:008b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたにいわれなくても",
-   "en": ""
+   "en": "I don't need you to tell me that!"
   },
   {
    "id": "s0090:008ce",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ランガーさん",
-   "en": ""
+   "en": "...Langer-san, you are human. Why would you speak of wiping them out...?"
   },
   {
    "id": "s0090:00940",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……人間を利用している天使が",
-   "en": ""
+   "en": "...And what right has an angel to say that, when your kind makes use of humans?"
   },
   {
    "id": "s0090:009d8",
@@ -311,14 +311,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……えっ？",
-   "en": ""
+   "en": "...What?"
   },
   {
    "id": "s0090:00a56",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いや　なんでもない",
-   "en": ""
+   "en": "...No, it is nothing. Let us be done with this quickly."
   },
   {
    "id": "s0090:00a72",
@@ -332,35 +332,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……？",
-   "en": ""
+   "en": "...?"
   },
   {
    "id": "s0090:00b32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "んじゃ　行くとしますか！",
-   "en": ""
+   "en": "Welp, guess we'd better get going!"
   },
   {
    "id": "s0090:01d52",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0090:01d82",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0090:01dba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0090:01dd8",
@@ -374,28 +374,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0090:01e10",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0090:01e4e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0090:01e9a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0090:01ea4",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0090:01ee2",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0090:0209c",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0090:020e0",
@@ -472,35 +472,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0090:0212c",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0090:0218a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0090:0224e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0090:0229e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0090:022b2",
@@ -514,21 +514,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0090:0232e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0090:0236a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0090:02378",

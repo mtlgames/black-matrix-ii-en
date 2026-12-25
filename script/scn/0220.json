@@ -10,21 +10,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0220:0013e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうした？　パージュ",
-   "en": ""
+   "en": "What's wrong, Parge?"
   },
   {
    "id": "s0220:0017e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　ジェネラル……",
-   "en": ""
+   "en": "Ah, General... I've just come over a bit uneasy, that's all."
   },
   {
    "id": "s0220:00198",
@@ -38,14 +38,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……不安？",
-   "en": ""
+   "en": "...Uneasy?"
   },
   {
    "id": "s0220:00226",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラを",
-   "en": ""
+   "en": "If I'm to be able to protect Angela, I've got to get my power back."
   },
   {
    "id": "s0220:00238",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そのためには",
-   "en": ""
+   "en": "And for that, Jenarose-sama..."
   },
   {
    "id": "s0220:00290",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんとしても",
-   "en": ""
+   "en": "We've got to have her back with us, whatever it takes."
   },
   {
    "id": "s0220:002c2",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "けど……　そのためには",
-   "en": ""
+   "en": "But... that means I've got to take this little one along, right onto the battlefield."
   },
   {
    "id": "s0220:0030e",
@@ -122,14 +122,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ……",
-   "en": ""
+   "en": "Parge..."
   },
   {
    "id": "s0220:003a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もちろん　あたしの命をかけても",
-   "en": ""
+   "en": "I'll protect her, of course, even if it costs me my life."
   },
   {
    "id": "s0220:003c6",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "けど……　もしまた",
-   "en": ""
+   "en": "But... when I think, what if it all goes the way it did last time..."
   },
   {
    "id": "s0220:00432",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……けど　アンジェラは",
-   "en": ""
+   "en": "...Well, it doesn't look to me like Angela has any plans to leave your side."
   },
   {
    "id": "s0220:004c6",
@@ -185,35 +185,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……え？",
-   "en": ""
+   "en": "...Eh?"
   },
   {
    "id": "s0220:0058e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0220:005c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0220:00626",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラ……",
-   "en": ""
+   "en": "Angela..."
   },
   {
    "id": "s0220:00686",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにかあったときのために",
-   "en": ""
+   "en": "And if anything happens, that's what we're here for, right? Don't worry so much."
   },
   {
    "id": "s0220:006a4",
@@ -234,28 +234,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あぁ　そうだね",
-   "en": ""
+   "en": "...Aye, you're right."
   },
   {
    "id": "s0220:01912",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0220:01942",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0220:0197a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0220:01998",
@@ -269,28 +269,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0220:019d0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0220:01a0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0220:01a5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0220:01a64",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0220:01aa2",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0220:01c5c",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0220:01ca0",
@@ -367,35 +367,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0220:01cec",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0220:01d4a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0220:01e0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0220:01e5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0220:01e72",
@@ -409,21 +409,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0220:01eee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0220:01f2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0220:01f38",

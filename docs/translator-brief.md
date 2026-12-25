@@ -25,6 +25,8 @@ Read files over ~4 KB in parts (Read with offset and limit, about 60 lines at a 
 
 ## Limits
 `limit` = lines x letters of the page. `3x37+`: 3 lines of about 37 letters; the `+` means longer text runs on to another page after a button press. **Aim for one page** (about 95 letters); two when the meaning needs it, three is the checker's maximum. Without `+` the lines are fixed: stay within them. A choice is one line. Never abbreviate; if a line can't fit without losing meaning, say the most important part and report `LONG: id`.
+- `narration`, `narration_side`, `caption` rows often have fixed lines (`1x51`, `2x51`, `1x25`): one sentence may run over several of them, so let it run on in lower case ("...Why won't you..." / "love me!!"). A fixed two-line page wraps by itself; use `\n` only where the two lines are two thoughts.
+- A page of marks is kept as marks: `？？？？` -> `????`, `……！` -> `...!`.
 Dry-run: `python -X utf8 tools/batches.py fit "text" --id <id>`.
 
 ## Validate
@@ -40,6 +42,10 @@ Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix e
 - 「」 and 『』 -> "...". Thoughts in （） stay in ( ). ！？ -> `!?`, ！！ -> `!!`. Stutters `あ あぁ` -> `A-Ah`. Laughs and screams as sounds: `ククク` "Khh, khh, khh...", `ぐわあっ！` "Gwaaah!", `フッ` "Heh."; never a bare "Laughs".
 - Lines repeated in several scenes (callbacks) are word for word the same: search `script/scn` for an English version (`grep -rn`) before writing a line the notes call a callback.
 - God is "God", with He/Him capitalised in the angels' and knights' mouths. 死ぬ is die; 消滅 is the end of a soul (annihilation, erased).
+- The dream lines, word for word wherever they return: その剣で "With that sword...", さぁ "...Now...", はやく "Hurry...", さぁ 殺して / 殺しなさい "...Now. Kill..." (never say whom), 愛してくれないんだ "love me!!" after "Why won't you...".
+- Lines the script quotes back later, word for word wherever they return: 指１本 触れさせない "I'll not let you lay a finger on her"; 次に会う時は敵 "The next time we meet, you and I will be enemies again"; これだから 失敗作は "This is why failures are..."; どちらが より多く殺せるか "Let us see which of us can kill more"; 私の 愛しい……(子供)……たち "My beloved... (children)..."; あったかい / ぬくもり (Parge, Angela) "warm" / "warmth"; やられる前に やる "Get them before they get us"; やれやれ (Gilvise) "Good grief". For any other line in quotation marks or that sounds like a quote, search the Japanese in `work/tl/*.tsv` and take the English from the matching `.out.tsv` if there is one.
+- Models for the voices: `work/tl/b002.out.tsv` and `b003.out.tsv` (Gilvise, Vidia, Reiji, Ridiel) beside their `.tsv`. Read 60 lines of them before you start.
+- Many Japanese lines open with `……`. Open the English with `...` only where the speaker really trails in; a plain line starts plain.
 - Reveal lines stay as vague as the Japanese. No pronoun that gives away a sex or an identity the text hides: use "they" or rephrase.
 - Violence and dark themes keep their tone, not more explicit than the Japanese. Uni, Angela, Milulu and other children: nothing sexual, by anyone; if a line can be read so, write the nearest harmless sense and report `UNSURE: id`.
 

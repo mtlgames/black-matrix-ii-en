@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:0005e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この時は魔王城での",
-   "en": ""
+   "en": "At this point there is a forced battle at the Demon Lord's Castle."
   },
   {
    "id": "s0022:00076",
@@ -31,14 +31,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:000e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この時は魔王城での",
-   "en": ""
+   "en": "At this point there is a forced battle at the Demon Lord's Castle."
   },
   {
    "id": "s0022:000fe",
@@ -52,14 +52,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:0016e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この時は魔王城での",
-   "en": ""
+   "en": "At this point there is a forced battle at the Demon Lord's Castle."
   },
   {
    "id": "s0022:00186",
@@ -73,14 +73,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:001f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サブシナリオ",
-   "en": ""
+   "en": "Sub-scenario. FP check."
   },
   {
    "id": "s0022:00208",
@@ -94,14 +94,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:0027a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サブシナリオ",
-   "en": ""
+   "en": "Sub-scenario. FP check."
   },
   {
    "id": "s0022:0028c",
@@ -115,14 +115,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:002fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サブシナリオ",
-   "en": ""
+   "en": "Sub-scenario. FP check."
   },
   {
    "id": "s0022:00310",
@@ -136,14 +136,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:00382",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この時は傷病者キャンプでの",
-   "en": ""
+   "en": "At this point there is a forced battle at the Relief Camp."
   },
   {
    "id": "s0022:003a2",
@@ -157,14 +157,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:00412",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この時は傷病者キャンプでの",
-   "en": ""
+   "en": "At this point there is a forced battle at the Relief Camp."
   },
   {
    "id": "s0022:00432",
@@ -178,14 +178,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:007de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じょうけんぶんエラー",
-   "en": ""
+   "en": "Conditional error. FP check."
   },
   {
    "id": "s0022:007f8",
@@ -199,14 +199,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:00a2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この時は魔王城での",
-   "en": ""
+   "en": "At this point there is a forced battle at the Demon Lord's Castle."
   },
   {
    "id": "s0022:00a42",
@@ -220,14 +220,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:00ace",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じょうけんぶんエラー",
-   "en": ""
+   "en": "Conditional error. FP check."
   },
   {
    "id": "s0022:00ae8",
@@ -241,14 +241,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:00b5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この時は魔王城での",
-   "en": ""
+   "en": "At this point there is a forced battle at the Demon Lord's Castle."
   },
   {
    "id": "s0022:00b72",
@@ -262,14 +262,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:00eaa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じょうけんぶんエラー",
-   "en": ""
+   "en": "Conditional error. FP check."
   },
   {
    "id": "s0022:00ec4",
@@ -283,14 +283,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ＥＲＲＯＲ！　戦闘数⑧",
-   "en": ""
+   "en": "ERROR! Battles: ⑧"
   },
   {
    "id": "s0022:01502",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この時は大聖堂での",
-   "en": ""
+   "en": "At this point there is a forced battle at the Great Cathedral."
   },
   {
    "id": "s0022:0151a",

@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ホントですか　ユーニ様？",
-   "en": ""
+   "en": "You really mean it, Uni-sama?"
   },
   {
    "id": "s0058:002a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん！　ボク",
-   "en": ""
+   "en": "Yeah! I'm going with you, ①!"
   },
   {
    "id": "s0058:002b8",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって　そのほうが",
-   "en": ""
+   "en": "'Cause that way, it looks like I'll get to kill way, way more!"
   },
   {
    "id": "s0058:002ee",
@@ -52,14 +52,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "たくさん　殺せそうって……",
-   "en": ""
+   "en": "Kill way more...?"
   },
   {
    "id": "s0058:003d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　ユーニ様が",
-   "en": ""
+   "en": "Well, with Uni-sama joining up, we just got a whole lot stronger."
   },
   {
    "id": "s0058:003ea",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城も奪還しやすくなるし",
-   "en": ""
+   "en": "Easier to retake the Demon Lord's Castle, quicker to revive Jenarose-sama. It's all good news, ain't it?"
   },
   {
    "id": "s0058:0046a",
@@ -101,14 +101,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それに",
-   "en": ""
+   "en": "...Besides..."
   },
   {
    "id": "s0058:004c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここでユーニ様の",
-   "en": ""
+   "en": "If we go and put Uni-sama in a bad mood now, that's when things get really scary."
   },
   {
    "id": "s0058:004d8",
@@ -129,28 +129,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "恐い……のか？",
-   "en": ""
+   "en": "Scary... is he?"
   },
   {
    "id": "s0058:00586",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……羽　もがれるぜ",
-   "en": ""
+   "en": "...There go your wings."
   },
   {
    "id": "s0058:005ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ねぇねぇ　羽がどうしたの？",
-   "en": ""
+   "en": "Hey, hey, what about wings?"
   },
   {
    "id": "s0058:00642",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "い　いえ！",
-   "en": ""
+   "en": "N-No, sir! It's nothing at all! Aha, ahahaha..."
   },
   {
    "id": "s0058:00652",
@@ -171,28 +171,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェネラルは　ここか{ext2}",
-   "en": ""
+   "en": "Is the General here!?"
   },
   {
    "id": "s0058:00746",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール……",
-   "en": ""
+   "en": "Ridiel..."
   },
   {
    "id": "s0058:00782",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……話は　聞いたぞ",
-   "en": ""
+   "en": "...I have heard about it."
   },
   {
    "id": "s0058:0079e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我々を　味方のところまで",
-   "en": ""
+   "en": "You said you would escort us back to our own side, did you!? What are you plotting!?"
   },
   {
    "id": "s0058:007bc",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここにいた　人間のケガ人と",
-   "en": ""
+   "en": "All the wounded humans here, and all your wounded soldiers. We can't just leave them, can we?"
   },
   {
    "id": "s0058:00846",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　安全なところまで",
-   "en": ""
+   "en": "So we figured we'd take you somewhere safe..."
   },
   {
    "id": "s0058:008a8",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我々を人質に取ったつもりなら",
-   "en": ""
+   "en": "If you think you have taken us hostage, you are gravely mistaken!"
   },
   {
    "id": "s0058:0091c",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様らに",
-   "en": ""
+   "en": "Rather than let you use us as you please, I would sooner, here and now..."
   },
   {
    "id": "s0058:00940",
@@ -283,7 +283,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やれやれ　好意ってのは",
-   "en": ""
+   "en": "Good grief. When somebody's being nice to you, you're supposed to just take it."
   },
   {
    "id": "s0058:009e6",
@@ -297,14 +297,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "好意だと？",
-   "en": ""
+   "en": "Nice, you say?"
   },
   {
    "id": "s0058:00a3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様ら悪魔の好意を",
-   "en": ""
+   "en": "Who would ever believe in the kindness of demons!"
   },
   {
    "id": "s0058:00a56",
@@ -318,14 +318,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①よ",
-   "en": ""
+   "en": "...Hey, ①."
   },
   {
    "id": "s0058:00ac0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こいつらを助けるのが",
-   "en": ""
+   "en": "I'm starting to feel like an idiot for helping these people."
   },
   {
    "id": "s0058:00ada",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "信じるも　信じないも",
-   "en": ""
+   "en": "Believe us or don't. That's up to you."
   },
   {
    "id": "s0058:00b6c",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　いつでも動けるよう",
-   "en": ""
+   "en": "Just be ready to move out at any time."
   },
   {
    "id": "s0058:00ba6",
@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたの部下にも",
-   "en": ""
+   "en": "And tell your men the same."
   },
   {
    "id": "s0058:00be2",
@@ -388,14 +388,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0058:00c86",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①！",
-   "en": ""
+   "en": "①! Come on, hurry!!"
   },
   {
    "id": "s0058:00c90",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア　どうした？",
-   "en": ""
+   "en": "What is it, Vidia? Did something happen?"
   },
   {
    "id": "s0058:00d06",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "森の中から突然",
-   "en": ""
+   "en": "Demons came out of the forest, all of a sudden..."
   },
   {
    "id": "s0058:00d6e",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間たちに",
-   "en": ""
+   "en": "...and they're attacking the humans!"
   },
   {
    "id": "s0058:00d9c",
@@ -451,14 +451,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なん……だと！",
-   "en": ""
+   "en": "What... did you say!?"
   },
   {
    "id": "s0058:00e6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様ら！",
-   "en": ""
+   "en": "You fiends! So you were deceiving us after all!"
   },
   {
    "id": "s0058:00e7c",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あのなぁ　あんたらを殺したいなら",
-   "en": ""
+   "en": "Look, lady. If we wanted you people dead, we would've killed every last one of you in that fight."
   },
   {
    "id": "s0058:00f10",
@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やめろ",
-   "en": ""
+   "en": "Stop it! This is no time to argue! Anyway, let's hurry!!"
   },
   {
    "id": "s0058:00f9a",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "い　いやだ……死にたくない！",
-   "en": ""
+   "en": "N-No... I don't want to die! Don't kill meee!!"
   },
   {
    "id": "s0058:01348",
@@ -528,7 +528,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うらむんなら　魔界にやってきた",
-   "en": ""
+   "en": "If you gotta blame someone, blame yourself for being dumb enough to come to the Demon World..."
   },
   {
    "id": "s0058:013ca",
@@ -542,21 +542,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "死ねぇッ！",
-   "en": ""
+   "en": "Die!"
   },
   {
    "id": "s0058:01466",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待てッ！",
-   "en": ""
+   "en": "Wait!"
   },
   {
    "id": "s0058:0149a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なんだ　あんたたち？",
-   "en": ""
+   "en": "...Who the hell are you people? Stay out of our way. We found these ones first!"
   },
   {
    "id": "s0058:014b8",
@@ -577,7 +577,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "部下に　手を出すな！",
-   "en": ""
+   "en": "Keep your hands off my men! I shall be your opponent!!"
   },
   {
    "id": "s0058:01564",
@@ -591,7 +591,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なるほど　おまえがこいつらの",
-   "en": ""
+   "en": "I see. So you're the officer in charge of this lot. Then you'll be the first to bleed..."
   },
   {
    "id": "s0058:015cc",
@@ -612,7 +612,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待てといったのが",
-   "en": ""
+   "en": "I said wait! Didn't you hear me!? Put your sword away!"
   },
   {
    "id": "s0058:01668",
@@ -633,14 +633,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すなおに聞いたほうがいいぜ",
-   "en": ""
+   "en": "You'd better do like he says."
   },
   {
    "id": "s0058:01702",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こいつは",
-   "en": ""
+   "en": "This guy here's Jenarose-sama's little brother."
   },
   {
    "id": "s0058:01710",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それがどういう意味か",
-   "en": ""
+   "en": "You know what that means, right?"
   },
   {
    "id": "s0058:0174e",
@@ -668,7 +668,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……誰であろうと",
-   "en": ""
+   "en": "...I don't care who you are. Nobody gets in our way."
   },
   {
    "id": "s0058:0179c",
@@ -682,14 +682,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "たとえ　カルテットであろうともな！",
-   "en": ""
+   "en": "Not even the Quartet!"
   },
   {
    "id": "s0058:01846",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なっ！",
-   "en": ""
+   "en": "Wha...! ...You'd better watch how you talk!"
   },
   {
    "id": "s0058:01852",
@@ -710,7 +710,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "生き残るために　戦って",
-   "en": ""
+   "en": "We're fighting to survive! What the hell's wrong with that!?"
   },
   {
    "id": "s0058:018ca",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……けっ！",
-   "en": ""
+   "en": "...Tch! Now he's proud of it."
   },
   {
    "id": "s0058:01946",
@@ -738,7 +738,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいたい　魔王様がいなくなって",
-   "en": ""
+   "en": "Anyway, the Demon Lord's gone and you've lost your power. What good are you Quartet types now!?"
   },
   {
    "id": "s0058:019a6",
@@ -759,7 +759,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたちは",
-   "en": ""
+   "en": "We don't take orders from anybody!"
   },
   {
    "id": "s0058:01a00",
@@ -773,7 +773,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ましてや　名ばかりの",
-   "en": ""
+   "en": "Least of all from a Quartet that's nothing but a name!"
   },
   {
    "id": "s0058:01a38",
@@ -787,21 +787,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0058:01aea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ひとつ教えてやるよ　将軍様",
-   "en": ""
+   "en": "Let me teach you something, General-sama."
   },
   {
    "id": "s0058:01b0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様を失い",
-   "en": ""
+   "en": "We've lost Jenarose-sama, and we've lost our power..."
   },
   {
    "id": "s0058:01b28",
@@ -815,7 +815,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "生きるためには",
-   "en": ""
+   "en": "...so what do you think we have to do to stay alive?"
   },
   {
    "id": "s0058:01b5a",
@@ -829,14 +829,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0058:01be2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは",
-   "en": ""
+   "en": "We kill the enemy. We kill humans!"
   },
   {
    "id": "s0058:01bee",
@@ -850,7 +850,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やられる前に　やる",
-   "en": ""
+   "en": "Get them before they get us. It's that simple!!"
   },
   {
    "id": "s0058:01c2a",
@@ -864,7 +864,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やはりな！",
-   "en": ""
+   "en": "I knew it! You demons will commit any atrocity to satisfy your own desires!"
   },
   {
    "id": "s0058:01c9a",
@@ -885,7 +885,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんなやつらを",
-   "en": ""
+   "en": "I cannot allow such creatures to live!"
   },
   {
    "id": "s0058:01cf4",
@@ -899,7 +899,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……聞いたろ　将軍さんよ",
-   "en": ""
+   "en": "...You heard her, General. That's how humans really feel."
   },
   {
    "id": "s0058:01d6c",
@@ -913,14 +913,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　そこをどいてくれ",
-   "en": ""
+   "en": "Now, get out of the way."
   },
   {
    "id": "s0058:01daa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その女共々　こいつらを",
-   "en": ""
+   "en": "We've got to spill the blood of this whole lot, and that woman's along with it."
   },
   {
    "id": "s0058:01dc6",
@@ -941,28 +941,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "イヤだといったら？",
-   "en": ""
+   "en": "And if we say no?"
   },
   {
    "id": "s0058:01e7a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もし　ジャマをするのなら……",
-   "en": ""
+   "en": "If you get in our way..."
   },
   {
    "id": "s0058:01ec6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたたちも　容赦はしない！",
-   "en": ""
+   "en": "...we won't go easy on you, either!"
   },
   {
    "id": "s0058:01f36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔同士で……戦うっていうの{ext2}",
-   "en": ""
+   "en": "Demons... fighting demons!? That's just crazy..."
   },
   {
    "id": "s0058:01f5a",
@@ -976,7 +976,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ",
-   "en": ""
+   "en": "Well!? Are you moving, or aren't you!?"
   },
   {
    "id": "s0058:01fa4",
@@ -990,28 +990,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0058:0209a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①！",
-   "en": ""
+   "en": "①!"
   },
   {
    "id": "s0058:020f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "バカは死んでも治らないか……",
-   "en": ""
+   "en": "Not even death cures an idiot, huh..."
   },
   {
    "id": "s0058:02118",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いってわからないなら",
-   "en": ""
+   "en": "If talking won't get through to 'em... guess there's only one thing left to do."
   },
   {
    "id": "s0058:02132",
@@ -1025,7 +1025,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あくまで",
-   "en": ""
+   "en": "So you're going to protect the humans to the bitter end!"
   },
   {
    "id": "s0058:021a8",
@@ -1039,7 +1039,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なら……おまえ達もいっしょに",
-   "en": ""
+   "en": "Then... you can diiiie right along with them!!"
   },
   {
    "id": "s0058:02200",
@@ -1053,21 +1053,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0058:03452",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0058:0348a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0058:034a8",
@@ -1081,28 +1081,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0058:034e0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0058:0351e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0058:0356a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0058:03574",
@@ -1123,7 +1123,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0058:035b2",
@@ -1144,7 +1144,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0058:0376c",
@@ -1165,7 +1165,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0058:037b0",
@@ -1179,35 +1179,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0058:037fc",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0058:0385a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0058:0391e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0058:0396e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0058:03982",
@@ -1221,21 +1221,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0058:039fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0058:03a3a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0058:03a48",

@@ -126,6 +126,22 @@ Shared series terms: `../black-matrix-en/glossary.md` (Black/Matrix +) and `../b
 | スピリッツ・ブレイカー | Spirit Breaker | | the spear that destroys souls | Spirits Breaker |
 | 魂砕きの槍 | soul-shattering spear | | same spear | |
 | プロジェクト・マトリクス | Project Matrix | | | |
+| ヒト | Hito | | the word itself, Forester's and Meldiez's: "that which resembles God". Ordinary 人 / 人間 is human | |
+| 創造主 | Creator | | never "God" (神): Faust keeps them apart | |
+| 神の復活 | resurrection / resurrect | | God's | |
+| 神の再臨 | Second Coming | | | |
+| 神の炎 | flame of God | | what the Holy Knights call themselves | |
+| 大罪人 | great sinner | | | |
+| 魔女 | witch | | Ridiel as a child | |
+| 裏切り者 | traitor | | | |
+| バケモノ | monster | | | |
+| ペンダント | pendant | | Elrazak's and Saphael's pair | |
+| 傷病者キャンプ | Relief Camp | | Saphael's camp; キャンプ alone "camp" | |
+| 自由戦闘 | Free Battle / free battle | | | |
+| 失敗作 | failure | | Forester's word for people he made | |
+| 神罰 | divine punishment | | | |
+| 御使い / 神の使い | messenger | | of God; the angels | |
+| 切り札 | trump card | | | |
 | 結界 | barrier | | | |
 | 魔法障壁 | magic barrier | | | |
 | 魔法陣 / 魔方陣 | magic circle | | | |

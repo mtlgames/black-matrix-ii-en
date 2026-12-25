@@ -10,28 +10,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……さよなら　①……",
-   "en": ""
+   "en": "...Goodbye, ①..."
   },
   {
    "id": "s0106:0016a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いたいた",
-   "en": ""
+   "en": "There she is."
   },
   {
    "id": "s0106:0017c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おい　ヴィディア！",
-   "en": ""
+   "en": "Hey, Vidia!"
   },
   {
    "id": "s0106:001ca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①{ext2}",
-   "en": ""
+   "en": "①!? Wh-What's the matter?"
   },
   {
    "id": "s0106:001d4",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは　こっちのセリフだよ",
-   "en": ""
+   "en": "That's what I want to ask you. What's this \"goodbye\" all about?"
   },
   {
    "id": "s0106:0024a",
@@ -59,14 +59,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0106:002d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれは",
-   "en": ""
+   "en": "It's not like I'm going off to die, you know. I'm just going to see Jenarose."
   },
   {
    "id": "s0106:002e2",
@@ -87,21 +87,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だからよ",
-   "en": ""
+   "en": "...That's exactly why."
   },
   {
    "id": "s0106:0039e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s0106:003ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だってあなた",
-   "en": ""
+   "en": "I mean, you're going to meet Jenarose-sama!"
   },
   {
    "id": "s0106:003e0",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうしたら",
-   "en": ""
+   "en": "And then you won't be the you that you are now... You'll go back to the old you!"
   },
   {
    "id": "s0106:00414",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お　おい　ヴィディア",
-   "en": ""
+   "en": "H-Hey, Vidia. Go back to the old me? That's not going to..."
   },
   {
    "id": "s0106:004a8",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "昔の……",
-   "en": ""
+   "en": "You'll go back to the old you... the one who only ever looked at Jenarose-sama..."
   },
   {
    "id": "s0106:00508",
@@ -178,14 +178,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0106:005aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "昔は　それでもよかった",
-   "en": ""
+   "en": "Back then, I could live with that. You, looking only at Jenarose-sama..."
   },
   {
    "id": "s0106:005c6",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それを",
-   "en": ""
+   "en": "...and me, only looking on at you..."
   },
   {
    "id": "s0106:00604",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも……今はダメ",
-   "en": ""
+   "en": "But... not anymore. I couldn't bear to watch you turn to somebody else!"
   },
   {
    "id": "s0106:0063c",
@@ -241,14 +241,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア……",
-   "en": ""
+   "en": "Vidia..."
   },
   {
    "id": "s0106:0070a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様を",
-   "en": ""
+   "en": "I know we have to bring Jenarose-sama back to life! I know that!"
   },
   {
    "id": "s0106:00720",
@@ -269,14 +269,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わかってるけど……",
-   "en": ""
+   "en": "I know it, but..."
   },
   {
    "id": "s0106:00776",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしは　あなたが……",
-   "en": ""
+   "en": "I love you... I love the you that you are now!!"
   },
   {
    "id": "s0106:00792",
@@ -290,14 +290,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0106:0081a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "...①..."
   },
   {
    "id": "s0106:00828",
@@ -311,42 +311,42 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "……ありがとう　ヴィディア",
-   "en": ""
+   "en": "...Thank you, Vidia."
   },
   {
    "id": "s0106:00868",
    "op": "09/19",
    "kind": "choice",
    "jp": "忘れられないんだ……姉さんを",
-   "en": ""
+   "en": "I can't forget her... my sister."
   },
   {
    "id": "s0106:00890",
    "op": "09/19",
    "kind": "choice",
    "jp": "と　とにかく　落ち着けよ",
-   "en": ""
+   "en": "A-Anyway, just calm down."
   },
   {
    "id": "s0106:008f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ありがとう　ヴィディア",
-   "en": ""
+   "en": "...Thank you, Vidia."
   },
   {
    "id": "s0106:00956",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s0106:0098a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディアは",
-   "en": ""
+   "en": "All this time, you've had feelings for me, haven't you, Vidia?"
   },
   {
    "id": "s0106:0099c",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なのに　ごめんな",
-   "en": ""
+   "en": "And I never even noticed. I'm sorry..."
   },
   {
    "id": "s0106:009ec",
@@ -381,14 +381,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0106:00a72",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえの想いに",
-   "en": ""
+   "en": "I want to give those feelings a proper answer."
   },
   {
    "id": "s0106:00a86",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれ　ジーナローズと",
-   "en": ""
+   "en": "That's one more reason I'm going to go and meet Jenarose."
   },
   {
    "id": "s0106:00ac0",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして　帰ってきたら",
-   "en": ""
+   "en": "And when I get back, I'll tell you my answer, plain and clear."
   },
   {
    "id": "s0106:00af0",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　待っててくれよ",
-   "en": ""
+   "en": "So wait for me. I'll revive Jenarose, and then I'll come back to you."
   },
   {
    "id": "s0106:00b62",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……うん　わかった！",
-   "en": ""
+   "en": "...Okay, I will! I'll be waiting, ①! So promise me... promise you'll come back."
   },
   {
    "id": "s0106:00bf4",
@@ -479,7 +479,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……すまない　ヴィディア",
-   "en": ""
+   "en": "...I'm sorry, Vidia. It's just like you said. If I meet my sister, I'll..."
   },
   {
    "id": "s0106:00d00",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　会っていない　今でさえ",
-   "en": ""
+   "en": "No, even now, when I haven't met her yet, my sister is still the one I..."
   },
   {
    "id": "s0106:00d62",
@@ -514,14 +514,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0106:00dfe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やっぱりね",
-   "en": ""
+   "en": "...I knew it. I just knew you'd say that!"
   },
   {
    "id": "s0106:00e12",
@@ -535,14 +535,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア……",
-   "en": ""
+   "en": "Vidia..."
   },
   {
    "id": "s0106:00eb6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①ってば",
-   "en": ""
+   "en": "Honestly, ①, you never did look at anyone but Jenarose-sama."
   },
   {
    "id": "s0106:00ec4",
@@ -563,7 +563,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ずっと……",
-   "en": ""
+   "en": "All that time... All that time, I was watching..."
   },
   {
    "id": "s0106:00f18",
@@ -577,14 +577,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0106:00f8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ゴメン　①",
-   "en": ""
+   "en": "...I'm sorry, ①. For now... just for now, leave me alone..."
   },
   {
    "id": "s0106:00f9e",
@@ -605,28 +605,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……わかった",
-   "en": ""
+   "en": "...All right."
   },
   {
    "id": "s0106:0107e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……うっ……",
-   "en": ""
+   "en": "...Ngh..."
   },
   {
    "id": "s0106:010a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うあぁぁぁぁぁ……！",
-   "en": ""
+   "en": "Uwaaaaaah...!"
   },
   {
    "id": "s0106:01186",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "と　とにかく　落ち着けよ",
-   "en": ""
+   "en": "A-Anyway, just calm down, Vidia."
   },
   {
    "id": "s0106:011a4",
@@ -640,7 +640,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その……",
-   "en": ""
+   "en": "The thing is... I don't know, either."
   },
   {
    "id": "s0106:011c6",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今でも　ジーナローズのことが",
-   "en": ""
+   "en": "Whether I still love Jenarose, even now."
   },
   {
    "id": "s0106:0120a",
@@ -668,14 +668,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0106:012aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "会いたい気持ちは　確かにある",
-   "en": ""
+   "en": "I do want to see her, that much is certain. But it's not because I'm in love with her or anything."
   },
   {
    "id": "s0106:012cc",
@@ -696,7 +696,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただひとりの姉だから……",
-   "en": ""
+   "en": "She's the only sister I've got... I think that's why I want to see her."
   },
   {
    "id": "s0106:0131a",
@@ -710,7 +710,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……でも　会ったらあなたは",
-   "en": ""
+   "en": "...But once you meet her, I'm sure you'll..."
   },
   {
    "id": "s0106:0137e",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それも　分からない",
-   "en": ""
+   "en": "I don't know that, either. Maybe I'll fall in love with her, and maybe I won't."
   },
   {
    "id": "s0106:013ca",
@@ -745,7 +745,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……すまない　ヴィディア",
-   "en": ""
+   "en": "...I'm sorry, Vidia. Right now, that's all I can tell you..."
   },
   {
    "id": "s0106:01450",
@@ -766,21 +766,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ありがとう",
-   "en": ""
+   "en": "...Thank you."
   },
   {
    "id": "s0106:014f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s0106:01522",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぐさめとかじゃなくって",
-   "en": ""
+   "en": "For not just trying to make me feel better. For telling me how you honestly feel."
   },
   {
    "id": "s0106:01540",
@@ -801,14 +801,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ヴィディア",
-   "en": ""
+   "en": "...Vidia."
   },
   {
    "id": "s0106:015ca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いってらっしゃい　①",
-   "en": ""
+   "en": "Off you go, ①. I'll be waiting... for whatever you decide."
   },
   {
    "id": "s0106:015e4",
@@ -829,21 +829,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……わかった　行ってくるよ",
-   "en": ""
+   "en": "...All right. I'm off, then."
   },
   {
    "id": "s0106:01692",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん……",
-   "en": ""
+   "en": "Okay..."
   },
   {
    "id": "s0106:016ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①... But I'm sure that you'll..."
   },
   {
    "id": "s0106:016f6",
@@ -857,21 +857,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0106:02952",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0106:0298a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0106:029a8",
@@ -885,28 +885,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0106:029e0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0106:02a1e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0106:02a6a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0106:02a74",
@@ -927,7 +927,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0106:02ab2",
@@ -948,7 +948,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0106:02c6c",
@@ -969,7 +969,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0106:02cb0",
@@ -983,35 +983,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0106:02cfc",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0106:02d5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0106:02e1e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0106:02e6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0106:02e82",
@@ -1025,21 +1025,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0106:02efe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0106:02f3a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0106:02f48",

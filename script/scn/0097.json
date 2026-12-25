@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おい　マリアージュ！",
-   "en": ""
+   "en": "Hey, Mariage! Are you all right!?"
   },
   {
    "id": "s0097:00130",
@@ -24,28 +24,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あ……",
-   "en": ""
+   "en": "...Ah..."
   },
   {
    "id": "s0097:0019a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………これ……を……",
-   "en": ""
+   "en": "...This... here..."
   },
   {
    "id": "s0097:001ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "マス…タ……に……",
-   "en": ""
+   "en": "...to Mas...ter..."
   },
   {
    "id": "s0097:0021e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これが……この箱が",
-   "en": ""
+   "en": "This... This box is the precious thing you told us about, isn't it!?"
   },
   {
    "id": "s0097:00236",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "は…い……",
-   "en": ""
+   "en": "Y...es... Plea...se... To Mas...ter..."
   },
   {
    "id": "s0097:0029a",
@@ -87,14 +87,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　必ず届ける！",
-   "en": ""
+   "en": "Yeah, we'll get it to him, I promise!"
   },
   {
    "id": "s0097:00366",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……よか……た……",
-   "en": ""
+   "en": "...I'm... so... glad..."
   },
   {
    "id": "s0097:0037e",
@@ -108,14 +108,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0097:0040a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "死んだ……",
-   "en": ""
+   "en": "She's dead... No, she's an automaton, so I guess it's more like she stopped..."
   },
   {
    "id": "s0097:0041a",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やっぱり",
-   "en": ""
+   "en": "We should have stayed with her after all..."
   },
   {
    "id": "s0097:004ac",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……終わっちまったことを",
-   "en": ""
+   "en": "...What's done is done. No use going on about it now."
   },
   {
    "id": "s0097:0051c",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それより　フォレスター様に",
-   "en": ""
+   "en": "Come on, let's hurry and go see Forester-sama."
   },
   {
    "id": "s0097:00564",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……その箱も",
-   "en": ""
+   "en": "...We gotta hand over that box, too."
   },
   {
    "id": "s0097:00594",
@@ -199,14 +199,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s0097:00966",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……マリアージュが？",
-   "en": ""
+   "en": "...Mariage? Is this true?"
   },
   {
    "id": "s0097:00980",
@@ -220,14 +220,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あぁ",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s0097:00a2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これ　あの子が",
-   "en": ""
+   "en": "She wanted you to have this, Forester-sama."
   },
   {
    "id": "s0097:00a3e",
@@ -241,21 +241,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この箱は……",
-   "en": ""
+   "en": "This box is..."
   },
   {
    "id": "s0097:00a90",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0097:00aaa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あれは　こんなもののために……",
-   "en": ""
+   "en": "She did that for a thing like this... Honestly. This is why failures are..."
   },
   {
    "id": "s0097:00ace",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その……",
-   "en": ""
+   "en": "Listen... I'm sorry, Forester. She was precious to y..."
   },
   {
    "id": "s0097:00b54",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "用はそれだけか？",
-   "en": ""
+   "en": "Is that all you came for? Then I will ask you to leave."
   },
   {
    "id": "s0097:00bc4",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　フォレスター",
-   "en": ""
+   "en": "No, Forester, I mean..."
   },
   {
    "id": "s0097:00c1e",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おい　お客さまは　お帰りだ",
-   "en": ""
+   "en": "You there. Our guests are leaving. See them out."
   },
   {
    "id": "s0097:00c72",
@@ -339,21 +339,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はい　マスター",
-   "en": ""
+   "en": "Yes, Master."
   },
   {
    "id": "s0097:00d32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0097:00d8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ　ちょっと待て",
-   "en": ""
+   "en": "Parge, wait a moment. That human child, what is it?"
   },
   {
    "id": "s0097:00da6",
@@ -367,14 +367,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラが　どうかしたのかい？",
-   "en": ""
+   "en": "What is it you want with Angela, eh?"
   },
   {
    "id": "s0097:00e56",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いやなに",
-   "en": ""
+   "en": "Oh, nothing. I merely thought her quite an interesting specimen."
   },
   {
    "id": "s0097:00e64",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……自分のオートマータが壊れたら",
-   "en": ""
+   "en": "...Your own automaton breaks, so now you'd go tinkering with a human, is that it!?"
   },
   {
    "id": "s0097:00ee0",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　いっておくよ",
-   "en": ""
+   "en": "Well, I'll tell you this. I don't care who it is, nobody lays one finger on Angela!"
   },
   {
    "id": "s0097:00f30",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おかしなものだ",
-   "en": ""
+   "en": "How odd. Parge of the \"Squeeze\", going about with a human child."
   },
   {
    "id": "s0097:00fae",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいたい",
-   "en": ""
+   "en": "Besides, once Jenarose is revived..."
   },
   {
    "id": "s0097:01004",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "指１本ふれられなくなるのは",
-   "en": ""
+   "en": "...will it not be you who cannot lay a finger on her?"
   },
   {
    "id": "s0097:01048",
@@ -486,21 +486,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "大きなお世話だよ！",
-   "en": ""
+   "en": "Mind your own business!"
   },
   {
    "id": "s0097:01116",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0097:01168",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……まったく",
-   "en": ""
+   "en": "...Honestly. This is why failures are..."
   },
   {
    "id": "s0097:0117a",
@@ -514,21 +514,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0097:0250a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0097:02542",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0097:02560",
@@ -542,28 +542,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0097:02598",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0097:025d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0097:02622",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0097:0262c",
@@ -584,7 +584,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0097:0266a",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0097:02824",
@@ -626,7 +626,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0097:02868",
@@ -640,35 +640,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0097:028b4",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0097:02912",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0097:029d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0097:02a26",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0097:02a3a",
@@ -682,21 +682,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0097:02ab6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0097:02af2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0097:02b00",

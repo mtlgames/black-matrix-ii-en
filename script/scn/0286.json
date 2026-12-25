@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェネラル{ext1}",
-   "en": ""
+   "en": "General!! I gave you a warning, didn't I!? I told you to stay away from me!!"
   },
   {
    "id": "s0286:00104",
@@ -31,14 +31,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　忘れちゃいないさ",
-   "en": ""
+   "en": "Yeah, I haven't forgotten."
   },
   {
    "id": "s0286:001a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　もう１度だけ",
-   "en": ""
+   "en": "But hear me out, just one more time! We need your strength!"
   },
   {
    "id": "s0286:001be",
@@ -59,14 +59,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……話？　何を話すというのさ{ext2}",
-   "en": ""
+   "en": "...Hear you out? And what is there to talk about, eh!?"
   },
   {
    "id": "s0286:0023e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いったはずだよ！",
-   "en": ""
+   "en": "I told you, didn't I!? I'll never forgive you lot!!"
   },
   {
    "id": "s0286:00254",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あの子を　救ってくれなかった",
-   "en": ""
+   "en": "...You lot, who didn't save that child..."
   },
   {
    "id": "s0286:002a4",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして　あの子を殺した",
-   "en": ""
+   "en": "And the humans, who killed her..."
   },
   {
    "id": "s0286:002da",
@@ -108,21 +108,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしは　絶対に許しはしない{ext1}",
-   "en": ""
+   "en": "I'll never, ever forgive you!!"
   },
   {
    "id": "s0286:0035e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ……",
-   "en": ""
+   "en": "Parge..."
   },
   {
    "id": "s0286:003aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　どうするんだい{ext2}",
-   "en": ""
+   "en": "Well, what's it to be!? Back off quietly and I'll let you go!!"
   },
   {
    "id": "s0286:003c6",
@@ -143,21 +143,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0286:004f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①{ext2}",
-   "en": ""
+   "en": "①!?"
   },
   {
    "id": "s0286:005a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いって聞かないのなら",
-   "en": ""
+   "en": "...If you won't listen, then... this is the only way!"
   },
   {
    "id": "s0286:005c4",
@@ -171,28 +171,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "全員　突撃{ext1}",
-   "en": ""
+   "en": "Everyone, charge!!"
   },
   {
    "id": "s0286:0183a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0286:0186a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0286:018a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0286:018c0",
@@ -206,28 +206,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0286:018f8",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0286:01936",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0286:01982",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0286:0198c",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0286:019ca",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0286:01b84",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0286:01bc8",
@@ -304,35 +304,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0286:01c14",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0286:01c72",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0286:01d36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0286:01d86",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0286:01d9a",
@@ -346,21 +346,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0286:01e16",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0286:01e52",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0286:01e60",

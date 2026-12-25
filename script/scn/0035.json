@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふぅ　何とかなったわね",
-   "en": ""
+   "en": "Phew, we managed it. I'm just glad we finished before it went off..."
   },
   {
    "id": "s0035:00132",
@@ -31,21 +31,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　そーだな",
-   "en": ""
+   "en": "Yeah, you said it."
   },
   {
    "id": "s0035:001be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さてと…",
-   "en": ""
+   "en": "Now, then..."
   },
   {
    "id": "s0035:001d0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジャマ者も　いなくなったところで",
-   "en": ""
+   "en": "With the pests out of the way, shall we go pay our respects to Parge-sama...?"
   },
   {
    "id": "s0035:001f6",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……正直　そのジャマ者と",
-   "en": ""
+   "en": "...To be honest, fighting those pests..."
   },
   {
    "id": "s0035:00260",
@@ -73,14 +73,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "気は楽なんだケドなぁ……",
-   "en": ""
+   "en": "was a whole lot easier on the nerves..."
   },
   {
    "id": "s0035:0065a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェネラル・テンペストと",
-   "en": ""
+   "en": "General Tempest is here, with those who serve him!"
   },
   {
    "id": "s0035:00678",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様",
-   "en": ""
+   "en": "Parge-sama, please open the gate!"
   },
   {
    "id": "s0035:006a4",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "... There's no answer..."
   },
   {
    "id": "s0035:00714",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おいおい",
-   "en": ""
+   "en": "Hey, now. We come all this way, and nobody's home?"
   },
   {
    "id": "s0035:00780",
@@ -136,28 +136,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そりゃない……",
-   "en": ""
+   "en": "You've gotta be kidd..."
   },
   {
    "id": "s0035:00806",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "誰だ…………………………",
-   "en": ""
+   "en": "Who is it..."
   },
   {
    "id": "s0035:00862",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0035:00872",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様……ですね",
-   "en": ""
+   "en": "Parge-sama... I presume? The General wishes to speak with you..."
   },
   {
    "id": "s0035:0088c",
@@ -171,14 +171,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………帰れ………………",
-   "en": ""
+   "en": "...Leave..."
   },
   {
    "id": "s0035:00932",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……か　帰れとは",
-   "en": ""
+   "en": "...L-Leave? What do you mean by that!?"
   },
   {
    "id": "s0035:00948",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "カルテットの長である",
-   "en": ""
+   "en": "The General himself, leader of the Quartet, is here, and you won't even show yourself? What are you..."
   },
   {
    "id": "s0035:00982",
@@ -213,14 +213,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "………黙れ………………",
-   "en": ""
+   "en": "...Silence..."
   },
   {
    "id": "s0035:00a0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ジェネラルよ……",
-   "en": ""
+   "en": "...General... I have... nothing... to discuss with you..."
   },
   {
    "id": "s0035:00a28",
@@ -241,14 +241,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0035:00ad2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……話すことは……",
-   "en": ""
+   "en": "...Nothing... to discuss..."
   },
   {
    "id": "s0035:00aea",
@@ -262,14 +262,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様！",
-   "en": ""
+   "en": "Parge-sama!"
   },
   {
    "id": "s0035:00b54",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このままでは　魔界は",
-   "en": ""
+   "en": "At this rate, the humans will rule the Demon World! Please, lend us your power..."
   },
   {
    "id": "s0035:00b6e",
@@ -290,14 +290,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0035:00c2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様！",
-   "en": ""
+   "en": "Parge-sama! Parge-sama!!"
   },
   {
    "id": "s0035:00c3c",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……行っちまった……",
-   "en": ""
+   "en": "...She's gone... looks like..."
   },
   {
    "id": "s0035:00cb4",
@@ -325,42 +325,42 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いったい　どういうつもりだ{ext2}",
-   "en": ""
+   "en": "...What the heck is she thinking!?"
   },
   {
    "id": "s0035:00cfa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どう考えたって　おかしいぜ？",
-   "en": ""
+   "en": "Something's wrong here, any way you look at it."
   },
   {
    "id": "s0035:00d5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0035:01f7e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0035:01fae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0035:01fe6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0035:02004",
@@ -374,28 +374,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0035:0203c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0035:0207a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0035:020c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0035:020d0",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0035:0210e",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0035:022c8",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0035:0230c",
@@ -472,35 +472,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0035:02358",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0035:023b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0035:0247a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0035:024ca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0035:024de",
@@ -514,21 +514,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0035:0255a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0035:02596",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0035:025a4",

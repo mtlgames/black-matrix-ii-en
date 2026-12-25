@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おっさんのいうとおり",
-   "en": ""
+   "en": "It's just like the old man said. This place has been cleared right out."
   },
   {
    "id": "s0224:00108",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぁ　ランガー",
-   "en": ""
+   "en": "Hey, Langer. Any idea where Forester might have gone?"
   },
   {
    "id": "s0224:0018e",
@@ -52,14 +52,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……知らんな",
-   "en": ""
+   "en": "...I do not know."
   },
   {
    "id": "s0224:00256",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく！",
-   "en": ""
+   "en": "Oh, honestly! If you work for Forester-sama, you should at least know that much!"
   },
   {
    "id": "s0224:00266",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は",
-   "en": ""
+   "en": "I am no subordinate of Forester's."
   },
   {
    "id": "s0224:002d4",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターは",
-   "en": ""
+   "en": "Forester was looking for a human test subject."
   },
   {
    "id": "s0224:00336",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして私は……　力が　欲しかった",
-   "en": ""
+   "en": "And I... wanted power. So we struck a bargain. There is nothing more between us than that."
   },
   {
    "id": "s0224:00380",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なるほどねぇ……",
-   "en": ""
+   "en": "I get it... So you both had something to gain, and it all worked out."
   },
   {
    "id": "s0224:00418",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかし　意外だな",
-   "en": ""
+   "en": "Still, that's a surprise. Never figured Forester-sama for the type to take an interest in humans."
   },
   {
    "id": "s0224:00460",
@@ -171,14 +171,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0224:00516",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とにかく",
-   "en": ""
+   "en": "Anyway, if Forester-sama isn't here, there's no point in us staying, either."
   },
   {
    "id": "s0224:00524",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だな",
-   "en": ""
+   "en": "Yep. Nothing for it, we'll just have to try someplace else."
   },
   {
    "id": "s0224:005c0",
@@ -213,28 +213,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0224:0181e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0224:0184e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0224:01886",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0224:018a4",
@@ -248,28 +248,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0224:018dc",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0224:0191a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0224:01966",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0224:01970",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0224:019ae",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0224:01b68",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0224:01bac",
@@ -346,35 +346,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0224:01bf8",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0224:01c56",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0224:01d1a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0224:01d6a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0224:01d7e",
@@ -388,21 +388,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0224:01dfa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0224:01e36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0224:01e44",

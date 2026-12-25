@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なんにも",
-   "en": ""
+   "en": "...There is nothing left here at all now, is there?"
   },
   {
    "id": "s0241:000f8",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ケガ人たちは　隠れ家のほうに",
-   "en": ""
+   "en": "Well, we did move all the wounded over to the hideout."
   },
   {
    "id": "s0241:00178",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ありがとうございます",
-   "en": ""
+   "en": "...Thank you so much, ①-san."
   },
   {
    "id": "s0241:001e8",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ケガをした人たちを",
-   "en": ""
+   "en": "For giving the wounded a place to shelter."
   },
   {
    "id": "s0241:00210",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにいってんだ",
-   "en": ""
+   "en": "What are you talking about, Saphael?"
   },
   {
    "id": "s0241:00262",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それもこれも",
-   "en": ""
+   "en": "We could only do any of it because your camp was here."
   },
   {
    "id": "s0241:00288",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "キャンプがなければ",
-   "en": ""
+   "en": "Without the camp, a lot of humans and demons would've died."
   },
   {
    "id": "s0241:002ce",
@@ -122,28 +122,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえが　救ったんだよ",
-   "en": ""
+   "en": "You're the one who saved them."
   },
   {
    "id": "s0241:00352",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0241:0039a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……どうした　サファエル？",
-   "en": ""
+   "en": "...What's wrong, Saphael?"
   },
   {
    "id": "s0241:003de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……私がやっていることは",
-   "en": ""
+   "en": "...Perhaps what I am doing is only... self-satisfaction."
   },
   {
    "id": "s0241:003fc",
@@ -157,14 +157,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……自己満足？",
-   "en": ""
+   "en": "...Self-satisfaction?"
   },
   {
    "id": "s0241:0047e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いつかは　崩れさるものだと",
-   "en": ""
+   "en": "To protect something, even knowing that someday it will crumble away..."
   },
   {
    "id": "s0241:0049e",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは　目の前で失われるのが",
-   "en": ""
+   "en": "I only do it because I am afraid of seeing it lost before my eyes."
   },
   {
    "id": "s0241:004e2",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "見つめたくない運命から",
-   "en": ""
+   "en": "So that I can look away from a fate I do not want to see..."
   },
   {
    "id": "s0241:0051c",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "言い訳なんです",
-   "en": ""
+   "en": "It is an excuse. I am sure of it..."
   },
   {
    "id": "s0241:0054e",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おれには",
-   "en": ""
+   "en": "...I don't really understand all that, but..."
   },
   {
    "id": "s0241:00594",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サファエルは　いってたじゃないか",
-   "en": ""
+   "en": "You said it yourself, Saphael. \"When I see someone in trouble right before my eyes, I cannot leave them be.\""
   },
   {
    "id": "s0241:005fc",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その気持ちは　すごいと思う",
-   "en": ""
+   "en": "I think it's amazing that you feel that way. You should hold on to it."
   },
   {
    "id": "s0241:00664",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "自己満足でも　いいじゃないか",
-   "en": ""
+   "en": "So what if it's self-satisfaction? It saved a whole lot of humans and demons."
   },
   {
    "id": "s0241:0069e",
@@ -290,35 +290,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①さん……",
-   "en": ""
+   "en": "①-san..."
   },
   {
    "id": "s0241:00736",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "s0241:0193a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0241:0196a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0241:019a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0241:019c0",
@@ -332,28 +332,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0241:019f8",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0241:01a36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0241:01a82",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0241:01a8c",
@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0241:01aca",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0241:01c84",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0241:01cc8",
@@ -430,35 +430,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0241:01d14",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0241:01d72",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0241:01e36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0241:01e86",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0241:01e9a",
@@ -472,21 +472,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0241:01f16",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0241:01f52",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0241:01f60",

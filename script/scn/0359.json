@@ -647,7 +647,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……くっ！",
-   "en": ""
+   "en": "...Kh! I messed up!!"
   },
   {
    "id": "s0359:09e3c",
@@ -661,7 +661,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これ以上は無理か……",
-   "en": ""
+   "en": "I can't go any further... Sorry. I leave the rest to you!"
   },
   {
    "id": "s0359:09e6c",
@@ -682,7 +682,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……くっ！",
-   "en": ""
+   "en": "...Kh! But why..."
   },
   {
    "id": "s0359:09eac",
@@ -696,14 +696,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんで　こんな事に……",
-   "en": ""
+   "en": "How did it come to this..."
   },
   {
    "id": "s0359:0a016",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……くっ！",
-   "en": ""
+   "en": "...Kh! I can't believe I messed up like that!!"
   },
   {
    "id": "s0359:0a026",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これ以上は無理ね……",
-   "en": ""
+   "en": "That's all I can manage... Sorry. The rest is up to you!"
   },
   {
    "id": "s0359:0a070",
@@ -745,7 +745,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まずい……",
-   "en": ""
+   "en": "Uh-oh... Guess I played around a little too much."
   },
   {
    "id": "s0359:0a1d2",
@@ -759,7 +759,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪いが　引かせてもらう",
-   "en": ""
+   "en": "Sorry, but I'm pulling out. The rest is all yours."
   },
   {
    "id": "s0359:0a20c",
@@ -773,7 +773,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こ　こんなところで",
-   "en": ""
+   "en": "T-To be defeated... in a place like this..."
   },
   {
    "id": "s0359:0a366",
@@ -787,7 +787,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こ　こんなところで",
-   "en": ""
+   "en": "T-To be defeated... in a place like this..."
   },
   {
    "id": "s0359:0a4b6",
@@ -801,7 +801,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こ　こんなところで",
-   "en": ""
+   "en": "T-To be defeated... in a place like this..."
   },
   {
    "id": "s0359:0a5c6",
@@ -815,7 +815,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁっ！",
-   "en": ""
+   "en": "Aah! ...I-I cannot... go on any longer..."
   },
   {
    "id": "s0359:0a704",
@@ -829,7 +829,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "みなさん　ごめんなさい",
-   "en": ""
+   "en": "I am sorry, everyone. Please, take care of the rest..."
   },
   {
    "id": "s0359:0a742",
@@ -843,7 +843,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁっ！",
-   "en": ""
+   "en": "Aah! ...I cannot risk going any further..."
   },
   {
    "id": "s0359:0a89c",
@@ -864,7 +864,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ごめんなさい……",
-   "en": ""
+   "en": "Forgive me... ①, I leave the rest to you."
   },
   {
    "id": "s0359:0a924",
@@ -885,7 +885,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……くっ！　やるじゃないか",
-   "en": ""
+   "en": "...Kh! You're not half bad, pushing the likes of me this far..."
   },
   {
    "id": "s0359:0aa9a",
@@ -906,7 +906,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪い　退却させてもらうよ",
-   "en": ""
+   "en": "Sorry, love, I'm falling back. The rest is up to you, ①!"
   },
   {
    "id": "s0359:0ab38",
@@ -927,7 +927,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……くっ！　やるじゃないか",
-   "en": ""
+   "en": "...Kh! You're not half bad. To do this to the likes of me..."
   },
   {
    "id": "s0359:0ac62",
@@ -941,14 +941,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いたたたた……",
-   "en": ""
+   "en": "Owowowow..."
   },
   {
    "id": "s0359:0ad9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　どうでもいいや",
-   "en": ""
+   "en": "Aww, who cares anymore. This is too much bother now."
   },
   {
    "id": "s0359:0adb8",
@@ -962,7 +962,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やめやめ　もう　帰るね",
-   "en": ""
+   "en": "I quit, I quit! I'm going home now. You do the rest!"
   },
   {
    "id": "s0359:0adf8",
@@ -976,7 +976,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "くっ！　……ぶざまだな",
-   "en": ""
+   "en": "Kh! ...How unsightly. To lose to the likes of these."
   },
   {
    "id": "s0359:0af5a",
@@ -990,7 +990,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "退却させてもらうぞ",
-   "en": ""
+   "en": "I shall withdraw. I cannot afford to die in a place like this."
   },
   {
    "id": "s0359:0af94",
@@ -1011,7 +1011,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふえぇ！",
-   "en": ""
+   "en": "Fweeeh! At this rate, I'm going to stop functioning!"
   },
   {
    "id": "s0359:0b0fc",
@@ -1032,7 +1032,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はやく　マスターに",
-   "en": ""
+   "en": "I must have Master repair me, quickly... Master! Master!"
   },
   {
    "id": "s0359:0b14a",
@@ -1053,14 +1053,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　マスター……",
-   "en": ""
+   "en": "Aah... Master..."
   },
   {
    "id": "s0359:0b372",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うぬ……不覚をとった",
-   "en": ""
+   "en": "Ngh... I was careless. It seems I have taken too many wounds."
   },
   {
    "id": "s0359:0b38c",
@@ -1074,7 +1074,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここで滅ぶわけにはいかない",
-   "en": ""
+   "en": "I cannot perish here. Forgive me, but I leave the rest to you!"
   },
   {
    "id": "s0359:0b3ce",
@@ -1088,7 +1088,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "申し訳ありません",
-   "en": ""
+   "en": "My deepest apologies. Permit me to withdraw."
   },
   {
    "id": "s0359:0b534",
@@ -1102,7 +1102,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "申し訳ありません",
-   "en": ""
+   "en": "I'm so sorry! I'm withdrawing!"
   },
   {
    "id": "s0359:0b690",
@@ -1116,7 +1116,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "マジでか{ext2}　このオレを",
-   "en": ""
+   "en": "You serious!? You pushed me this far!? Next time I'll take you down, count on it!!"
   },
   {
    "id": "s0359:0b7ee",
@@ -1137,7 +1137,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ぐはっ…………くそーっ……",
-   "en": ""
+   "en": "Gwah... Damn iiit... Even I... end up getting beat..."
   },
   {
    "id": "s0359:0b932",
@@ -1158,7 +1158,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こっこれが　ジェネラルの力",
-   "en": ""
+   "en": "S-So this is the General's power. I'll withdraw for now, but don't think that means I've lost."
   },
   {
    "id": "s0359:0bace",
@@ -1179,14 +1179,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……これで…満足した？…",
-   "en": ""
+   "en": "...There... Are you satisfied now...?"
   },
   {
    "id": "s0359:0bd56",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おのれ貴様ら………",
-   "en": ""
+   "en": "Damn you all... I'll pay you back... for this... just you wait."
   },
   {
    "id": "s0359:0bd6e",
@@ -1207,7 +1207,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ぐっ………",
-   "en": ""
+   "en": "Ngh... I hate to say it... but you lot... win... Gwah..."
   },
   {
    "id": "s0359:0be8e",
@@ -1228,7 +1228,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こっ…この私が……",
-   "en": ""
+   "en": "F-For me... to end up... in such a disgraceful state..."
   },
   {
    "id": "s0359:0c02a",
@@ -1242,7 +1242,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いったん退くが",
-   "en": ""
+   "en": "I shall withdraw for now, but do not expect to win the next time!!"
   },
   {
    "id": "s0359:0c062",
@@ -1263,7 +1263,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こっ…この私が……",
-   "en": ""
+   "en": "F-For me... to be defeated... by mere... demons..."
   },
   {
    "id": "s0359:0c1e8",
@@ -1284,7 +1284,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そっそんな…",
-   "en": ""
+   "en": "N-No... Saphael-sama... Gwah..."
   },
   {
    "id": "s0359:0c236",
@@ -1305,7 +1305,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…ひどい…ものたち……",
-   "en": ""
+   "en": "...You're horrible... all of you... Why do you love nothing but fighting?"
   },
   {
    "id": "s0359:0c3d6",
@@ -1326,7 +1326,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今度は　話し合えるよう",
-   "en": ""
+   "en": "I do hope that next time, we can talk things over..."
   },
   {
    "id": "s0359:0c41c",
@@ -1340,7 +1340,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そ……そんな…わかり…",
-   "en": ""
+   "en": "N-No... And I thought... we could come to... un-der-stand... each other..."
   },
   {
    "id": "s0359:0c55e",
@@ -1361,7 +1361,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……くっ…くそっ……",
-   "en": ""
+   "en": "...Kh... D-Damn it... You caught me off guard... I shall withdraw for now."
   },
   {
    "id": "s0359:0c700",
@@ -1382,7 +1382,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………くっ…体が…",
-   "en": ""
+   "en": "...Kh... My body... will not... do as I say... H-Have I... been beaten...?"
   },
   {
    "id": "s0359:0c858",
@@ -1403,7 +1403,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もーっ何でよー",
-   "en": ""
+   "en": "Ohhh, why!? Why do I have to lose to losers like these!?"
   },
   {
    "id": "s0359:0c9fa",
@@ -1424,7 +1424,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "次は　百倍にして",
-   "en": ""
+   "en": "Next time, I'm paying you back a hundred times over!"
   },
   {
    "id": "s0359:0ca40",
@@ -1438,7 +1438,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう…さいてぇ…ね",
-   "en": ""
+   "en": "Ugh... this is... the worst... Ngh..."
   },
   {
    "id": "s0359:0cb7e",
@@ -1452,7 +1452,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ハハッ",
-   "en": ""
+   "en": "Haha! You're not bad at all."
   },
   {
    "id": "s0359:0ccee",
@@ -1466,7 +1466,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここは",
-   "en": ""
+   "en": "I shall take my leave of you for the moment."
   },
   {
    "id": "s0359:0cd12",
@@ -1480,7 +1480,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こんな事が",
-   "en": ""
+   "en": "How can such a thing be allowed..."
   },
   {
    "id": "s0359:0ce4a",
@@ -1494,14 +1494,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "認めん　認めんぞ",
-   "en": ""
+   "en": "I won't accept it. I will not accept it!"
   },
   {
    "id": "s0359:0cfd2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "くぅっ……",
-   "en": ""
+   "en": "Nngh... I'm sorry... I'm pulling back..."
   },
   {
    "id": "s0359:0cfe2",
@@ -1522,7 +1522,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ………パルメ……",
-   "en": ""
+   "en": "Aah... Palme... Together again..."
   },
   {
    "id": "s0359:0d14c",
@@ -1536,14 +1536,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パルメ………逃げなさい……",
-   "en": ""
+   "en": "Palme... Run away..."
   },
   {
    "id": "s0359:0d21a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いやー",
-   "en": ""
+   "en": "Nooo! Big Sis Pariaaa!!"
   },
   {
    "id": "s0359:0d226",
@@ -1557,14 +1557,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ………パルメ……",
-   "en": ""
+   "en": "Aah... Palme..."
   },
   {
    "id": "s0359:0d402",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あちゃ～　ゴメン",
-   "en": ""
+   "en": "Whoopsie, sorry! Retreat, retreat!"
   },
   {
    "id": "s0359:0d418",
@@ -1578,7 +1578,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あれ…………結局………",
-   "en": ""
+   "en": "Huh...? So in the end... I can't even... avenge Big Sis Paria..."
   },
   {
    "id": "s0359:0d56e",
@@ -1599,7 +1599,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あれ{ext2}　うそ…………",
-   "en": ""
+   "en": "Huh!? No way... I'm gonna die...? I don't wanna..."
   },
   {
    "id": "s0359:0d60c",
@@ -1620,14 +1620,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パルメ{ext1}",
-   "en": ""
+   "en": "Palme!!"
   },
   {
    "id": "s0359:0d6a0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ゆるさない………",
-   "en": ""
+   "en": "I'll never forgive you... Prepare yourself!!"
   },
   {
    "id": "s0359:0d6b6",
@@ -1641,7 +1641,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やむをえない　退却する{ext1}",
-   "en": ""
+   "en": "We have no choice. Fall back!! (I'm sorry, everyone. This is my fault...)"
   },
   {
    "id": "s0359:0d848",
@@ -1662,7 +1662,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "みんな　ゴメンね",
-   "en": ""
+   "en": "I'm sorry, everyone. If only you hadn't followed me..."
   },
   {
    "id": "s0359:0d9b2",
@@ -1676,7 +1676,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この戦いは　一体何なの{ext2}",
-   "en": ""
+   "en": "What is this war even for!? All this blood spilled, and what did I, what did my comrades gain!?"
   },
   {
    "id": "s0359:0d9fa",
@@ -1697,7 +1697,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ねぇ　リディエール…",
-   "en": ""
+   "en": "Hey, Ridiel... You think so too, don't you...?"
   },
   {
    "id": "s0359:0da4a",
@@ -1711,7 +1711,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "退こう……",
-   "en": ""
+   "en": "I'll pull back... I have to stay alive for now... It's not like I'm running away..."
   },
   {
    "id": "s0359:0dbd2",
@@ -1732,21 +1732,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "兄さん……",
-   "en": ""
+   "en": "Brother..."
   },
   {
    "id": "s0359:0dd44",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "キシェル義姉さん……",
-   "en": ""
+   "en": "Kishel..."
   },
   {
    "id": "s0359:0dd68",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やっぱり",
-   "en": ""
+   "en": "I guess... I just wasn't... good enough..."
   },
   {
    "id": "s0359:0dd76",
@@ -1767,7 +1767,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まだまだ　諦めぬ",
-   "en": ""
+   "en": "I'm not giving up yet. Remember that!!"
   },
   {
    "id": "s0359:0df08",
@@ -1781,7 +1781,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "気にすることはない",
-   "en": ""
+   "en": "Don't let it bother you. The path you chose..."
   },
   {
    "id": "s0359:0e066",
@@ -1795,7 +1795,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "正しかったって……",
-   "en": ""
+   "en": "It just means... it was the right one... doesn't it?"
   },
   {
    "id": "s0359:0e09c",
@@ -1809,7 +1809,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "くっ",
-   "en": ""
+   "en": "Kh... So this is as far as I go, huh..."
   },
   {
    "id": "s0359:0e0c6",
@@ -1830,7 +1830,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここは一旦　退くが……",
-   "en": ""
+   "en": "I'll pull back for now... but I'm never giving up!!"
   },
   {
    "id": "s0359:0e262",
@@ -1844,7 +1844,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ……",
-   "en": ""
+   "en": "Aah... Looks like I'll be joining you soon, love."
   },
   {
    "id": "s0359:0e398",
@@ -1865,7 +1865,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ごめんよ……",
-   "en": ""
+   "en": "I'm sorry, Edge... I couldn't avenge him..."
   },
   {
    "id": "s0359:0e3ee",
@@ -1886,7 +1886,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しくじってしまいました",
-   "en": ""
+   "en": "I have failed. But I will not lose the next time."
   },
   {
    "id": "s0359:0e58e",
@@ -1900,7 +1900,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "くっ…今度は…すこしばかり",
-   "en": ""
+   "en": "Kh... This time... that did... hurt... a little... Gwah..."
   },
   {
    "id": "s0359:0e6de",
@@ -1921,7 +1921,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちっ！　これ以上はやべぇな",
-   "en": ""
+   "en": "Tch! Any more of this and I'm in trouble. Sorry, folks! I'm knocking off early!"
   },
   {
    "id": "s0359:0e87e",
@@ -1942,14 +1942,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おもしろい……",
-   "en": ""
+   "en": "Interesting..."
   },
   {
    "id": "s0359:0e9ca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここで　オレが倒されるのも",
-   "en": ""
+   "en": "So my being struck down here is part of the cycle of rebirth, too..."
   },
   {
    "id": "s0359:0e9ea",
@@ -1963,7 +1963,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔軍の戦力は",
-   "en": ""
+   "en": "Has the demon army's strength really risen this far?"
   },
   {
    "id": "s0359:0eb8e",
@@ -1984,7 +1984,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いつの間にか",
-   "en": ""
+   "en": "When did they become this strong..."
   },
   {
    "id": "s0359:0eca8",
@@ -1998,7 +1998,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この流れ……",
-   "en": ""
+   "en": "The way things are flowing... no one can stop it now."
   },
   {
    "id": "s0359:0ecd6",
@@ -2012,7 +2012,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人類の存亡も世界の行く末も",
-   "en": ""
+   "en": "Humanity's survival, the fate of the world... It's all in the hands of that demon now..."
   },
   {
    "id": "s0359:0ed16",
@@ -2033,7 +2033,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…こんな所で……",
-   "en": ""
+   "en": "...In a place like this... Next time... I'll wipe out... this disgrace..."
   },
   {
    "id": "s0359:0eeb0",
@@ -2054,7 +2054,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そ……そんな……",
-   "en": ""
+   "en": "N-No... So I really... couldn't become... an angel... after..."
   },
   {
    "id": "s0359:0efdc",
@@ -2075,14 +2075,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まじでか{ext1}",
-   "en": ""
+   "en": "Seriously!!"
   },
   {
    "id": "s0359:0f15a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕様がない",
-   "en": ""
+   "en": "Oh well, can't be helped. I'll give you this item. It's additive-free, so you've got nothing to worry about."
   },
   {
    "id": "s0359:0f16a",
@@ -2103,7 +2103,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちょっ　ちょっと",
-   "en": ""
+   "en": "H-Hold on a minute! Isn't that just a little too irresponsible?"
   },
   {
    "id": "s0359:0f53c",
@@ -2124,7 +2124,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "結果がでたようですね",
-   "en": ""
+   "en": "It seems we have our result. I'll make the report to our superiors."
   },
   {
    "id": "s0359:0f5c4",
@@ -2145,7 +2145,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ば　馬鹿な",
-   "en": ""
+   "en": "Th-That's absurd. Are you saying they surpass even the angels' army?"
   },
   {
    "id": "s0359:0f64e",
@@ -2166,7 +2166,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　駄目だ……",
-   "en": ""
+   "en": "It's over... I can see... how this war is going to end..."
   },
   {
    "id": "s0359:0f6e4",
@@ -2187,7 +2187,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちゃんと受け持ちの管轄に",
-   "en": ""
+   "en": "You're actually at the post you've been assigned to. Wonders never cease."
   },
   {
    "id": "s0359:0f884",
@@ -2208,7 +2208,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あったりめぇ～よ",
-   "en": ""
+   "en": "Well, duuuh! Who do you think I am?"
   },
   {
    "id": "s0359:0f904",
@@ -2222,7 +2222,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "使命に燃える人類最強の男",
-   "en": ""
+   "en": "The strongest man in all humanity, burning with a sense of duty! It's Lance-sama, baby!"
   },
   {
    "id": "s0359:0f944",
@@ -2236,7 +2236,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "俺の使命は",
-   "en": ""
+   "en": "Though if you ask me what my duty is, it's love >>>>>>>>> work."
   },
   {
    "id": "s0359:0f96c",
@@ -2257,7 +2257,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "（この人の監視報告書が",
-   "en": ""
+   "en": "(The surveillance reports on this man are classified as a military secret? There has to be some mistake.)"
   },
   {
    "id": "s0359:0f9f2",
@@ -2278,14 +2278,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はあ～",
-   "en": ""
+   "en": "Haaah..."
   },
   {
    "id": "s0359:0fa72",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どした？",
-   "en": ""
+   "en": "What's up? What's with the big sigh?"
   },
   {
    "id": "s0359:0fa80",
@@ -2299,7 +2299,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ラ　ランスさん",
-   "en": ""
+   "en": "L-Lance-san, this isn't the area you're supposed to be commanding!"
   },
   {
    "id": "s0359:0fb1e",
@@ -2320,7 +2320,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ラ　ランスさん",
-   "en": ""
+   "en": "L-Lance-san, are you loafing around in a place like this again?"
   },
   {
    "id": "s0359:0fba6",
@@ -2341,7 +2341,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぁグリム……おめぇ",
-   "en": ""
+   "en": "Hey, Grim... You're not gonna tell me, \"Actually, I'm a girl,\" or anything... are you?"
   },
   {
    "id": "s0359:0fc4e",
@@ -2362,7 +2362,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はいはい",
-   "en": ""
+   "en": "Yes, yes. Stop talking nonsense and get to work. Work!"
   },
   {
    "id": "s0359:0fcd8",
@@ -2383,7 +2383,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この際　男でもいいか……",
-   "en": ""
+   "en": "At this point, maybe a guy'd do too... Long as he's cute."
   },
   {
    "id": "s0359:0fd7a",
@@ -2397,7 +2397,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "残念だな……",
-   "en": ""
+   "en": "What a shame... It's not too late, you know. I can point you to a good place."
   },
   {
    "id": "s0359:0fdc6",
@@ -2418,7 +2418,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちゃんと答えろよ{ext1}",
-   "en": ""
+   "en": "Hey, gimme a straight answer!! I'm talkin' to you, pal!"
   },
   {
    "id": "s0359:0fe34",
@@ -2432,14 +2432,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "………………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0359:0fef8",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "子供には分からない",
-   "en": ""
+   "en": "It's what you call grown-up business! A kid like you wouldn't understand!!"
   },
   {
    "id": "s0359:0ff10",
@@ -2453,7 +2453,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "子供じゃないです{ext1}",
-   "en": ""
+   "en": "I'm not a kid!! And it's not business, it's just what you do for fun!!"
   },
   {
    "id": "s0359:0ff82",
@@ -2474,7 +2474,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "堅ぇ～事いうなよ",
-   "en": ""
+   "en": "Aw, don't be so uptight, Grim, my boy. It's a change of pace."
   },
   {
    "id": "s0359:0ffda",
@@ -2495,7 +2495,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "戦力に余裕は",
-   "en": ""
+   "en": "We have no forces to spare. Please don't go off and do as you like."
   },
   {
    "id": "s0359:1004c",
@@ -2516,7 +2516,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここの指揮官はランスさんの",
-   "en": ""
+   "en": "Lance-san is supposed to be in command here. What is the meaning of this?"
   },
   {
    "id": "s0359:1010e",
@@ -2537,7 +2537,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さあ",
-   "en": ""
+   "en": "Who can say? I wonder where he's got to."
   },
   {
    "id": "s0359:10180",
@@ -2551,7 +2551,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも",
-   "en": ""
+   "en": "But thanks to that, it's ever so peaceful here."
   },
   {
    "id": "s0359:101ac",
@@ -2565,7 +2565,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔軍の戦力",
-   "en": ""
+   "en": "The demon army's strength... Let us see just how great it is."
   },
   {
    "id": "s0359:10220",
@@ -2586,7 +2586,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さすがに",
-   "en": ""
+   "en": "This unit does answer directly to the angels... I can feel how high their morale is."
   },
   {
    "id": "s0359:102b0",
@@ -2607,7 +2607,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そういえば　ランスさんは",
-   "en": ""
+   "en": "Come to think of it, Lance-san doesn't seem to come near this place very often."
   },
   {
    "id": "s0359:10360",
@@ -2628,7 +2628,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの人　嫌いですから",
-   "en": ""
+   "en": "I dislike that man, so I prefer it that way."
   },
   {
    "id": "s0359:103e8",
@@ -2642,7 +2642,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "（他の人間兵とは　明らかに",
-   "en": ""
+   "en": "(There's clearly something different about these soldiers... I hope I'm only imagining it.)"
   },
   {
    "id": "s0359:10462",
@@ -2663,7 +2663,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そういえば　ランスさんは",
-   "en": ""
+   "en": "Come to think of it, Lance-san doesn't seem to come near this place very often."
   },
   {
    "id": "s0359:104f2",
@@ -2684,14 +2684,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "身の程を知っているんだろ",
-   "en": ""
+   "en": "I suppose he knows his place."
   },
   {
    "id": "s0359:105be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "（他の人間兵とは　明らかに",
-   "en": ""
+   "en": "(There's clearly something different about these soldiers... I hope I'm only imagining it.)"
   },
   {
    "id": "s0359:105de",
@@ -2712,14 +2712,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほら　たくさんいるでしょ",
-   "en": ""
+   "en": "See? There's lots of them, right?"
   },
   {
    "id": "s0359:119be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ボク　ひとりじゃ面倒だから",
-   "en": ""
+   "en": "It's a bother doing it all by myself, so help me out, ①!"
   },
   {
    "id": "s0359:119de",
@@ -2733,7 +2733,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここまで　近づかれることは",
-   "en": ""
+   "en": "They hardly ever get this close to us..."
   },
   {
    "id": "s0359:11a5e",
@@ -2747,7 +2747,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍が",
-   "en": ""
+   "en": "Looks like some of the Human Army lost their way and wandered in here."
   },
   {
    "id": "s0359:11a8e",
@@ -2761,14 +2761,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こいつら帰すわけにはいかない",
-   "en": ""
+   "en": "We can't let these guys go home."
   },
   {
    "id": "s0359:11b1a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪い　①",
-   "en": ""
+   "en": "Sorry, ①. Give me a hand here."
   },
   {
    "id": "s0359:11b28",
@@ -2782,14 +2782,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヤツは一体　何者なんだ？",
-   "en": ""
+   "en": "Who or what is that, anyway?"
   },
   {
    "id": "s0359:11cb6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだったんだ？",
-   "en": ""
+   "en": "What was that all about? That thing just now?"
   },
   {
    "id": "s0359:11ccc",

@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "バカ……な……",
-   "en": ""
+   "en": "Impos... sible... ...That I... should be..."
   },
   {
    "id": "s0193:0011e",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ……だ……",
-   "en": ""
+   "en": "Why... ...Why do you... have... such... power..."
   },
   {
    "id": "s0193:00162",
@@ -52,14 +52,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0193:00212",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの……雑魚の……",
-   "en": ""
+   "en": "For that... small fry... ...Is this... your revenge...?"
   },
   {
    "id": "s0193:0022a",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……",
-   "en": ""
+   "en": "... ...Heh heh... haha..."
   },
   {
    "id": "s0193:00250",
@@ -87,14 +87,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なにが　おかしい？",
-   "en": ""
+   "en": "...What's so funny?"
   },
   {
    "id": "s0193:002d2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なら……おまえの…心は……",
-   "en": ""
+   "en": "Then... your heart... will never... be filled... for all eternity..."
   },
   {
    "id": "s0193:002f2",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "殺して……も……",
-   "en": ""
+   "en": "Kill... ...and kill again... yet your heart... is hollow..."
   },
   {
    "id": "s0193:0032c",
@@ -129,14 +129,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0193:003be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ふふ……殺せ……",
-   "en": ""
+   "en": "...Heh heh... Kill... And destroy... the world... ...you hollow... demon..."
   },
   {
    "id": "s0193:003d8",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふふ……はは……",
-   "en": ""
+   "en": "Heh heh... haha... ...Ahaha..."
   },
   {
    "id": "s0193:00436",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……最後まで",
-   "en": ""
+   "en": "...The guy never made a lick of sense, right to the end."
   },
   {
    "id": "s0193:0054c",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これで　全部終わったんだよ",
-   "en": ""
+   "en": "Well, that's it, it's all over now. Our revenge is..."
   },
   {
    "id": "s0193:00592",
@@ -199,21 +199,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いや　終わっちゃいない",
-   "en": ""
+   "en": "...No. It's not over."
   },
   {
    "id": "s0193:00646",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①？",
-   "en": ""
+   "en": "①?"
   },
   {
    "id": "s0193:00676",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そう　これからが",
-   "en": ""
+   "en": "...That's right. This is just the beginning..."
   },
   {
    "id": "s0193:00690",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やれやれ",
-   "en": ""
+   "en": "Good grief. The very last thing out of his mouth, and it's that?"
   },
   {
    "id": "s0193:00788",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "空虚なわけがあるかよ",
-   "en": ""
+   "en": "Hollow? Like hell you are. You finally got your revenge. Right, ①...?"
   },
   {
    "id": "s0193:007d6",
@@ -269,28 +269,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0193:00896",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①？",
-   "en": ""
+   "en": "...①?"
   },
   {
    "id": "s0193:008de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ん？　どうした　ギル？",
-   "en": ""
+   "en": "...Hm? What is it, Gil?"
   },
   {
    "id": "s0193:00936",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたじゃねえだろ？",
-   "en": ""
+   "en": "Don't \"what is it\" me. We finally beat the guy. Look a little happier about it, would ya?"
   },
   {
    "id": "s0193:00952",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ギル",
-   "en": ""
+   "en": "...Gil. What am I supposed to do now?"
   },
   {
    "id": "s0193:009d4",
@@ -325,14 +325,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①",
-   "en": ""
+   "en": "...①."
   },
   {
    "id": "s0193:00a76",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やつを倒せば",
-   "en": ""
+   "en": "I thought if I took him down, it'd all be over."
   },
   {
    "id": "s0193:00a88",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この胸のむなしさも　もやもやも",
-   "en": ""
+   "en": "This emptiness in my chest, this haze... I thought it'd all go away. But... nothing's changed."
   },
   {
    "id": "s0193:00acc",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれは　どうすればいい{ext2}",
-   "en": ""
+   "en": "What am I supposed to do!? What the hell do I have to do to feel whole!?"
   },
   {
    "id": "s0193:00b2a",
@@ -388,28 +388,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0193:01d9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0193:01dce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0193:01e06",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0193:01e24",
@@ -423,28 +423,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0193:01e5c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0193:01e9a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0193:01ee6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0193:01ef0",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0193:01f2e",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0193:020e8",
@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0193:0212c",
@@ -521,35 +521,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0193:02178",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0193:021d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0193:0229a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0193:022ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0193:022fe",
@@ -563,21 +563,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0193:0237a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0193:023b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0193:023c4",

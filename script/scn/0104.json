@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "雷か……",
-   "en": ""
+   "en": "Thunder, huh..."
   },
   {
    "id": "s0104:0029c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……この音にまぎれて",
-   "en": ""
+   "en": "...If the Human Army used this noise as cover to creep up on us..."
   },
   {
    "id": "s0104:002b6",
@@ -31,35 +31,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちょっと　見回りにいくか",
-   "en": ""
+   "en": "Maybe I'll go take a quick look around."
   },
   {
    "id": "s0104:0065a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0104:006b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あれは……",
-   "en": ""
+   "en": "Is that...?"
   },
   {
    "id": "s0104:006ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そこにいるの　ヴィディアか{ext1}",
-   "en": ""
+   "en": "Vidia, is that you over there!?"
   },
   {
    "id": "s0104:008ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...! Wh-What's the matter, ①!?"
   },
   {
    "id": "s0104:008da",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そっちこそ　こんなところで",
-   "en": ""
+   "en": "I should be asking you. What are you doing out here?"
   },
   {
    "id": "s0104:00976",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ　あたしは",
-   "en": ""
+   "en": "I-I just... wanted a little night air..."
   },
   {
    "id": "s0104:009d8",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この　雨の中でか？",
-   "en": ""
+   "en": "In this rain? You'll freeze."
   },
   {
    "id": "s0104:00a2e",
@@ -115,14 +115,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたこそ……どうしたの？",
-   "en": ""
+   "en": "What about you...? What are you doing here?"
   },
   {
    "id": "s0104:00ac2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　この雷にまぎれて",
-   "en": ""
+   "en": "Oh, I just thought the enemy might use this thunder as cover to sneak up on us."
   },
   {
    "id": "s0104:00ade",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh? N-No, they wouldn't do that. I mean, look at this rain and thunder!"
   },
   {
    "id": "s0104:00b52",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だからだよ　この雨音と　雷じゃ",
-   "en": ""
+   "en": "That's just it. With all this rain and thunder, we'd hardly notice, no matter how much noise they made."
   },
   {
    "id": "s0104:00bee",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こんな場所で",
-   "en": ""
+   "en": "If they surrounded us in a place like this, we'd be in trouble."
   },
   {
    "id": "s0104:00c46",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちょっと",
-   "en": ""
+   "en": "I'm just going to take a look around and see if there are any humans out there."
   },
   {
    "id": "s0104:00c72",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そ　そんなことしなくても　平気よ！",
-   "en": ""
+   "en": "Y-You don't have to do that, we're fine! It's safer if we stay here!!"
   },
   {
    "id": "s0104:00d0e",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……雷だって　こんなに",
-   "en": ""
+   "en": "...And listen to all this thunder..."
   },
   {
    "id": "s0104:00d86",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "心配性だな　ヴィディアは",
-   "en": ""
+   "en": "You worry too much, Vidia. It's all right, I'll be back in no time."
   },
   {
    "id": "s0104:00df8",
@@ -269,14 +269,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃ　行ってくる！",
-   "en": ""
+   "en": "Okay, I'm off!"
   },
   {
    "id": "s0104:00e7e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やめて！",
-   "en": ""
+   "en": "Stop! Don't go!!"
   },
   {
    "id": "s0104:00e8c",
@@ -297,7 +297,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "ヴィディア……",
-   "en": ""
+   "en": "Vidia... H-Hey, what's the matter?"
   },
   {
    "id": "s0104:0102a",
@@ -311,14 +311,14 @@
    "op": "09/58",
    "kind": "caption_name",
    "jp": "ヴィディア",
-   "en": ""
+   "en": "Vidia"
   },
   {
    "id": "s0104:01062",
    "op": "09/59",
    "kind": "caption",
    "jp": "雷が……雷が鳴ってるのよ{ext2}",
-   "en": ""
+   "en": "The thunder... Don't you hear the thunder!? You'll never be able to come back!!"
   },
   {
    "id": "s0104:01082",
@@ -339,7 +339,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "落ちつけよ　ヴィディア！",
-   "en": ""
+   "en": "Calm down, Vidia! It's only thunder!"
   },
   {
    "id": "s0104:010d6",
@@ -353,14 +353,14 @@
    "op": "09/58",
    "kind": "caption_name",
    "jp": "ヴィディア",
-   "en": ""
+   "en": "Vidia"
   },
   {
    "id": "s0104:01104",
    "op": "09/59",
    "kind": "caption",
    "jp": "ダメなのよ",
-   "en": ""
+   "en": "No, you can't... You won't come back..."
   },
   {
    "id": "s0104:01114",
@@ -374,7 +374,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "①",
-   "en": ""
+   "en": "You're going to disappear again, ①..."
   },
   {
    "id": "s0104:01134",
@@ -395,7 +395,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "わかったよ　ヴィディア",
-   "en": ""
+   "en": "All right, Vidia. I won't go outside."
   },
   {
    "id": "s0104:01312",
@@ -409,35 +409,35 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "だから　泣きやんでくれよ　な？",
-   "en": ""
+   "en": "So please stop crying, okay?"
   },
   {
    "id": "s0104:01354",
    "op": "09/58",
    "kind": "caption_name",
    "jp": "ヴィディア",
-   "en": ""
+   "en": "Vidia"
   },
   {
    "id": "s0104:01364",
    "op": "09/59",
    "kind": "caption",
    "jp": "……うん　うん！",
-   "en": ""
+   "en": "...Okay... Okay!"
   },
   {
    "id": "s0104:014a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "落ちついたか？",
-   "en": ""
+   "en": "Feeling calmer now?"
   },
   {
    "id": "s0104:014da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ごめん……なさい",
-   "en": ""
+   "en": "I'm... sorry. For falling apart on you like that..."
   },
   {
    "id": "s0104:014f0",
@@ -451,7 +451,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "驚いたよ",
-   "en": ""
+   "en": "You surprised me, Vidia. I'd never seen you fall apart before."
   },
   {
    "id": "s0104:01550",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なぁ　いったい",
-   "en": ""
+   "en": "...So what on earth happened?"
   },
   {
    "id": "s0104:015a6",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "雷に",
-   "en": ""
+   "en": "Do you have some bad memory about thunder, or...?"
   },
   {
    "id": "s0104:015cc",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あなたが",
-   "en": ""
+   "en": "...It's about the day you disappeared."
   },
   {
    "id": "s0104:01630",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①！",
-   "en": ""
+   "en": "①! Where are you going!?"
   },
   {
    "id": "s0104:018d8",
@@ -528,7 +528,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ヴィディア",
-   "en": ""
+   "en": "...Vidia. Go and support Gil. I will protect Elder Sister."
   },
   {
    "id": "s0104:01942",
@@ -549,7 +549,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　そこまで敵が来てるのよ{ext2}",
-   "en": ""
+   "en": "The enemy's almost on top of us! We have to get out of here, now!!"
   },
   {
    "id": "s0104:019c2",
@@ -563,7 +563,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉上は　この城から動く気はない",
-   "en": ""
+   "en": "Elder Sister has no intention of leaving this castle. Then neither do I intend to escape from it."
   },
   {
    "id": "s0104:01a22",
@@ -584,7 +584,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな……",
-   "en": ""
+   "en": "But... But you can't do that!"
   },
   {
    "id": "s0104:01aa6",
@@ -598,21 +598,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……手を放せ　ヴィディア",
-   "en": ""
+   "en": "...Let go of my hand, Vidia."
   },
   {
    "id": "s0104:01c8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "イヤ！　絶対に放さない{ext1}",
-   "en": ""
+   "en": "No! I'll never let go!!"
   },
   {
    "id": "s0104:01cce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジャマをするな　ヴィディア",
-   "en": ""
+   "en": "Do not get in my way, Vidia. I must go to Elder Sister's side."
   },
   {
    "id": "s0104:01cee",
@@ -633,28 +633,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "イヤッ！　絶対にイヤ{ext1}",
-   "en": ""
+   "en": "No! Absolutely not!!"
   },
   {
    "id": "s0104:01d8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア{ext1}",
-   "en": ""
+   "en": "Vidia!!"
   },
   {
    "id": "s0104:01f3a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①……",
-   "en": ""
+   "en": "...①..."
   },
   {
    "id": "s0104:01f6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あとのことは頼んだぞ",
-   "en": ""
+   "en": "...I leave the rest to you, Vidia."
   },
   {
    "id": "s0104:01f8c",
@@ -668,7 +668,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待って　①！",
-   "en": ""
+   "en": "Wait, ①! Don't go!!"
   },
   {
    "id": "s0104:02160",
@@ -682,14 +682,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①ーッ！",
-   "en": ""
+   "en": "①!"
   },
   {
    "id": "s0104:022de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あの日からよ",
-   "en": ""
+   "en": "...It's been like this ever since that day. When I hear thunder, I get so scared I can't stand it."
   },
   {
    "id": "s0104:022f4",
@@ -710,7 +710,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "また　①が",
-   "en": ""
+   "en": "I get this feeling that you're going to disappear again, ①..."
   },
   {
    "id": "s0104:0233a",
@@ -731,14 +731,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア……",
-   "en": ""
+   "en": "Vidia..."
   },
   {
    "id": "s0104:02406",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……バカだな",
-   "en": ""
+   "en": "...Don't be silly. I'm not going to disappear."
   },
   {
    "id": "s0104:02418",
@@ -752,14 +752,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0104:02492",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズを　復活させて",
-   "en": ""
+   "en": "I've got to revive Jenarose, and settle the chaos here in the Demon World..."
   },
   {
    "id": "s0104:024b2",
@@ -773,7 +773,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間たちを",
-   "en": ""
+   "en": "...and kick the humans out of the Demon World..."
   },
   {
    "id": "s0104:024e2",
@@ -787,7 +787,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まだまだ　死ぬわけには",
-   "en": ""
+   "en": "So I can't go dying on you just yet, can I?"
   },
   {
    "id": "s0104:02520",
@@ -801,7 +801,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ホントに？",
-   "en": ""
+   "en": "...Really? You really won't go off anywhere?"
   },
   {
    "id": "s0104:0256e",
@@ -815,7 +815,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　ここに　ずっといるよ",
-   "en": ""
+   "en": "Yeah, I'll stay right here. As long as that's what you want."
   },
   {
    "id": "s0104:025da",
@@ -829,7 +829,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん……いっしょにいて",
-   "en": ""
+   "en": "Yeah... Stay with me. Until the thunder stops..."
   },
   {
    "id": "s0104:0263e",
@@ -843,7 +843,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わかったよ",
-   "en": ""
+   "en": "All right. So don't worry, and get some rest."
   },
   {
    "id": "s0104:0268a",
@@ -857,14 +857,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うん……",
-   "en": ""
+   "en": "Okay..."
   },
   {
    "id": "s0104:027de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "見事に　晴れたな",
-   "en": ""
+   "en": "Not a cloud in the sky. It's like last night's storm never happened."
   },
   {
    "id": "s0104:027f4",
@@ -878,7 +878,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ホントね！",
-   "en": ""
+   "en": "It really is! The breeze feels so good..."
   },
   {
    "id": "s0104:02862",
@@ -892,7 +892,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……元気になったみたいだな",
-   "en": ""
+   "en": "...You seem to be feeling better, Vidia."
   },
   {
    "id": "s0104:028d6",
@@ -906,7 +906,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あなたが",
-   "en": ""
+   "en": "...That's because you stayed with me..."
   },
   {
    "id": "s0104:02930",
@@ -920,28 +920,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いっしょに　なんだって？",
-   "en": ""
+   "en": "...Stayed with you? What's all this, now?"
   },
   {
    "id": "s0104:029fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギ　ギル{ext2}",
-   "en": ""
+   "en": "G-Gil!?"
   },
   {
    "id": "s0104:02a12",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ななな　なんでもないわよっ{ext1}",
-   "en": ""
+   "en": "I-I-It's nothing! Nothing at all!!"
   },
   {
    "id": "s0104:02a6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんでも　ねぇ……",
-   "en": ""
+   "en": "Nothing, huh... Hmmm..."
   },
   {
    "id": "s0104:02a86",
@@ -955,7 +955,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ところでおまえ　昨日の夜",
-   "en": ""
+   "en": "By the way, you never went back to your tent last night, did you? Where'd you go?"
   },
   {
    "id": "s0104:02ab8",
@@ -976,7 +976,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ど　どこだって　いいでしょっ！",
-   "en": ""
+   "en": "I-It doesn't matter where! It's none of your business!!"
   },
   {
    "id": "s0104:02b4e",
@@ -990,7 +990,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ところで　①",
-   "en": ""
+   "en": "By the way, ①, want me to have 'em get you a new tent?"
   },
   {
    "id": "s0104:02ba8",
@@ -1011,7 +1011,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　別に",
-   "en": ""
+   "en": "No, I'm fine with the one I've got..."
   },
   {
    "id": "s0104:02c36",
@@ -1025,14 +1025,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんでだ？",
-   "en": ""
+   "en": "Why do you ask?"
   },
   {
    "id": "s0104:02c8e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あれ　ひとり用だから",
-   "en": ""
+   "en": "Well, that one's made for one person. Figured it might be a tad cramped for two."
   },
   {
    "id": "s0104:02ca8",
@@ -1053,28 +1053,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギ　ギル{ext1}",
-   "en": ""
+   "en": "G-Gil!!"
   },
   {
    "id": "s0104:02d5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "んじゃ　オレは撤収の準備しとくわ",
-   "en": ""
+   "en": "Welp, I'll go get us ready to break camp."
   },
   {
    "id": "s0104:02dc6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……まったく　ギルのやつ！",
-   "en": ""
+   "en": "...Honestly, that Gil!"
   },
   {
    "id": "s0104:02dea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さ　さぁ！",
-   "en": ""
+   "en": "C-Come on! Let's get ready to break camp, too!"
   },
   {
    "id": "s0104:02dfa",
@@ -1088,28 +1088,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ　あぁ　そうだな",
-   "en": ""
+   "en": "Y-Yeah, I guess it is."
   },
   {
    "id": "s0104:02eb2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0104:02eea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ありがと　①……",
-   "en": ""
+   "en": "...Thank you, ①..."
   },
   {
    "id": "s0104:02f3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm? Did you say something, Vidia?"
   },
   {
    "id": "s0104:02f48",
@@ -1123,7 +1123,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ううん　なんでもないの！",
-   "en": ""
+   "en": "No, it's nothing! Come on, let's go!"
   },
   {
    "id": "s0104:02fc0",
@@ -1137,21 +1137,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0104:04216",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0104:0424e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0104:0426c",
@@ -1165,28 +1165,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0104:042a4",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0104:042e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0104:0432e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0104:04338",
@@ -1207,7 +1207,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0104:04376",
@@ -1228,7 +1228,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0104:04530",
@@ -1249,7 +1249,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0104:04574",
@@ -1263,35 +1263,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0104:045c0",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0104:0461e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0104:046e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0104:04732",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0104:04746",
@@ -1305,21 +1305,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0104:047c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0104:047fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0104:0480c",

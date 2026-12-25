@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……こんなところで",
-   "en": ""
+   "en": "...I've got no time to waste in a place like this."
   },
   {
    "id": "s0189:0013a",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どこだ{ext2}",
-   "en": ""
+   "en": "Where is he!? Meldiez, where are you!!"
   },
   {
    "id": "s0189:00190",
@@ -38,14 +38,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ケガはないか　ヴィディア？",
-   "en": ""
+   "en": "You're not hurt, are you, Vidia?"
   },
   {
    "id": "s0189:0027e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "平気だって！",
-   "en": ""
+   "en": "I'm fine! Honestly, have a little faith in me!!"
   },
   {
    "id": "s0189:00290",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール",
-   "en": ""
+   "en": "Ridiel, are you all right!?"
   },
   {
    "id": "s0189:0032c",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私なら　問題ない",
-   "en": ""
+   "en": "Do not concern yourself with me. Finding out where Meldiez is must come first!"
   },
   {
    "id": "s0189:00390",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こいつらを",
-   "en": ""
+   "en": "No matter how many of these we take down, it means nothing."
   },
   {
    "id": "s0189:00446",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どこだ{ext2}",
-   "en": ""
+   "en": "Where is he!? Meldiez, where are you!!"
   },
   {
    "id": "s0189:004a8",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①！",
-   "en": ""
+   "en": "①! Looks like our guy's in the back here!!"
   },
   {
    "id": "s0189:00538",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よし！",
-   "en": ""
+   "en": "Good! We push straight on!!"
   },
   {
    "id": "s0189:005c6",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すみません",
-   "en": ""
+   "en": "I'm sorry, ①-san. I cannot..."
   },
   {
    "id": "s0189:00666",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これ以上…",
-   "en": ""
+   "en": "I cannot go any further..."
   },
   {
    "id": "s0189:0069e",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は　ここで…",
-   "en": ""
+   "en": "I will stay here... as my brother's gravestone."
   },
   {
    "id": "s0189:006d4",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サファエル…",
-   "en": ""
+   "en": "Saphael... You..."
   },
   {
    "id": "s0189:00748",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すみません",
-   "en": ""
+   "en": "I'm sorry, ①-san. I am truly sorry."
   },
   {
    "id": "s0189:0078a",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここで",
-   "en": ""
+   "en": "This is where we part."
   },
   {
    "id": "s0189:007be",
@@ -262,49 +262,49 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サファエル…",
-   "en": ""
+   "en": "Saphael..."
   },
   {
    "id": "s0189:00866",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル",
-   "en": ""
+   "en": "Gil"
   },
   {
    "id": "s0189:00888",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア",
-   "en": ""
+   "en": "Vidia"
   },
   {
    "id": "s0189:008a0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "一気に進むぞ{ext1}",
-   "en": ""
+   "en": "We push straight on!!"
   },
   {
    "id": "s0189:01abe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0189:01aee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0189:01b26",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0189:01b44",
@@ -318,28 +318,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0189:01b7c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0189:01bba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0189:01c06",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0189:01c10",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0189:01c4e",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0189:01e08",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0189:01e4c",
@@ -416,35 +416,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0189:01e98",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0189:01ef6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0189:01fba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0189:0200a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0189:0201e",
@@ -458,21 +458,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0189:0209a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0189:020d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0189:020e4",

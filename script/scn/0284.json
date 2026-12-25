@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①",
-   "en": ""
+   "en": "①, is this where you've been?"
   },
   {
    "id": "s0284:000f6",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "湖見つめて",
-   "en": ""
+   "en": "Staring at the lake, all lost in your feelings. What's up with you?"
   },
   {
    "id": "s0284:0016a",
@@ -38,14 +38,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あぁ　ちょっとな",
-   "en": ""
+   "en": "...Yeah, it's nothing much."
   },
   {
    "id": "s0284:0026a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうせまた",
-   "en": ""
+   "en": "Lemme guess. You were thinking about that angel lady again, weren't you?"
   },
   {
    "id": "s0284:0027a",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ったく　いい加減あきらめろって",
-   "en": ""
+   "en": "Man, give it up already. It's 'cause of her you went through all that hell in the first place."
   },
   {
    "id": "s0284:002de",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あれは",
-   "en": ""
+   "en": "That wasn't Saphael's fault! That was..."
   },
   {
    "id": "s0284:0034e",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①",
-   "en": ""
+   "en": "...①, do you still believe what that woman told you?"
   },
   {
    "id": "s0284:003d6",
@@ -129,14 +129,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつは　天使なのよ{ext2}",
-   "en": ""
+   "en": "She's an angel!!"
   },
   {
    "id": "s0284:0044a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしたちの敵なのよ{ext2}",
-   "en": ""
+   "en": "She's our enemy!! And you still..."
   },
   {
    "id": "s0284:00466",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使だから　敵なのか{ext2}",
-   "en": ""
+   "en": "She's an angel, so she's our enemy!? That's not how it works!"
   },
   {
    "id": "s0284:004ca",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえらだって　知ってるだろ{ext2}",
-   "en": ""
+   "en": "You two know her too, don't you!? Saphael isn't like that!"
   },
   {
    "id": "s0284:00562",
@@ -185,14 +185,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①！",
-   "en": ""
+   "en": "①!"
   },
   {
    "id": "s0284:005e4",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あなた　あいつのせいで",
-   "en": ""
+   "en": "...You almost got killed because of her!!"
   },
   {
    "id": "s0284:00604",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつが裏切ったから",
-   "en": ""
+   "en": "She betrayed us, and that's why you had to go through all of that...!"
   },
   {
    "id": "s0284:00660",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちがう！　あいつは",
-   "en": ""
+   "en": "You're wrong! She never betrayed us!! That was...!"
   },
   {
    "id": "s0284:006d2",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はいはい　そこまで",
-   "en": ""
+   "en": "All right, all right, break it up. Quit yelling like that. What if the enemy hears you?"
   },
   {
    "id": "s0284:00766",
@@ -262,14 +262,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0284:00816",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①",
-   "en": ""
+   "en": "...①, I get it. You wanna believe in her."
   },
   {
    "id": "s0284:00822",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だがな……",
-   "en": ""
+   "en": "But see... us and the angels..."
   },
   {
    "id": "s0284:00860",
@@ -304,7 +304,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "気の遠くなるような昔から",
-   "en": ""
+   "en": "We've been fighting since way, way back. So long ago it makes your head spin."
   },
   {
    "id": "s0284:008a0",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちは",
-   "en": ""
+   "en": "That's the fate we were born into, all of us."
   },
   {
    "id": "s0284:008d0",
@@ -339,28 +339,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……運命？",
-   "en": ""
+   "en": "...Fate?"
   },
   {
    "id": "s0284:00952",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな運命　くそくらえだ！",
-   "en": ""
+   "en": "To hell with that kind of fate!"
   },
   {
    "id": "s0284:009be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0284:00a3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これまで　戦っていたからって",
-   "en": ""
+   "en": "Just because we've been fighting till now doesn't mean we have to fight forever!!"
   },
   {
    "id": "s0284:00a60",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わかりあえる日が",
-   "en": ""
+   "en": "Maybe the day will come when we understand each other!!"
   },
   {
    "id": "s0284:00aaa",
@@ -395,14 +395,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……来ないかも　しれないぜ",
-   "en": ""
+   "en": "...And maybe it won't."
   },
   {
    "id": "s0284:00b6a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　確かに",
-   "en": ""
+   "en": "Yeah, that's right. If we don't do anything, it won't."
   },
   {
    "id": "s0284:00b7c",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だからおれは　信じつづけるのさ",
-   "en": ""
+   "en": "That's why I'm going to keep on believing. In Saphael herself."
   },
   {
    "id": "s0284:00bc4",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして",
-   "en": ""
+   "en": "And in the day when she and I can understand each other..."
   },
   {
    "id": "s0284:00bea",
@@ -451,14 +451,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0284:00c8e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やれやれ",
-   "en": ""
+   "en": "...Good grief. That stubborn streak of yours is the one thing that never changes."
   },
   {
    "id": "s0284:00ca0",
@@ -479,7 +479,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なら　おまえの",
-   "en": ""
+   "en": "Fine. Then you go and do what you want."
   },
   {
    "id": "s0284:00d12",
@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちは　なにがあっても",
-   "en": ""
+   "en": "Whatever happens, we're with you to the very end. That was the promise, after all."
   },
   {
    "id": "s0284:00d56",
@@ -514,14 +514,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル……",
-   "en": ""
+   "en": "Gil..."
   },
   {
    "id": "s0284:00e5e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア　我らが大将の決意は",
-   "en": ""
+   "en": "Vidia, our boss's mind is set harder than a rock, by the looks of it. Try and understand, huh?"
   },
   {
    "id": "s0284:00e82",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いわれなくても",
-   "en": ""
+   "en": "...I don't need you to tell me that!"
   },
   {
    "id": "s0284:00f4e",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ……　心配ぐらい",
-   "en": ""
+   "en": "It's just... you could at least let me worry about you. We are best friends, after all..."
   },
   {
    "id": "s0284:00f82",
@@ -577,21 +577,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……すまない　ヴィディア",
-   "en": ""
+   "en": "...I'm sorry, Vidia."
   },
   {
    "id": "s0284:010b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わかれば　よろしい！",
-   "en": ""
+   "en": "As long as you understand!"
   },
   {
    "id": "s0284:0111e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やれやれ",
-   "en": ""
+   "en": "...Good grief. Well, now that that's settled, how about we get going?"
   },
   {
    "id": "s0284:01130",
@@ -612,7 +612,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえのいう　「わかりあえる日」を",
-   "en": ""
+   "en": "So that day you're talking about, when we \"understand each other,\" gets here even one day sooner."
   },
   {
    "id": "s0284:01194",
@@ -633,35 +633,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あぁ！",
-   "en": ""
+   "en": "...Yeah!"
   },
   {
    "id": "s0284:01292",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0284:0248e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0284:024be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0284:024f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0284:02514",
@@ -675,28 +675,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0284:0254c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0284:0258a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0284:025d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0284:025e0",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0284:0261e",
@@ -738,7 +738,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0284:027d8",
@@ -759,7 +759,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0284:0281c",
@@ -773,35 +773,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0284:02868",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0284:028c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0284:0298a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0284:029da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0284:029ee",
@@ -815,21 +815,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0284:02a6a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0284:02aa6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0284:02ab4",

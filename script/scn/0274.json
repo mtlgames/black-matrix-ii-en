@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こんな所でうろうろしている",
-   "en": ""
+   "en": "This is no time to be hanging around a place like this..."
   },
   {
    "id": "s0274:00136",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さあ　①",
-   "en": ""
+   "en": "Come on, ①. Let's hurry up and get going someplace else."
   },
   {
    "id": "s0274:00160",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使どもも追っぱらったし",
-   "en": ""
+   "en": "We've sent those damned angels packing. We're done here."
   },
   {
    "id": "s0274:001ec",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それとも何か？",
-   "en": ""
+   "en": "...Or what? Don't tell me you wanna go on with your speech?"
   },
   {
    "id": "s0274:0024a",
@@ -73,14 +73,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あんなのは　２度とゴメンだ",
-   "en": ""
+   "en": "...I'm never doing anything like that again."
   },
   {
    "id": "s0274:002fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほお　そうかい？",
-   "en": ""
+   "en": "Oh, yeah? You didn't look like you hated it all that much."
   },
   {
    "id": "s0274:00314",
@@ -94,14 +94,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ふざけてないで　先を急ぐぞ",
-   "en": ""
+   "en": "...Quit fooling around. We need to get moving."
   },
   {
    "id": "s0274:003ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "へいへい",
-   "en": ""
+   "en": "Yeah, yeah. Shall we be on our way, then?"
   },
   {
    "id": "s0274:003c8",
@@ -115,14 +115,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　ここには用はないぜ",
-   "en": ""
+   "en": "We're done here."
   },
   {
    "id": "s0274:004b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔界の代表者として",
-   "en": ""
+   "en": "We were supposed to have you give a speech, as the representative of the Demon World..."
   },
   {
    "id": "s0274:004ce",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうも言ってられない",
-   "en": ""
+   "en": "But the way the war's going, we can't afford that kinda thing anymore."
   },
   {
    "id": "s0274:00522",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル……俺には",
-   "en": ""
+   "en": "Gil... I can't give a speech in front of a huge crowd of demons."
   },
   {
    "id": "s0274:00592",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほお　そうかい？",
-   "en": ""
+   "en": "Oh, yeah? I think it'd suit you pretty well."
   },
   {
    "id": "s0274:005fc",
@@ -199,14 +199,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……カンベンしてくれ",
-   "en": ""
+   "en": "...Give me a break."
   },
   {
    "id": "s0274:006a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "へいへい",
-   "en": ""
+   "en": "Yeah, yeah. Shall we be on our way, then?"
   },
   {
    "id": "s0274:006b0",
@@ -220,21 +220,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0274:018fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0274:01932",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0274:01950",
@@ -248,28 +248,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0274:01988",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0274:019c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0274:01a12",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0274:01a1c",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0274:01a5a",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0274:01c14",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0274:01c58",
@@ -346,35 +346,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0274:01ca4",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0274:01d02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0274:01dc6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0274:01e16",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0274:01e2a",
@@ -388,21 +388,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0274:01ea6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0274:01ee2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0274:01ef0",

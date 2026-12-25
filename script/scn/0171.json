@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう戦闘が",
-   "en": ""
+   "en": "They've already started fighting!"
   },
   {
    "id": "s0171:0013a",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "下っ端にはかまうな！",
-   "en": ""
+   "en": "Don't bother with the small fry! Find Elrazak!!"
   },
   {
    "id": "s0171:001b0",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いやがった……",
-   "en": ""
+   "en": "There he is... ①, over there!!"
   },
   {
    "id": "s0171:0022e",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いいか　ひとりたりとも逃すな！",
-   "en": ""
+   "en": "Listen well! Let not one of them escape! Slaughter them all!!"
   },
   {
    "id": "s0171:002ee",
@@ -66,14 +66,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0171:0038e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どういうことですか",
-   "en": ""
+   "en": "What is the meaning of this, Elrazak-sama!? Saphael-sama!!"
   },
   {
    "id": "s0171:003a6",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我らは",
-   "en": ""
+   "en": "We only wish to return to the Human World! And yet you treat us like this..."
   },
   {
    "id": "s0171:003dc",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この仕打ち　大天使長様に",
-   "en": ""
+   "en": "If the Chief Archangel learns of this, even you will not go unpunished!!"
   },
   {
    "id": "s0171:00444",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズ様は",
-   "en": ""
+   "en": "Meldiez-sama already knows of this."
   },
   {
    "id": "s0171:004e0",
@@ -150,14 +150,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なっ……{ext2}",
-   "en": ""
+   "en": "Wha--!?"
   },
   {
    "id": "s0171:0058a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「すべての",
-   "en": ""
+   "en": "\"Destroy all living things.\""
   },
   {
    "id": "s0171:0059a",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズ様",
-   "en": ""
+   "en": "Such is the order, from Meldiez-sama himself."
   },
   {
    "id": "s0171:005d4",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "バカな{ext1}　そんな命令",
-   "en": ""
+   "en": "Absurd!! The Chief Archangel would never give such an order!!"
   },
   {
    "id": "s0171:0063c",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我ら天使の最終目的は",
-   "en": ""
+   "en": "The ultimate goal of us angels is the resurrection of God."
   },
   {
    "id": "s0171:006a4",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すなわち",
-   "en": ""
+   "en": "That is to say, to return to God every element that He created."
   },
   {
    "id": "s0171:006d0",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そのためには　貴様らには",
-   "en": ""
+   "en": "And for that, you see, we must have you die."
   },
   {
    "id": "s0171:00730",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……バカな！",
-   "en": ""
+   "en": "...Absurd! Everything in this world was created by God Himself!!"
   },
   {
    "id": "s0171:007a0",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたがたは　この世のすべてを",
-   "en": ""
+   "en": "Do you mean to destroy everything in this world!?"
   },
   {
    "id": "s0171:007fe",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "むろん　そのつもりだ",
-   "en": ""
+   "en": "Naturally, that is our intent. Without destruction, there can be no rebirth."
   },
   {
    "id": "s0171:00854",
@@ -304,7 +304,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さ　おしゃべりは終わりだ",
-   "en": ""
+   "en": "Now, enough chatter. You, too, shall die..."
   },
   {
    "id": "s0171:00898",
@@ -318,21 +318,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待て{ext1}",
-   "en": ""
+   "en": "Stop!!"
   },
   {
    "id": "s0171:00986",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェネラル・テンペスト{ext2}",
-   "en": ""
+   "en": "General Tempest!?"
   },
   {
    "id": "s0171:009ca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今の話……",
-   "en": ""
+   "en": "What he just said... Is it true, Saphael!?"
   },
   {
    "id": "s0171:009da",
@@ -346,14 +346,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……本当です",
-   "en": ""
+   "en": "...It is true."
   },
   {
    "id": "s0171:00aae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はるか太古から　天使は",
-   "en": ""
+   "en": "Since time immemorial, the angels have worked to destroy all living things."
   },
   {
    "id": "s0171:00aca",
@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔はいむべき存在と",
-   "en": ""
+   "en": "It was for this that they planted in human minds the idea that demons are to be abhorred..."
   },
   {
    "id": "s0171:00b28",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間と悪魔が戦い",
-   "en": ""
+   "en": "They wanted humans and demons to fight, until both sides fell together!!"
   },
   {
    "id": "s0171:00bac",
@@ -416,14 +416,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そんな……バカな{ext1}",
-   "en": ""
+   "en": "...No... That cannot be!!"
   },
   {
    "id": "s0171:00cc2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……サファエル",
-   "en": ""
+   "en": "...Saphael. Are you all right with that?"
   },
   {
    "id": "s0171:00cd6",
@@ -437,14 +437,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0171:00d9a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いいも悪いもない　それこそが",
-   "en": ""
+   "en": "It is not a matter of right or wrong. That is the very mission laid upon us angels!"
   },
   {
    "id": "s0171:00dbc",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様には　聞いていない！",
-   "en": ""
+   "en": "I'm not asking you! I'm asking Saphael!!"
   },
   {
    "id": "s0171:00e2c",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サファエル　それでいいのか{ext2}",
-   "en": ""
+   "en": "Saphael, are you really all right with that!? Is that what you were wishing for!?"
   },
   {
    "id": "s0171:00e80",
@@ -507,14 +507,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　違う！",
-   "en": ""
+   "en": "No, it's not!"
   },
   {
    "id": "s0171:00ed4",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえが望んでいたのは",
-   "en": ""
+   "en": "What you wanted was a world without fighting!! A world at peace!!"
   },
   {
    "id": "s0171:00ef0",
@@ -535,7 +535,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使も悪魔も人間も関係ない",
-   "en": ""
+   "en": "A world where it doesn't matter who's an angel, a demon or a human, and everyone can live hand in hand..."
   },
   {
    "id": "s0171:00f40",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それこそが",
-   "en": ""
+   "en": "That's what you were really looking for, isn't it!?"
   },
   {
    "id": "s0171:00f8a",
@@ -577,7 +577,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ですが　私は天使です！",
-   "en": ""
+   "en": "...But I am an angel! I am not like you!!"
   },
   {
    "id": "s0171:0102a",
@@ -591,7 +591,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使とは　神に従い",
-   "en": ""
+   "en": "Angels are those who obey God and wish for His resurrection!"
   },
   {
    "id": "s0171:01060",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに反することは",
-   "en": ""
+   "en": "I cannot do anything that goes against that!!"
   },
   {
    "id": "s0171:0109c",
@@ -619,7 +619,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は　あなたのようには",
-   "en": ""
+   "en": "I cannot be strong the way you are! The courage to defy God... I do not have it..."
   },
   {
    "id": "s0171:010ce",
@@ -640,7 +640,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえは　おれと同じだ",
-   "en": ""
+   "en": "...You're the same as me. You're the one who said it, remember?"
   },
   {
    "id": "s0171:01166",
@@ -661,7 +661,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「あなたと　同じです",
-   "en": ""
+   "en": "\"I am the same as you. When I see someone in trouble, I cannot leave them be.\""
   },
   {
    "id": "s0171:011b2",
@@ -682,14 +682,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0171:01246",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたちは　同じなんだ",
-   "en": ""
+   "en": "We're the same. We have the same wish... the same soul."
   },
   {
    "id": "s0171:01262",
@@ -710,7 +710,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ　ちょっと",
-   "en": ""
+   "en": "The color of our wings is a little different, that's all."
   },
   {
    "id": "s0171:012a8",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから……来いよ　サファエル",
-   "en": ""
+   "en": "So... come on, Saphael. Come with us."
   },
   {
    "id": "s0171:012e8",
@@ -738,14 +738,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……さん……",
-   "en": ""
+   "en": "①...-san..."
   },
   {
    "id": "s0171:013ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ええい　黙れ！",
-   "en": ""
+   "en": "Enough, be silent! Even now, you would seduce my sister with your words!?"
   },
   {
    "id": "s0171:013e2",
@@ -766,7 +766,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サファエル　惑わされるな{ext1}",
-   "en": ""
+   "en": "Saphael, do not be led astray!! Remember the purpose of us angels!!"
   },
   {
    "id": "s0171:01436",
@@ -780,7 +780,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "来い　サファエル！",
-   "en": ""
+   "en": "Come, Saphael! Come and take back who you really are!!"
   },
   {
    "id": "s0171:014fa",
@@ -794,14 +794,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は……わた…し……は……",
-   "en": ""
+   "en": "I... I am... I..."
   },
   {
    "id": "s0171:015a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神様の罰が　恐いんなら",
-   "en": ""
+   "en": "If you're scared of God's punishment, I'll take it right there with you!"
   },
   {
    "id": "s0171:015c2",
@@ -815,7 +815,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえと　いっしょなら",
-   "en": ""
+   "en": "If I'm with you, I can bear any punishment, any pain!"
   },
   {
    "id": "s0171:01606",
@@ -836,7 +836,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから……",
-   "en": ""
+   "en": "So... come, Saphael! Come to me!!"
   },
   {
    "id": "s0171:01650",
@@ -857,7 +857,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……さん……",
-   "en": ""
+   "en": "①...-san... ①-san!!"
   },
   {
    "id": "s0171:016b2",
@@ -871,21 +871,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……サファエル！",
-   "en": ""
+   "en": "...Saphael!"
   },
   {
    "id": "s0171:0179e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おのれ……おのれジェネラル{ext1}",
-   "en": ""
+   "en": "Curse you... Curse you, General!!"
   },
   {
    "id": "s0171:017d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間など　後回しだ{ext1}",
-   "en": ""
+   "en": "The humans can wait!! Spill the blood of General Tempest!!"
   },
   {
    "id": "s0171:017f0",
@@ -913,21 +913,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0171:02b52",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0171:02b8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0171:02ba8",
@@ -941,28 +941,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0171:02be0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0171:02c1e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0171:02c6a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0171:02c74",
@@ -983,7 +983,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0171:02cb2",
@@ -1004,7 +1004,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0171:02e6c",
@@ -1025,7 +1025,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0171:02eb0",
@@ -1039,35 +1039,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0171:02efc",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0171:02f5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0171:0301e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0171:0306e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0171:03082",
@@ -1081,21 +1081,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0171:030fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0171:0313a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0171:03148",

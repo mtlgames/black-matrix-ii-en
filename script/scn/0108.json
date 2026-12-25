@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここが……",
-   "en": ""
+   "en": "Is this... my sister's Mindscape?"
   },
   {
    "id": "s0108:0015a",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………だれ？",
-   "en": ""
+   "en": "...Who is it? Is someone... there?"
   },
   {
    "id": "s0108:001ae",
@@ -38,21 +38,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉……さん……",
-   "en": ""
+   "en": "Sis...ter..."
   },
   {
    "id": "s0108:0024a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やっと……やっと会えた……",
-   "en": ""
+   "en": "At last... I've found you at last..."
   },
   {
    "id": "s0108:0028e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①……？",
-   "en": ""
+   "en": "...①...? Why are you here...?"
   },
   {
    "id": "s0108:002a0",
@@ -66,21 +66,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "迎えに来たんだ　姉さんを",
-   "en": ""
+   "en": "I came to take you home, Sister."
   },
   {
    "id": "s0108:00336",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……迎え……？",
-   "en": ""
+   "en": "...Home...?"
   },
   {
    "id": "s0108:00382",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城は",
-   "en": ""
+   "en": "The Demon Lord's Castle is back in our hands."
   },
   {
    "id": "s0108:00390",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　姉さんの復活を妨げるものは",
-   "en": ""
+   "en": "There's nothing left to stand in the way of your revival, Sister."
   },
   {
    "id": "s0108:003d8",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから……",
-   "en": ""
+   "en": "So... come on, let's go home. Back to our world."
   },
   {
    "id": "s0108:00400",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "...But why...?"
   },
   {
    "id": "s0108:0045c",
@@ -143,14 +143,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ねえ……さん？",
-   "en": ""
+   "en": "Sis...ter?"
   },
   {
    "id": "s0108:004d2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうして　帰らなくてはいけないの？",
-   "en": ""
+   "en": "Why must I go home? To such a world... A world where the humans do not love me."
   },
   {
    "id": "s0108:004fa",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間から　愛されないって……",
-   "en": ""
+   "en": "Where the humans don't love you...? What are you saying, Sister!?"
   },
   {
    "id": "s0108:0058c",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんは　あいつらに",
-   "en": ""
+   "en": "They're the ones who killed you, Sister!!"
   },
   {
    "id": "s0108:005cc",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう……彼らが",
-   "en": ""
+   "en": "Yes... When they came storming into the castle, I was truly happy."
   },
   {
    "id": "s0108:0061a",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって　彼らがはじめて",
-   "en": ""
+   "en": "For it was the very first time that they had ever come to me."
   },
   {
    "id": "s0108:00692",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな……",
-   "en": ""
+   "en": "But... They came there to kill you, Sister!!"
   },
   {
    "id": "s0108:006fa",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "彼らが望むなら",
-   "en": ""
+   "en": "If they desire it, I will give them anything."
   },
   {
    "id": "s0108:0076a",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "力も　知恵も　魔力も",
-   "en": ""
+   "en": "My power, my wisdom, my magic... even myself."
   },
   {
    "id": "s0108:007a0",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって　私は",
-   "en": ""
+   "en": "Because I... I love them."
   },
   {
    "id": "s0108:007c8",
@@ -304,7 +304,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜだ{ext2}　なぜ愛せるんだ{ext2}",
-   "en": ""
+   "en": "Why!? How can you love them!? They killed you, Sister!! They hacked you to pieces with their swords!!"
   },
   {
    "id": "s0108:0082e",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それでも　あいつらを",
-   "en": ""
+   "en": "And you're telling me you still love them!?"
   },
   {
    "id": "s0108:00896",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "彼らが　私につけた",
-   "en": ""
+   "en": "Each and every wound that they gave me... Even the pain of them is dear to me."
   },
   {
    "id": "s0108:00902",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって……　その傷こそが",
-   "en": ""
+   "en": "Because... those very wounds are the proof that the humans and I were able to be joined."
   },
   {
    "id": "s0108:0095c",
@@ -381,14 +381,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉……さん……",
-   "en": ""
+   "en": "Sis...ter..."
   },
   {
    "id": "s0108:00a36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここが……",
-   "en": ""
+   "en": "Is this... my sister's Mindscape?"
   },
   {
    "id": "s0108:00a46",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんて場所なんでしょう",
-   "en": ""
+   "en": "What a terrible place this is. Sorrow rules over everything..."
   },
   {
    "id": "s0108:00abe",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こんな悲しい場所で",
-   "en": ""
+   "en": "Jenarose-san has been here all this time, all alone in such a sorrowful place..."
   },
   {
    "id": "s0108:00b06",
@@ -444,7 +444,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………だれ？",
-   "en": ""
+   "en": "...Who is it? Is someone... there?"
   },
   {
    "id": "s0108:00b72",
@@ -458,14 +458,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉……さん……",
-   "en": ""
+   "en": "Sis...ter..."
   },
   {
    "id": "s0108:00c56",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このかたが",
-   "en": ""
+   "en": "So this is the Demon Lord, Jenarose..."
   },
   {
    "id": "s0108:00c66",
@@ -479,7 +479,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……？",
-   "en": ""
+   "en": "①...? And with you... an angel? ...Why are you here...?"
   },
   {
    "id": "s0108:00cb4",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サファエルと申します",
-   "en": ""
+   "en": "My name is Saphael. I asked ①-san to bring me here with him."
   },
   {
    "id": "s0108:00d34",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたちは　姉さんを",
-   "en": ""
+   "en": "We've come to take you home, Sister."
   },
   {
    "id": "s0108:00dd4",
@@ -535,14 +535,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……迎え……？",
-   "en": ""
+   "en": "...Home...?"
   },
   {
    "id": "s0108:00e46",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城は",
-   "en": ""
+   "en": "The Demon Lord's Castle is back in our hands."
   },
   {
    "id": "s0108:00e54",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　姉さんの復活を妨げるものは",
-   "en": ""
+   "en": "There's nothing left to stand in the way of your revival, Sister."
   },
   {
    "id": "s0108:00e9c",
@@ -570,7 +570,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから……",
-   "en": ""
+   "en": "So... come on, let's go home. Back to our world."
   },
   {
    "id": "s0108:00ec4",
@@ -591,7 +591,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "...But why...?"
   },
   {
    "id": "s0108:00f20",
@@ -605,14 +605,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ねえ……さん？",
-   "en": ""
+   "en": "Sis...ter?"
   },
   {
    "id": "s0108:00f96",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうして",
-   "en": ""
+   "en": "Why must I go home?"
   },
   {
    "id": "s0108:00fa4",
@@ -626,7 +626,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんな世界……",
-   "en": ""
+   "en": "To such a world... A world where the humans do not love me."
   },
   {
    "id": "s0108:00fda",
@@ -640,14 +640,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズさん……",
-   "en": ""
+   "en": "Jenarose-san..."
   },
   {
    "id": "s0108:010ae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間から　愛されないって……",
-   "en": ""
+   "en": "Where the humans don't love you...? What are you saying, Sister!?"
   },
   {
    "id": "s0108:010d0",
@@ -661,7 +661,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんは　あいつらに",
-   "en": ""
+   "en": "They're the ones who killed you, Sister!!"
   },
   {
    "id": "s0108:01110",
@@ -675,7 +675,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう……彼らが",
-   "en": ""
+   "en": "Yes... When they came storming into the castle, I was truly happy."
   },
   {
    "id": "s0108:0115e",
@@ -696,7 +696,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって　彼らがはじめて",
-   "en": ""
+   "en": "For it was the very first time that they had ever come to me."
   },
   {
    "id": "s0108:011d6",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな……",
-   "en": ""
+   "en": "But... They came there to kill you, Sister!!"
   },
   {
    "id": "s0108:01252",
@@ -738,7 +738,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "彼らが望むなら",
-   "en": ""
+   "en": "If they desire it, I will give them anything."
   },
   {
    "id": "s0108:012c2",
@@ -752,7 +752,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "力も　知恵も　魔力も",
-   "en": ""
+   "en": "My power, my wisdom, my magic... even myself."
   },
   {
    "id": "s0108:012f8",
@@ -766,7 +766,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって　私は",
-   "en": ""
+   "en": "Because I... I love them."
   },
   {
    "id": "s0108:01320",
@@ -780,7 +780,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜだ{ext2}　なぜ愛せるんだ{ext2}",
-   "en": ""
+   "en": "Why!? How can you love them!? They killed you, Sister!! They hacked you to pieces with their swords!!"
   },
   {
    "id": "s0108:01386",
@@ -801,7 +801,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それでも　あいつらを",
-   "en": ""
+   "en": "And you're telling me you still love them!?"
   },
   {
    "id": "s0108:013ee",
@@ -815,7 +815,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "彼らが　私につけた",
-   "en": ""
+   "en": "Each and every wound that they gave me... Even the pain of them is dear to me."
   },
   {
    "id": "s0108:01446",
@@ -836,7 +836,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって……　その傷こそが",
-   "en": ""
+   "en": "Because... those very wounds are the proof that the humans and I were able to be joined."
   },
   {
    "id": "s0108:014a0",
@@ -857,21 +857,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉……さん……",
-   "en": ""
+   "en": "Sis...ter..."
   },
   {
    "id": "s0108:01566",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0108:015d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここが……",
-   "en": ""
+   "en": "Is this... my sister's Mindscape?"
   },
   {
    "id": "s0108:015e6",
@@ -885,7 +885,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………だれ？",
-   "en": ""
+   "en": "...Who is it? Is someone... there?"
   },
   {
    "id": "s0108:0163a",
@@ -899,21 +899,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉……さん……",
-   "en": ""
+   "en": "Sis...ter..."
   },
   {
    "id": "s0108:016d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やっと……やっと会えた……",
-   "en": ""
+   "en": "At last... I've found you at last..."
   },
   {
    "id": "s0108:0171a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①……？",
-   "en": ""
+   "en": "...①...? Why are you here...?"
   },
   {
    "id": "s0108:0172c",
@@ -927,21 +927,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "迎えに来たんだ　姉さんを",
-   "en": ""
+   "en": "I came to take you home, Sister."
   },
   {
    "id": "s0108:017c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……迎え……？",
-   "en": ""
+   "en": "...Home...?"
   },
   {
    "id": "s0108:0180e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王城は",
-   "en": ""
+   "en": "The Demon Lord's Castle is back in our hands."
   },
   {
    "id": "s0108:0181c",
@@ -955,7 +955,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　姉さんの復活を妨げるものは",
-   "en": ""
+   "en": "There's nothing left to stand in the way of your revival, Sister."
   },
   {
    "id": "s0108:01864",
@@ -969,7 +969,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから……",
-   "en": ""
+   "en": "So... come on, let's go home. Back to our world."
   },
   {
    "id": "s0108:0188c",
@@ -990,7 +990,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "...But why...?"
   },
   {
    "id": "s0108:018e8",
@@ -1004,14 +1004,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ねえ……さん？",
-   "en": ""
+   "en": "Sis...ter?"
   },
   {
    "id": "s0108:0195e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうして　帰らなくてはいけないの？",
-   "en": ""
+   "en": "Why must I go home? To such a world... A world where the humans do not love me."
   },
   {
    "id": "s0108:01986",
@@ -1032,7 +1032,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間から　愛されないって……",
-   "en": ""
+   "en": "Where the humans don't love you...? But Sister, it was humans who killed you..."
   },
   {
    "id": "s0108:01a18",
@@ -1053,7 +1053,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう……彼らが",
-   "en": ""
+   "en": "Yes... When they came storming into the castle, I was truly happy."
   },
   {
    "id": "s0108:01a7e",
@@ -1074,7 +1074,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって　彼らがはじめて",
-   "en": ""
+   "en": "For it was the very first time that they had ever come to me."
   },
   {
    "id": "s0108:01af6",
@@ -1095,7 +1095,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな……",
-   "en": ""
+   "en": "But... They came there to kill you, Sister!!"
   },
   {
    "id": "s0108:01b5e",
@@ -1116,7 +1116,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "彼らが望むなら",
-   "en": ""
+   "en": "If they desire it, I will give them anything."
   },
   {
    "id": "s0108:01bce",
@@ -1130,7 +1130,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "力も　知恵も　魔力も",
-   "en": ""
+   "en": "My power, my wisdom, my magic... even myself."
   },
   {
    "id": "s0108:01c04",
@@ -1144,7 +1144,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって　私は",
-   "en": ""
+   "en": "Because I... I love them."
   },
   {
    "id": "s0108:01c2c",
@@ -1158,14 +1158,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……愛……してる{ext2}",
-   "en": ""
+   "en": "You... love them!?"
   },
   {
    "id": "s0108:01cc2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "彼らが　私につけた",
-   "en": ""
+   "en": "Each and every wound that they gave me... Even the pain of them is dear to me."
   },
   {
    "id": "s0108:01cda",
@@ -1186,7 +1186,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって……　その傷こそが",
-   "en": ""
+   "en": "Because... those very wounds are the proof that the humans and I were able to be joined."
   },
   {
    "id": "s0108:01d34",
@@ -1207,14 +1207,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉……さん……",
-   "en": ""
+   "en": "Sis...ter..."
   },
   {
    "id": "s0108:01dda",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この痛みを　抱きしめて",
-   "en": ""
+   "en": "I will go on sleeping here, holding this pain close to me. That is... my greatest happiness."
   },
   {
    "id": "s0108:01df6",
@@ -1235,7 +1235,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって……",
-   "en": ""
+   "en": "For if I were to wake from this dream..."
   },
   {
    "id": "s0108:01e4a",
@@ -1249,7 +1249,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "また　辛いだけの現実に",
-   "en": ""
+   "en": "...I would have to return to a reality that holds nothing but pain."
   },
   {
    "id": "s0108:01e86",
@@ -1263,7 +1263,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私が力を与えた　あなたたちと",
-   "en": ""
+   "en": "I would have to go on watching the humans fight with all of you, to whom I gave my power..."
   },
   {
    "id": "s0108:01ecc",
@@ -1284,7 +1284,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "逃げ出そうにも",
-   "en": ""
+   "en": "And though I long to escape, I cannot even die..."
   },
   {
    "id": "s0108:01f18",
@@ -1298,7 +1298,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "永遠の時を",
-   "en": ""
+   "en": "I must go on living for all eternity. As your sovereign, for everyone's sake."
   },
   {
    "id": "s0108:01f4e",
@@ -1319,7 +1319,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そしてそれは",
-   "en": ""
+   "en": "And that means being loathed by the humans, for all eternity..."
   },
   {
    "id": "s0108:01fa4",
@@ -1340,7 +1340,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "永遠に　手に入らないものを求め",
-   "en": ""
+   "en": "For all eternity, I must go on suffering, longing for a thing that I can never have."
   },
   {
    "id": "s0108:0200a",
@@ -1354,7 +1354,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　疲れてしまった……",
-   "en": ""
+   "en": "I am so tired now... So please, I beg you, ①."
   },
   {
    "id": "s0108:02052",
@@ -1368,56 +1368,56 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私を　そっとしておいて……",
-   "en": ""
+   "en": "Leave me be..."
   },
   {
    "id": "s0108:020e4",
    "op": "09/19",
    "kind": "choice",
    "jp": "おれが　姉さんを愛してやる",
-   "en": ""
+   "en": "I'll love you, Sister."
   },
   {
    "id": "s0108:02120",
    "op": "09/19",
    "kind": "choice",
    "jp": "おれたちを　見捨てるのか{ext2}",
-   "en": ""
+   "en": "Are you going to abandon us!?"
   },
   {
    "id": "s0108:02164",
    "op": "09/19",
    "kind": "choice",
    "jp": "あきらめるのは　早いよ！",
-   "en": ""
+   "en": "It's too soon to give up!"
   },
   {
    "id": "s0108:021ca",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おれが　愛してやる",
-   "en": ""
+   "en": "...I'll love you."
   },
   {
    "id": "s0108:0220a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0108:0224e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれ……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s0108:02260",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ほとんどの記憶が無くなってても",
-   "en": ""
+   "en": "I lost nearly all of my memories, but you, Sister... You were the one thing I still remembered."
   },
   {
    "id": "s0108:02284",
@@ -1431,14 +1431,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "考えてみれば　あたりまえさ",
-   "en": ""
+   "en": "When you think about it, that's only natural."
   },
   {
    "id": "s0108:022ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれが生きる意味は",
-   "en": ""
+   "en": "You're the only meaning my life has, Sister."
   },
   {
    "id": "s0108:022e6",
@@ -1452,14 +1452,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だから",
-   "en": ""
+   "en": "...That's why..."
   },
   {
    "id": "s0108:0231c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんが　イヤだといっても",
-   "en": ""
+   "en": "Even if you tell me you don't want to, I'm taking you with me, Sister."
   },
   {
    "id": "s0108:0233c",
@@ -1473,21 +1473,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんが　人間を愛するように……",
-   "en": ""
+   "en": "The way you love the humans, Sister..."
   },
   {
    "id": "s0108:0238a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　それより　もっともっと深く",
-   "en": ""
+   "en": "No, far more than that. Far, far deeper than that..."
   },
   {
    "id": "s0108:023b4",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれは　姉さんのことを",
-   "en": ""
+   "en": "...I love you, Sister."
   },
   {
    "id": "s0108:023d0",
@@ -1501,14 +1501,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①　あなた……",
-   "en": ""
+   "en": "①, you..."
   },
   {
    "id": "s0108:0245a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれのすべてをかけて",
-   "en": ""
+   "en": "I'll love you with everything I am, Sister."
   },
   {
    "id": "s0108:02474",
@@ -1522,14 +1522,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "他には　なにもいらない！",
-   "en": ""
+   "en": "I don't need anything else!"
   },
   {
    "id": "s0108:024b0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれはただ",
-   "en": ""
+   "en": "All I want is your love, Sister!!"
   },
   {
    "id": "s0108:024c0",
@@ -1543,7 +1543,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0108:025c2",
@@ -1557,7 +1557,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "さぁ　帰ろう　姉さん",
-   "en": ""
+   "en": "Come on, let's go home, Sister. Back to our world."
   },
   {
    "id": "s0108:025e4",
@@ -1571,14 +1571,14 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "だいじょうぶ",
-   "en": ""
+   "en": "It'll be all right."
   },
   {
    "id": "s0108:02614",
    "op": "09/59",
    "kind": "caption",
    "jp": "なにがあっても　おれは",
-   "en": ""
+   "en": "No matter what happens, I'll go on loving you, Sister."
   },
   {
    "id": "s0108:02630",
@@ -1599,21 +1599,21 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……①",
-   "en": ""
+   "en": "...①."
   },
   {
    "id": "s0108:02722",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それでも　私は……",
-   "en": ""
+   "en": "Even so, I..."
   },
   {
    "id": "s0108:027aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな……　おれたちを",
-   "en": ""
+   "en": "No... Are you telling me you're going to abandon us!?"
   },
   {
    "id": "s0108:027c6",
@@ -1627,14 +1627,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0108:0283a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "聞いてくれ　姉さん",
-   "en": ""
+   "en": "Listen to me, Sister. Without you, the world's been thrown into terrible chaos."
   },
   {
    "id": "s0108:02852",
@@ -1655,7 +1655,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……人間相手だけじゃない",
-   "en": ""
+   "en": "...It's not just the humans we're fighting. It's got so bad that we're even killing each other."
   },
   {
    "id": "s0108:028b8",
@@ -1676,7 +1676,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも！　姉さんが復活すれば",
-   "en": ""
+   "en": "But! If you come back to life, Sister, we can get our power back!"
   },
   {
    "id": "s0108:0290e",
@@ -1697,7 +1697,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんや　カルテットの号令の元で",
-   "en": ""
+   "en": "With you and the Quartet giving the word, Sister, we can bring all of our people together as one!"
   },
   {
    "id": "s0108:0296a",
@@ -1718,7 +1718,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうすりゃ　仲間同士で争うなんて",
-   "en": ""
+   "en": "Then we could put an end to this stupid fighting among ourselves..."
   },
   {
    "id": "s0108:029d2",
@@ -1732,7 +1732,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この世界を　人間たちに",
-   "en": ""
+   "en": "And we'd never have to let the humans trample all over this world again!"
   },
   {
    "id": "s0108:02a18",
@@ -1746,7 +1746,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そして　私はまた",
-   "en": ""
+   "en": "...And once more, I would have to go on watching as you and the humans fight each other..."
   },
   {
    "id": "s0108:02a7c",
@@ -1767,21 +1767,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そ　それは……",
-   "en": ""
+   "en": "Th-That's..."
   },
   {
    "id": "s0108:02b2e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間たちが　傷つくのを……",
-   "en": ""
+   "en": "Watching the humans be hurt..."
   },
   {
    "id": "s0108:02b52",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかも　私が",
-   "en": ""
+   "en": "And hurt by the very power that I gave to all of you. You would have me go on watching that?"
   },
   {
    "id": "s0108:02b64",
@@ -1802,14 +1802,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……けど！",
-   "en": ""
+   "en": "...But!"
   },
   {
    "id": "s0108:02c16",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お願い……お願いよ　①",
-   "en": ""
+   "en": "Please... I beg you, ①. Leave me be..."
   },
   {
    "id": "s0108:02c32",
@@ -1823,14 +1823,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さん！",
-   "en": ""
+   "en": "Sister!"
   },
   {
    "id": "s0108:02d12",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　イヤ……",
-   "en": ""
+   "en": "No more... I cannot bear any more...!"
   },
   {
    "id": "s0108:02d26",
@@ -1844,7 +1844,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな……",
-   "en": ""
+   "en": "No... Are you telling me you're going to abandon us!?"
   },
   {
    "id": "s0108:02d92",
@@ -1865,14 +1865,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0108:02e16",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "聞いてくれ　姉さん",
-   "en": ""
+   "en": "Listen to me, Sister. Without you, the world's been thrown into terrible chaos."
   },
   {
    "id": "s0108:02e2e",
@@ -1893,7 +1893,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……人間相手だけじゃない",
-   "en": ""
+   "en": "...It's not just the humans we're fighting. It's got so bad that we're even killing each other."
   },
   {
    "id": "s0108:02e94",
@@ -1914,7 +1914,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも！　姉さんが復活すれば",
-   "en": ""
+   "en": "But! If you come back to life, Sister, we can get our power back!"
   },
   {
    "id": "s0108:02eea",
@@ -1935,7 +1935,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんや　カルテットの号令の元で",
-   "en": ""
+   "en": "With you and the Quartet giving the word, Sister, we can bring all of our people together as one!"
   },
   {
    "id": "s0108:02f46",
@@ -1956,7 +1956,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうすりゃ　仲間同士で争うなんて",
-   "en": ""
+   "en": "Then we could put an end to this stupid fighting among ourselves, and the humans would..."
   },
   {
    "id": "s0108:02fae",
@@ -1977,7 +1977,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そして　私はまた",
-   "en": ""
+   "en": "...And once more, I would have to go on watching as you and the humans fight each other..."
   },
   {
    "id": "s0108:03028",
@@ -1998,14 +1998,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは　ちがいます！",
-   "en": ""
+   "en": "No, that is not true!"
   },
   {
    "id": "s0108:030d4",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズさんが",
-   "en": ""
+   "en": "If you would only come back to life, Jenarose-san, I am sure this fighting could be ended!"
   },
   {
    "id": "s0108:030ec",
@@ -2026,7 +2026,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王である　ジーナローズさんと",
-   "en": ""
+   "en": "If you, Jenarose-san, the Demon Lord, and the Chief Archangel..."
   },
   {
    "id": "s0108:03156",
@@ -2040,7 +2040,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズ様が",
-   "en": ""
+   "en": "...Meldiez-sama, would only join hands..."
   },
   {
    "id": "s0108:03184",
@@ -2054,21 +2054,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それは　できません",
-   "en": ""
+   "en": "...That can never be."
   },
   {
    "id": "s0108:03206",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしてですか{ext2}",
-   "en": ""
+   "en": "But why not!?"
   },
   {
    "id": "s0108:03242",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたは　知らないのですか？",
-   "en": ""
+   "en": "Do you not know? What Meldiez thinks of the humans, and what he is doing to them..."
   },
   {
    "id": "s0108:03264",
@@ -2089,7 +2089,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そ　それは……",
-   "en": ""
+   "en": "Th-That's... But still!"
   },
   {
    "id": "s0108:032f6",
@@ -2103,7 +2103,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私が復活したとしても",
-   "en": ""
+   "en": "Even if I were to be revived, nothing would change..."
   },
   {
    "id": "s0108:03340",
@@ -2117,7 +2117,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間たちは　戦いに赴き",
-   "en": ""
+   "en": "The humans would go off to battle, and be hurt, and fall."
   },
   {
    "id": "s0108:0337c",
@@ -2131,7 +2131,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして彼らは",
-   "en": ""
+   "en": "And even if I were to hold out my hand to them, they would never love me."
   },
   {
    "id": "s0108:033a6",
@@ -2152,7 +2152,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今までと同じ",
-   "en": ""
+   "en": "The same as it has always been. The pain of not being loved, repeated for all eternity..."
   },
   {
    "id": "s0108:033f8",
@@ -2173,7 +2173,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……その苦しみを",
-   "en": ""
+   "en": "...Would you have me taste that pain still longer?"
   },
   {
    "id": "s0108:03444",
@@ -2187,14 +2187,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0108:034b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お願い……お願いだから",
-   "en": ""
+   "en": "Please... I beg of you, leave me be..."
   },
   {
    "id": "s0108:034d2",
@@ -2208,21 +2208,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さん！",
-   "en": ""
+   "en": "Sister!"
   },
   {
    "id": "s0108:0360e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待ってください　ジーナローズさん！",
-   "en": ""
+   "en": "Please wait, Jenarose-san!"
   },
   {
    "id": "s0108:0364e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　イヤ……",
-   "en": ""
+   "en": "No more... I cannot bear any more...!"
   },
   {
    "id": "s0108:03662",
@@ -2236,7 +2236,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "聞いてくれ　姉さん！",
-   "en": ""
+   "en": "Listen to me, Sister! I met a human who looks just like you!"
   },
   {
    "id": "s0108:036c8",
@@ -2257,7 +2257,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そいつと話してて　思ったんだ",
-   "en": ""
+   "en": "Talking with her got me thinking. Why do we have to fight the humans at all?"
   },
   {
    "id": "s0108:03726",
@@ -2278,7 +2278,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「魔族と人間は　戦う運命にある」",
-   "en": ""
+   "en": "\"Demons and humans are fated to fight.\" That's what she told me."
   },
   {
    "id": "s0108:0378e",
@@ -2292,7 +2292,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だけど　それは間違いだ！",
-   "en": ""
+   "en": "But that's wrong! There can't be any fate that says we have to fight each other!"
   },
   {
    "id": "s0108:037ce",
@@ -2313,7 +2313,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①",
-   "en": ""
+   "en": "...①. No, that is not so..."
   },
   {
    "id": "s0108:03846",
@@ -2327,7 +2327,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "運命は　あるの",
-   "en": ""
+   "en": "There is a fate. A fate that was made..."
   },
   {
    "id": "s0108:0387c",
@@ -2341,14 +2341,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "作られた……運命？",
-   "en": ""
+   "en": "A fate... that was made?"
   },
   {
    "id": "s0108:038d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな運命なんて　くそくらえだ！",
-   "en": ""
+   "en": "To hell with a fate like that! We can just change it with our own hands, can't we!?"
   },
   {
    "id": "s0108:038fc",
@@ -2369,7 +2369,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ダメなのよ　①",
-   "en": ""
+   "en": "We cannot, ①. There is nothing to be done anymore..."
   },
   {
    "id": "s0108:0396e",
@@ -2383,14 +2383,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さん！",
-   "en": ""
+   "en": "Sister!"
   },
   {
    "id": "s0108:039fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お願い……お願いよ　①",
-   "en": ""
+   "en": "Please... I beg you, ①. Leave me be..."
   },
   {
    "id": "s0108:03a1a",
@@ -2404,14 +2404,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さん！",
-   "en": ""
+   "en": "Sister!"
   },
   {
    "id": "s0108:03b0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　イヤ……",
-   "en": ""
+   "en": "No more... I cannot bear any more...!"
   },
   {
    "id": "s0108:03b22",
@@ -2425,28 +2425,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ねえさぁぁぁぁぁん！",
-   "en": ""
+   "en": "Sisterrrrrr!"
   },
   {
    "id": "s0108:04d6a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0108:04d9a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0108:04dd2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0108:04df0",
@@ -2460,28 +2460,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0108:04e28",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0108:04e66",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0108:04eb2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0108:04ebc",
@@ -2502,7 +2502,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0108:04efa",
@@ -2523,7 +2523,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0108:050b4",
@@ -2544,7 +2544,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0108:050f8",
@@ -2558,35 +2558,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0108:05144",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0108:051a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0108:05266",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0108:052b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0108:052ca",
@@ -2600,21 +2600,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0108:05346",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0108:05382",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0108:05390",

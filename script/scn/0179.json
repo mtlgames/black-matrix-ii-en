@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく　ギルったら！",
-   "en": ""
+   "en": "Oh, honestly, that Gil! He calls a meeting himself, and then he shows up late!"
   },
   {
    "id": "s0179:00132",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まぁまぁ　ヴィディア",
-   "en": ""
+   "en": "Easy, Vidia. He should be here any minute no--"
   },
   {
    "id": "s0179:001c8",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おっ　集まってるな",
-   "en": ""
+   "en": "Oh, good, everybody's here. Let's get right to it."
   },
   {
    "id": "s0179:00276",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル　遅い！",
-   "en": ""
+   "en": "Gil, you're late! You know we don't have any time to lose, don't you!?"
   },
   {
    "id": "s0179:002f8",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズが　この世界を",
-   "en": ""
+   "en": "Meldiez is trying to destroy this world, and here you are, taking it easy..."
   },
   {
    "id": "s0179:00350",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はいはい　お小言は後回しだ",
-   "en": ""
+   "en": "Yeah, yeah, save the scolding for later. I'm bringing you good news here."
   },
   {
    "id": "s0179:003e2",
@@ -129,14 +129,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "吉報？",
-   "en": ""
+   "en": "Good news?"
   },
   {
    "id": "s0179:00486",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレの部下が",
-   "en": ""
+   "en": "My people tracked down the Gate the angels have been using."
   },
   {
    "id": "s0179:00498",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ホントに？",
-   "en": ""
+   "en": "Really? You did it, Gil!"
   },
   {
    "id": "s0179:00522",
@@ -171,14 +171,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ゲート？",
-   "en": ""
+   "en": "The Gate?"
   },
   {
    "id": "s0179:005ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　①は",
-   "en": ""
+   "en": "Oh, right. You don't remember, do you, ①?"
   },
   {
    "id": "s0179:005fe",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私達の世界から",
-   "en": ""
+   "en": "It's a passage that leads from our world to the other ones."
   },
   {
    "id": "s0179:0062a",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使や人間は　そのゲートを使って",
-   "en": ""
+   "en": "The angels and the humans use that Gate to come here. But nobody knew where it was..."
   },
   {
    "id": "s0179:00682",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今まで　わからずじまいだったが",
-   "en": ""
+   "en": "We never could figure out where it was, but now we finally managed to find it."
   },
   {
    "id": "s0179:00732",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これで　メルディエズのいる",
-   "en": ""
+   "en": "So now the road's open to Heaven, where Meldiez is."
   },
   {
    "id": "s0179:00784",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ホントか{ext2}",
-   "en": ""
+   "en": "Really!? You did it, Gil!"
   },
   {
    "id": "s0179:007fe",
@@ -290,14 +290,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とはいえ　問題はこれからだ",
-   "en": ""
+   "en": "Thing is, the real trouble starts now."
   },
   {
    "id": "s0179:0087a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズは",
-   "en": ""
+   "en": "Meldiez is, in our terms..."
   },
   {
    "id": "s0179:0088e",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様の",
-   "en": ""
+   "en": "...the angel who stands where Jenarose-sama does."
   },
   {
    "id": "s0179:008c8",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかも　戦いを好まない",
-   "en": ""
+   "en": "And unlike Jenarose-sama, who doesn't care for fighting, he's got a real taste for it."
   },
   {
    "id": "s0179:008fe",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにせ　世界を滅ぼそうなんて",
-   "en": ""
+   "en": "Well, he is the sort who'd think of destroying the world."
   },
   {
    "id": "s0179:009a8",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかも　こっちには",
-   "en": ""
+   "en": "And on our side, we don't have Jenarose-sama. The odds ain't pretty."
   },
   {
    "id": "s0179:00a2e",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……だが　それでも",
-   "en": ""
+   "en": "...Even so, we've got no choice but to fight."
   },
   {
    "id": "s0179:00a9a",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この世界を",
-   "en": ""
+   "en": "We can't let him destroy this world."
   },
   {
    "id": "s0179:00ac6",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そういうことさ",
-   "en": ""
+   "en": "That's about the size of it. All right, now that's settled, let's get right to..."
   },
   {
    "id": "s0179:00b3e",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待ってくれ　ギル",
-   "en": ""
+   "en": "Wait, Gil. ...What are the humans doing now?"
   },
   {
    "id": "s0179:00bbc",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この大事な時に　人間の心配かよ",
-   "en": ""
+   "en": "A time like this, and you're worried about the humans? Man, you really have changed."
   },
   {
    "id": "s0179:00c46",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間どもは　おとなしくしてるぜ",
-   "en": ""
+   "en": "The humans are keeping quiet. Well, more like there's nothing they can do."
   },
   {
    "id": "s0179:00cb6",
@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "頼みの綱だった天使に裏切られ",
-   "en": ""
+   "en": "The angels were their only hope, and they turned on 'em. Now they're even trying to kill 'em."
   },
   {
    "id": "s0179:00d14",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……リディエールのことは",
-   "en": ""
+   "en": "...What about Ridiel? Have you heard anything?"
   },
   {
    "id": "s0179:00d88",
@@ -528,7 +528,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これが　さっぱり",
-   "en": ""
+   "en": "Not a thing. All we know is, she left the Human Army and she's going around on her own."
   },
   {
    "id": "s0179:00df4",
@@ -549,14 +549,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s0179:00eda",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "信じていた　天使に裏切られ",
-   "en": ""
+   "en": "Betrayed by the angels she believed in, and then to learn that the foe she fought was the Creator of humanity..."
   },
   {
    "id": "s0179:00efa",
@@ -577,7 +577,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そのショックは",
-   "en": ""
+   "en": "A shock like that is not easily healed."
   },
   {
    "id": "s0179:00f52",
@@ -591,7 +591,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "真面目な　あやつにとっては",
-   "en": ""
+   "en": "Least of all for one as earnest as she is."
   },
   {
    "id": "s0179:00f94",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　しょうがないんじゃねえのか？",
-   "en": ""
+   "en": "Eh, what do you expect? She was always going on about God this and angels that."
   },
   {
    "id": "s0179:01034",
@@ -626,7 +626,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "裏切られたショックは",
-   "en": ""
+   "en": "You don't just shake off getting betrayed like that."
   },
   {
    "id": "s0179:01080",
@@ -640,7 +640,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……できれば",
-   "en": ""
+   "en": "...I would've liked to fight together with her, if I could."
   },
   {
    "id": "s0179:010e4",
@@ -661,7 +661,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ずいぶんと　あの女に",
-   "en": ""
+   "en": "You've sure started taking that woman's side. What is it, the weakness of a man in love?"
   },
   {
    "id": "s0179:01154",
@@ -682,21 +682,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうらしいな",
-   "en": ""
+   "en": "Looks that way."
   },
   {
    "id": "s0179:0122a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なんか　おもしろくない",
-   "en": ""
+   "en": "...I don't like this one bit."
   },
   {
    "id": "s0179:0129e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　あの女のことは",
-   "en": ""
+   "en": "Well, never mind that woman for now."
   },
   {
    "id": "s0179:012b6",
@@ -710,7 +710,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズの思惑通りに",
-   "en": ""
+   "en": "If this world gets destroyed just the way Meldiez wants it, that's no joke for us."
   },
   {
    "id": "s0179:012ee",
@@ -731,7 +731,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　そうさせないためにも",
-   "en": ""
+   "en": "Yeah. And to make sure it doesn't, we're taking Meldiez down!"
   },
   {
    "id": "s0179:01382",
@@ -745,7 +745,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "みんな　出撃の準備を！",
-   "en": ""
+   "en": "Everyone, get ready to move out! We're heading for the Gate!!"
   },
   {
    "id": "s0179:013bc",
@@ -759,28 +759,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "了解！",
-   "en": ""
+   "en": "Got it!"
   },
   {
    "id": "s0179:02642",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0179:02672",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0179:026aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0179:026c8",
@@ -794,28 +794,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0179:02700",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0179:0273e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0179:0278a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0179:02794",
@@ -836,7 +836,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0179:027d2",
@@ -857,7 +857,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0179:0298c",
@@ -878,7 +878,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0179:029d0",
@@ -892,35 +892,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0179:02a1c",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0179:02a7a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0179:02b3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0179:02b8e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0179:02ba2",
@@ -934,21 +934,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0179:02c1e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0179:02c5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0179:02c68",

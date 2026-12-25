@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……以上が",
-   "en": ""
+   "en": "...That is the present situation in the Demon World."
   },
   {
    "id": "s0073:00102",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "思ったよりも　人間たちは",
-   "en": ""
+   "en": "I would say the humans are doing better than we expected."
   },
   {
    "id": "s0073:0013e",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ　気がかりなのは　復活した",
-   "en": ""
+   "en": "My one concern is the movements of General Tempest, who has been revived."
   },
   {
    "id": "s0073:0018c",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "早々に",
-   "en": ""
+   "en": "It may be best to take some measure, and soon..."
   },
   {
    "id": "s0073:001c2",
@@ -66,14 +66,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "エルラザクよ",
-   "en": ""
+   "en": "Elrazak."
   },
   {
    "id": "s0073:0022c",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえが気がかりなのは",
-   "en": ""
+   "en": "Surely that is not your only concern?"
   },
   {
    "id": "s0073:00248",
@@ -87,14 +87,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "と　申されますと？",
-   "en": ""
+   "en": "What do you mean by that?"
   },
   {
    "id": "s0073:002b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "妹のサファエル",
-   "en": ""
+   "en": "Your sister, Saphael. She has yet to be found, has she not?"
   },
   {
    "id": "s0073:002ca",
@@ -108,14 +108,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "は　はい……",
-   "en": ""
+   "en": "N-No, she has not..."
   },
   {
    "id": "s0073:0033e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにか　協力できる事があれば",
-   "en": ""
+   "en": "If there is any way in which I may assist, do not hesitate to say so. You shall have my aid."
   },
   {
    "id": "s0073:00360",
@@ -129,14 +129,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ありがとうございます",
-   "en": ""
+   "en": "You have my gratitude."
   },
   {
    "id": "s0073:003d0",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ですが　これは私事",
-   "en": ""
+   "en": "However, this is a private matter. I wish to resolve it by my own power alone..."
   },
   {
    "id": "s0073:003e8",
@@ -150,14 +150,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フッ　おまえらしいな",
-   "en": ""
+   "en": "Heh. How very like you."
   },
   {
    "id": "s0073:00440",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まあよい",
-   "en": ""
+   "en": "Very well. Should the need arise, speak to me at any time."
   },
   {
    "id": "s0073:0044e",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はい",
-   "en": ""
+   "en": "Yes. Then, if you will excuse me..."
   },
   {
    "id": "s0073:004b0",
@@ -185,14 +185,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　忘れていた",
-   "en": ""
+   "en": "Ah, it had slipped my mind."
   },
   {
    "id": "s0073:00500",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "エルラザクよ",
-   "en": ""
+   "en": "Elrazak. A curious rumor has reached my ears of late."
   },
   {
    "id": "s0073:00512",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "我ら天使の中から　悪魔に同調し",
-   "en": ""
+   "en": "They say that one from among us angels has sympathized with the demons and joined their side."
   },
   {
    "id": "s0073:00560",
@@ -227,14 +227,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s0073:005e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それが本当だとすれば",
-   "en": ""
+   "en": "If it is true, it is a grave matter."
   },
   {
    "id": "s0073:00600",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "敵である悪魔に",
-   "en": ""
+   "en": "A rebel who has gone over to our enemies, the demons, must be repaid in kind."
   },
   {
    "id": "s0073:0062a",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……どうした　エルラザク？",
-   "en": ""
+   "en": "...What is the matter, Elrazak? You look rather pale."
   },
   {
    "id": "s0073:00692",
@@ -283,7 +283,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "い　いえ",
-   "en": ""
+   "en": "N-No, it is nothing..."
   },
   {
    "id": "s0073:006f4",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それでは　私はこれで",
-   "en": ""
+   "en": "Then I shall take my leave."
   },
   {
    "id": "s0073:0072e",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……まぁ　その裏切り者が",
-   "en": ""
+   "en": "...Though one might also say that this traitor is our trump card."
   },
   {
    "id": "s0073:00784",
@@ -325,28 +325,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フフフ……",
-   "en": ""
+   "en": "Heh, heh, heh..."
   },
   {
    "id": "s0073:019c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0073:019f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0073:01a2a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0073:01a48",
@@ -360,28 +360,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0073:01a80",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0073:01abe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0073:01b0a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0073:01b14",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0073:01b52",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0073:01d0c",
@@ -444,7 +444,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0073:01d50",
@@ -458,35 +458,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0073:01d9c",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0073:01dfa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0073:01ebe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0073:01f0e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0073:01f22",
@@ -500,21 +500,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0073:01f9e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0073:01fda",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0073:01fe8",

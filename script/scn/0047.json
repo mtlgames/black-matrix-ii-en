@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やったか{ext2}",
-   "en": ""
+   "en": "Did we get him!?"
   },
   {
    "id": "s0047:00166",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……さすがは　悪魔たちの長",
-   "en": ""
+   "en": "...I would expect no less from the leader of the demons. You do well, for one so newly revived."
   },
   {
    "id": "s0047:00186",
@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　昔の貴様とは　ほど遠いな",
-   "en": ""
+   "en": "But you are a far cry from what you once were. Attacks of this sort will not bring me down."
   },
   {
    "id": "s0047:001de",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "うそ……でしょ{ext2}",
-   "en": ""
+   "en": "No... way!? After we hit him with all that..."
   },
   {
    "id": "s0047:00268",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "へっ　さすがは",
-   "en": ""
+   "en": "Heh. So that's the strongest angel in Heaven for you. ...This could get ugly."
   },
   {
    "id": "s0047:002ea",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "力を　取り戻される前に",
-   "en": ""
+   "en": "Before you can regain your power, I shall cut off this evil at the root... Die!!"
   },
   {
    "id": "s0047:00376",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なに　この音{ext2}",
-   "en": ""
+   "en": "What's that sound!? ...Is it coming from Elrazak's pendant!?"
   },
   {
    "id": "s0047:006c6",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こんなに激しい共鳴が",
-   "en": ""
+   "en": "For it to resonate so violently... This is bad!"
   },
   {
    "id": "s0047:00750",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "エ　エルラザク様",
-   "en": ""
+   "en": "E-Elrazak-sama, what is happening...?"
   },
   {
    "id": "s0047:007dc",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "急ぎ　私に続け！",
-   "en": ""
+   "en": "Make haste and follow me! Saphael is in danger!!"
   },
   {
    "id": "s0047:00848",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……命拾いをしたな　ジェネラル！",
-   "en": ""
+   "en": "...You have been spared, General! This duel is postponed!!"
   },
   {
    "id": "s0047:008d0",
@@ -206,14 +206,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "助かった……の？",
-   "en": ""
+   "en": "Are we... safe?"
   },
   {
    "id": "s0047:009de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……みたいだな",
-   "en": ""
+   "en": "...Looks like it. Phew! I really thought we were done for that time."
   },
   {
    "id": "s0047:009f2",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……しかし　いったい何者なんだ",
-   "en": ""
+   "en": "...But who the heck is this \"Saphael\", anyway?"
   },
   {
    "id": "s0047:00a72",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あのエルラザクが",
-   "en": ""
+   "en": "To rattle Elrazak that badly, it's gotta be somebody pretty important."
   },
   {
    "id": "s0047:00aac",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おそらく　天使なのだろうが……",
-   "en": ""
+   "en": "Most likely an angel... It is not a name I have heard."
   },
   {
    "id": "s0047:00b5a",
@@ -283,7 +283,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェ　ジェネラル・テンペスト様！",
-   "en": ""
+   "en": "G-General Tempest-sama! Please, I have a favor to ask of you!"
   },
   {
    "id": "s0047:00be0",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたは　さっき",
-   "en": ""
+   "en": "You're the one Elrazak was holding just now..."
   },
   {
    "id": "s0047:00c50",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お願いです！　あの方を……",
-   "en": ""
+   "en": "I beg you! Please save her... Please save Saphael-sama!"
   },
   {
    "id": "s0047:00cb6",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんた　サファエルってやつを",
-   "en": ""
+   "en": "You know this Saphael!?"
   },
   {
    "id": "s0047:00d4c",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お願いです！　あの方には",
-   "en": ""
+   "en": "Please! I owe her my life!"
   },
   {
    "id": "s0047:00da4",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "命を　助けてもらったって……",
-   "en": ""
+   "en": "You owe her your life...? But if she's saving demons, then Saphael isn't an angel?"
   },
   {
    "id": "s0047:00e34",
@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サファエル様は　天使です",
-   "en": ""
+   "en": "Saphael-sama is an angel. But... she's not like the other angels. She's such a kind person!"
   },
   {
    "id": "s0047:00eb8",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わたしや　仲間たちの　看病を",
-   "en": ""
+   "en": "She never left our side, nursing me and my friends..."
   },
   {
    "id": "s0047:00f20",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "信じられないわ……",
-   "en": ""
+   "en": "I can't believe it... An angel, saving demons?"
   },
   {
    "id": "s0047:00f7e",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ちょっと待て　おまえの仲間も",
-   "en": ""
+   "en": "...Hang on a sec. Your friends are with this Saphael, too?"
   },
   {
    "id": "s0047:01010",
@@ -444,7 +444,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "は　はい……",
-   "en": ""
+   "en": "Y-Yes... Some of them still haven't recovered from their wounds..."
   },
   {
    "id": "s0047:01080",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "サファエルってやつの身に",
-   "en": ""
+   "en": "If this Saphael really is in some kinda danger..."
   },
   {
    "id": "s0047:010f8",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そいつらも",
-   "en": ""
+   "en": "...then ain't your friends in trouble, too?"
   },
   {
    "id": "s0047:01138",
@@ -500,21 +500,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あっ……！",
-   "en": ""
+   "en": "Ah...!"
   },
   {
    "id": "s0047:011d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "行きましょう　①！",
-   "en": ""
+   "en": "Let's go, ①!"
   },
   {
    "id": "s0047:011f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使はともかくとして",
-   "en": ""
+   "en": "Never mind the angel. We can't just abandon our fellow demons!"
   },
   {
    "id": "s0047:0120c",
@@ -535,21 +535,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0047:02472",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0047:024aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0047:024c8",
@@ -563,28 +563,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0047:02500",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0047:0253e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0047:0258a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0047:02594",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0047:025d2",
@@ -626,7 +626,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0047:0278c",
@@ -647,7 +647,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0047:027d0",
@@ -661,35 +661,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0047:0281c",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0047:0287a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0047:0293e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0047:0298e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0047:029a2",
@@ -703,21 +703,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0047:02a1e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0047:02a5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0047:02a68",

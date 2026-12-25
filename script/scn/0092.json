@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "た　退却～っ！",
-   "en": ""
+   "en": "R-Retreaaat!"
   },
   {
    "id": "s0092:0016e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　こんなものかな",
-   "en": ""
+   "en": "Well, that oughta do it. This bunch won't be leaving here for a good while now."
   },
   {
    "id": "s0092:00186",
@@ -38,14 +38,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　だと　いいんだがな",
-   "en": ""
+   "en": "Yeah. I hope you're right."
   },
   {
    "id": "s0092:00272",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ねぇ　①",
-   "en": ""
+   "en": "...Hey, ①. Why didn't you take them all down?"
   },
   {
    "id": "s0092:00284",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "くどいな　おまえも",
-   "en": ""
+   "en": "You don't quit, do you? I told you before. We only came to pin 'em down..."
   },
   {
    "id": "s0092:0031a",
@@ -87,14 +87,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギルに　聞いてるんじゃないの！",
-   "en": ""
+   "en": "I'm not asking you, Gil!"
   },
   {
    "id": "s0092:003c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしは　①に",
-   "en": ""
+   "en": "I'm asking ①!!"
   },
   {
    "id": "s0092:003d6",
@@ -108,14 +108,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア……",
-   "en": ""
+   "en": "Vidia..."
   },
   {
    "id": "s0092:004a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ジーナローズ様が",
-   "en": ""
+   "en": "...Is it because of what Jenarose-sama said?"
   },
   {
    "id": "s0092:004c0",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間を殺すなっていったから",
-   "en": ""
+   "en": "Because she told us not to kill humans, so you let them..."
   },
   {
    "id": "s0092:004f6",
@@ -143,14 +143,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ジーナローズが……",
-   "en": ""
+   "en": "...Jenarose..."
   },
   {
    "id": "s0092:00ae6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①　あいつら逃げるわ！",
-   "en": ""
+   "en": "①, they're getting away! Hurry, we have to go after them!!"
   },
   {
    "id": "s0092:00b02",
@@ -164,21 +164,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……追うな",
-   "en": ""
+   "en": "...Do not pursue them."
   },
   {
    "id": "s0092:00ba6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "え？　でも　あいつら……",
-   "en": ""
+   "en": "Huh? But they're..."
   },
   {
    "id": "s0092:00bea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どんなことが　あっても",
-   "en": ""
+   "en": "No matter what happens, we are not to kill humans. That is the Demon Lord's command."
   },
   {
    "id": "s0092:00c06",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……どんなに　仲間を殺されようと",
-   "en": ""
+   "en": "...However many of our comrades they kill, whatever homes and forests they burn, we are never to kill them."
   },
   {
    "id": "s0092:00c64",
@@ -220,14 +220,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんな……",
-   "en": ""
+   "en": "But that's..."
   },
   {
    "id": "s0092:00d02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……帰るぞ　ヴィディア",
-   "en": ""
+   "en": "...We are going back, Vidia. Staying here is a waste of time!"
   },
   {
    "id": "s0092:00d1e",
@@ -248,14 +248,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①",
-   "en": ""
+   "en": "...①."
   },
   {
    "id": "s0092:01096",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様が",
-   "en": ""
+   "en": "Because Jenarose-sama said not to kill humans... Is that why?"
   },
   {
    "id": "s0092:010ac",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いいかげんにしろよ　ヴィディア",
-   "en": ""
+   "en": "Give it a rest, Vidia. Who cares about that..."
   },
   {
    "id": "s0092:01146",
@@ -290,21 +290,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうかも　しれない",
-   "en": ""
+   "en": "...Maybe it is."
   },
   {
    "id": "s0092:011f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0092:01222",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズに会おうと",
-   "en": ""
+   "en": "Ever since I decided to go and see Jenarose..."
   },
   {
    "id": "s0092:0123e",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　記憶を失って",
-   "en": ""
+   "en": "No, ever since I came back to life without my memories..."
   },
   {
    "id": "s0092:01272",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれは　無意識に",
-   "en": ""
+   "en": "Maybe, without even knowing it, I've been trying not to kill humans."
   },
   {
    "id": "s0092:012a2",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それもこれも　すべては",
-   "en": ""
+   "en": "Was all of it because of a promise I made to Jenarose...?"
   },
   {
    "id": "s0092:012fc",
@@ -374,28 +374,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①",
-   "en": ""
+   "en": "...①."
   },
   {
    "id": "s0092:026be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0092:026ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0092:02726",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0092:02744",
@@ -409,28 +409,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0092:0277c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0092:027ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0092:02806",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0092:02810",
@@ -451,7 +451,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0092:0284e",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0092:02a08",
@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0092:02a4c",
@@ -507,35 +507,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0092:02a98",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0092:02af6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0092:02bba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0092:02c0a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0092:02c1e",
@@ -549,21 +549,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0092:02c9a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0092:02cd6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0092:02ce4",

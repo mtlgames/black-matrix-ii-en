@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やっぱり",
-   "en": ""
+   "en": "This place really does calm me down..."
   },
   {
    "id": "s0248:000f4",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうね",
-   "en": ""
+   "en": "It does. You'd never believe we're in the middle of a war."
   },
   {
    "id": "s0248:0015e",
@@ -45,14 +45,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s0248:001fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それで？",
-   "en": ""
+   "en": "...So? Who were you thinking about, with that faraway look in your eyes?"
   },
   {
    "id": "s0248:00210",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh? I wasn't thinking about anyone..."
   },
   {
    "id": "s0248:0028c",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ジーナローズ様のこと",
-   "en": ""
+   "en": "...You were thinking about Jenarose-sama, weren't you?"
   },
   {
    "id": "s0248:002f0",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここには",
-   "en": ""
+   "en": "You have so many memories of Jenarose-sama here, after all..."
   },
   {
    "id": "s0248:0031a",
@@ -122,42 +122,42 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "……ああ　確かにそのとおりだ",
-   "en": ""
+   "en": "...Yeah. You're right, I was."
   },
   {
    "id": "s0248:00398",
    "op": "09/19",
    "kind": "choice",
    "jp": "ちがうよ　ヴィディアのことさ",
-   "en": ""
+   "en": "No. I was thinking about you, Vidia."
   },
   {
    "id": "s0248:003c0",
    "op": "09/19",
    "kind": "choice",
    "jp": "いや　これからの戦いのことだ",
-   "en": ""
+   "en": "No, about the battles ahead."
   },
   {
    "id": "s0248:00436",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……確かに　そのとおりだ",
-   "en": ""
+   "en": "...You're right, I was."
   },
   {
    "id": "s0248:00496",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0248:004de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズのことが",
-   "en": ""
+   "en": "I can't ever get Jenarose out of my head."
   },
   {
    "id": "s0248:004f8",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ",
-   "en": ""
+   "en": "Why does the Jenarose in my memories always look so sad...?"
   },
   {
    "id": "s0248:00526",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして　誰に対して",
-   "en": ""
+   "en": "And who was it she showed her very best smile to...?"
   },
   {
    "id": "s0248:00588",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そんなことばかり　考えてる",
-   "en": ""
+   "en": "...That's all I ever think about. It's no good, going on like this."
   },
   {
    "id": "s0248:005e2",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "早く　魔王城を奪還して",
-   "en": ""
+   "en": "Not when I have to hurry and take back the Demon Lord's Castle, so we can revive Jenarose."
   },
   {
    "id": "s0248:00646",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうね",
-   "en": ""
+   "en": "...You're right. That's... really true, isn't it?"
   },
   {
    "id": "s0248:006ae",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちがうよ",
-   "en": ""
+   "en": "No. I was thinking about you, Vidia."
   },
   {
    "id": "s0248:0075c",
@@ -269,14 +269,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あたし？",
-   "en": ""
+   "en": "...Me?"
   },
   {
    "id": "s0248:00822",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれのワガママで　みんなを……",
-   "en": ""
+   "en": "Because I'm selfish, everyone... Gil and you most of all, Vidia... keeps ending up in danger."
   },
   {
    "id": "s0248:00846",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それでも　おれを信じてくれてる",
-   "en": ""
+   "en": "And you still believe in me. I was thinking how... how really grateful I am."
   },
   {
    "id": "s0248:008d6",
@@ -311,14 +311,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①",
-   "en": ""
+   "en": "...①."
   },
   {
    "id": "s0248:00946",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "心配しないで　①",
-   "en": ""
+   "en": "Don't worry, ①. I made up my mind to follow you, no matter what happens."
   },
   {
    "id": "s0248:0095c",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしは　あなたと",
-   "en": ""
+   "en": "As long as I can be with you, that's all I need."
   },
   {
    "id": "s0248:009b8",
@@ -360,21 +360,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "本当に……それだけで　いいの",
-   "en": ""
+   "en": "Really... that's all I need."
   },
   {
    "id": "s0248:00a2e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ありがとう　ヴィディア",
-   "en": ""
+   "en": "...Thanks, Vidia."
   },
   {
    "id": "s0248:00abe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちがうよ",
-   "en": ""
+   "en": "No. I was thinking about you, Vidia."
   },
   {
    "id": "s0248:00acc",
@@ -388,14 +388,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あたし？",
-   "en": ""
+   "en": "...Me?"
   },
   {
    "id": "s0248:00b92",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの　雨のとき……",
-   "en": ""
+   "en": "That time in the rain... You were so serious. You were really worried about me."
   },
   {
    "id": "s0248:00baa",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんか　心配ばっかり",
-   "en": ""
+   "en": "I was thinking how all I ever seem to do is make you worry."
   },
   {
    "id": "s0248:00c06",
@@ -437,14 +437,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0248:00ca2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに　ヴィディアが",
-   "en": ""
+   "en": "And I'd never seen you bawl your eyes out like that before, Vidia."
   },
   {
    "id": "s0248:00cbc",
@@ -465,14 +465,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わ　わるかったわね！",
-   "en": ""
+   "en": "W-Well, excuse me!"
   },
   {
    "id": "s0248:00d6a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ありがとう",
-   "en": ""
+   "en": "...Thank you. I'm sorry I'm always making you worry."
   },
   {
    "id": "s0248:00d7e",
@@ -493,14 +493,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①",
-   "en": ""
+   "en": "...①."
   },
   {
    "id": "s0248:00e4e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　これからの",
-   "en": ""
+   "en": "No, I was thinking about the battles ahead."
   },
   {
    "id": "s0248:00e64",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "早く　この戦いを",
-   "en": ""
+   "en": "I want to get this war over with, fast."
   },
   {
    "id": "s0248:00e9e",
@@ -528,7 +528,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔どうしで　戦うなんて",
-   "en": ""
+   "en": "I've had more than enough of demons fighting each other."
   },
   {
    "id": "s0248:00ed8",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そのためには　一刻も早く",
-   "en": ""
+   "en": "And for that, the Demon Lord's Castle has to fall as soon as possible."
   },
   {
    "id": "s0248:00f4c",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "正直　ジーナローズのことなんて",
-   "en": ""
+   "en": "Honestly, I don't have time to be thinking about Jenarose."
   },
   {
    "id": "s0248:00f98",
@@ -570,14 +570,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そう",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "s0248:01042",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "がんばろうぜ　ヴィディア",
-   "en": ""
+   "en": "Let's give it all we've got, Vidia. So we can take back the Demon Lord's Castle, the sooner the better!"
   },
   {
    "id": "s0248:01060",
@@ -598,14 +598,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……うん",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s0248:010da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも……　魔王城を取りもどしたら",
-   "en": ""
+   "en": "But... once we take back the Demon Lord's Castle, Jenarose-sama will be revived, and then you'll..."
   },
   {
    "id": "s0248:01100",
@@ -626,21 +626,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0248:0236e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0248:023a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0248:023c4",
@@ -654,28 +654,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0248:023fc",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0248:0243a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0248:02486",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0248:02490",
@@ -696,7 +696,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0248:024ce",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0248:02688",
@@ -738,7 +738,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0248:026cc",
@@ -752,35 +752,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0248:02718",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0248:02776",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0248:0283a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0248:0288a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0248:0289e",
@@ -794,21 +794,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0248:0291a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0248:02956",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0248:02964",

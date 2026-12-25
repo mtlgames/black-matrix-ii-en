@@ -1,0 +1,97 @@
+# image	x,y,w,h (the box cleared and drawn in)	align (l, c = like the Japanese; b = middle of the box)	style	text
+SYSTEM/1.0	208,160,96,32	l	serif	Min.
+SYSTEM/1.0	384,192,96,32	l	serif	Free Space
+SYSTEM/1.0	448,96,64,32	l	serif	
+SYSTEM/1.0	96,160,112,32	l	serif	Files
+SYSTEM/1.0	0,224,176,32	l	serif	Memory Card Slot
+SYSTEM/1.0	336,224,160,32	l	serif	Damaged File
+SYSTEM/1.0	272,448,192,32	l	serif	Wrong Version
+SYSTEM/15.2	0,0,248,24	b	sans	Move to this location.
+SYSTEM/15.2	0,24,56,24	b	sans	Yes
+SYSTEM/15.2	56,24,80,24	b	sans	No
+SYSTEM/15.6	0,0,256,32	b	italic	Demon Lord's Castle
+SYSTEM/15.6	0,32,256,32	b	italic	Gate
+SYSTEM/15.6	0,64,256,32	b	italic	Delphinia Plains
+SYSTEM/15.6	0,96,256,32	b	italic	Ruins
+SYSTEM/15.6	0,128,256,32	b	italic	Forester's Castle
+SYSTEM/15.6	0,160,256,32	b	italic	Relief Camp
+SYSTEM/15.6	0,192,256,32	b	italic	Heihos Forest
+SYSTEM/15.6	0,224,256,32	b	italic	Lake Phalek
+SYSTEM/15.6	0,256,256,32	b	italic	Parge's Castle
+SYSTEM/15.6	0,288,256,32	b	italic	Hideout
+SYSTEM/15.6	0,320,256,32	b	italic	Dorest Mountains
+SYSTEM/15.6	0,352,256,32	b	italic	Uni's Castle
+SYSTEM/15.6	0,384,256,32	b	italic	Human Army Encampment
+SYSTEM/15.6	0,416,256,32	b	italic	Forester's Laboratory
+SYSTEM/18.6	144,16,96,48	b	brush	Swift\nBlade
+SYSTEM/18.6	144,64,96,48	b	brush	Guard\nBlade
+SYSTEM/18.6	144,112,96,48	b	brush	Great\nBlade
+SYSTEM/18.6	144,160,96,48	b	brush	Smashing
+SYSTEM/18.6	32,80,96,48	b	brush	Piercing
+SYSTEM/18.6	32,128,96,48	b	brush	Archery
+SYSTEM/18.6	32,176,96,48	b	brush	Sorcery
+SYSTEM/19.1	88,117,140,27	l	report	Battles Fought
+SYSTEM/19.1	88,149,140,28	l	report	Battles Cleared
+SYSTEM/19.1	88,182,110,20	l	report	Ranks Earned
+SYSTEM/19.1	88,247,120,20	l	report	Clear Bonus
+SYSTEM/20.0	0,288,224,64	b	ember	Title Screen
+SYSTEM/20.0	0,352,224,64	b	ember	Continue
+SYSTEM/21.0	0,64,80,32	l	sans	Stereo
+SYSTEM/21.0	80,64,64,32	l	sans	Mono
+SYSTEM/21.0	0,96,80,32	l	sans	Stereo
+SYSTEM/21.0	80,96,64,32	l	sans	Mono
+SYSTEM/21.0	0,128,32,32	b	sans	Slow
+SYSTEM/21.0	32,128,32,32	b	sans	Fast
+SYSTEM/21.0	96,128,144,32	l	sans	Message Speed
+SYSTEM/21.0	0,160,144,32	l	sans	Sound Volume
+SYSTEM/21.0	144,160,112,32	l	sans	Sound Mode
+SYSTEM/21.0	0,224,96,32	l	sans	Camera Work
+SYSTEM/21.0	144,224,96,32	l	sans	Transparency
+SYSTEM/21.2	560,273,42,20	l	panel	Select
+SYSTEM/21.2	560,299,42,20	l	panel	OK
+SYSTEM/21.2	560,325,42,20	l	panel	Back
+SYSTEM/24.1.0	160,128,64,16	l	thin	Range
+SYSTEM/24.1.0	0,144,32,16	l	thin	Need
+SYSTEM/24.1.4	160,0,52,32	l	sans	Weapon
+SYSTEM/24.1.4	160,32,48,32	l	sans	Armor
+SYSTEM/24.1.4	160,64,64,32	l	sans	Items
+SYSTEM/24.1.4	208,96,48,32	l	sans	Total
+SYSTEM/24.1.4	144,160,80,32	l	sans	Accessory
+SYSTEM/24.1.4	128,192,80,32	l	sans	Deployed
+SYSTEM/24.1.6	0,32,48,32	l	sans	Exit
+SYSTEM/24.1.6	48,32,56,32	l	sans	Assign
+SYSTEM/24.1.6	176,32,48,32	l	sans	OK
+SYSTEM/24.1.6	0,64,80,32	l	sans	Commands
+SYSTEM/24.1.6	80,64,48,32	l	sans	Remove
+SYSTEM/24.1.6	128,64,80,32	l	sans	Switch View
+SYSTEM/24.1.6	144,96,80,32	l	sans	Skill Info
+SYSTEM/24.4.10	52,16,64,22	l	panel	Switch
+BATTLE/6.0	176,0,64,32	b	sans	Guard
+BATTLE/6.0	192,32,48,32	b	sans	Miss
+BATTLE/6.0	192,64,48,32	b	sans	Sleep
+BATTLE/6.0	192,96,48,32	b	sans	Poison
+BATTLE/6.0	192,128,64,32	b	sans	Paralysis
+BATTLE/6.0	192,160,48,32	b	sans	Sealed
+BATTLE/6.0	112,208,48,32	b	sans	Stone
+BATTLE/6.0	160,64,32,32	b	sans	S
+BATTLE/6.0	96,144,32,32	b	sans	c
+BATTLE/6.0	0,176,32,32	b	sans	a
+BATTLE/6.0	0,208,32,32	b	sans	n
+BATTLE/6.6	48,64,32,32	b	mark	Sleep
+BATTLE/6.6	16,96,32,32	b	mark	Dying
+BATTLE/6.6	48,96,32,32	b	mark	Stone
+BATTLE/6.6	80,96,32,32	b	mark	Dead
+BATTLE/6.8	208,0,48,32	l	sans	End
+BATTLE/6.8	48,32,80,32	l	sans	Camera
+BATTLE/6.8	128,32,64,32	l	sans	Down
+BATTLE/6.8	192,32,64,32	l	sans	Up
+BATTLE/6.8	0,64,64,32	l	sans	Zoom
+BATTLE/6.8	64,64,48,32	l	sans	In
+BATTLE/6.8	112,64,64,32	l	sans	Out
+BATTLE/6.8	32,160,80,32	l	sans	Cancel
+BATTLE/6.8	144,224,48,32	l	sans	Skip
+BATTLE/6.8	224,96,32,32	l	sans	
+BATTLE/6.8	64,128,48,32	l	sans	Move
+SYSTEM/21.0	0,192,96,32	l2	sans	Sound Effects
+SYSTEM/21.0	96,192,96,32	l2	sans	Vibration
+SYSTEM/21.0	64,128,32,32	b	sans	Max

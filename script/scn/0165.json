@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "見ろ　①！",
-   "en": ""
+   "en": "Look, ①! There's smoke coming from the castle!!"
   },
   {
    "id": "s0165:0013a",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "くそっ！",
-   "en": ""
+   "en": "Damn it! Hurry, Gil! If we don't get there soon, Vidia's going to...!!"
   },
   {
    "id": "s0165:0019c",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　わかってるって！",
-   "en": ""
+   "en": "Yeah, I know! That idiot ran off on her own, and she's got a lecture coming!!"
   },
   {
    "id": "s0165:00212",
@@ -66,21 +66,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディア！　無事か{ext2}",
-   "en": ""
+   "en": "Vidia! Are you all right!?"
   },
   {
    "id": "s0165:003f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①！",
-   "en": ""
+   "en": "①!"
   },
   {
    "id": "s0165:0047e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ようやく現れたか",
-   "en": ""
+   "en": "So you show yourself at last, General Tempest!"
   },
   {
    "id": "s0165:00494",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使様より授けられし",
-   "en": ""
+   "en": "With this Spirit Breaker, bestowed upon me by the angels..."
   },
   {
    "id": "s0165:004d0",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様の魂",
-   "en": ""
+   "en": "...I shall smash your soul to dust!!"
   },
   {
    "id": "s0165:00518",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「スピリッツ・ブレイカー」だと{ext2}",
-   "en": ""
+   "en": "Spirit Breaker, you say!? Curse those angels. They gave the humans even that...?"
   },
   {
    "id": "s0165:005fc",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "気をつけろ！",
-   "en": ""
+   "en": "Be careful! That spear destroys the soul of anyone it pierces!!"
   },
   {
    "id": "s0165:00668",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえたち悪魔といえど",
-   "en": ""
+   "en": "Even you demons will never reincarnate again, if that spear should take you!"
   },
   {
    "id": "s0165:006b4",
@@ -185,14 +185,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだって{ext2}",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "s0165:007a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「スピリッツ・ブレイカー」？",
-   "en": ""
+   "en": "Spirit Breaker? ...You don't mean the \"soul-shattering spear\" the angels made!?"
   },
   {
    "id": "s0165:007c4",
@@ -213,14 +213,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どういうことだ　ギル{ext2}",
-   "en": ""
+   "en": "What does that mean, Gil!?"
   },
   {
    "id": "s0165:0085e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魂を無に帰すための槍を",
-   "en": ""
+   "en": "I've heard rumors that the angels made a spear that turns souls to nothing."
   },
   {
    "id": "s0165:0087a",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その槍に刺された者は",
-   "en": ""
+   "en": "Get stabbed with that, and even if you've got wings, you don't get to reincarnate..."
   },
   {
    "id": "s0165:008d6",
@@ -262,14 +262,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだって{ext2}",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "s0165:0097a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だがそれは",
-   "en": ""
+   "en": "But that makes it a threat to the angels, too."
   },
   {
    "id": "s0165:0098a",
@@ -283,7 +283,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたち悪魔の手に渡っちまえば",
-   "en": ""
+   "en": "If us demons ever got our hands on it, they'd have put the noose around their own necks."
   },
   {
    "id": "s0165:009d2",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから",
-   "en": ""
+   "en": "So taking it out of Heaven..."
   },
   {
    "id": "s0165:00a04",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今まではなかったんだが……",
-   "en": ""
+   "en": "...was something they'd never done till now. If that's the real thing, we've got trouble."
   },
   {
    "id": "s0165:00a48",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちょっと！　いう相手を",
-   "en": ""
+   "en": "Hey! Aren't you talking to the wrong person!? Your enemy is me, right here!"
   },
   {
    "id": "s0165:00b1a",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よせ　ヴィディア　挑発するな！",
-   "en": ""
+   "en": "Stop it, Vidia, don't provoke her! That spear is..."
   },
   {
    "id": "s0165:00c06",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その槍の威力　本物かどうか",
-   "en": ""
+   "en": "I'll test for you whether that spear's power is real or not! Come and get me!!"
   },
   {
    "id": "s0165:00c86",
@@ -388,7 +388,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おもしろい",
-   "en": ""
+   "en": "...Interesting. Then I shall try its edge on you first!!"
   },
   {
    "id": "s0165:00d1e",
@@ -409,21 +409,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0165:01f8e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0165:01fc6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0165:01fe4",
@@ -437,28 +437,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0165:0201c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0165:0205a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0165:020a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0165:020b0",
@@ -479,7 +479,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0165:020ee",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0165:022a8",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0165:022ec",
@@ -535,35 +535,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0165:02338",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0165:02396",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0165:0245a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0165:024aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0165:024be",
@@ -577,21 +577,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0165:0253a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0165:02576",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0165:02584",

@@ -10,14 +10,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール　無事か{ext2}",
-   "en": ""
+   "en": "Ridiel, are you all right!?"
   },
   {
    "id": "s0157:001c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使どもが　動き出すみたいよ",
-   "en": ""
+   "en": "Looks like the angels are on the move. Hurry, ①!"
   },
   {
    "id": "s0157:001e4",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さぁ　リディエール",
-   "en": ""
+   "en": "Come on, Ridiel. Come with us..."
   },
   {
    "id": "s0157:002b2",
@@ -45,21 +45,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜだ……",
-   "en": ""
+   "en": "Why..."
   },
   {
    "id": "s0157:00346",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエール　おまえ……",
-   "en": ""
+   "en": "Ridiel, you..."
   },
   {
    "id": "s0157:0038a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ　私を",
-   "en": ""
+   "en": "Why will you not let me die!? I wanted to die!"
   },
   {
    "id": "s0157:0039a",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神の御子として",
-   "en": ""
+   "en": "I wanted to die as the Child of God!!"
   },
   {
    "id": "s0157:003ea",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうすれば",
-   "en": ""
+   "en": "Then I could have cut away... this heart I cannot master... these feelings!"
   },
   {
    "id": "s0157:00416",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔などに心惹かれた",
-   "en": ""
+   "en": "These feelings that were drawn to a demon... If I died, they would all disappear!"
   },
   {
    "id": "s0157:0046a",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もう　苦しむことも",
-   "en": ""
+   "en": "I would never have had to suffer again...!"
   },
   {
    "id": "s0157:004b6",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "バカやろう！",
-   "en": ""
+   "en": "You idiot! You'd just die and leave those feelings behind!? You're fine with that!?"
   },
   {
    "id": "s0157:00518",
@@ -171,14 +171,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0157:005aa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえたち人間は",
-   "en": ""
+   "en": "When you humans die, that's the end of you!"
   },
   {
    "id": "s0157:005c0",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "想いを残したまま死んでも",
-   "en": ""
+   "en": "Even if you die with those feelings still inside you, that's okay with you!?"
   },
   {
    "id": "s0157:00604",
@@ -206,21 +206,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0157:0068e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに…………",
-   "en": ""
+   "en": "Besides..."
   },
   {
    "id": "s0157:006a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえに",
-   "en": ""
+   "en": "What about the feelings you cut off all on your own..."
   },
   {
    "id": "s0157:006b4",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この　おれの想いは",
-   "en": ""
+   "en": "These feelings of mine! What happens to them!?"
   },
   {
    "id": "s0157:006f4",
@@ -248,14 +248,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェネラル……",
-   "en": ""
+   "en": "General..."
   },
   {
    "id": "s0157:00762",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれはおまえに　死んで欲しくない",
-   "en": ""
+   "en": "I don't want you to die. And I'm not letting anybody kill you, either."
   },
   {
    "id": "s0157:00788",
@@ -269,14 +269,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は……私は……っ！",
-   "en": ""
+   "en": "I... I...!"
   },
   {
    "id": "s0157:00836",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "待て　リディエール",
-   "en": ""
+   "en": "Wait, Ridiel! We're not done talking!"
   },
   {
    "id": "s0157:0084e",
@@ -290,28 +290,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①　あれ見て！",
-   "en": ""
+   "en": "①, look at that!"
   },
   {
    "id": "s0157:01b06",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0157:01b36",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0157:01b6e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0157:01b8c",
@@ -325,28 +325,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0157:01bc4",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0157:01c02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0157:01c4e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0157:01c58",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0157:01c96",
@@ -388,7 +388,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0157:01e50",
@@ -409,7 +409,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0157:01e94",
@@ -423,35 +423,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0157:01ee0",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0157:01f3e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0157:02002",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0157:02052",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0157:02066",
@@ -465,21 +465,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0157:020e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0157:0211e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0157:0212c",

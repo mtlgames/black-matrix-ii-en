@@ -10,273 +10,273 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "進む",
-   "en": ""
+   "en": "Proceed"
   },
   {
    "id": "s0005:0c4b8",
    "op": "09/19",
    "kind": "choice",
    "jp": "フラグ",
-   "en": ""
+   "en": "Flags"
   },
   {
    "id": "s0005:0c4fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "戦闘数⑧",
-   "en": ""
+   "en": "Battles: ⑧"
   },
   {
    "id": "s0005:0c514",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ユーザーランク⑧",
-   "en": ""
+   "en": "User Rank: ⑧"
   },
   {
    "id": "s0005:0c536",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "自由戦闘ランク⑧",
-   "en": ""
+   "en": "Free Battle Rank: ⑧"
   },
   {
    "id": "s0005:0c878",
    "op": "09/19",
    "kind": "choice",
    "jp": "魔王城",
-   "en": ""
+   "en": "Demon Lord's Castle"
   },
   {
    "id": "s0005:0c890",
    "op": "09/19",
    "kind": "choice",
    "jp": "魔王城自由戦闘",
-   "en": ""
+   "en": "Demon Lord's Castle: Free Battle"
   },
   {
    "id": "s0005:0c8e8",
    "op": "09/19",
    "kind": "choice",
    "jp": "ジーナローズ精神世界",
-   "en": ""
+   "en": "Jenarose's Mindscape"
   },
   {
    "id": "s0005:0c910",
    "op": "09/19",
    "kind": "choice",
    "jp": "ジーナ精神世界自由戦闘",
-   "en": ""
+   "en": "Jenarose's Mindscape: Free Battle"
   },
   {
    "id": "s0005:0c970",
    "op": "09/19",
    "kind": "choice",
    "jp": "デルフィニア",
-   "en": ""
+   "en": "Delphinia"
   },
   {
    "id": "s0005:0c990",
    "op": "09/19",
    "kind": "choice",
    "jp": "デルフィニア自由戦闘",
-   "en": ""
+   "en": "Delphinia: Free Battle"
   },
   {
    "id": "s0005:0c9f0",
    "op": "09/19",
    "kind": "choice",
    "jp": "隠れ家",
-   "en": ""
+   "en": "Hideout"
   },
   {
    "id": "s0005:0ca08",
    "op": "09/19",
    "kind": "choice",
    "jp": "隠れ家自由戦闘",
-   "en": ""
+   "en": "Hideout: Free Battle"
   },
   {
    "id": "s0005:0ca60",
    "op": "09/19",
    "kind": "choice",
    "jp": "ドレスト山地",
-   "en": ""
+   "en": "Dorest Mountains"
   },
   {
    "id": "s0005:0ca80",
    "op": "09/19",
    "kind": "choice",
    "jp": "ドレスト山地自由戦闘",
-   "en": ""
+   "en": "Dorest Mountains: Free Battle"
   },
   {
    "id": "s0005:0cae0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ユーニ居城",
-   "en": ""
+   "en": "Uni's Castle"
   },
   {
    "id": "s0005:0cafc",
    "op": "09/19",
    "kind": "choice",
    "jp": "ユーニ居城自由戦闘",
-   "en": ""
+   "en": "Uni's Castle: Free Battle"
   },
   {
    "id": "s0005:0cb58",
    "op": "09/19",
    "kind": "choice",
    "jp": "ファレク湖",
-   "en": ""
+   "en": "Lake Phalek"
   },
   {
    "id": "s0005:0cb74",
    "op": "09/19",
    "kind": "choice",
    "jp": "ファレク湖自由戦闘",
-   "en": ""
+   "en": "Lake Phalek: Free Battle"
   },
   {
    "id": "s0005:0cbd0",
    "op": "09/19",
    "kind": "choice",
    "jp": "ミスティーク居城",
-   "en": ""
+   "en": "Parge's Castle"
   },
   {
    "id": "s0005:0cbf4",
    "op": "09/19",
    "kind": "choice",
    "jp": "ミスティーク居城自由戦闘",
-   "en": ""
+   "en": "Parge's Castle: Free Battle"
   },
   {
    "id": "s0005:0cc28",
    "op": "09/19",
    "kind": "choice",
    "jp": "下",
-   "en": ""
+   "en": "Down"
   },
   {
    "id": "s0005:0cc38",
    "op": "09/19",
    "kind": "choice",
    "jp": "上",
-   "en": ""
+   "en": "Up"
   },
   {
    "id": "s0005:0cc74",
    "op": "09/19",
    "kind": "choice",
    "jp": "遺跡",
-   "en": ""
+   "en": "Ruins"
   },
   {
    "id": "s0005:0cc8c",
    "op": "09/19",
    "kind": "choice",
    "jp": "遺跡自由戦闘",
-   "en": ""
+   "en": "Ruins: Free Battle"
   },
   {
    "id": "s0005:0cce4",
    "op": "09/19",
    "kind": "choice",
    "jp": "フォレスター居城",
-   "en": ""
+   "en": "Forester's Castle"
   },
   {
    "id": "s0005:0cd08",
    "op": "09/19",
    "kind": "choice",
    "jp": "フォレスター居城自由戦闘",
-   "en": ""
+   "en": "Forester's Castle: Free Battle"
   },
   {
    "id": "s0005:0cd6c",
    "op": "09/19",
    "kind": "choice",
    "jp": "フォレスター研究所",
-   "en": ""
+   "en": "Forester's Laboratory"
   },
   {
    "id": "s0005:0cd90",
    "op": "09/19",
    "kind": "choice",
    "jp": "フォレスター研究所自由戦闘",
-   "en": ""
+   "en": "Forester's Laboratory: Free Battle"
   },
   {
    "id": "s0005:0cdf4",
    "op": "09/19",
    "kind": "choice",
    "jp": "ヘイホスの森",
-   "en": ""
+   "en": "Heihos Forest"
   },
   {
    "id": "s0005:0ce14",
    "op": "09/19",
    "kind": "choice",
    "jp": "ヘイホスの森自由戦闘",
-   "en": ""
+   "en": "Heihos Forest: Free Battle"
   },
   {
    "id": "s0005:0ce74",
    "op": "09/19",
    "kind": "choice",
    "jp": "傷病者キャンプ",
-   "en": ""
+   "en": "Relief Camp"
   },
   {
    "id": "s0005:0ce94",
    "op": "09/19",
    "kind": "choice",
    "jp": "傷病者キャンプ自由戦闘",
-   "en": ""
+   "en": "Relief Camp: Free Battle"
   },
   {
    "id": "s0005:0cef4",
    "op": "09/19",
    "kind": "choice",
    "jp": "人間軍駐屯地",
-   "en": ""
+   "en": "Human Army Encampment"
   },
   {
    "id": "s0005:0cf14",
    "op": "09/19",
    "kind": "choice",
    "jp": "人間軍駐屯地自由戦闘",
-   "en": ""
+   "en": "Human Army Encampment: Free Battle"
   },
   {
    "id": "s0005:0cf74",
    "op": "09/19",
    "kind": "choice",
    "jp": "ゲート",
-   "en": ""
+   "en": "Gate"
   },
   {
    "id": "s0005:0cf8c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ゲート自由戦闘",
-   "en": ""
+   "en": "Gate: Free Battle"
   },
   {
    "id": "s0005:0cfe4",
    "op": "09/19",
    "kind": "choice",
    "jp": "大聖堂",
-   "en": ""
+   "en": "Great Cathedral"
   },
   {
    "id": "s0005:0cffc",
    "op": "09/19",
    "kind": "choice",
    "jp": "大聖堂自由戦闘",
-   "en": ""
+   "en": "Great Cathedral: Free Battle"
   }
  ]
 }

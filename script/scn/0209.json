@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ハァ　ハァ……",
-   "en": ""
+   "en": "Hah, hah... Hey, c'mon... There's no point coming to a place like this now, y'know?"
   },
   {
    "id": "s0209:0011e",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間軍も　ユーニ様も",
-   "en": ""
+   "en": "The Human Army and Uni-sama are both long gone. So why, oh why, do I have to go climbing mountains..."
   },
   {
    "id": "s0209:0017e",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく　だらしないわねぇ",
-   "en": ""
+   "en": "Honestly, you're pathetic. What'll we do with you if you're moaning already?"
   },
   {
    "id": "s0209:0022e",
@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレは　おまえとちがって",
-   "en": ""
+   "en": "Unlike you, I happen to be delicate!"
   },
   {
    "id": "s0209:002a4",
@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……マジで疲れた",
-   "en": ""
+   "en": "...Seriously, I'm beat. Let's take a little break. Hup, and down we..."
   },
   {
    "id": "s0209:002dc",
@@ -108,21 +108,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ストップ！",
-   "en": ""
+   "en": "Stop!"
   },
   {
    "id": "s0209:003ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……今度はなんだよ？",
-   "en": ""
+   "en": "...What is it this time?"
   },
   {
    "id": "s0209:003fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "花　つぶしちゃうところじゃない！",
-   "en": ""
+   "en": "You almost squashed that flower! Come on, scoot over a bit!"
   },
   {
    "id": "s0209:00420",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "たかが花ぐらいで",
-   "en": ""
+   "en": "All this fuss over some flower."
   },
   {
    "id": "s0209:00498",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいたい　こんな雑草なんて",
-   "en": ""
+   "en": "I mean, it's just a weed. Who cares how much you step on it..."
   },
   {
    "id": "s0209:004d2",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにいってるんだ　ギル",
-   "en": ""
+   "en": "What are you talking about, Gil? This flower's called an azalea. It's no weed."
   },
   {
    "id": "s0209:00592",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……えっ？",
-   "en": ""
+   "en": "...Huh? ①, how come you remember what that flower's called?"
   },
   {
    "id": "s0209:00622",
@@ -213,7 +213,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "復活したときに　ほとんどの記憶は",
-   "en": ""
+   "en": "You were supposed to have lost nearly all your memories when you came back to life!"
   },
   {
    "id": "s0209:0067e",
@@ -227,14 +227,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうか　そうだよな……",
-   "en": ""
+   "en": "Yeah... You're right, I did..."
   },
   {
    "id": "s0209:006fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この花が……なにか……",
-   "en": ""
+   "en": "This flower... Something about it... ...A long time ago..."
   },
   {
    "id": "s0209:00716",
@@ -248,14 +248,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①　ちょっと待って",
-   "en": ""
+   "en": "①, wait a moment."
   },
   {
    "id": "s0209:00852",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたんだ　姉さん？",
-   "en": ""
+   "en": "What is it, Sister? We need to hurry back to the castle..."
   },
   {
    "id": "s0209:0086e",
@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こんなところに",
-   "en": ""
+   "en": "To think that it would bloom in a place like this... ①, come and look."
   },
   {
    "id": "s0209:008de",
@@ -290,14 +290,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ただの　雑草じゃないか",
-   "en": ""
+   "en": "...It's just a weed."
   },
   {
    "id": "s0209:0097a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちがうわ　①",
-   "en": ""
+   "en": "No, ①. This is a flower called the azalea."
   },
   {
    "id": "s0209:0098c",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "本来ならば　こんな高原には",
-   "en": ""
+   "en": "It should not be able to bloom this high in the mountains..."
   },
   {
    "id": "s0209:009d6",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぁ　姉さん……",
-   "en": ""
+   "en": "Hey, Sister... What are you so happy about?"
   },
   {
    "id": "s0209:00a2c",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "たかが花ひとつじゃないか",
-   "en": ""
+   "en": "It's only a flower. And it looks like it'd wither the moment somebody stepped on it..."
   },
   {
    "id": "s0209:00a7c",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①... There is life in every single thing in this world."
   },
   {
    "id": "s0209:00afa",
@@ -388,7 +388,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それを　勝手に奪うことなんて",
-   "en": ""
+   "en": "And in truth, no one has the right to simply take that life away."
   },
   {
    "id": "s0209:00b54",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それは　人間のことを",
-   "en": ""
+   "en": "...Are you talking about the humans?"
   },
   {
    "id": "s0209:00bd0",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いいえ……　すべてよ",
-   "en": ""
+   "en": "No... About everything. Every single thing there is in this world."
   },
   {
    "id": "s0209:00c38",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①",
-   "en": ""
+   "en": "...①. Always, whatever it may be, give a thought to the life that it holds."
   },
   {
    "id": "s0209:00c74",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうすれば　むやみに命を",
-   "en": ""
+   "en": "If you do that, you will never do anything so foolish as to take a life without need..."
   },
   {
    "id": "s0209:00cd0",
@@ -479,14 +479,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0209:00e16",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①…………",
-   "en": ""
+   "en": "...①... ...①!"
   },
   {
    "id": "s0209:00e2a",
@@ -500,14 +500,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……えっ？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s0209:00ed2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたの　ボーッとして？",
-   "en": ""
+   "en": "What's wrong? You're just standing there in a daze. I kept calling you and you didn't answer."
   },
   {
    "id": "s0209:00ef2",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ　あぁ　すまない",
-   "en": ""
+   "en": "O-Oh, sorry. I was just..."
   },
   {
    "id": "s0209:00f66",
@@ -535,28 +535,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "昔を　思いだしてたんだ……",
-   "en": ""
+   "en": "I was remembering something from a long time ago..."
   },
   {
    "id": "s0209:021b6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0209:021e6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0209:0221e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0209:0223c",
@@ -570,28 +570,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0209:02274",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0209:022b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0209:022fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0209:02308",
@@ -612,7 +612,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0209:02346",
@@ -633,7 +633,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0209:02500",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0209:02544",
@@ -668,35 +668,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0209:02590",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0209:025ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0209:026b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0209:02702",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0209:02716",
@@ -710,21 +710,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0209:02792",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0209:027ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0209:027dc",

@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "城に戻ってきたと思ったら",
-   "en": ""
+   "en": "We've only just got back to the castle, and he's called a meeting already? That's awfully keen for Gil."
   },
   {
    "id": "s0173:00128",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いつもだったら",
-   "en": ""
+   "en": "Normally all he ever says is, \"Just lemme rest first.\""
   },
   {
    "id": "s0173:0017a",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ずいぶんな言い草だな",
-   "en": ""
+   "en": "Well, ain't that a nice thing to say, Vidia-san."
   },
   {
    "id": "s0173:00208",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あ～あ　せっかく",
-   "en": ""
+   "en": "Aaah, and here I went and got us some good news, too..."
   },
   {
    "id": "s0173:00238",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "誰かさんのせいで",
-   "en": ""
+   "en": "Now a certain somebody's gone and killed my motivation."
   },
   {
    "id": "s0173:00276",
@@ -94,14 +94,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いい情報？",
-   "en": ""
+   "en": "Good news?"
   },
   {
    "id": "s0173:00322",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　その前に",
-   "en": ""
+   "en": "Eh, before that, let's do a little brain teaser."
   },
   {
    "id": "s0173:00334",
@@ -115,14 +115,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここに　でっかい川がある",
-   "en": ""
+   "en": "Say there's a great big river here."
   },
   {
    "id": "s0173:00378",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "流れの勢いは強くって",
-   "en": ""
+   "en": "The current's so strong, it'll sweep you off if you don't watch yourself."
   },
   {
    "id": "s0173:00392",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この川の水を　石ころひとつで",
-   "en": ""
+   "en": "Now, how do you stop all the water in this river, completely, with just one pebble?"
   },
   {
    "id": "s0173:003e4",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "石ころ　ひとつでなんて",
-   "en": ""
+   "en": "With one pebble? That's obviously impossible!"
   },
   {
    "id": "s0173:00482",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あのなぁ　頭の体操なんだぞ",
-   "en": ""
+   "en": "Look, it's a brain teaser. At least try thinking about it."
   },
   {
    "id": "s0173:0050a",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　普段つかってないから",
-   "en": ""
+   "en": "Well, you never use yours, so I guess that is impossible."
   },
   {
    "id": "s0173:0056c",
@@ -213,14 +213,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪かったわね！",
-   "en": ""
+   "en": "Well, excuse me!"
   },
   {
    "id": "s0173:00636",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしは　パス",
-   "en": ""
+   "en": "Count me out, love. I'm no good at this sort of thing."
   },
   {
    "id": "s0173:0064a",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんなの　簡単だよ",
-   "en": ""
+   "en": "That's easy! You just blow the whole river up!"
   },
   {
    "id": "s0173:006ee",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いや　それは",
-   "en": ""
+   "en": "...Err, I believe you're the only one who could do that, Uni-sama."
   },
   {
    "id": "s0173:00764",
@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "... It is no use. I have not the faintest idea."
   },
   {
    "id": "s0173:00804",
@@ -276,14 +276,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだ　誰も分からないのか？",
-   "en": ""
+   "en": "What, nobody's got it?"
   },
   {
    "id": "s0173:008ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "答えは簡単",
-   "en": ""
+   "en": "The answer's simple. You go all the way to the source, and you dam up the water there."
   },
   {
    "id": "s0173:008ca",
@@ -304,7 +304,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "水源なら　水はチョロチョロだろ？",
-   "en": ""
+   "en": "At the source, it's only a trickle, right? One little pebble'll stop it, easy."
   },
   {
    "id": "s0173:00928",
@@ -318,14 +318,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そんなの　インチキじゃない！",
-   "en": ""
+   "en": "That's just cheating!"
   },
   {
    "id": "s0173:009ea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　頭の体操だって",
-   "en": ""
+   "en": "That's why I'm telling you, it's a brain teaser!"
   },
   {
    "id": "s0173:00a06",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "頭の体操は　わかったが……",
-   "en": ""
+   "en": "Okay, I get the brain teaser... but what happened to this \"good news\" of yours?"
   },
   {
    "id": "s0173:00a8a",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だから　見つけたんだよ",
-   "en": ""
+   "en": "That's what I'm saying. I found it. The angels' \"source.\""
   },
   {
    "id": "s0173:00b12",
@@ -374,14 +374,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使の……水源？",
-   "en": ""
+   "en": "The angels'... source?"
   },
   {
    "id": "s0173:00bb6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使が住む天界と",
-   "en": ""
+   "en": "Heaven, where the angels live, and our Demon World are in different dimensions."
   },
   {
    "id": "s0173:00bcc",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このふたつの世界を",
-   "en": ""
+   "en": "What you use to go between the two is a \"Gate.\" In other words, that's the angels' source."
   },
   {
    "id": "s0173:00c12",
@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その場所が",
-   "en": ""
+   "en": "And you've found where it is."
   },
   {
    "id": "s0173:00cb6",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃ　そのゲートを壊しちゃえば",
-   "en": ""
+   "en": "So if we smash that Gate, those damned angels can't get here anymore!"
   },
   {
    "id": "s0173:00d42",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いんや　ゲートは壊さない",
-   "en": ""
+   "en": "Nope, we ain't smashing the Gate. Do that, and we couldn't use it ourselves."
   },
   {
    "id": "s0173:00db4",
@@ -479,14 +479,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "使うって　まさか……！",
-   "en": ""
+   "en": "Use it? You don't mean...!"
   },
   {
    "id": "s0173:00e7e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①",
-   "en": ""
+   "en": "①. It was the angels pulling the humans' strings..."
   },
   {
    "id": "s0173:00e86",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この世界に攻めてきたのは",
-   "en": ""
+   "en": "...when they invaded this world. That much is plain."
   },
   {
    "id": "s0173:00ec6",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使どもは　たぶん",
-   "en": ""
+   "en": "And I bet those angels plan to keep on fighting this way from here on out, too."
   },
   {
    "id": "s0173:00eee",
@@ -535,7 +535,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この流れを止めるには",
-   "en": ""
+   "en": "If we wanna stop this current, we gotta go to the real source..."
   },
   {
    "id": "s0173:00f40",
@@ -549,7 +549,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "大天使長メルディエズを",
-   "en": ""
+   "en": "...and take down the Chief Archangel, Meldiez. That's the only way."
   },
   {
    "id": "s0173:00f74",
@@ -563,7 +563,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……確かに　ギルのいう通りだ",
-   "en": ""
+   "en": "...Gil's right. They're serious about wiping us out."
   },
   {
    "id": "s0173:01004",
@@ -584,7 +584,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「スピリッツ・ブレイカー」という",
-   "en": ""
+   "en": "They even played a trump card like the Spirit Breaker. That's proof enough."
   },
   {
    "id": "s0173:01064",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　①",
-   "en": ""
+   "en": "But, ①, the Chief Archangel is far stronger than anyone we've fought up to now."
   },
   {
    "id": "s0173:010e0",
@@ -626,14 +626,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　やつを倒さない限り……",
-   "en": ""
+   "en": "But unless we beat him..."
   },
   {
    "id": "s0173:01170",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この戦いを",
-   "en": ""
+   "en": "...we'll never truly end this war."
   },
   {
    "id": "s0173:01180",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それに　おまえを",
-   "en": ""
+   "en": "...Besides, he's the one behind it all, the one who put you in danger."
   },
   {
    "id": "s0173:011f0",
@@ -668,7 +668,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ガツンとやらなきゃ",
-   "en": ""
+   "en": "I won't feel right until I've given him a good, hard punch."
   },
   {
    "id": "s0173:0122a",
@@ -682,14 +682,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0173:012ce",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あー　やれやれ",
-   "en": ""
+   "en": "Aah, good grief. So in the end, it's all for a woman."
   },
   {
    "id": "s0173:012e2",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ま　それでもいいさ",
-   "en": ""
+   "en": "Eh, that's fine by me. Long as it ends this war."
   },
   {
    "id": "s0173:0133e",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いよいよ",
-   "en": ""
+   "en": "So the time has come at last when we can bring him down..."
   },
   {
    "id": "s0173:013d0",
@@ -731,7 +731,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私も　最後まで",
-   "en": ""
+   "en": "I, too, shall see this through with you to the end, General."
   },
   {
    "id": "s0173:0140a",
@@ -752,7 +752,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今さら　嫌だなんていうかよ",
-   "en": ""
+   "en": "It's too late to tell me you don't want to. Of course you're coming with us, Langer."
   },
   {
    "id": "s0173:0148e",
@@ -773,7 +773,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギルヴァイスのいう通り",
-   "en": ""
+   "en": "It is as Gilvise says. Unless Meldiez is stopped, this war will never end."
   },
   {
    "id": "s0173:015be",
@@ -794,7 +794,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①　お願い",
-   "en": ""
+   "en": "...①, please. Stop him for me."
   },
   {
    "id": "s0173:0161a",
@@ -808,7 +808,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そして……",
-   "en": ""
+   "en": "And... set the humans free from this war."
   },
   {
    "id": "s0173:0163e",
@@ -829,7 +829,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「彼」だなんて",
-   "en": ""
+   "en": "Just \"him,\" is it? You make the two of you sound awfully close, Sister."
   },
   {
    "id": "s0173:016be",
@@ -850,14 +850,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0173:01756",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……メルディエズを　倒せば",
-   "en": ""
+   "en": "...If we beat Meldiez, will the humans really stop fighting?"
   },
   {
    "id": "s0173:01776",
@@ -878,7 +878,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あいつらは　おれたちを憎んでいる",
-   "en": ""
+   "en": "They hate us. As long as that hatred is there, won't there always be more fighting?"
   },
   {
    "id": "s0173:017ce",
@@ -899,7 +899,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それでも",
-   "en": ""
+   "en": "...Even so, we can at least bring this war to an end."
   },
   {
    "id": "s0173:01844",
@@ -913,7 +913,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私はもう",
-   "en": ""
+   "en": "I cannot bear to watch those children be hurt any longer..."
   },
   {
    "id": "s0173:0187c",
@@ -934,14 +934,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0173:0190e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ギル　ヴィディア",
-   "en": ""
+   "en": "Gil, Vidia. Get us ready to leave, and hurry."
   },
   {
    "id": "s0173:01924",
@@ -955,28 +955,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "了解！",
-   "en": ""
+   "en": "Got it!"
   },
   {
    "id": "s0173:019e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……ありがとう　①",
-   "en": ""
+   "en": "...Thank you, ①."
   },
   {
    "id": "s0173:01a32",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0173:01b06",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……確かに　ギルのいう通りだ",
-   "en": ""
+   "en": "...Gil's right. They're serious about wiping us out."
   },
   {
    "id": "s0173:01b28",
@@ -997,7 +997,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　①",
-   "en": ""
+   "en": "But, ①, the Chief Archangel is far stronger than anyone we've fought up to now."
   },
   {
    "id": "s0173:01bac",
@@ -1018,7 +1018,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確かに　今の俺達では",
-   "en": ""
+   "en": "It's true, the way we are now, I think it'll be a hard fight."
   },
   {
    "id": "s0173:01c30",
@@ -1032,14 +1032,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　やつを倒さない限り……",
-   "en": ""
+   "en": "But unless we beat him..."
   },
   {
    "id": "s0173:01c76",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この戦いを",
-   "en": ""
+   "en": "...we'll never truly end this war."
   },
   {
    "id": "s0173:01c86",
@@ -1060,7 +1060,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だからこそ　俺達の手で",
-   "en": ""
+   "en": "That's exactly why we have to end this war with our own hands."
   },
   {
    "id": "s0173:01cd4",
@@ -1081,21 +1081,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0173:01d96",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "確かにそうだな……",
-   "en": ""
+   "en": "Yeah, you got a point there..."
   },
   {
    "id": "s0173:01db2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それじゃ",
-   "en": ""
+   "en": "Then what do you say we head for the Gate and put an end to this war!"
   },
   {
    "id": "s0173:01dc0",
@@ -1116,14 +1116,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ！",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "s0173:01e92",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いよいよ",
-   "en": ""
+   "en": "So the time has come at last when we can bring him down..."
   },
   {
    "id": "s0173:01ea0",
@@ -1137,7 +1137,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私も　最後まで",
-   "en": ""
+   "en": "I, too, shall see this through with you to the end, General."
   },
   {
    "id": "s0173:01eda",
@@ -1158,7 +1158,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今さら　嫌だなんていうかよ",
-   "en": ""
+   "en": "It's too late to tell me you don't want to. Of course you're coming with us, Langer."
   },
   {
    "id": "s0173:01f5e",
@@ -1179,21 +1179,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0173:031d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0173:0320e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0173:0322c",
@@ -1207,28 +1207,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0173:03264",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0173:032a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0173:032ee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0173:032f8",
@@ -1249,7 +1249,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0173:03336",
@@ -1270,7 +1270,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0173:034f0",
@@ -1291,7 +1291,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0173:03534",
@@ -1305,35 +1305,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0173:03580",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0173:035de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0173:036a2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0173:036f2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0173:03706",
@@ -1347,21 +1347,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0173:03782",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0173:037be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0173:037cc",

@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いいか？　①",
-   "en": ""
+   "en": "Listen up, ①. No need to go overthinking this."
   },
   {
    "id": "s0107:0011c",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様のことを",
-   "en": ""
+   "en": "Just set your heart on Jenarose-sama. Hard. As hard as you possibly can."
   },
   {
    "id": "s0107:00160",
@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　わかった",
-   "en": ""
+   "en": "Yeah, got it. All right, everyone, I'm off."
   },
   {
    "id": "s0107:001de",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "頼んだよ　ジェネラル",
-   "en": ""
+   "en": "We're counting on you, General. You bring Jenarose-sama back to us, you hear?"
   },
   {
    "id": "s0107:002d4",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしと……",
-   "en": ""
+   "en": "For my sake... and for Angela's, too."
   },
   {
    "id": "s0107:0031e",
@@ -94,14 +94,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　わかった",
-   "en": ""
+   "en": "Yeah, all right."
   },
   {
    "id": "s0107:003b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいじょうぶ",
-   "en": ""
+   "en": "You'll be fine, love. If anyone can do it, you can!"
   },
   {
    "id": "s0107:003c4",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しくじるなよ　ジェネラル",
-   "en": ""
+   "en": "Do not bungle this, General. I wish to return to my research as soon as possible."
   },
   {
    "id": "s0107:0046c",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズが復活すれば",
-   "en": ""
+   "en": "Once Jenarose is revived, I can leave the humans to her. I have had quite enough of these nuisances."
   },
   {
    "id": "s0107:004ba",
@@ -157,14 +157,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わかってるよ　フォレスター",
-   "en": ""
+   "en": "I know, Forester."
   },
   {
    "id": "s0107:005b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔王復活の場面に",
-   "en": ""
+   "en": "To think that I would be present at the revival of the Demon Lord."
   },
   {
    "id": "s0107:005c8",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……運命とは",
-   "en": ""
+   "en": "...How ironic fate can be."
   },
   {
    "id": "s0107:00600",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "復活を願っているぞ　",
-   "en": ""
+   "en": "I pray that you bring her back, ①."
   },
   {
    "id": "s0107:00636",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間のあんたに",
-   "en": ""
+   "en": "Never thought I'd have a human like you cheering me on."
   },
   {
    "id": "s0107:0068a",
@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私も",
-   "en": ""
+   "en": "I, too, wish to see Jenarose."
   },
   {
    "id": "s0107:006f0",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……会って",
-   "en": ""
+   "en": "...I must see her, and I must apologize to her."
   },
   {
    "id": "s0107:00726",
@@ -248,14 +248,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……？",
-   "en": ""
+   "en": "...?"
   },
   {
    "id": "s0107:007f6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①さん……",
-   "en": ""
+   "en": "①-san... Let us go. To Jenarose-san."
   },
   {
    "id": "s0107:00806",
@@ -276,7 +276,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "恐くはないのか　サファエル？",
-   "en": ""
+   "en": "Aren't you scared, Saphael? If the other angels ever found out you'd met the Demon Lord..."
   },
   {
    "id": "s0107:0087c",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "心配しないでください",
-   "en": ""
+   "en": "Please don't worry. I am the one who said I wanted to go with you."
   },
   {
    "id": "s0107:008f8",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それに……　会ってみたいんです",
-   "en": ""
+   "en": "And besides... I want to meet her. Jenarose-san, who they say cherishes humans more than anyone."
   },
   {
    "id": "s0107:00954",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……わかった",
-   "en": ""
+   "en": "...All right. Let's go together, Saphael."
   },
   {
    "id": "s0107:009c8",
@@ -353,14 +353,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "s0107:00aee",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "頼んだぜ　①",
-   "en": ""
+   "en": "It's all on you, ①. The fate of the world hangs on Jenarose-sama's revival..."
   },
   {
    "id": "s0107:00b00",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やめた",
-   "en": ""
+   "en": "...Nah, forget it. Me getting all serious just ain't my style."
   },
   {
    "id": "s0107:00b6a",
@@ -402,14 +402,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ははっ　そうだな",
-   "en": ""
+   "en": "Haha, you've got that right."
   },
   {
    "id": "s0107:00c26",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とにかく　行ってこい",
-   "en": ""
+   "en": "Anyhow, get going. I'll have a party all set up and waiting for you."
   },
   {
    "id": "s0107:00c40",
@@ -430,21 +430,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "楽しみにしてるぜ　ギル",
-   "en": ""
+   "en": "I'm looking forward to it, Gil."
   },
   {
    "id": "s0107:00cd6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それじゃ　行くぞ",
-   "en": ""
+   "en": "...All right, here I go."
   },
   {
    "id": "s0107:00d26",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……答えてくれ",
-   "en": ""
+   "en": "...Please, answer me. Answer these feelings of mine... Jenarose... Jenarose!"
   },
   {
    "id": "s0107:00d3a",
@@ -465,21 +465,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0107:01fbe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0107:01ff6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0107:02014",
@@ -493,28 +493,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0107:0204c",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0107:0208a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0107:020d6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0107:020e0",
@@ -535,7 +535,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0107:0211e",
@@ -556,7 +556,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0107:022d8",
@@ -577,7 +577,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0107:0231c",
@@ -591,35 +591,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0107:02368",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0107:023c6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0107:0248a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0107:024da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0107:024ee",
@@ -633,21 +633,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0107:0256a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0107:025a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0107:025b4",

@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ……なぜだ…",
-   "en": ""
+   "en": "Why... Why... ...Jenarose!!"
   },
   {
    "id": "s0200:0012c",
@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なぜ……私を…………",
-   "en": ""
+   "en": "...Why... will you not... ...love... me..."
   },
   {
    "id": "s0200:00164",
@@ -38,14 +38,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "メルディエズ　あなた……",
-   "en": ""
+   "en": "Meldiez, you..."
   },
   {
    "id": "s0200:00212",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえ……は……いつも……",
-   "en": ""
+   "en": "...You... always... ...only ever... had eyes... for others...!"
   },
   {
    "id": "s0200:00236",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…なぜ…わた…し…には……",
-   "en": ""
+   "en": "...Why... never... me...? ...Love... ...me..."
   },
   {
    "id": "s0200:0027e",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんの愛？",
-   "en": ""
+   "en": "My sister's love? I won't spare the likes of you even a scrap of it."
   },
   {
    "id": "s0200:00318",
@@ -101,14 +101,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……消えろ　メルディエズ",
-   "en": ""
+   "en": "...Vanish, Meldiez."
   },
   {
    "id": "s0200:0038a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……のれ……",
-   "en": ""
+   "en": "...you... Curse... you...!"
   },
   {
    "id": "s0200:0039c",
@@ -129,28 +129,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やった……の？",
-   "en": ""
+   "en": "Did we... do it?"
   },
   {
    "id": "s0200:004e2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　そうらしいな",
-   "en": ""
+   "en": "Yeah, looks that way."
   },
   {
    "id": "s0200:0054e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……メルディエズ　あなたは……",
-   "en": ""
+   "en": "...Meldiez, you were..."
   },
   {
    "id": "s0200:005b2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さん",
-   "en": ""
+   "en": "Sister, there's no need to pity him."
   },
   {
    "id": "s0200:005be",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんは……",
-   "en": ""
+   "en": "My sister... My sister's love isn't going to anyone... Not to anyone."
   },
   {
    "id": "s0200:005f6",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もし　おれから",
-   "en": ""
+   "en": "If anyone ever shows up to take my sister from me... ...I'll kill them."
   },
   {
    "id": "s0200:00642",
@@ -206,14 +206,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": ""
+   "en": "①..."
   },
   {
    "id": "s0200:006fe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズ様！",
-   "en": ""
+   "en": "Jenarose-sama! Let's hurry back to the Demon Lord's Castle and tell everyone the news!!"
   },
   {
    "id": "s0200:00714",
@@ -234,35 +234,35 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "え　えぇ　そうね",
-   "en": ""
+   "en": "Y-Yes, you are right."
   },
   {
    "id": "s0200:007c2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……①",
-   "en": ""
+   "en": "...①..."
   },
   {
    "id": "s0200:019d2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0200:01a02",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0200:01a3a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0200:01a58",
@@ -276,28 +276,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0200:01a90",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0200:01ace",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0200:01b1a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0200:01b24",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0200:01b62",
@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0200:01d1c",
@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0200:01d60",
@@ -374,35 +374,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0200:01dac",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0200:01e0a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0200:01ece",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0200:01f1e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0200:01f32",
@@ -416,21 +416,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0200:01fae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0200:01fea",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0200:01ff8",

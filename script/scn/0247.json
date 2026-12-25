@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "わぁ……",
-   "en": ""
+   "en": "Oh, my... What a beautiful place, ①-san!"
   },
   {
    "id": "s0247:000f4",
@@ -31,7 +31,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちょっと　意外だろ？",
-   "en": ""
+   "en": "Kind of a surprise, isn't it? That there's a place like this in the Demon World."
   },
   {
    "id": "s0247:00178",
@@ -52,14 +52,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "意外……ですか？",
-   "en": ""
+   "en": "A surprise... is it?"
   },
   {
    "id": "s0247:0021a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう　思わないか？",
-   "en": ""
+   "en": "Don't you think so? Most of the Demon World is wasteland, or else the climate's brutal."
   },
   {
    "id": "s0247:00232",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ところが　ここだけは",
-   "en": ""
+   "en": "But right here, the soil's so rich and the weather's so mild, you'd hardly believe it."
   },
   {
    "id": "s0247:002b4",
@@ -101,7 +101,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "神様が　気まぐれか",
-   "en": ""
+   "en": "God must've made it on a whim, or else by mistake. What else could it be?"
   },
   {
    "id": "s0247:00306",
@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は……そうは思いません",
-   "en": ""
+   "en": "I... do not think so. I think God made it because He felt that it was needed."
   },
   {
    "id": "s0247:00394",
@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって　悪魔のみなさんだって",
-   "en": ""
+   "en": "After all, demons need a place to rest their hearts too, do they not?"
   },
   {
    "id": "s0247:00420",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おもしろいな　サファエルは",
-   "en": ""
+   "en": "You're a funny one, Saphael. Most angels or humans would say..."
   },
   {
    "id": "s0247:00492",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「こんな場所は　悪魔に必要ない！",
-   "en": ""
+   "en": "\"Demons have no need of a place like this! Crawl back to the wasteland where demons belong!\""
   },
   {
    "id": "s0247:00504",
@@ -199,14 +199,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とか　いうもんだぜ？",
-   "en": ""
+   "en": "Something like that, anyway."
   },
   {
    "id": "s0247:005be",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よく　わかりませんけど……",
-   "en": ""
+   "en": "I do not quite understand, but... is a wasteland really where demons belong?"
   },
   {
    "id": "s0247:005de",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　だから",
-   "en": ""
+   "en": "No, look, that's not what I..."
   },
   {
    "id": "s0247:00658",
@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それなら私は　こここそが",
-   "en": ""
+   "en": "In that case, this is the place that seems most like a demon to me... or rather, most like you, ①-san."
   },
   {
    "id": "s0247:006b4",
@@ -262,14 +262,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おれらしい？",
-   "en": ""
+   "en": "...Like me?"
   },
   {
    "id": "s0247:00776",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はい",
-   "en": ""
+   "en": "Yes. Only gazing at it sets my heart at rest and gives me strength..."
   },
   {
    "id": "s0247:00780",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まさに　①さん",
-   "en": ""
+   "en": "It is you exactly, ①-san."
   },
   {
    "id": "s0247:007fa",
@@ -304,14 +304,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0247:0087a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私……なにかヘンなこと",
-   "en": ""
+   "en": "Did I... say something strange?"
   },
   {
    "id": "s0247:00896",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく　かなわないな",
-   "en": ""
+   "en": "I really am no match for you, Saphael."
   },
   {
    "id": "s0247:008fe",
@@ -339,28 +339,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……？",
-   "en": ""
+   "en": "...?"
   },
   {
    "id": "s0247:01b5a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0247:01b8a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0247:01bc2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0247:01be0",
@@ -374,28 +374,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0247:01c18",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0247:01c56",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0247:01ca2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0247:01cac",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0247:01cea",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0247:01ea4",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0247:01ee8",
@@ -472,35 +472,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0247:01f34",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0247:01f92",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0247:02056",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0247:020a6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0247:020ba",
@@ -514,21 +514,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0247:02136",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0247:02172",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0247:02180",

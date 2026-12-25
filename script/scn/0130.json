@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さて　そろそろ",
-   "en": ""
+   "en": "Okay, about time we pulled outta here..."
   },
   {
    "id": "s0130:000fa",
@@ -24,14 +24,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "アンジェラ！　アンジェラ{ext1}",
-   "en": ""
+   "en": "Angela! Angela!!"
   },
   {
    "id": "s0130:00172",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ねぇ　あんたたち",
-   "en": ""
+   "en": "Hey, you lot, have you seen Angela anywhere!?"
   },
   {
    "id": "s0130:00188",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使と戦ってる最中に",
-   "en": ""
+   "en": "We got separated in the middle of fighting the angels..."
   },
   {
    "id": "s0130:001d0",
@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしたちは",
-   "en": ""
+   "en": "We haven't seen her, but..."
   },
   {
    "id": "s0130:00248",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とにかく　探そう",
-   "en": ""
+   "en": "Anyway, let's look for her. Everybody, split up and..."
   },
   {
    "id": "s0130:002cc",
@@ -94,14 +94,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "も　申し上げます！",
-   "en": ""
+   "en": "I-I bring a report!"
   },
   {
    "id": "s0130:0039a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちょ　ちょっと",
-   "en": ""
+   "en": "W-Wait, what happened? You're hurt!?"
   },
   {
    "id": "s0130:003ae",
@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "と　突然",
-   "en": ""
+   "en": "F-Forester-sama suddenly appeared..."
   },
   {
    "id": "s0130:00428",
@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間の子供を",
-   "en": ""
+   "en": "...and carried off a human child!"
   },
   {
    "id": "s0130:0045a",
@@ -143,28 +143,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだって{ext2}",
-   "en": ""
+   "en": "What did you say!?"
   },
   {
    "id": "s0130:00522",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いったい　どういうことだ{ext2}",
-   "en": ""
+   "en": "What the hell is going on!?"
   },
   {
    "id": "s0130:00566",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "はい……　フォレスター様が",
-   "en": ""
+   "en": "Yes, sir... Forester-sama..."
   },
   {
    "id": "s0130:0058a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間の子供を連れて",
-   "en": ""
+   "en": "...had a human child with him, and was about to go off somewhere."
   },
   {
    "id": "s0130:005a2",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにごとか　あったのかと",
-   "en": ""
+   "en": "When I asked him if something had happened, he suddenly attacked me..."
   },
   {
    "id": "s0130:005f2",
@@ -206,14 +206,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターのやつ……っ！",
-   "en": ""
+   "en": "That damned Forester...!"
   },
   {
    "id": "s0130:006da",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "お　落ちついてください",
-   "en": ""
+   "en": "P-Please calm down, Parge-sama!"
   },
   {
    "id": "s0130:006f6",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうやら",
-   "en": ""
+   "en": "Looks like we're gonna have to pay Forester-sama a visit."
   },
   {
    "id": "s0130:00764",
@@ -248,28 +248,28 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s0130:01a76",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s0130:01aa6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうしたギル",
-   "en": ""
+   "en": "What is it, Gil?"
   },
   {
    "id": "s0130:01ade",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "出口に人間軍がいるようだ",
-   "en": ""
+   "en": "Looks like the Human Army's at the exit. What'll it be, ①?"
   },
   {
    "id": "s0130:01afc",
@@ -283,28 +283,28 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": ""
+   "en": "Let's slip past them"
   },
   {
    "id": "s0130:01b34",
    "op": "09/19",
    "kind": "choice",
    "jp": "ここまま帰すのはマズイ",
-   "en": ""
+   "en": "We can't just let them leave"
   },
   {
    "id": "s0130:01b72",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうだな別の出口から出よう",
-   "en": ""
+   "en": "Yeah. Let's take another way out."
   },
   {
    "id": "s0130:01bbe",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah. They might've caught on to this place."
   },
   {
    "id": "s0130:01bc8",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このまま",
-   "en": ""
+   "en": "Can't have 'em getting away on us, now can we?"
   },
   {
    "id": "s0130:01c06",
@@ -346,7 +346,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①…",
-   "en": ""
+   "en": "①... I'm sorry, love... It just won't stop nagging at me."
   },
   {
    "id": "s0130:01dc0",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フォレスターを",
-   "en": ""
+   "en": "Won't you go after Forester?"
   },
   {
    "id": "s0130:01e04",
@@ -381,35 +381,35 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that"
   },
   {
    "id": "s0130:01e50",
    "op": "09/19",
    "kind": "choice",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0130:01eae",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ　そうしよう",
-   "en": ""
+   "en": "Yeah, let's do that."
   },
   {
    "id": "s0130:01f72",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あとでいいかい？",
-   "en": ""
+   "en": "Can it wait till later?"
   },
   {
    "id": "s0130:01fc2",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうかい　①…",
-   "en": ""
+   "en": "Is that so, ①... Then I'll not ask you again..."
   },
   {
    "id": "s0130:01fd6",
@@ -423,21 +423,21 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今から別行動をさせて貰う",
-   "en": ""
+   "en": "From here on, I'm going my own way."
   },
   {
    "id": "s0130:02052",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まて　パージュ",
-   "en": ""
+   "en": "Wait, Parge."
   },
   {
    "id": "s0130:0208e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "仕方ない",
-   "en": ""
+   "en": "Nothing for it. I'll try going after her later."
   },
   {
    "id": "s0130:0209c",
