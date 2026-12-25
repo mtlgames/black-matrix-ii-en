@@ -1,0 +1,459 @@
+{
+ "source": "SYSTEM/4.0.2",
+ "copies": [
+  "SYSTEM/4.0.2"
+ ],
+ "header": 16,
+ "stride": 100,
+ "fields": [
+  [
+   "name",
+   0,
+   20
+  ],
+  [
+   "desc1",
+   20,
+   24
+  ],
+  [
+   "desc2",
+   44,
+   24
+  ]
+ ],
+ "strings": [
+  {
+   "id": "accessory:0.name",
+   "row": 0,
+   "field": "name",
+   "off": 16,
+   "max": 20,
+   "jp": "クロムリング",
+   "en": ""
+  },
+  {
+   "id": "accessory:1.name",
+   "row": 1,
+   "field": "name",
+   "off": 116,
+   "max": 20,
+   "jp": "シルバーリング",
+   "en": ""
+  },
+  {
+   "id": "accessory:2.name",
+   "row": 2,
+   "field": "name",
+   "off": 216,
+   "max": 20,
+   "jp": "ゴールドリング",
+   "en": ""
+  },
+  {
+   "id": "accessory:3.name",
+   "row": 3,
+   "field": "name",
+   "off": 316,
+   "max": 20,
+   "jp": "プラチナリング",
+   "en": ""
+  },
+  {
+   "id": "accessory:4.name",
+   "row": 4,
+   "field": "name",
+   "off": 416,
+   "max": 20,
+   "jp": "クリスタルリング",
+   "en": ""
+  },
+  {
+   "id": "accessory:5.name",
+   "row": 5,
+   "field": "name",
+   "off": 516,
+   "max": 20,
+   "jp": "オニキスリング",
+   "en": ""
+  },
+  {
+   "id": "accessory:6.name",
+   "row": 6,
+   "field": "name",
+   "off": 616,
+   "max": 20,
+   "jp": "トパーズリング",
+   "en": ""
+  },
+  {
+   "id": "accessory:7.name",
+   "row": 7,
+   "field": "name",
+   "off": 716,
+   "max": 20,
+   "jp": "アメジストリング",
+   "en": ""
+  },
+  {
+   "id": "accessory:8.name",
+   "row": 8,
+   "field": "name",
+   "off": 816,
+   "max": 20,
+   "jp": "ターコイズリング",
+   "en": ""
+  },
+  {
+   "id": "accessory:9.name",
+   "row": 9,
+   "field": "name",
+   "off": 916,
+   "max": 20,
+   "jp": "ラピスリング",
+   "en": ""
+  },
+  {
+   "id": "accessory:10.name",
+   "row": 10,
+   "field": "name",
+   "off": 1016,
+   "max": 20,
+   "jp": "深緑の指輪",
+   "en": ""
+  },
+  {
+   "id": "accessory:10.desc1",
+   "row": 10,
+   "field": "desc1",
+   "off": 1036,
+   "max": 24,
+   "jp": "毒・睡眠・麻痺を",
+   "en": ""
+  },
+  {
+   "id": "accessory:10.desc2",
+   "row": 10,
+   "field": "desc2",
+   "off": 1060,
+   "max": 24,
+   "jp": "防ぐ",
+   "en": ""
+  },
+  {
+   "id": "accessory:11.name",
+   "row": 11,
+   "field": "name",
+   "off": 1116,
+   "max": 20,
+   "jp": "白銀の指輪",
+   "en": ""
+  },
+  {
+   "id": "accessory:11.desc1",
+   "row": 11,
+   "field": "desc1",
+   "off": 1136,
+   "max": 24,
+   "jp": "石化・特殊封じを",
+   "en": ""
+  },
+  {
+   "id": "accessory:11.desc2",
+   "row": 11,
+   "field": "desc2",
+   "off": 1160,
+   "max": 24,
+   "jp": "防ぐ",
+   "en": ""
+  },
+  {
+   "id": "accessory:12.name",
+   "row": 12,
+   "field": "name",
+   "off": 1216,
+   "max": 20,
+   "jp": "赤黄の指輪",
+   "en": ""
+  },
+  {
+   "id": "accessory:12.desc1",
+   "row": 12,
+   "field": "desc1",
+   "off": 1236,
+   "max": 24,
+   "jp": "パラメータ・ＷＴの",
+   "en": ""
+  },
+  {
+   "id": "accessory:12.desc2",
+   "row": 12,
+   "field": "desc2",
+   "off": 1260,
+   "max": 24,
+   "jp": "異常を防ぐ",
+   "en": ""
+  },
+  {
+   "id": "accessory:13.name",
+   "row": 13,
+   "field": "name",
+   "off": 1316,
+   "max": 20,
+   "jp": "虹色の指輪",
+   "en": ""
+  },
+  {
+   "id": "accessory:13.desc1",
+   "row": 13,
+   "field": "desc1",
+   "off": 1336,
+   "max": 24,
+   "jp": "状態異常を防ぐ",
+   "en": ""
+  },
+  {
+   "id": "accessory:14.name",
+   "row": 14,
+   "field": "name",
+   "off": 1416,
+   "max": 20,
+   "jp": "剛力の指輪",
+   "en": ""
+  },
+  {
+   "id": "accessory:14.desc1",
+   "row": 14,
+   "field": "desc1",
+   "off": 1436,
+   "max": 24,
+   "jp": "状態異常を防ぐ",
+   "en": ""
+  },
+  {
+   "id": "accessory:15.name",
+   "row": 15,
+   "field": "name",
+   "off": 1516,
+   "max": 20,
+   "jp": "高魔の指輪",
+   "en": ""
+  },
+  {
+   "id": "accessory:15.desc1",
+   "row": 15,
+   "field": "desc1",
+   "off": 1536,
+   "max": 24,
+   "jp": "状態異常を防ぐ",
+   "en": ""
+  },
+  {
+   "id": "accessory:16.name",
+   "row": 16,
+   "field": "name",
+   "off": 1616,
+   "max": 20,
+   "jp": "生者の指輪",
+   "en": ""
+  },
+  {
+   "id": "accessory:16.desc1",
+   "row": 16,
+   "field": "desc1",
+   "off": 1636,
+   "max": 24,
+   "jp": "状態異常を防ぐ",
+   "en": ""
+  },
+  {
+   "id": "accessory:16.desc2",
+   "row": 16,
+   "field": "desc2",
+   "off": 1660,
+   "max": 24,
+   "jp": "疲労状態無視",
+   "en": ""
+  },
+  {
+   "id": "accessory:17.name",
+   "row": 17,
+   "field": "name",
+   "off": 1716,
+   "max": 20,
+   "jp": "天信の指輪",
+   "en": ""
+  },
+  {
+   "id": "accessory:17.desc1",
+   "row": 17,
+   "field": "desc1",
+   "off": 1736,
+   "max": 24,
+   "jp": "状態異常を防ぐ",
+   "en": ""
+  },
+  {
+   "id": "accessory:18.name",
+   "row": 18,
+   "field": "name",
+   "off": 1816,
+   "max": 20,
+   "jp": "天命の指輪",
+   "en": ""
+  },
+  {
+   "id": "accessory:18.desc1",
+   "row": 18,
+   "field": "desc1",
+   "off": 1836,
+   "max": 24,
+   "jp": "状態異常を防ぐ",
+   "en": ""
+  },
+  {
+   "id": "accessory:18.desc2",
+   "row": 18,
+   "field": "desc2",
+   "off": 1860,
+   "max": 24,
+   "jp": "疲労状態無視",
+   "en": ""
+  },
+  {
+   "id": "accessory:19.name",
+   "row": 19,
+   "field": "name",
+   "off": 1916,
+   "max": 20,
+   "jp": "覇王の指輪",
+   "en": ""
+  },
+  {
+   "id": "accessory:19.desc1",
+   "row": 19,
+   "field": "desc1",
+   "off": 1936,
+   "max": 24,
+   "jp": "状態異常を防ぐ",
+   "en": ""
+  },
+  {
+   "id": "accessory:19.desc2",
+   "row": 19,
+   "field": "desc2",
+   "off": 1960,
+   "max": 24,
+   "jp": "疲労状態無視",
+   "en": ""
+  },
+  {
+   "id": "accessory:20.name",
+   "row": 20,
+   "field": "name",
+   "off": 2016,
+   "max": 20,
+   "jp": "ブラックベルト",
+   "en": ""
+  },
+  {
+   "id": "accessory:20.desc1",
+   "row": 20,
+   "field": "desc1",
+   "off": 2036,
+   "max": 24,
+   "jp": "スキル熟練度",
+   "en": ""
+  },
+  {
+   "id": "accessory:20.desc2",
+   "row": 20,
+   "field": "desc2",
+   "off": 2060,
+   "max": 24,
+   "jp": "２倍",
+   "en": ""
+  },
+  {
+   "id": "accessory:21.name",
+   "row": 21,
+   "field": "name",
+   "off": 2116,
+   "max": 20,
+   "jp": "ガリアンベルト",
+   "en": ""
+  },
+  {
+   "id": "accessory:21.desc1",
+   "row": 21,
+   "field": "desc1",
+   "off": 2136,
+   "max": 24,
+   "jp": "取得金",
+   "en": ""
+  },
+  {
+   "id": "accessory:21.desc2",
+   "row": 21,
+   "field": "desc2",
+   "off": 2160,
+   "max": 24,
+   "jp": "２倍",
+   "en": ""
+  },
+  {
+   "id": "accessory:22.name",
+   "row": 22,
+   "field": "name",
+   "off": 2216,
+   "max": 20,
+   "jp": "モスキートベルト",
+   "en": ""
+  },
+  {
+   "id": "accessory:22.desc1",
+   "row": 22,
+   "field": "desc1",
+   "off": 2236,
+   "max": 24,
+   "jp": "取得ＢＰ",
+   "en": ""
+  },
+  {
+   "id": "accessory:22.desc2",
+   "row": 22,
+   "field": "desc2",
+   "off": 2260,
+   "max": 24,
+   "jp": "２倍",
+   "en": ""
+  },
+  {
+   "id": "accessory:23.name",
+   "row": 23,
+   "field": "name",
+   "off": 2316,
+   "max": 20,
+   "jp": "ホワイトベルト",
+   "en": ""
+  },
+  {
+   "id": "accessory:23.desc1",
+   "row": 23,
+   "field": "desc1",
+   "off": 2336,
+   "max": 24,
+   "jp": "取得経験値",
+   "en": ""
+  },
+  {
+   "id": "accessory:23.desc2",
+   "row": 23,
+   "field": "desc2",
+   "off": 2360,
+   "max": 24,
+   "jp": "２倍",
+   "en": ""
+  }
+ ]
+}

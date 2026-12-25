@@ -1,0 +1,19 @@
+{
+ "source": "SCENARIO/357",
+ "copies": [
+  "SCENARIO/357",
+  "SCENARIO/358",
+  "SCENARIO/360",
+  "SCENARIO/364"
+ ],
+ "name": "BR01X",
+ "strings": [
+  {
+   "id": "s0357:0001e",
+   "op": "09/17",
+   "kind": "dialogue",
+   "jp": "自由戦闘",
+   "en": ""
+  }
+ ]
+}

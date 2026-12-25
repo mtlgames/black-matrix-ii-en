@@ -1,0 +1,3654 @@
+{
+ "source": "SYSTEM/4.0.0",
+ "copies": [
+  "SYSTEM/4.0.0"
+ ],
+ "header": 16,
+ "stride": 100,
+ "fields": [
+  [
+   "name",
+   0,
+   20
+  ],
+  [
+   "desc1",
+   20,
+   24
+  ],
+  [
+   "desc2",
+   44,
+   24
+  ]
+ ],
+ "strings": [
+  {
+   "id": "weapon:0.name",
+   "row": 0,
+   "field": "name",
+   "off": 16,
+   "max": 20,
+   "jp": "ダガー",
+   "en": ""
+  },
+  {
+   "id": "weapon:0.desc1",
+   "row": 0,
+   "field": "desc1",
+   "off": 36,
+   "max": 24,
+   "jp": "レベル１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:0.desc2",
+   "row": 0,
+   "field": "desc2",
+   "off": 60,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:1.name",
+   "row": 1,
+   "field": "name",
+   "off": 116,
+   "max": 20,
+   "jp": "リングダガー",
+   "en": ""
+  },
+  {
+   "id": "weapon:1.desc1",
+   "row": 1,
+   "field": "desc1",
+   "off": 136,
+   "max": 24,
+   "jp": "レベル５の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:1.desc2",
+   "row": 1,
+   "field": "desc2",
+   "off": 160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:2.name",
+   "row": 2,
+   "field": "name",
+   "off": 216,
+   "max": 20,
+   "jp": "マンゴーシュ",
+   "en": ""
+  },
+  {
+   "id": "weapon:3.name",
+   "row": 3,
+   "field": "name",
+   "off": 316,
+   "max": 20,
+   "jp": "キドニーダガー",
+   "en": ""
+  },
+  {
+   "id": "weapon:3.desc1",
+   "row": 3,
+   "field": "desc1",
+   "off": 336,
+   "max": 24,
+   "jp": "レベル９の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:3.desc2",
+   "row": 3,
+   "field": "desc2",
+   "off": 360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:4.name",
+   "row": 4,
+   "field": "name",
+   "off": 416,
+   "max": 20,
+   "jp": "イヤードダガー",
+   "en": ""
+  },
+  {
+   "id": "weapon:5.name",
+   "row": 5,
+   "field": "name",
+   "off": 516,
+   "max": 20,
+   "jp": "ポニャードダガー",
+   "en": ""
+  },
+  {
+   "id": "weapon:5.desc1",
+   "row": 5,
+   "field": "desc1",
+   "off": 536,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:5.desc2",
+   "row": 5,
+   "field": "desc2",
+   "off": 560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:6.name",
+   "row": 6,
+   "field": "name",
+   "off": 616,
+   "max": 20,
+   "jp": "ククリ",
+   "en": ""
+  },
+  {
+   "id": "weapon:7.name",
+   "row": 7,
+   "field": "name",
+   "off": 716,
+   "max": 20,
+   "jp": "サクス",
+   "en": ""
+  },
+  {
+   "id": "weapon:7.desc1",
+   "row": 7,
+   "field": "desc1",
+   "off": 736,
+   "max": 24,
+   "jp": "レベル１７の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:7.desc2",
+   "row": 7,
+   "field": "desc2",
+   "off": 760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:8.name",
+   "row": 8,
+   "field": "name",
+   "off": 816,
+   "max": 20,
+   "jp": "スティレット",
+   "en": ""
+  },
+  {
+   "id": "weapon:9.name",
+   "row": 9,
+   "field": "name",
+   "off": 916,
+   "max": 20,
+   "jp": "ラウンデルダガー",
+   "en": ""
+  },
+  {
+   "id": "weapon:9.desc1",
+   "row": 9,
+   "field": "desc1",
+   "off": 936,
+   "max": 24,
+   "jp": "レベル２１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:9.desc2",
+   "row": 9,
+   "field": "desc2",
+   "off": 960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:10.name",
+   "row": 10,
+   "field": "name",
+   "off": 1016,
+   "max": 20,
+   "jp": "クリス",
+   "en": ""
+  },
+  {
+   "id": "weapon:11.name",
+   "row": 11,
+   "field": "name",
+   "off": 1116,
+   "max": 20,
+   "jp": "短刀",
+   "en": ""
+  },
+  {
+   "id": "weapon:12.name",
+   "row": 12,
+   "field": "name",
+   "off": 1216,
+   "max": 20,
+   "jp": "トゥースピック",
+   "en": ""
+  },
+  {
+   "id": "weapon:13.name",
+   "row": 13,
+   "field": "name",
+   "off": 1316,
+   "max": 20,
+   "jp": "肉切り包丁",
+   "en": ""
+  },
+  {
+   "id": "weapon:14.name",
+   "row": 14,
+   "field": "name",
+   "off": 1416,
+   "max": 20,
+   "jp": "スレッジナイフ",
+   "en": ""
+  },
+  {
+   "id": "weapon:15.name",
+   "row": 15,
+   "field": "name",
+   "off": 1516,
+   "max": 20,
+   "jp": "ルーンダガー",
+   "en": ""
+  },
+  {
+   "id": "weapon:16.name",
+   "row": 16,
+   "field": "name",
+   "off": 1616,
+   "max": 20,
+   "jp": "カタール",
+   "en": ""
+  },
+  {
+   "id": "weapon:16.desc1",
+   "row": 16,
+   "field": "desc1",
+   "off": 1636,
+   "max": 24,
+   "jp": "レベル４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:16.desc2",
+   "row": 16,
+   "field": "desc2",
+   "off": 1660,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:17.name",
+   "row": 17,
+   "field": "name",
+   "off": 1716,
+   "max": 20,
+   "jp": "ダーク",
+   "en": ""
+  },
+  {
+   "id": "weapon:17.desc1",
+   "row": 17,
+   "field": "desc1",
+   "off": 1736,
+   "max": 24,
+   "jp": "レベル８の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:17.desc2",
+   "row": 17,
+   "field": "desc2",
+   "off": 1760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:18.name",
+   "row": 18,
+   "field": "name",
+   "off": 1816,
+   "max": 20,
+   "jp": "チョーパー",
+   "en": ""
+  },
+  {
+   "id": "weapon:19.name",
+   "row": 19,
+   "field": "name",
+   "off": 1916,
+   "max": 20,
+   "jp": "ソードブレーカー",
+   "en": ""
+  },
+  {
+   "id": "weapon:19.desc1",
+   "row": 19,
+   "field": "desc1",
+   "off": 1936,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:19.desc2",
+   "row": 19,
+   "field": "desc2",
+   "off": 1960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:20.name",
+   "row": 20,
+   "field": "name",
+   "off": 2016,
+   "max": 20,
+   "jp": "バゼラード",
+   "en": ""
+  },
+  {
+   "id": "weapon:21.name",
+   "row": 21,
+   "field": "name",
+   "off": 2116,
+   "max": 20,
+   "jp": "アキナス",
+   "en": ""
+  },
+  {
+   "id": "weapon:21.desc1",
+   "row": 21,
+   "field": "desc1",
+   "off": 2136,
+   "max": 24,
+   "jp": "レベル１６の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:21.desc2",
+   "row": 21,
+   "field": "desc2",
+   "off": 2160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:22.name",
+   "row": 22,
+   "field": "name",
+   "off": 2216,
+   "max": 20,
+   "jp": "ジャンビーヤ",
+   "en": ""
+  },
+  {
+   "id": "weapon:23.name",
+   "row": 23,
+   "field": "name",
+   "off": 2316,
+   "max": 20,
+   "jp": "イクール",
+   "en": ""
+  },
+  {
+   "id": "weapon:23.desc1",
+   "row": 23,
+   "field": "desc1",
+   "off": 2336,
+   "max": 24,
+   "jp": "レベル２０の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:23.desc2",
+   "row": 23,
+   "field": "desc2",
+   "off": 2360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:24.name",
+   "row": 24,
+   "field": "name",
+   "off": 2416,
+   "max": 20,
+   "jp": "キンドジャール",
+   "en": ""
+  },
+  {
+   "id": "weapon:25.name",
+   "row": 25,
+   "field": "name",
+   "off": 2516,
+   "max": 20,
+   "jp": "サイフォス",
+   "en": ""
+  },
+  {
+   "id": "weapon:25.desc1",
+   "row": 25,
+   "field": "desc1",
+   "off": 2536,
+   "max": 24,
+   "jp": "レベル２４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:25.desc2",
+   "row": 25,
+   "field": "desc2",
+   "off": 2560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:26.name",
+   "row": 26,
+   "field": "name",
+   "off": 2616,
+   "max": 20,
+   "jp": "クリミナルナイフ",
+   "en": ""
+  },
+  {
+   "id": "weapon:27.name",
+   "row": 27,
+   "field": "name",
+   "off": 2716,
+   "max": 20,
+   "jp": "ボーンナイフ",
+   "en": ""
+  },
+  {
+   "id": "weapon:28.name",
+   "row": 28,
+   "field": "name",
+   "off": 2816,
+   "max": 20,
+   "jp": "シーフダガー",
+   "en": ""
+  },
+  {
+   "id": "weapon:29.name",
+   "row": 29,
+   "field": "name",
+   "off": 2916,
+   "max": 20,
+   "jp": "アサシンナイフ",
+   "en": ""
+  },
+  {
+   "id": "weapon:30.name",
+   "row": 30,
+   "field": "name",
+   "off": 3016,
+   "max": 20,
+   "jp": "ダマスカスナイフ",
+   "en": ""
+  },
+  {
+   "id": "weapon:31.name",
+   "row": 31,
+   "field": "name",
+   "off": 3116,
+   "max": 20,
+   "jp": "カースナイフ",
+   "en": ""
+  },
+  {
+   "id": "weapon:32.name",
+   "row": 32,
+   "field": "name",
+   "off": 3216,
+   "max": 20,
+   "jp": "スモールソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:32.desc1",
+   "row": 32,
+   "field": "desc1",
+   "off": 3236,
+   "max": 24,
+   "jp": "レベル１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:32.desc2",
+   "row": 32,
+   "field": "desc2",
+   "off": 3260,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:33.name",
+   "row": 33,
+   "field": "name",
+   "off": 3316,
+   "max": 20,
+   "jp": "ショートソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:33.desc1",
+   "row": 33,
+   "field": "desc1",
+   "off": 3336,
+   "max": 24,
+   "jp": "レベル５の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:33.desc2",
+   "row": 33,
+   "field": "desc2",
+   "off": 3360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:34.name",
+   "row": 34,
+   "field": "name",
+   "off": 3416,
+   "max": 20,
+   "jp": "グラディウス",
+   "en": ""
+  },
+  {
+   "id": "weapon:35.name",
+   "row": 35,
+   "field": "name",
+   "off": 3516,
+   "max": 20,
+   "jp": "ファルシオン",
+   "en": ""
+  },
+  {
+   "id": "weapon:35.desc1",
+   "row": 35,
+   "field": "desc1",
+   "off": 3536,
+   "max": 24,
+   "jp": "レベル９の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:35.desc2",
+   "row": 35,
+   "field": "desc2",
+   "off": 3560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:36.name",
+   "row": 36,
+   "field": "name",
+   "off": 3616,
+   "max": 20,
+   "jp": "カトラス",
+   "en": ""
+  },
+  {
+   "id": "weapon:37.name",
+   "row": 37,
+   "field": "name",
+   "off": 3716,
+   "max": 20,
+   "jp": "サパラ",
+   "en": ""
+  },
+  {
+   "id": "weapon:37.desc1",
+   "row": 37,
+   "field": "desc1",
+   "off": 3736,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:37.desc2",
+   "row": 37,
+   "field": "desc2",
+   "off": 3760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:38.name",
+   "row": 38,
+   "field": "name",
+   "off": 3816,
+   "max": 20,
+   "jp": "ドゥサック",
+   "en": ""
+  },
+  {
+   "id": "weapon:39.name",
+   "row": 39,
+   "field": "name",
+   "off": 3916,
+   "max": 20,
+   "jp": "バデレール",
+   "en": ""
+  },
+  {
+   "id": "weapon:39.desc1",
+   "row": 39,
+   "field": "desc1",
+   "off": 3936,
+   "max": 24,
+   "jp": "レベル１７の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:39.desc2",
+   "row": 39,
+   "field": "desc2",
+   "off": 3960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:40.name",
+   "row": 40,
+   "field": "name",
+   "off": 4016,
+   "max": 20,
+   "jp": "バックソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:41.name",
+   "row": 41,
+   "field": "name",
+   "off": 4116,
+   "max": 20,
+   "jp": "カッツバルゲル",
+   "en": ""
+  },
+  {
+   "id": "weapon:41.desc1",
+   "row": 41,
+   "field": "desc1",
+   "off": 4136,
+   "max": 24,
+   "jp": "レベル２１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:41.desc2",
+   "row": 41,
+   "field": "desc2",
+   "off": 4160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:42.name",
+   "row": 42,
+   "field": "name",
+   "off": 4216,
+   "max": 20,
+   "jp": "マンティスソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:43.name",
+   "row": 43,
+   "field": "name",
+   "off": 4316,
+   "max": 20,
+   "jp": "首狩りマンダウ",
+   "en": ""
+  },
+  {
+   "id": "weapon:44.name",
+   "row": 44,
+   "field": "name",
+   "off": 4416,
+   "max": 20,
+   "jp": "ルーンソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:45.name",
+   "row": 45,
+   "field": "name",
+   "off": 4516,
+   "max": 20,
+   "jp": "漆黒の剣",
+   "en": ""
+  },
+  {
+   "id": "weapon:46.name",
+   "row": 46,
+   "field": "name",
+   "off": 4616,
+   "max": 20,
+   "jp": "スレッジサーベル",
+   "en": ""
+  },
+  {
+   "id": "weapon:47.name",
+   "row": 47,
+   "field": "name",
+   "off": 4716,
+   "max": 20,
+   "jp": "ブレード",
+   "en": ""
+  },
+  {
+   "id": "weapon:48.name",
+   "row": 48,
+   "field": "name",
+   "off": 4816,
+   "max": 20,
+   "jp": "ツインサーベル",
+   "en": ""
+  },
+  {
+   "id": "weapon:48.desc1",
+   "row": 48,
+   "field": "desc1",
+   "off": 4836,
+   "max": 24,
+   "jp": "レベル４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:48.desc2",
+   "row": 48,
+   "field": "desc2",
+   "off": 4860,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:49.name",
+   "row": 49,
+   "field": "name",
+   "off": 4916,
+   "max": 20,
+   "jp": "ツインスライサー",
+   "en": ""
+  },
+  {
+   "id": "weapon:49.desc1",
+   "row": 49,
+   "field": "desc1",
+   "off": 4936,
+   "max": 24,
+   "jp": "レベル８の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:49.desc2",
+   "row": 49,
+   "field": "desc2",
+   "off": 4960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:50.name",
+   "row": 50,
+   "field": "name",
+   "off": 5016,
+   "max": 20,
+   "jp": "ツインソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:51.name",
+   "row": 51,
+   "field": "name",
+   "off": 5116,
+   "max": 20,
+   "jp": "ツインカッター",
+   "en": ""
+  },
+  {
+   "id": "weapon:51.desc1",
+   "row": 51,
+   "field": "desc1",
+   "off": 5136,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:51.desc2",
+   "row": 51,
+   "field": "desc2",
+   "off": 5160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:52.name",
+   "row": 52,
+   "field": "name",
+   "off": 5216,
+   "max": 20,
+   "jp": "シャニングセット",
+   "en": ""
+  },
+  {
+   "id": "weapon:53.name",
+   "row": 53,
+   "field": "name",
+   "off": 5316,
+   "max": 20,
+   "jp": "ツインアックス",
+   "en": ""
+  },
+  {
+   "id": "weapon:53.desc1",
+   "row": 53,
+   "field": "desc1",
+   "off": 5336,
+   "max": 24,
+   "jp": "レベル１６の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:53.desc2",
+   "row": 53,
+   "field": "desc2",
+   "off": 5360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:54.name",
+   "row": 54,
+   "field": "name",
+   "off": 5416,
+   "max": 20,
+   "jp": "チョップトセット",
+   "en": ""
+  },
+  {
+   "id": "weapon:55.name",
+   "row": 55,
+   "field": "name",
+   "off": 5516,
+   "max": 20,
+   "jp": "クラッシュセット",
+   "en": ""
+  },
+  {
+   "id": "weapon:55.desc1",
+   "row": 55,
+   "field": "desc1",
+   "off": 5536,
+   "max": 24,
+   "jp": "レベル２０の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:55.desc2",
+   "row": 55,
+   "field": "desc2",
+   "off": 5560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:56.name",
+   "row": 56,
+   "field": "name",
+   "off": 5616,
+   "max": 20,
+   "jp": "ツインフィード",
+   "en": ""
+  },
+  {
+   "id": "weapon:57.name",
+   "row": 57,
+   "field": "name",
+   "off": 5716,
+   "max": 20,
+   "jp": "ツインパイアス",
+   "en": ""
+  },
+  {
+   "id": "weapon:57.desc1",
+   "row": 57,
+   "field": "desc1",
+   "off": 5736,
+   "max": 24,
+   "jp": "レベル２４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:57.desc2",
+   "row": 57,
+   "field": "desc2",
+   "off": 5760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:58.name",
+   "row": 58,
+   "field": "name",
+   "off": 5816,
+   "max": 20,
+   "jp": "ツイントマホーク",
+   "en": ""
+  },
+  {
+   "id": "weapon:59.name",
+   "row": 59,
+   "field": "name",
+   "off": 5916,
+   "max": 20,
+   "jp": "ゴールデンタッグ",
+   "en": ""
+  },
+  {
+   "id": "weapon:60.name",
+   "row": 60,
+   "field": "name",
+   "off": 6016,
+   "max": 20,
+   "jp": "ツインダーク",
+   "en": ""
+  },
+  {
+   "id": "weapon:61.name",
+   "row": 61,
+   "field": "name",
+   "off": 6116,
+   "max": 20,
+   "jp": "ツインテンペスト",
+   "en": ""
+  },
+  {
+   "id": "weapon:62.name",
+   "row": 62,
+   "field": "name",
+   "off": 6216,
+   "max": 20,
+   "jp": "デーモンバスター",
+   "en": ""
+  },
+  {
+   "id": "weapon:62.desc1",
+   "row": 62,
+   "field": "desc1",
+   "off": 6236,
+   "max": 24,
+   "jp": "エルラザク用１",
+   "en": ""
+  },
+  {
+   "id": "weapon:62.desc2",
+   "row": 62,
+   "field": "desc2",
+   "off": 6260,
+   "max": 24,
+   "jp": "追加魔法あり",
+   "en": ""
+  },
+  {
+   "id": "weapon:63.name",
+   "row": 63,
+   "field": "name",
+   "off": 6316,
+   "max": 20,
+   "jp": "ツインエンジェル",
+   "en": ""
+  },
+  {
+   "id": "weapon:63.desc1",
+   "row": 63,
+   "field": "desc1",
+   "off": 6336,
+   "max": 24,
+   "jp": "エルラザク用２",
+   "en": ""
+  },
+  {
+   "id": "weapon:63.desc2",
+   "row": 63,
+   "field": "desc2",
+   "off": 6360,
+   "max": 24,
+   "jp": "追加魔法あり",
+   "en": ""
+  },
+  {
+   "id": "weapon:64.name",
+   "row": 64,
+   "field": "name",
+   "off": 6416,
+   "max": 20,
+   "jp": "ロングソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:64.desc1",
+   "row": 64,
+   "field": "desc1",
+   "off": 6436,
+   "max": 24,
+   "jp": "レベル１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:64.desc2",
+   "row": 64,
+   "field": "desc2",
+   "off": 6460,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:65.name",
+   "row": 65,
+   "field": "name",
+   "off": 6516,
+   "max": 20,
+   "jp": "バスタードソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:65.desc1",
+   "row": 65,
+   "field": "desc1",
+   "off": 6536,
+   "max": 24,
+   "jp": "レベル５の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:65.desc2",
+   "row": 65,
+   "field": "desc2",
+   "off": 6560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:66.name",
+   "row": 66,
+   "field": "name",
+   "off": 6616,
+   "max": 20,
+   "jp": "ピローソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:67.name",
+   "row": 67,
+   "field": "name",
+   "off": 6716,
+   "max": 20,
+   "jp": "パラッシュ",
+   "en": ""
+  },
+  {
+   "id": "weapon:67.desc1",
+   "row": 67,
+   "field": "desc1",
+   "off": 6736,
+   "max": 24,
+   "jp": "レベル９の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:67.desc2",
+   "row": 67,
+   "field": "desc2",
+   "off": 6760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:68.name",
+   "row": 68,
+   "field": "name",
+   "off": 6816,
+   "max": 20,
+   "jp": "ダマスカスソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:69.name",
+   "row": 69,
+   "field": "name",
+   "off": 6916,
+   "max": 20,
+   "jp": "シャクス",
+   "en": ""
+  },
+  {
+   "id": "weapon:69.desc1",
+   "row": 69,
+   "field": "desc1",
+   "off": 6936,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:69.desc2",
+   "row": 69,
+   "field": "desc2",
+   "off": 6960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:70.name",
+   "row": 70,
+   "field": "name",
+   "off": 7016,
+   "max": 20,
+   "jp": "カンダ",
+   "en": ""
+  },
+  {
+   "id": "weapon:71.name",
+   "row": 71,
+   "field": "name",
+   "off": 7116,
+   "max": 20,
+   "jp": "イルウーン",
+   "en": ""
+  },
+  {
+   "id": "weapon:71.desc1",
+   "row": 71,
+   "field": "desc1",
+   "off": 7136,
+   "max": 24,
+   "jp": "レベル１７の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:71.desc2",
+   "row": 71,
+   "field": "desc2",
+   "off": 7160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:72.name",
+   "row": 72,
+   "field": "name",
+   "off": 7216,
+   "max": 20,
+   "jp": "フリッサ",
+   "en": ""
+  },
+  {
+   "id": "weapon:73.name",
+   "row": 73,
+   "field": "name",
+   "off": 7316,
+   "max": 20,
+   "jp": "フィランギ",
+   "en": ""
+  },
+  {
+   "id": "weapon:73.desc1",
+   "row": 73,
+   "field": "desc1",
+   "off": 7336,
+   "max": 24,
+   "jp": "レベル２１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:73.desc2",
+   "row": 73,
+   "field": "desc2",
+   "off": 7360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:74.name",
+   "row": 74,
+   "field": "name",
+   "off": 7416,
+   "max": 20,
+   "jp": "野太刀",
+   "en": ""
+  },
+  {
+   "id": "weapon:75.name",
+   "row": 75,
+   "field": "name",
+   "off": 7516,
+   "max": 20,
+   "jp": "友愛の剣",
+   "en": ""
+  },
+  {
+   "id": "weapon:76.name",
+   "row": 76,
+   "field": "name",
+   "off": 7616,
+   "max": 20,
+   "jp": "鉄斬剣",
+   "en": ""
+  },
+  {
+   "id": "weapon:77.name",
+   "row": 77,
+   "field": "name",
+   "off": 7716,
+   "max": 20,
+   "jp": "深淵の剣",
+   "en": ""
+  },
+  {
+   "id": "weapon:78.name",
+   "row": 78,
+   "field": "name",
+   "off": 7816,
+   "max": 20,
+   "jp": "トゥースセイバー",
+   "en": ""
+  },
+  {
+   "id": "weapon:79.name",
+   "row": 79,
+   "field": "name",
+   "off": 7916,
+   "max": 20,
+   "jp": "エンゼルバスター",
+   "en": ""
+  },
+  {
+   "id": "weapon:80.name",
+   "row": 80,
+   "field": "name",
+   "off": 8016,
+   "max": 20,
+   "jp": "トゥハンドソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:80.desc1",
+   "row": 80,
+   "field": "desc1",
+   "off": 8036,
+   "max": 24,
+   "jp": "レベル４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:80.desc2",
+   "row": 80,
+   "field": "desc2",
+   "off": 8060,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:81.name",
+   "row": 81,
+   "field": "name",
+   "off": 8116,
+   "max": 20,
+   "jp": "クレイモアー",
+   "en": ""
+  },
+  {
+   "id": "weapon:81.desc1",
+   "row": 81,
+   "field": "desc1",
+   "off": 8136,
+   "max": 24,
+   "jp": "レベル８の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:81.desc2",
+   "row": 81,
+   "field": "desc2",
+   "off": 8160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:82.name",
+   "row": 82,
+   "field": "name",
+   "off": 8216,
+   "max": 20,
+   "jp": "ブロードソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:83.name",
+   "row": 83,
+   "field": "name",
+   "off": 8316,
+   "max": 20,
+   "jp": "マボムバーム",
+   "en": ""
+  },
+  {
+   "id": "weapon:83.desc1",
+   "row": 83,
+   "field": "desc1",
+   "off": 8336,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:83.desc2",
+   "row": 83,
+   "field": "desc2",
+   "off": 8360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:84.name",
+   "row": 84,
+   "field": "name",
+   "off": 8416,
+   "max": 20,
+   "jp": "パティッサ",
+   "en": ""
+  },
+  {
+   "id": "weapon:85.name",
+   "row": 85,
+   "field": "name",
+   "off": 8516,
+   "max": 20,
+   "jp": "Ｈ＆Ｈソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:85.desc1",
+   "row": 85,
+   "field": "desc1",
+   "off": 8536,
+   "max": 24,
+   "jp": "レベル１６の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:85.desc2",
+   "row": 85,
+   "field": "desc2",
+   "off": 8560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:86.name",
+   "row": 86,
+   "field": "name",
+   "off": 8616,
+   "max": 20,
+   "jp": "フォセ",
+   "en": ""
+  },
+  {
+   "id": "weapon:87.name",
+   "row": 87,
+   "field": "name",
+   "off": 8716,
+   "max": 20,
+   "jp": "ラムダオ",
+   "en": ""
+  },
+  {
+   "id": "weapon:87.desc1",
+   "row": 87,
+   "field": "desc1",
+   "off": 8736,
+   "max": 24,
+   "jp": "レベル２０の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:87.desc2",
+   "row": 87,
+   "field": "desc2",
+   "off": 8760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:88.name",
+   "row": 88,
+   "field": "name",
+   "off": 8816,
+   "max": 20,
+   "jp": "フランベルジェ",
+   "en": ""
+  },
+  {
+   "id": "weapon:89.name",
+   "row": 89,
+   "field": "name",
+   "off": 8916,
+   "max": 20,
+   "jp": "エグゼキュート",
+   "en": ""
+  },
+  {
+   "id": "weapon:89.desc1",
+   "row": 89,
+   "field": "desc1",
+   "off": 8936,
+   "max": 24,
+   "jp": "レベル２４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:89.desc2",
+   "row": 89,
+   "field": "desc2",
+   "off": 8960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:90.name",
+   "row": 90,
+   "field": "name",
+   "off": 9016,
+   "max": 20,
+   "jp": "黒血の太刀",
+   "en": ""
+  },
+  {
+   "id": "weapon:91.name",
+   "row": 91,
+   "field": "name",
+   "off": 9116,
+   "max": 20,
+   "jp": "鋼の剣",
+   "en": ""
+  },
+  {
+   "id": "weapon:92.name",
+   "row": 92,
+   "field": "name",
+   "off": 9216,
+   "max": 20,
+   "jp": "獣牙の剣",
+   "en": ""
+  },
+  {
+   "id": "weapon:93.name",
+   "row": 93,
+   "field": "name",
+   "off": 9316,
+   "max": 20,
+   "jp": "ダンビラ",
+   "en": ""
+  },
+  {
+   "id": "weapon:94.name",
+   "row": 94,
+   "field": "name",
+   "off": 9416,
+   "max": 20,
+   "jp": "スレッジバスター",
+   "en": ""
+  },
+  {
+   "id": "weapon:95.name",
+   "row": 95,
+   "field": "name",
+   "off": 9516,
+   "max": 20,
+   "jp": "カースオブソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:96.name",
+   "row": 96,
+   "field": "name",
+   "off": 9616,
+   "max": 20,
+   "jp": "スパイクドクラブ",
+   "en": ""
+  },
+  {
+   "id": "weapon:96.desc1",
+   "row": 96,
+   "field": "desc1",
+   "off": 9636,
+   "max": 24,
+   "jp": "レベル１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:96.desc2",
+   "row": 96,
+   "field": "desc2",
+   "off": 9660,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:97.name",
+   "row": 97,
+   "field": "name",
+   "off": 9716,
+   "max": 20,
+   "jp": "メイス",
+   "en": ""
+  },
+  {
+   "id": "weapon:97.desc1",
+   "row": 97,
+   "field": "desc1",
+   "off": 9736,
+   "max": 24,
+   "jp": "レベル５の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:97.desc2",
+   "row": 97,
+   "field": "desc2",
+   "off": 9760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:98.name",
+   "row": 98,
+   "field": "name",
+   "off": 9816,
+   "max": 20,
+   "jp": "アクス",
+   "en": ""
+  },
+  {
+   "id": "weapon:99.name",
+   "row": 99,
+   "field": "name",
+   "off": 9916,
+   "max": 20,
+   "jp": "ブージ",
+   "en": ""
+  },
+  {
+   "id": "weapon:99.desc1",
+   "row": 99,
+   "field": "desc1",
+   "off": 9936,
+   "max": 24,
+   "jp": "レベル９の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:99.desc2",
+   "row": 99,
+   "field": "desc2",
+   "off": 9960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:100.name",
+   "row": 100,
+   "field": "name",
+   "off": 10016,
+   "max": 20,
+   "jp": "ホースマンズＨ",
+   "en": ""
+  },
+  {
+   "id": "weapon:101.name",
+   "row": 101,
+   "field": "name",
+   "off": 10116,
+   "max": 20,
+   "jp": "モーニングスター",
+   "en": ""
+  },
+  {
+   "id": "weapon:101.desc1",
+   "row": 101,
+   "field": "desc1",
+   "off": 10136,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:101.desc2",
+   "row": 101,
+   "field": "desc2",
+   "off": 10160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:102.name",
+   "row": 102,
+   "field": "name",
+   "off": 10216,
+   "max": 20,
+   "jp": "ウォーピック",
+   "en": ""
+  },
+  {
+   "id": "weapon:103.name",
+   "row": 103,
+   "field": "name",
+   "off": 10316,
+   "max": 20,
+   "jp": "バトルアックス",
+   "en": ""
+  },
+  {
+   "id": "weapon:103.desc1",
+   "row": 103,
+   "field": "desc1",
+   "off": 10336,
+   "max": 24,
+   "jp": "レベル１７の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:103.desc2",
+   "row": 103,
+   "field": "desc2",
+   "off": 10360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:104.name",
+   "row": 104,
+   "field": "name",
+   "off": 10416,
+   "max": 20,
+   "jp": "カリンガ",
+   "en": ""
+  },
+  {
+   "id": "weapon:105.name",
+   "row": 105,
+   "field": "name",
+   "off": 10516,
+   "max": 20,
+   "jp": "タバルジン",
+   "en": ""
+  },
+  {
+   "id": "weapon:105.desc1",
+   "row": 105,
+   "field": "desc1",
+   "off": 10536,
+   "max": 24,
+   "jp": "レベル２１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:105.desc2",
+   "row": 105,
+   "field": "desc2",
+   "off": 10560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:106.name",
+   "row": 106,
+   "field": "name",
+   "off": 10616,
+   "max": 20,
+   "jp": "デットリーアクス",
+   "en": ""
+  },
+  {
+   "id": "weapon:107.name",
+   "row": 107,
+   "field": "name",
+   "off": 10716,
+   "max": 20,
+   "jp": "カナヅチ",
+   "en": ""
+  },
+  {
+   "id": "weapon:108.name",
+   "row": 108,
+   "field": "name",
+   "off": 10816,
+   "max": 20,
+   "jp": "ゴールデンスター",
+   "en": ""
+  },
+  {
+   "id": "weapon:109.name",
+   "row": 109,
+   "field": "name",
+   "off": 10916,
+   "max": 20,
+   "jp": "Ｇトマホーク",
+   "en": ""
+  },
+  {
+   "id": "weapon:110.name",
+   "row": 110,
+   "field": "name",
+   "off": 11016,
+   "max": 20,
+   "jp": "獣爪の斧",
+   "en": ""
+  },
+  {
+   "id": "weapon:111.name",
+   "row": 111,
+   "field": "name",
+   "off": 11116,
+   "max": 20,
+   "jp": "鬼神の斧",
+   "en": ""
+  },
+  {
+   "id": "weapon:112.name",
+   "row": 112,
+   "field": "name",
+   "off": 11216,
+   "max": 20,
+   "jp": "トゥハンドアクス",
+   "en": ""
+  },
+  {
+   "id": "weapon:112.desc1",
+   "row": 112,
+   "field": "desc1",
+   "off": 11236,
+   "max": 24,
+   "jp": "レベル４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:112.desc2",
+   "row": 112,
+   "field": "desc2",
+   "off": 11260,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:113.name",
+   "row": 113,
+   "field": "name",
+   "off": 11316,
+   "max": 20,
+   "jp": "ヘビーアックス",
+   "en": ""
+  },
+  {
+   "id": "weapon:113.desc1",
+   "row": 113,
+   "field": "desc1",
+   "off": 11336,
+   "max": 24,
+   "jp": "レベル８の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:113.desc2",
+   "row": 113,
+   "field": "desc2",
+   "off": 11360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:114.name",
+   "row": 114,
+   "field": "name",
+   "off": 11416,
+   "max": 20,
+   "jp": "ヘビーハンマー",
+   "en": ""
+  },
+  {
+   "id": "weapon:115.name",
+   "row": 115,
+   "field": "name",
+   "off": 11516,
+   "max": 20,
+   "jp": "タバール",
+   "en": ""
+  },
+  {
+   "id": "weapon:115.desc1",
+   "row": 115,
+   "field": "desc1",
+   "off": 11536,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:115.desc2",
+   "row": 115,
+   "field": "desc2",
+   "off": 11560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:116.name",
+   "row": 116,
+   "field": "name",
+   "off": 11616,
+   "max": 20,
+   "jp": "ウォーハンマー",
+   "en": ""
+  },
+  {
+   "id": "weapon:117.name",
+   "row": 117,
+   "field": "name",
+   "off": 11716,
+   "max": 20,
+   "jp": "ウォーアックス",
+   "en": ""
+  },
+  {
+   "id": "weapon:117.desc1",
+   "row": 117,
+   "field": "desc1",
+   "off": 11736,
+   "max": 24,
+   "jp": "レベル１６の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:117.desc2",
+   "row": 117,
+   "field": "desc2",
+   "off": 11760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:118.name",
+   "row": 118,
+   "field": "name",
+   "off": 11816,
+   "max": 20,
+   "jp": "バトルハンマー",
+   "en": ""
+  },
+  {
+   "id": "weapon:119.name",
+   "row": 119,
+   "field": "name",
+   "off": 11916,
+   "max": 20,
+   "jp": "ヘビーモール",
+   "en": ""
+  },
+  {
+   "id": "weapon:119.desc1",
+   "row": 119,
+   "field": "desc1",
+   "off": 11936,
+   "max": 24,
+   "jp": "レベル２０の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:119.desc2",
+   "row": 119,
+   "field": "desc2",
+   "off": 11960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:120.name",
+   "row": 120,
+   "field": "name",
+   "off": 12016,
+   "max": 20,
+   "jp": "サイズ",
+   "en": ""
+  },
+  {
+   "id": "weapon:121.name",
+   "row": 121,
+   "field": "name",
+   "off": 12116,
+   "max": 20,
+   "jp": "ブローバ",
+   "en": ""
+  },
+  {
+   "id": "weapon:121.desc1",
+   "row": 121,
+   "field": "desc1",
+   "off": 12136,
+   "max": 24,
+   "jp": "レベル２４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:121.desc2",
+   "row": 121,
+   "field": "desc2",
+   "off": 12160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:122.name",
+   "row": 122,
+   "field": "name",
+   "off": 12216,
+   "max": 20,
+   "jp": "金の斧",
+   "en": ""
+  },
+  {
+   "id": "weapon:123.name",
+   "row": 123,
+   "field": "name",
+   "off": 12316,
+   "max": 20,
+   "jp": "ダークマーダー",
+   "en": ""
+  },
+  {
+   "id": "weapon:124.name",
+   "row": 124,
+   "field": "name",
+   "off": 12416,
+   "max": 20,
+   "jp": "カースオブサイズ",
+   "en": ""
+  },
+  {
+   "id": "weapon:125.name",
+   "row": 125,
+   "field": "name",
+   "off": 12516,
+   "max": 20,
+   "jp": "狂乱の斧",
+   "en": ""
+  },
+  {
+   "id": "weapon:126.name",
+   "row": 126,
+   "field": "name",
+   "off": 12616,
+   "max": 20,
+   "jp": "スレッジアックス",
+   "en": ""
+  },
+  {
+   "id": "weapon:127.name",
+   "row": 127,
+   "field": "name",
+   "off": 12716,
+   "max": 20,
+   "jp": "粉砕鉄球",
+   "en": ""
+  },
+  {
+   "id": "weapon:127.desc1",
+   "row": 127,
+   "field": "desc1",
+   "off": 12736,
+   "max": 24,
+   "jp": "マリ最終ハンマー",
+   "en": ""
+  },
+  {
+   "id": "weapon:127.desc2",
+   "row": 127,
+   "field": "desc2",
+   "off": 12760,
+   "max": 24,
+   "jp": "回復とかあり？",
+   "en": ""
+  },
+  {
+   "id": "weapon:128.name",
+   "row": 128,
+   "field": "name",
+   "off": 12816,
+   "max": 20,
+   "jp": "レイピア",
+   "en": ""
+  },
+  {
+   "id": "weapon:128.desc1",
+   "row": 128,
+   "field": "desc1",
+   "off": 12836,
+   "max": 24,
+   "jp": "レベル１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:128.desc2",
+   "row": 128,
+   "field": "desc2",
+   "off": 12860,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:129.name",
+   "row": 129,
+   "field": "name",
+   "off": 12916,
+   "max": 20,
+   "jp": "コリシュマルド",
+   "en": ""
+  },
+  {
+   "id": "weapon:129.desc1",
+   "row": 129,
+   "field": "desc1",
+   "off": 12936,
+   "max": 24,
+   "jp": "レベル５の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:129.desc2",
+   "row": 129,
+   "field": "desc2",
+   "off": 12960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:130.name",
+   "row": 130,
+   "field": "name",
+   "off": 13016,
+   "max": 20,
+   "jp": "フルーレ",
+   "en": ""
+  },
+  {
+   "id": "weapon:131.name",
+   "row": 131,
+   "field": "name",
+   "off": 13116,
+   "max": 20,
+   "jp": "ビルボ",
+   "en": ""
+  },
+  {
+   "id": "weapon:131.desc1",
+   "row": 131,
+   "field": "desc1",
+   "off": 13136,
+   "max": 24,
+   "jp": "レベル９の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:131.desc2",
+   "row": 131,
+   "field": "desc2",
+   "off": 13160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:132.name",
+   "row": 132,
+   "field": "name",
+   "off": 13216,
+   "max": 20,
+   "jp": "タック",
+   "en": ""
+  },
+  {
+   "id": "weapon:133.name",
+   "row": 133,
+   "field": "name",
+   "off": 13316,
+   "max": 20,
+   "jp": "シンクレアー",
+   "en": ""
+  },
+  {
+   "id": "weapon:133.desc1",
+   "row": 133,
+   "field": "desc1",
+   "off": 13336,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:133.desc2",
+   "row": 133,
+   "field": "desc2",
+   "off": 13360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:134.name",
+   "row": 134,
+   "field": "name",
+   "off": 13416,
+   "max": 20,
+   "jp": "エストック",
+   "en": ""
+  },
+  {
+   "id": "weapon:135.name",
+   "row": 135,
+   "field": "name",
+   "off": 13516,
+   "max": 20,
+   "jp": "ブルードナス",
+   "en": ""
+  },
+  {
+   "id": "weapon:135.desc1",
+   "row": 135,
+   "field": "desc1",
+   "off": 13536,
+   "max": 24,
+   "jp": "レベル１７の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:135.desc2",
+   "row": 135,
+   "field": "desc2",
+   "off": 13560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:136.name",
+   "row": 136,
+   "field": "name",
+   "off": 13616,
+   "max": 20,
+   "jp": "ボアスピアソード",
+   "en": ""
+  },
+  {
+   "id": "weapon:137.name",
+   "row": 137,
+   "field": "name",
+   "off": 13716,
+   "max": 20,
+   "jp": "フランベルク",
+   "en": ""
+  },
+  {
+   "id": "weapon:137.desc1",
+   "row": 137,
+   "field": "desc1",
+   "off": 13736,
+   "max": 24,
+   "jp": "レベル２１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:137.desc2",
+   "row": 137,
+   "field": "desc2",
+   "off": 13760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:138.name",
+   "row": 138,
+   "field": "name",
+   "off": 13816,
+   "max": 20,
+   "jp": "鉄串",
+   "en": ""
+  },
+  {
+   "id": "weapon:139.name",
+   "row": 139,
+   "field": "name",
+   "off": 13916,
+   "max": 20,
+   "jp": "ルーンレイピア",
+   "en": ""
+  },
+  {
+   "id": "weapon:140.name",
+   "row": 140,
+   "field": "name",
+   "off": 14016,
+   "max": 20,
+   "jp": "ランス",
+   "en": ""
+  },
+  {
+   "id": "weapon:141.name",
+   "row": 141,
+   "field": "name",
+   "off": 14116,
+   "max": 20,
+   "jp": "カースオブランス",
+   "en": ""
+  },
+  {
+   "id": "weapon:142.name",
+   "row": 142,
+   "field": "name",
+   "off": 14216,
+   "max": 20,
+   "jp": "漆黒の細身剣",
+   "en": ""
+  },
+  {
+   "id": "weapon:143.name",
+   "row": 143,
+   "field": "name",
+   "off": 14316,
+   "max": 20,
+   "jp": "ハードレイピア",
+   "en": ""
+  },
+  {
+   "id": "weapon:144.name",
+   "row": 144,
+   "field": "name",
+   "off": 14416,
+   "max": 20,
+   "jp": "スピア",
+   "en": ""
+  },
+  {
+   "id": "weapon:144.desc1",
+   "row": 144,
+   "field": "desc1",
+   "off": 14436,
+   "max": 24,
+   "jp": "レベル４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:144.desc2",
+   "row": 144,
+   "field": "desc2",
+   "off": 14460,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:145.name",
+   "row": 145,
+   "field": "name",
+   "off": 14516,
+   "max": 20,
+   "jp": "ボアスピア",
+   "en": ""
+  },
+  {
+   "id": "weapon:145.desc1",
+   "row": 145,
+   "field": "desc1",
+   "off": 14536,
+   "max": 24,
+   "jp": "レベル８の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:145.desc2",
+   "row": 145,
+   "field": "desc2",
+   "off": 14560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:146.name",
+   "row": 146,
+   "field": "name",
+   "off": 14616,
+   "max": 20,
+   "jp": "ヴォウジェ",
+   "en": ""
+  },
+  {
+   "id": "weapon:147.name",
+   "row": 147,
+   "field": "name",
+   "off": 14716,
+   "max": 20,
+   "jp": "ウィングドスピア",
+   "en": ""
+  },
+  {
+   "id": "weapon:147.desc1",
+   "row": 147,
+   "field": "desc1",
+   "off": 14736,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:147.desc2",
+   "row": 147,
+   "field": "desc2",
+   "off": 14760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:148.name",
+   "row": 148,
+   "field": "name",
+   "off": 14816,
+   "max": 20,
+   "jp": "グレイヴ",
+   "en": ""
+  },
+  {
+   "id": "weapon:149.name",
+   "row": 149,
+   "field": "name",
+   "off": 14916,
+   "max": 20,
+   "jp": "クーゼ",
+   "en": ""
+  },
+  {
+   "id": "weapon:149.desc1",
+   "row": 149,
+   "field": "desc1",
+   "off": 14936,
+   "max": 24,
+   "jp": "レベル１６の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:149.desc2",
+   "row": 149,
+   "field": "desc2",
+   "off": 14960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:150.name",
+   "row": 150,
+   "field": "name",
+   "off": 15016,
+   "max": 20,
+   "jp": "パルチザン",
+   "en": ""
+  },
+  {
+   "id": "weapon:151.name",
+   "row": 151,
+   "field": "name",
+   "off": 15116,
+   "max": 20,
+   "jp": "パイク",
+   "en": ""
+  },
+  {
+   "id": "weapon:151.desc1",
+   "row": 151,
+   "field": "desc1",
+   "off": 15136,
+   "max": 24,
+   "jp": "レベル２０の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:151.desc2",
+   "row": 151,
+   "field": "desc2",
+   "off": 15160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:152.name",
+   "row": 152,
+   "field": "name",
+   "off": 15216,
+   "max": 20,
+   "jp": "ハルベルト",
+   "en": ""
+  },
+  {
+   "id": "weapon:153.name",
+   "row": 153,
+   "field": "name",
+   "off": 15316,
+   "max": 20,
+   "jp": "スコーピオン",
+   "en": ""
+  },
+  {
+   "id": "weapon:153.desc1",
+   "row": 153,
+   "field": "desc1",
+   "off": 15336,
+   "max": 24,
+   "jp": "レベル２４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:153.desc2",
+   "row": 153,
+   "field": "desc2",
+   "off": 15360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:154.name",
+   "row": 154,
+   "field": "name",
+   "off": 15416,
+   "max": 20,
+   "jp": "カースオブスピア",
+   "en": ""
+  },
+  {
+   "id": "weapon:155.name",
+   "row": 155,
+   "field": "name",
+   "off": 15516,
+   "max": 20,
+   "jp": "紅の槍",
+   "en": ""
+  },
+  {
+   "id": "weapon:156.name",
+   "row": 156,
+   "field": "name",
+   "off": 15616,
+   "max": 20,
+   "jp": "ダークブリンガー",
+   "en": ""
+  },
+  {
+   "id": "weapon:157.name",
+   "row": 157,
+   "field": "name",
+   "off": 15716,
+   "max": 20,
+   "jp": "Ｓブレイカー",
+   "en": ""
+  },
+  {
+   "id": "weapon:157.desc1",
+   "row": 157,
+   "field": "desc1",
+   "off": 15736,
+   "max": 24,
+   "jp": "魂砕きの槍？",
+   "en": ""
+  },
+  {
+   "id": "weapon:157.desc2",
+   "row": 157,
+   "field": "desc2",
+   "off": 15760,
+   "max": 24,
+   "jp": "メル用１と共有可？",
+   "en": ""
+  },
+  {
+   "id": "weapon:158.name",
+   "row": 158,
+   "field": "name",
+   "off": 15816,
+   "max": 20,
+   "jp": "バージオブデス",
+   "en": ""
+  },
+  {
+   "id": "weapon:158.desc1",
+   "row": 158,
+   "field": "desc1",
+   "off": 15836,
+   "max": 24,
+   "jp": "メルディエズ用１",
+   "en": ""
+  },
+  {
+   "id": "weapon:159.name",
+   "row": 159,
+   "field": "name",
+   "off": 15916,
+   "max": 20,
+   "jp": "サクリファイス",
+   "en": ""
+  },
+  {
+   "id": "weapon:159.desc1",
+   "row": 159,
+   "field": "desc1",
+   "off": 15936,
+   "max": 24,
+   "jp": "メルディエズ用２",
+   "en": ""
+  },
+  {
+   "id": "weapon:160.name",
+   "row": 160,
+   "field": "name",
+   "off": 16016,
+   "max": 20,
+   "jp": "ショートボウ",
+   "en": ""
+  },
+  {
+   "id": "weapon:160.desc1",
+   "row": 160,
+   "field": "desc1",
+   "off": 16036,
+   "max": 24,
+   "jp": "レベル１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:160.desc2",
+   "row": 160,
+   "field": "desc2",
+   "off": 16060,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:161.name",
+   "row": 161,
+   "field": "name",
+   "off": 16116,
+   "max": 20,
+   "jp": "ボウ",
+   "en": ""
+  },
+  {
+   "id": "weapon:161.desc1",
+   "row": 161,
+   "field": "desc1",
+   "off": 16136,
+   "max": 24,
+   "jp": "レベル５の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:161.desc2",
+   "row": 161,
+   "field": "desc2",
+   "off": 16160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:162.name",
+   "row": 162,
+   "field": "name",
+   "off": 16216,
+   "max": 20,
+   "jp": "ヒンディ",
+   "en": ""
+  },
+  {
+   "id": "weapon:163.name",
+   "row": 163,
+   "field": "name",
+   "off": 16316,
+   "max": 20,
+   "jp": "コンポジットボウ",
+   "en": ""
+  },
+  {
+   "id": "weapon:163.desc1",
+   "row": 163,
+   "field": "desc1",
+   "off": 16336,
+   "max": 24,
+   "jp": "レベル９の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:163.desc2",
+   "row": 163,
+   "field": "desc2",
+   "off": 16360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:164.name",
+   "row": 164,
+   "field": "name",
+   "off": 16416,
+   "max": 20,
+   "jp": "ジェンダワ",
+   "en": ""
+  },
+  {
+   "id": "weapon:165.name",
+   "row": 165,
+   "field": "name",
+   "off": 16516,
+   "max": 20,
+   "jp": "ロングボウ",
+   "en": ""
+  },
+  {
+   "id": "weapon:165.desc1",
+   "row": 165,
+   "field": "desc1",
+   "off": 16536,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:165.desc2",
+   "row": 165,
+   "field": "desc2",
+   "off": 16560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:166.name",
+   "row": 166,
+   "field": "name",
+   "off": 16616,
+   "max": 20,
+   "jp": "カマサ",
+   "en": ""
+  },
+  {
+   "id": "weapon:167.name",
+   "row": 167,
+   "field": "name",
+   "off": 16716,
+   "max": 20,
+   "jp": "ウタ",
+   "en": ""
+  },
+  {
+   "id": "weapon:167.desc1",
+   "row": 167,
+   "field": "desc1",
+   "off": 16736,
+   "max": 24,
+   "jp": "レベル１７の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:167.desc2",
+   "row": 167,
+   "field": "desc2",
+   "off": 16760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:168.name",
+   "row": 168,
+   "field": "name",
+   "off": 16816,
+   "max": 20,
+   "jp": "ウォーロングボウ",
+   "en": ""
+  },
+  {
+   "id": "weapon:169.name",
+   "row": 169,
+   "field": "name",
+   "off": 16916,
+   "max": 20,
+   "jp": "ヘイスティングス",
+   "en": ""
+  },
+  {
+   "id": "weapon:169.desc1",
+   "row": 169,
+   "field": "desc1",
+   "off": 16936,
+   "max": 24,
+   "jp": "レベル２１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:169.desc2",
+   "row": 169,
+   "field": "desc2",
+   "off": 16960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:170.name",
+   "row": 170,
+   "field": "name",
+   "off": 17016,
+   "max": 20,
+   "jp": "狩猟の弓",
+   "en": ""
+  },
+  {
+   "id": "weapon:171.name",
+   "row": 171,
+   "field": "name",
+   "off": 17116,
+   "max": 20,
+   "jp": "弓胎弓",
+   "en": ""
+  },
+  {
+   "id": "weapon:172.name",
+   "row": 172,
+   "field": "name",
+   "off": 17216,
+   "max": 20,
+   "jp": "ルーンボウ",
+   "en": ""
+  },
+  {
+   "id": "weapon:173.name",
+   "row": 173,
+   "field": "name",
+   "off": 17316,
+   "max": 20,
+   "jp": "カースオブアロウ",
+   "en": ""
+  },
+  {
+   "id": "weapon:174.name",
+   "row": 174,
+   "field": "name",
+   "off": 17416,
+   "max": 20,
+   "jp": "クリスタルアロウ",
+   "en": ""
+  },
+  {
+   "id": "weapon:175.name",
+   "row": 175,
+   "field": "name",
+   "off": 17516,
+   "max": 20,
+   "jp": "狂乱の弓",
+   "en": ""
+  },
+  {
+   "id": "weapon:176.name",
+   "row": 176,
+   "field": "name",
+   "off": 17616,
+   "max": 20,
+   "jp": "クロスボウ",
+   "en": ""
+  },
+  {
+   "id": "weapon:176.desc1",
+   "row": 176,
+   "field": "desc1",
+   "off": 17636,
+   "max": 24,
+   "jp": "レベル４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:176.desc2",
+   "row": 176,
+   "field": "desc2",
+   "off": 17660,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:177.name",
+   "row": 177,
+   "field": "name",
+   "off": 17716,
+   "max": 20,
+   "jp": "クォーラルボウ",
+   "en": ""
+  },
+  {
+   "id": "weapon:177.desc1",
+   "row": 177,
+   "field": "desc1",
+   "off": 17736,
+   "max": 24,
+   "jp": "レベル８の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:177.desc2",
+   "row": 177,
+   "field": "desc2",
+   "off": 17760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:178.name",
+   "row": 178,
+   "field": "name",
+   "off": 17816,
+   "max": 20,
+   "jp": "タクシュ",
+   "en": ""
+  },
+  {
+   "id": "weapon:179.name",
+   "row": 179,
+   "field": "name",
+   "off": 17916,
+   "max": 20,
+   "jp": "ナイェン",
+   "en": ""
+  },
+  {
+   "id": "weapon:179.desc1",
+   "row": 179,
+   "field": "desc1",
+   "off": 17936,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:179.desc2",
+   "row": 179,
+   "field": "desc2",
+   "off": 17960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:180.name",
+   "row": 180,
+   "field": "name",
+   "off": 18016,
+   "max": 20,
+   "jp": "アクゥアル",
+   "en": ""
+  },
+  {
+   "id": "weapon:181.name",
+   "row": 181,
+   "field": "name",
+   "off": 18116,
+   "max": 20,
+   "jp": "サーペンタイン",
+   "en": ""
+  },
+  {
+   "id": "weapon:181.desc1",
+   "row": 181,
+   "field": "desc1",
+   "off": 18136,
+   "max": 24,
+   "jp": "レベル１６の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:181.desc2",
+   "row": 181,
+   "field": "desc2",
+   "off": 18160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:182.name",
+   "row": 182,
+   "field": "name",
+   "off": 18216,
+   "max": 20,
+   "jp": "リエンヌー",
+   "en": ""
+  },
+  {
+   "id": "weapon:183.name",
+   "row": 183,
+   "field": "name",
+   "off": 18316,
+   "max": 20,
+   "jp": "アルバレスト",
+   "en": ""
+  },
+  {
+   "id": "weapon:183.desc1",
+   "row": 183,
+   "field": "desc1",
+   "off": 18336,
+   "max": 24,
+   "jp": "レベル２０の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:183.desc2",
+   "row": 183,
+   "field": "desc2",
+   "off": 18360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:184.name",
+   "row": 184,
+   "field": "name",
+   "off": 18416,
+   "max": 20,
+   "jp": "ガストラフェテン",
+   "en": ""
+  },
+  {
+   "id": "weapon:185.name",
+   "row": 185,
+   "field": "name",
+   "off": 18516,
+   "max": 20,
+   "jp": "ウィンドラス",
+   "en": ""
+  },
+  {
+   "id": "weapon:185.desc1",
+   "row": 185,
+   "field": "desc1",
+   "off": 18536,
+   "max": 24,
+   "jp": "レベル２４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:185.desc2",
+   "row": 185,
+   "field": "desc2",
+   "off": 18560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:186.name",
+   "row": 186,
+   "field": "name",
+   "off": 18616,
+   "max": 20,
+   "jp": "シェンピーコン",
+   "en": ""
+  },
+  {
+   "id": "weapon:187.name",
+   "row": 187,
+   "field": "name",
+   "off": 18716,
+   "max": 20,
+   "jp": "弩",
+   "en": ""
+  },
+  {
+   "id": "weapon:188.name",
+   "row": 188,
+   "field": "name",
+   "off": 18816,
+   "max": 20,
+   "jp": "スレッジクロス",
+   "en": ""
+  },
+  {
+   "id": "weapon:189.name",
+   "row": 189,
+   "field": "name",
+   "off": 18916,
+   "max": 20,
+   "jp": "連弩",
+   "en": ""
+  },
+  {
+   "id": "weapon:190.name",
+   "row": 190,
+   "field": "name",
+   "off": 19016,
+   "max": 20,
+   "jp": "デスパレーション",
+   "en": ""
+  },
+  {
+   "id": "weapon:191.name",
+   "row": 191,
+   "field": "name",
+   "off": 19116,
+   "max": 20,
+   "jp": "カースオブクロス",
+   "en": ""
+  },
+  {
+   "id": "weapon:192.name",
+   "row": 192,
+   "field": "name",
+   "off": 19216,
+   "max": 20,
+   "jp": "ショートスタッフ",
+   "en": ""
+  },
+  {
+   "id": "weapon:192.desc1",
+   "row": 192,
+   "field": "desc1",
+   "off": 19236,
+   "max": 24,
+   "jp": "レベル１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:192.desc2",
+   "row": 192,
+   "field": "desc2",
+   "off": 19260,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:193.name",
+   "row": 193,
+   "field": "name",
+   "off": 19316,
+   "max": 20,
+   "jp": "スタッフ",
+   "en": ""
+  },
+  {
+   "id": "weapon:193.desc1",
+   "row": 193,
+   "field": "desc1",
+   "off": 19336,
+   "max": 24,
+   "jp": "レベル５の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:193.desc2",
+   "row": 193,
+   "field": "desc2",
+   "off": 19360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:194.name",
+   "row": 194,
+   "field": "name",
+   "off": 19416,
+   "max": 20,
+   "jp": "ウィトスタッフ",
+   "en": ""
+  },
+  {
+   "id": "weapon:195.name",
+   "row": 195,
+   "field": "name",
+   "off": 19516,
+   "max": 20,
+   "jp": "ベッセルスタッフ",
+   "en": ""
+  },
+  {
+   "id": "weapon:195.desc1",
+   "row": 195,
+   "field": "desc1",
+   "off": 19536,
+   "max": 24,
+   "jp": "レベル９の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:195.desc2",
+   "row": 195,
+   "field": "desc2",
+   "off": 19560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:196.name",
+   "row": 196,
+   "field": "name",
+   "off": 19616,
+   "max": 20,
+   "jp": "ワンド",
+   "en": ""
+  },
+  {
+   "id": "weapon:197.name",
+   "row": 197,
+   "field": "name",
+   "off": 19716,
+   "max": 20,
+   "jp": "クリークワンド",
+   "en": ""
+  },
+  {
+   "id": "weapon:197.desc1",
+   "row": 197,
+   "field": "desc1",
+   "off": 19736,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:197.desc2",
+   "row": 197,
+   "field": "desc2",
+   "off": 19760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:198.name",
+   "row": 198,
+   "field": "name",
+   "off": 19816,
+   "max": 20,
+   "jp": "ノーブルワンド",
+   "en": ""
+  },
+  {
+   "id": "weapon:199.name",
+   "row": 199,
+   "field": "name",
+   "off": 19916,
+   "max": 20,
+   "jp": "オービットワンド",
+   "en": ""
+  },
+  {
+   "id": "weapon:199.desc1",
+   "row": 199,
+   "field": "desc1",
+   "off": 19936,
+   "max": 24,
+   "jp": "レベル１７の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:199.desc2",
+   "row": 199,
+   "field": "desc2",
+   "off": 19960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:200.name",
+   "row": 200,
+   "field": "name",
+   "off": 20016,
+   "max": 20,
+   "jp": "ディバイスワンド",
+   "en": ""
+  },
+  {
+   "id": "weapon:201.name",
+   "row": 201,
+   "field": "name",
+   "off": 20116,
+   "max": 20,
+   "jp": "ウィッキトワンド",
+   "en": ""
+  },
+  {
+   "id": "weapon:201.desc1",
+   "row": 201,
+   "field": "desc1",
+   "off": 20136,
+   "max": 24,
+   "jp": "レベル２１の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:201.desc2",
+   "row": 201,
+   "field": "desc2",
+   "off": 20160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:202.name",
+   "row": 202,
+   "field": "name",
+   "off": 20216,
+   "max": 20,
+   "jp": "いやしの杖",
+   "en": ""
+  },
+  {
+   "id": "weapon:203.name",
+   "row": 203,
+   "field": "name",
+   "off": 20316,
+   "max": 20,
+   "jp": "ウーンドスタッフ",
+   "en": ""
+  },
+  {
+   "id": "weapon:204.name",
+   "row": 204,
+   "field": "name",
+   "off": 20416,
+   "max": 20,
+   "jp": "ダミッジワンド",
+   "en": ""
+  },
+  {
+   "id": "weapon:205.name",
+   "row": 205,
+   "field": "name",
+   "off": 20516,
+   "max": 20,
+   "jp": "儀式の杖",
+   "en": ""
+  },
+  {
+   "id": "weapon:206.name",
+   "row": 206,
+   "field": "name",
+   "off": 20616,
+   "max": 20,
+   "jp": "オプレスワンド",
+   "en": ""
+  },
+  {
+   "id": "weapon:207.name",
+   "row": 207,
+   "field": "name",
+   "off": 20716,
+   "max": 20,
+   "jp": "セイブオブワンド",
+   "en": ""
+  },
+  {
+   "id": "weapon:208.name",
+   "row": 208,
+   "field": "name",
+   "off": 20816,
+   "max": 20,
+   "jp": "ロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:208.desc1",
+   "row": 208,
+   "field": "desc1",
+   "off": 20836,
+   "max": 24,
+   "jp": "レベル４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:208.desc2",
+   "row": 208,
+   "field": "desc2",
+   "off": 20860,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:209.name",
+   "row": 209,
+   "field": "name",
+   "off": 20916,
+   "max": 20,
+   "jp": "クリスタルロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:209.desc1",
+   "row": 209,
+   "field": "desc1",
+   "off": 20936,
+   "max": 24,
+   "jp": "レベル８の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:209.desc2",
+   "row": 209,
+   "field": "desc2",
+   "off": 20960,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:210.name",
+   "row": 210,
+   "field": "name",
+   "off": 21016,
+   "max": 20,
+   "jp": "リリジョンロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:211.name",
+   "row": 211,
+   "field": "name",
+   "off": 21116,
+   "max": 20,
+   "jp": "ストライフロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:211.desc1",
+   "row": 211,
+   "field": "desc1",
+   "off": 21136,
+   "max": 24,
+   "jp": "レベル１２の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:211.desc2",
+   "row": 211,
+   "field": "desc2",
+   "off": 21160,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:212.name",
+   "row": 212,
+   "field": "name",
+   "off": 21216,
+   "max": 20,
+   "jp": "サーパスロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:213.name",
+   "row": 213,
+   "field": "name",
+   "off": 21316,
+   "max": 20,
+   "jp": "ダズリングロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:213.desc1",
+   "row": 213,
+   "field": "desc1",
+   "off": 21336,
+   "max": 24,
+   "jp": "レベル１６の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:213.desc2",
+   "row": 213,
+   "field": "desc2",
+   "off": 21360,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:214.name",
+   "row": 214,
+   "field": "name",
+   "off": 21416,
+   "max": 20,
+   "jp": "ルーンロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:215.name",
+   "row": 215,
+   "field": "name",
+   "off": 21516,
+   "max": 20,
+   "jp": "トレジャーロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:215.desc1",
+   "row": 215,
+   "field": "desc1",
+   "off": 21536,
+   "max": 24,
+   "jp": "レベル２０の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:215.desc2",
+   "row": 215,
+   "field": "desc2",
+   "off": 21560,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:216.name",
+   "row": 216,
+   "field": "name",
+   "off": 21616,
+   "max": 20,
+   "jp": "スカルロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:217.name",
+   "row": 217,
+   "field": "name",
+   "off": 21716,
+   "max": 20,
+   "jp": "ブラッドロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:217.desc1",
+   "row": 217,
+   "field": "desc1",
+   "off": 21736,
+   "max": 24,
+   "jp": "レベル２４の敵に",
+   "en": ""
+  },
+  {
+   "id": "weapon:217.desc2",
+   "row": 217,
+   "field": "desc2",
+   "off": 21760,
+   "max": 24,
+   "jp": "最適化",
+   "en": ""
+  },
+  {
+   "id": "weapon:218.name",
+   "row": 218,
+   "field": "name",
+   "off": 21816,
+   "max": 20,
+   "jp": "断罪の杖",
+   "en": ""
+  },
+  {
+   "id": "weapon:219.name",
+   "row": 219,
+   "field": "name",
+   "off": 21916,
+   "max": 20,
+   "jp": "愛護の杖",
+   "en": ""
+  },
+  {
+   "id": "weapon:220.name",
+   "row": 220,
+   "field": "name",
+   "off": 22016,
+   "max": 20,
+   "jp": "クライムロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:221.name",
+   "row": 221,
+   "field": "name",
+   "off": 22116,
+   "max": 20,
+   "jp": "ラピッズロッド",
+   "en": ""
+  },
+  {
+   "id": "weapon:222.name",
+   "row": 222,
+   "field": "name",
+   "off": 22216,
+   "max": 20,
+   "jp": "純愛の杖",
+   "en": ""
+  },
+  {
+   "id": "weapon:223.name",
+   "row": 223,
+   "field": "name",
+   "off": 22316,
+   "max": 20,
+   "jp": "葬送の杖",
+   "en": ""
+  },
+  {
+   "id": "weapon:223.desc1",
+   "row": 223,
+   "field": "desc1",
+   "off": 22336,
+   "max": 24,
+   "jp": "フォレスター最終戦用",
+   "en": ""
+  }
+ ]
+}

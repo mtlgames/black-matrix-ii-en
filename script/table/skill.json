@@ -1,0 +1,1918 @@
+{
+ "source": "SYSTEM/4.0.4",
+ "copies": [
+  "SYSTEM/4.0.4"
+ ],
+ "header": 16,
+ "stride": 120,
+ "fields": [
+  [
+   "name",
+   0,
+   20
+  ],
+  [
+   "desc1",
+   20,
+   24
+  ],
+  [
+   "desc2",
+   44,
+   24
+  ],
+  [
+   "desc3",
+   68,
+   24
+  ],
+  [
+   "desc4",
+   92,
+   20
+  ]
+ ],
+ "strings": [
+  {
+   "id": "skill:0.name",
+   "row": 0,
+   "field": "name",
+   "off": 16,
+   "max": 20,
+   "jp": "バースト",
+   "en": ""
+  },
+  {
+   "id": "skill:0.desc1",
+   "row": 0,
+   "field": "desc1",
+   "off": 36,
+   "max": 24,
+   "jp": "対象者１体に対して",
+   "en": ""
+  },
+  {
+   "id": "skill:0.desc2",
+   "row": 0,
+   "field": "desc2",
+   "off": 60,
+   "max": 24,
+   "jp": "大ダメージを",
+   "en": ""
+  },
+  {
+   "id": "skill:0.desc3",
+   "row": 0,
+   "field": "desc3",
+   "off": 84,
+   "max": 24,
+   "jp": "与えます",
+   "en": ""
+  },
+  {
+   "id": "skill:0.desc4",
+   "row": 0,
+   "field": "desc4",
+   "off": 108,
+   "max": 20,
+   "jp": "必要スキルＬＶ２",
+   "en": ""
+  },
+  {
+   "id": "skill:1.name",
+   "row": 1,
+   "field": "name",
+   "off": 136,
+   "max": 20,
+   "jp": "アディション",
+   "en": ""
+  },
+  {
+   "id": "skill:1.desc1",
+   "row": 1,
+   "field": "desc1",
+   "off": 156,
+   "max": 24,
+   "jp": "対象者１体に対して",
+   "en": ""
+  },
+  {
+   "id": "skill:1.desc2",
+   "row": 1,
+   "field": "desc2",
+   "off": 180,
+   "max": 24,
+   "jp": "ＬＶ分追加し",
+   "en": ""
+  },
+  {
+   "id": "skill:1.desc3",
+   "row": 1,
+   "field": "desc3",
+   "off": 204,
+   "max": 24,
+   "jp": "ダメージを与えます",
+   "en": ""
+  },
+  {
+   "id": "skill:1.desc4",
+   "row": 1,
+   "field": "desc4",
+   "off": 228,
+   "max": 20,
+   "jp": "必要スキルＬＶ２",
+   "en": ""
+  },
+  {
+   "id": "skill:2.name",
+   "row": 2,
+   "field": "name",
+   "off": 256,
+   "max": 20,
+   "jp": "フロントヒット",
+   "en": ""
+  },
+  {
+   "id": "skill:2.desc1",
+   "row": 2,
+   "field": "desc1",
+   "off": 276,
+   "max": 24,
+   "jp": "前方の３体に対して",
+   "en": ""
+  },
+  {
+   "id": "skill:2.desc2",
+   "row": 2,
+   "field": "desc2",
+   "off": 300,
+   "max": 24,
+   "jp": "攻撃を加える事が　",
+   "en": ""
+  },
+  {
+   "id": "skill:2.desc3",
+   "row": 2,
+   "field": "desc3",
+   "off": 324,
+   "max": 24,
+   "jp": "出来ます",
+   "en": ""
+  },
+  {
+   "id": "skill:2.desc4",
+   "row": 2,
+   "field": "desc4",
+   "off": 348,
+   "max": 20,
+   "jp": "必要スキルＬＶ３",
+   "en": ""
+  },
+  {
+   "id": "skill:3.name",
+   "row": 3,
+   "field": "name",
+   "off": 376,
+   "max": 20,
+   "jp": "クロスヒット",
+   "en": ""
+  },
+  {
+   "id": "skill:3.desc1",
+   "row": 3,
+   "field": "desc1",
+   "off": 396,
+   "max": 24,
+   "jp": "前方１体と左右２体",
+   "en": ""
+  },
+  {
+   "id": "skill:3.desc2",
+   "row": 3,
+   "field": "desc2",
+   "off": 420,
+   "max": 24,
+   "jp": "に対し攻撃を加える",
+   "en": ""
+  },
+  {
+   "id": "skill:3.desc3",
+   "row": 3,
+   "field": "desc3",
+   "off": 444,
+   "max": 24,
+   "jp": "事が出来ます",
+   "en": ""
+  },
+  {
+   "id": "skill:3.desc4",
+   "row": 3,
+   "field": "desc4",
+   "off": 468,
+   "max": 20,
+   "jp": "必要スキルＬＶ４",
+   "en": ""
+  },
+  {
+   "id": "skill:4.name",
+   "row": 4,
+   "field": "name",
+   "off": 496,
+   "max": 20,
+   "jp": "ノックバック",
+   "en": ""
+  },
+  {
+   "id": "skill:4.desc1",
+   "row": 4,
+   "field": "desc1",
+   "off": 516,
+   "max": 24,
+   "jp": "攻撃した相手を",
+   "en": ""
+  },
+  {
+   "id": "skill:4.desc2",
+   "row": 4,
+   "field": "desc2",
+   "off": 540,
+   "max": 24,
+   "jp": "１マス後退させる",
+   "en": ""
+  },
+  {
+   "id": "skill:4.desc3",
+   "row": 4,
+   "field": "desc3",
+   "off": 564,
+   "max": 24,
+   "jp": "事が出来ます",
+   "en": ""
+  },
+  {
+   "id": "skill:4.desc4",
+   "row": 4,
+   "field": "desc4",
+   "off": 588,
+   "max": 20,
+   "jp": "必要スキルＬＶ３",
+   "en": ""
+  },
+  {
+   "id": "skill:5.name",
+   "row": 5,
+   "field": "name",
+   "off": 616,
+   "max": 20,
+   "jp": "ヘビーアタック",
+   "en": ""
+  },
+  {
+   "id": "skill:5.desc1",
+   "row": 5,
+   "field": "desc1",
+   "off": 636,
+   "max": 24,
+   "jp": "攻撃した相手のＷＴ",
+   "en": ""
+  },
+  {
+   "id": "skill:5.desc2",
+   "row": 5,
+   "field": "desc2",
+   "off": 660,
+   "max": 24,
+   "jp": "を増加し　一時的に",
+   "en": ""
+  },
+  {
+   "id": "skill:5.desc3",
+   "row": 5,
+   "field": "desc3",
+   "off": 684,
+   "max": 24,
+   "jp": "行動を後らせます",
+   "en": ""
+  },
+  {
+   "id": "skill:5.desc4",
+   "row": 5,
+   "field": "desc4",
+   "off": 708,
+   "max": 20,
+   "jp": "必要スキルＬＶ２",
+   "en": ""
+  },
+  {
+   "id": "skill:6.name",
+   "row": 6,
+   "field": "name",
+   "off": 736,
+   "max": 20,
+   "jp": "バンパイア",
+   "en": ""
+  },
+  {
+   "id": "skill:6.desc1",
+   "row": 6,
+   "field": "desc1",
+   "off": 756,
+   "max": 24,
+   "jp": "攻撃後に自分の",
+   "en": ""
+  },
+  {
+   "id": "skill:6.desc2",
+   "row": 6,
+   "field": "desc2",
+   "off": 780,
+   "max": 24,
+   "jp": "ＨＰを回復します",
+   "en": ""
+  },
+  {
+   "id": "skill:6.desc4",
+   "row": 6,
+   "field": "desc4",
+   "off": 828,
+   "max": 20,
+   "jp": "必要スキルＬＶ３",
+   "en": ""
+  },
+  {
+   "id": "skill:7.name",
+   "row": 7,
+   "field": "name",
+   "off": 856,
+   "max": 20,
+   "jp": "ブラッディ",
+   "en": ""
+  },
+  {
+   "id": "skill:7.desc1",
+   "row": 7,
+   "field": "desc1",
+   "off": 876,
+   "max": 24,
+   "jp": "対象者のＢＰに対し",
+   "en": ""
+  },
+  {
+   "id": "skill:7.desc2",
+   "row": 7,
+   "field": "desc2",
+   "off": 900,
+   "max": 24,
+   "jp": "ダメージを与え",
+   "en": ""
+  },
+  {
+   "id": "skill:7.desc3",
+   "row": 7,
+   "field": "desc3",
+   "off": 924,
+   "max": 24,
+   "jp": "ＢＰを減少させます",
+   "en": ""
+  },
+  {
+   "id": "skill:7.desc4",
+   "row": 7,
+   "field": "desc4",
+   "off": 948,
+   "max": 20,
+   "jp": "必要スキルＬＶ２",
+   "en": ""
+  },
+  {
+   "id": "skill:8.name",
+   "row": 8,
+   "field": "name",
+   "off": 976,
+   "max": 20,
+   "jp": "レンジアップ",
+   "en": ""
+  },
+  {
+   "id": "skill:8.desc1",
+   "row": 8,
+   "field": "desc1",
+   "off": 996,
+   "max": 24,
+   "jp": "有効射程範囲を",
+   "en": ""
+  },
+  {
+   "id": "skill:8.desc2",
+   "row": 8,
+   "field": "desc2",
+   "off": 1020,
+   "max": 24,
+   "jp": "１マス拡大します",
+   "en": ""
+  },
+  {
+   "id": "skill:8.desc4",
+   "row": 8,
+   "field": "desc4",
+   "off": 1068,
+   "max": 20,
+   "jp": "必要スキルＬＶ２",
+   "en": ""
+  },
+  {
+   "id": "skill:9.name",
+   "row": 9,
+   "field": "name",
+   "off": 1096,
+   "max": 20,
+   "jp": "レンジアップⅡ",
+   "en": ""
+  },
+  {
+   "id": "skill:9.desc1",
+   "row": 9,
+   "field": "desc1",
+   "off": 1116,
+   "max": 24,
+   "jp": "有効射程範囲を",
+   "en": ""
+  },
+  {
+   "id": "skill:9.desc2",
+   "row": 9,
+   "field": "desc2",
+   "off": 1140,
+   "max": 24,
+   "jp": "２マス拡大します",
+   "en": ""
+  },
+  {
+   "id": "skill:9.desc4",
+   "row": 9,
+   "field": "desc4",
+   "off": 1188,
+   "max": 20,
+   "jp": "必要スキルＬＶ４",
+   "en": ""
+  },
+  {
+   "id": "skill:10.name",
+   "row": 10,
+   "field": "name",
+   "off": 1216,
+   "max": 20,
+   "jp": "カウンター",
+   "en": ""
+  },
+  {
+   "id": "skill:10.desc1",
+   "row": 10,
+   "field": "desc1",
+   "off": 1236,
+   "max": 24,
+   "jp": "待機型に関係無く",
+   "en": ""
+  },
+  {
+   "id": "skill:10.desc2",
+   "row": 10,
+   "field": "desc2",
+   "off": 1260,
+   "max": 24,
+   "jp": "数ＣＴ間　反撃を",
+   "en": ""
+  },
+  {
+   "id": "skill:10.desc3",
+   "row": 10,
+   "field": "desc3",
+   "off": 1284,
+   "max": 24,
+   "jp": "行う事が出来ます",
+   "en": ""
+  },
+  {
+   "id": "skill:10.desc4",
+   "row": 10,
+   "field": "desc4",
+   "off": 1308,
+   "max": 20,
+   "jp": "必要スキルＬＶ２",
+   "en": ""
+  },
+  {
+   "id": "skill:11.name",
+   "row": 11,
+   "field": "name",
+   "off": 1336,
+   "max": 20,
+   "jp": "ガードサプレス",
+   "en": ""
+  },
+  {
+   "id": "skill:11.desc1",
+   "row": 11,
+   "field": "desc1",
+   "off": 1356,
+   "max": 24,
+   "jp": "待機型『防御』を",
+   "en": ""
+  },
+  {
+   "id": "skill:11.desc2",
+   "row": 11,
+   "field": "desc2",
+   "off": 1380,
+   "max": 24,
+   "jp": "無効化し通常の",
+   "en": ""
+  },
+  {
+   "id": "skill:11.desc3",
+   "row": 11,
+   "field": "desc3",
+   "off": 1404,
+   "max": 24,
+   "jp": "ダメージを与えます",
+   "en": ""
+  },
+  {
+   "id": "skill:11.desc4",
+   "row": 11,
+   "field": "desc4",
+   "off": 1428,
+   "max": 20,
+   "jp": "必要スキルＬＶ２",
+   "en": ""
+  },
+  {
+   "id": "skill:12.name",
+   "row": 12,
+   "field": "name",
+   "off": 1456,
+   "max": 20,
+   "jp": "インバース",
+   "en": ""
+  },
+  {
+   "id": "skill:12.desc1",
+   "row": 12,
+   "field": "desc1",
+   "off": 1476,
+   "max": 24,
+   "jp": "待機型『反撃』を",
+   "en": ""
+  },
+  {
+   "id": "skill:12.desc2",
+   "row": 12,
+   "field": "desc2",
+   "off": 1500,
+   "max": 24,
+   "jp": "無効化し通常の",
+   "en": ""
+  },
+  {
+   "id": "skill:12.desc3",
+   "row": 12,
+   "field": "desc3",
+   "off": 1524,
+   "max": 24,
+   "jp": "ダメージを与えます",
+   "en": ""
+  },
+  {
+   "id": "skill:12.desc4",
+   "row": 12,
+   "field": "desc4",
+   "off": 1548,
+   "max": 20,
+   "jp": "必要スキルＬＶ３",
+   "en": ""
+  },
+  {
+   "id": "skill:13.name",
+   "row": 13,
+   "field": "name",
+   "off": 1576,
+   "max": 20,
+   "jp": "クイックヒット",
+   "en": ""
+  },
+  {
+   "id": "skill:13.desc1",
+   "row": 13,
+   "field": "desc1",
+   "off": 1596,
+   "max": 24,
+   "jp": "待機型『回避』を",
+   "en": ""
+  },
+  {
+   "id": "skill:13.desc2",
+   "row": 13,
+   "field": "desc2",
+   "off": 1620,
+   "max": 24,
+   "jp": "無効化し通常の",
+   "en": ""
+  },
+  {
+   "id": "skill:13.desc3",
+   "row": 13,
+   "field": "desc3",
+   "off": 1644,
+   "max": 24,
+   "jp": "ダメージを与えます",
+   "en": ""
+  },
+  {
+   "id": "skill:13.desc4",
+   "row": 13,
+   "field": "desc4",
+   "off": 1668,
+   "max": 20,
+   "jp": "必要スキルＬＶ２",
+   "en": ""
+  },
+  {
+   "id": "skill:14.name",
+   "row": 14,
+   "field": "name",
+   "off": 1696,
+   "max": 20,
+   "jp": "ディスリガード",
+   "en": ""
+  },
+  {
+   "id": "skill:14.desc1",
+   "row": 14,
+   "field": "desc1",
+   "off": 1716,
+   "max": 24,
+   "jp": "全ての待機型を",
+   "en": ""
+  },
+  {
+   "id": "skill:14.desc2",
+   "row": 14,
+   "field": "desc2",
+   "off": 1740,
+   "max": 24,
+   "jp": "無効化し通常の",
+   "en": ""
+  },
+  {
+   "id": "skill:14.desc3",
+   "row": 14,
+   "field": "desc3",
+   "off": 1764,
+   "max": 24,
+   "jp": "ダメージを与えます",
+   "en": ""
+  },
+  {
+   "id": "skill:14.desc4",
+   "row": 14,
+   "field": "desc4",
+   "off": 1788,
+   "max": 20,
+   "jp": "必要スキルＬＶ４",
+   "en": ""
+  },
+  {
+   "id": "skill:15.name",
+   "row": 15,
+   "field": "name",
+   "off": 1816,
+   "max": 20,
+   "jp": "エクスチェンジ",
+   "en": ""
+  },
+  {
+   "id": "skill:15.desc1",
+   "row": 15,
+   "field": "desc1",
+   "off": 1836,
+   "max": 24,
+   "jp": "攻守互いに装備が",
+   "en": ""
+  },
+  {
+   "id": "skill:15.desc2",
+   "row": 15,
+   "field": "desc2",
+   "off": 1860,
+   "max": 24,
+   "jp": "可能な武器と交換",
+   "en": ""
+  },
+  {
+   "id": "skill:15.desc3",
+   "row": 15,
+   "field": "desc3",
+   "off": 1884,
+   "max": 24,
+   "jp": "出来ます",
+   "en": ""
+  },
+  {
+   "id": "skill:15.desc4",
+   "row": 15,
+   "field": "desc4",
+   "off": 1908,
+   "max": 20,
+   "jp": "必要スキルＬＶ１",
+   "en": ""
+  },
+  {
+   "id": "skill:16.name",
+   "row": 16,
+   "field": "name",
+   "off": 1936,
+   "max": 20,
+   "jp": "リプレイス",
+   "en": ""
+  },
+  {
+   "id": "skill:16.desc1",
+   "row": 16,
+   "field": "desc1",
+   "off": 1956,
+   "max": 24,
+   "jp": "攻撃した相手と",
+   "en": ""
+  },
+  {
+   "id": "skill:16.desc2",
+   "row": 16,
+   "field": "desc2",
+   "off": 1980,
+   "max": 24,
+   "jp": "場所を入れ替えます",
+   "en": ""
+  },
+  {
+   "id": "skill:16.desc4",
+   "row": 16,
+   "field": "desc4",
+   "off": 2028,
+   "max": 20,
+   "jp": "必要スキルＬＶ２",
+   "en": ""
+  },
+  {
+   "id": "skill:17.name",
+   "row": 17,
+   "field": "name",
+   "off": 2056,
+   "max": 20,
+   "jp": "スキャニング",
+   "en": ""
+  },
+  {
+   "id": "skill:17.desc1",
+   "row": 17,
+   "field": "desc1",
+   "off": 2076,
+   "max": 24,
+   "jp": "攻撃した相手を再度",
+   "en": ""
+  },
+  {
+   "id": "skill:17.desc2",
+   "row": 17,
+   "field": "desc2",
+   "off": 2100,
+   "max": 24,
+   "jp": "攻撃する際ダメージ",
+   "en": ""
+  },
+  {
+   "id": "skill:17.desc3",
+   "row": 17,
+   "field": "desc3",
+   "off": 2124,
+   "max": 24,
+   "jp": "の値が判ります",
+   "en": ""
+  },
+  {
+   "id": "skill:17.desc4",
+   "row": 17,
+   "field": "desc4",
+   "off": 2148,
+   "max": 20,
+   "jp": "必要スキルＬＶ１",
+   "en": ""
+  },
+  {
+   "id": "skill:18.name",
+   "row": 18,
+   "field": "name",
+   "off": 2176,
+   "max": 20,
+   "jp": "ポイズン",
+   "en": ""
+  },
+  {
+   "id": "skill:18.desc1",
+   "row": 18,
+   "field": "desc1",
+   "off": 2196,
+   "max": 24,
+   "jp": "対象者に毒による",
+   "en": ""
+  },
+  {
+   "id": "skill:18.desc2",
+   "row": 18,
+   "field": "desc2",
+   "off": 2220,
+   "max": 24,
+   "jp": "ダメージを数ＣＴ間",
+   "en": ""
+  },
+  {
+   "id": "skill:18.desc3",
+   "row": 18,
+   "field": "desc3",
+   "off": 2244,
+   "max": 24,
+   "jp": "与えます",
+   "en": ""
+  },
+  {
+   "id": "skill:18.desc4",
+   "row": 18,
+   "field": "desc4",
+   "off": 2268,
+   "max": 20,
+   "jp": "必要スキルＬＶ３",
+   "en": ""
+  },
+  {
+   "id": "skill:19.name",
+   "row": 19,
+   "field": "name",
+   "off": 2296,
+   "max": 20,
+   "jp": "パラライズ",
+   "en": ""
+  },
+  {
+   "id": "skill:19.desc1",
+   "row": 19,
+   "field": "desc1",
+   "off": 2316,
+   "max": 24,
+   "jp": "対象者を麻痺させ",
+   "en": ""
+  },
+  {
+   "id": "skill:19.desc2",
+   "row": 19,
+   "field": "desc2",
+   "off": 2340,
+   "max": 24,
+   "jp": "行動を妨げます",
+   "en": ""
+  },
+  {
+   "id": "skill:19.desc4",
+   "row": 19,
+   "field": "desc4",
+   "off": 2388,
+   "max": 20,
+   "jp": "必要スキルＬＶ３",
+   "en": ""
+  },
+  {
+   "id": "skill:20.name",
+   "row": 20,
+   "field": "name",
+   "off": 2416,
+   "max": 20,
+   "jp": "ストーン",
+   "en": ""
+  },
+  {
+   "id": "skill:20.desc1",
+   "row": 20,
+   "field": "desc1",
+   "off": 2436,
+   "max": 24,
+   "jp": "対象者を石化し",
+   "en": ""
+  },
+  {
+   "id": "skill:20.desc2",
+   "row": 20,
+   "field": "desc2",
+   "off": 2460,
+   "max": 24,
+   "jp": "行動不能にします",
+   "en": ""
+  },
+  {
+   "id": "skill:20.desc4",
+   "row": 20,
+   "field": "desc4",
+   "off": 2508,
+   "max": 20,
+   "jp": "必要スキルＬＶ４",
+   "en": ""
+  },
+  {
+   "id": "skill:21.name",
+   "row": 21,
+   "field": "name",
+   "off": 2536,
+   "max": 20,
+   "jp": "フォービット",
+   "en": ""
+  },
+  {
+   "id": "skill:21.desc1",
+   "row": 21,
+   "field": "desc1",
+   "off": 2556,
+   "max": 24,
+   "jp": "対象者の特殊を",
+   "en": ""
+  },
+  {
+   "id": "skill:21.desc2",
+   "row": 21,
+   "field": "desc2",
+   "off": 2580,
+   "max": 24,
+   "jp": "封じ『魔法・潜在』の",
+   "en": ""
+  },
+  {
+   "id": "skill:21.desc3",
+   "row": 21,
+   "field": "desc3",
+   "off": 2604,
+   "max": 24,
+   "jp": "使用を不能にします",
+   "en": ""
+  },
+  {
+   "id": "skill:21.desc4",
+   "row": 21,
+   "field": "desc4",
+   "off": 2628,
+   "max": 20,
+   "jp": "必要スキルＬＶ４",
+   "en": ""
+  },
+  {
+   "id": "skill:22.name",
+   "row": 22,
+   "field": "name",
+   "off": 2656,
+   "max": 20,
+   "jp": "ヒーリング",
+   "en": ""
+  },
+  {
+   "id": "skill:22.desc1",
+   "row": 22,
+   "field": "desc1",
+   "off": 2676,
+   "max": 24,
+   "jp": "回復効果を発動し",
+   "en": ""
+  },
+  {
+   "id": "skill:22.desc2",
+   "row": 22,
+   "field": "desc2",
+   "off": 2700,
+   "max": 24,
+   "jp": "数ＣＴ間ＨＰを",
+   "en": ""
+  },
+  {
+   "id": "skill:22.desc3",
+   "row": 22,
+   "field": "desc3",
+   "off": 2724,
+   "max": 24,
+   "jp": "回復します",
+   "en": ""
+  },
+  {
+   "id": "skill:22.desc4",
+   "row": 22,
+   "field": "desc4",
+   "off": 2748,
+   "max": 20,
+   "jp": "必要スキルＬＶ１",
+   "en": ""
+  },
+  {
+   "id": "skill:23.name",
+   "row": 23,
+   "field": "name",
+   "off": 2776,
+   "max": 20,
+   "jp": "ウィズスタンド",
+   "en": ""
+  },
+  {
+   "id": "skill:23.desc1",
+   "row": 23,
+   "field": "desc1",
+   "off": 2796,
+   "max": 24,
+   "jp": "物理バリアを発生し",
+   "en": ""
+  },
+  {
+   "id": "skill:23.desc2",
+   "row": 23,
+   "field": "desc2",
+   "off": 2820,
+   "max": 24,
+   "jp": "数ＣＴ間通常攻撃を",
+   "en": ""
+  },
+  {
+   "id": "skill:23.desc3",
+   "row": 23,
+   "field": "desc3",
+   "off": 2844,
+   "max": 24,
+   "jp": "１／２防ぎます",
+   "en": ""
+  },
+  {
+   "id": "skill:23.desc4",
+   "row": 23,
+   "field": "desc4",
+   "off": 2868,
+   "max": 20,
+   "jp": "必要スキルＬＶ４",
+   "en": ""
+  },
+  {
+   "id": "skill:24.name",
+   "row": 24,
+   "field": "name",
+   "off": 2896,
+   "max": 20,
+   "jp": "マジックバリア",
+   "en": ""
+  },
+  {
+   "id": "skill:24.desc1",
+   "row": 24,
+   "field": "desc1",
+   "off": 2916,
+   "max": 24,
+   "jp": "魔法バリアを発生し",
+   "en": ""
+  },
+  {
+   "id": "skill:24.desc2",
+   "row": 24,
+   "field": "desc2",
+   "off": 2940,
+   "max": 24,
+   "jp": "数ＣＴ間魔法攻撃を",
+   "en": ""
+  },
+  {
+   "id": "skill:24.desc3",
+   "row": 24,
+   "field": "desc3",
+   "off": 2964,
+   "max": 24,
+   "jp": "１／２防ぎます",
+   "en": ""
+  },
+  {
+   "id": "skill:24.desc4",
+   "row": 24,
+   "field": "desc4",
+   "off": 2988,
+   "max": 20,
+   "jp": "必要スキルＬＶ２",
+   "en": ""
+  },
+  {
+   "id": "skill:25.name",
+   "row": 25,
+   "field": "name",
+   "off": 3016,
+   "max": 20,
+   "jp": "プリベンド",
+   "en": ""
+  },
+  {
+   "id": "skill:25.desc1",
+   "row": 25,
+   "field": "desc1",
+   "off": 3036,
+   "max": 24,
+   "jp": "数ＣＴ間　ゾックを",
+   "en": ""
+  },
+  {
+   "id": "skill:25.desc2",
+   "row": 25,
+   "field": "desc2",
+   "off": 3060,
+   "max": 24,
+   "jp": "拡大し相手の進入を",
+   "en": ""
+  },
+  {
+   "id": "skill:25.desc3",
+   "row": 25,
+   "field": "desc3",
+   "off": 3084,
+   "max": 24,
+   "jp": "阻む事が出来ます",
+   "en": ""
+  },
+  {
+   "id": "skill:25.desc4",
+   "row": 25,
+   "field": "desc4",
+   "off": 3108,
+   "max": 20,
+   "jp": "必要スキルＬＶ２",
+   "en": ""
+  },
+  {
+   "id": "skill:26.name",
+   "row": 26,
+   "field": "name",
+   "off": 3136,
+   "max": 20,
+   "jp": "予備",
+   "en": ""
+  },
+  {
+   "id": "skill:27.name",
+   "row": 27,
+   "field": "name",
+   "off": 3256,
+   "max": 20,
+   "jp": "予備",
+   "en": ""
+  },
+  {
+   "id": "skill:28.name",
+   "row": 28,
+   "field": "name",
+   "off": 3376,
+   "max": 20,
+   "jp": "予備",
+   "en": ""
+  },
+  {
+   "id": "skill:29.name",
+   "row": 29,
+   "field": "name",
+   "off": 3496,
+   "max": 20,
+   "jp": "予備",
+   "en": ""
+  },
+  {
+   "id": "skill:30.name",
+   "row": 30,
+   "field": "name",
+   "off": 3616,
+   "max": 20,
+   "jp": "予備",
+   "en": ""
+  },
+  {
+   "id": "skill:31.name",
+   "row": 31,
+   "field": "name",
+   "off": 3736,
+   "max": 20,
+   "jp": "予備",
+   "en": ""
+  },
+  {
+   "id": "skill:32.name",
+   "row": 32,
+   "field": "name",
+   "off": 3856,
+   "max": 20,
+   "jp": "インペリアルラス",
+   "en": ""
+  },
+  {
+   "id": "skill:32.desc1",
+   "row": 32,
+   "field": "desc1",
+   "off": 3876,
+   "max": 24,
+   "jp": "神秘的な力により",
+   "en": ""
+  },
+  {
+   "id": "skill:32.desc2",
+   "row": 32,
+   "field": "desc2",
+   "off": 3900,
+   "max": 24,
+   "jp": "広範囲にダメージ",
+   "en": ""
+  },
+  {
+   "id": "skill:32.desc3",
+   "row": 32,
+   "field": "desc3",
+   "off": 3924,
+   "max": 24,
+   "jp": "を与えます",
+   "en": ""
+  },
+  {
+   "id": "skill:33.name",
+   "row": 33,
+   "field": "name",
+   "off": 3976,
+   "max": 20,
+   "jp": "ストーンペトラ",
+   "en": ""
+  },
+  {
+   "id": "skill:33.desc1",
+   "row": 33,
+   "field": "desc1",
+   "off": 3996,
+   "max": 24,
+   "jp": "対象者を石化し",
+   "en": ""
+  },
+  {
+   "id": "skill:33.desc2",
+   "row": 33,
+   "field": "desc2",
+   "off": 4020,
+   "max": 24,
+   "jp": "行動不能にします",
+   "en": ""
+  },
+  {
+   "id": "skill:34.name",
+   "row": 34,
+   "field": "name",
+   "off": 4096,
+   "max": 20,
+   "jp": "ブラッディカース",
+   "en": ""
+  },
+  {
+   "id": "skill:34.desc1",
+   "row": 34,
+   "field": "desc1",
+   "off": 4116,
+   "max": 24,
+   "jp": "対象者の特殊を",
+   "en": ""
+  },
+  {
+   "id": "skill:34.desc2",
+   "row": 34,
+   "field": "desc2",
+   "off": 4140,
+   "max": 24,
+   "jp": "封じ『魔法・潜在』の",
+   "en": ""
+  },
+  {
+   "id": "skill:34.desc3",
+   "row": 34,
+   "field": "desc3",
+   "off": 4164,
+   "max": 24,
+   "jp": "使用を不能にします",
+   "en": ""
+  },
+  {
+   "id": "skill:35.name",
+   "row": 35,
+   "field": "name",
+   "off": 4216,
+   "max": 20,
+   "jp": "パラライスカル",
+   "en": ""
+  },
+  {
+   "id": "skill:35.desc1",
+   "row": 35,
+   "field": "desc1",
+   "off": 4236,
+   "max": 24,
+   "jp": "対象者を麻痺させ",
+   "en": ""
+  },
+  {
+   "id": "skill:35.desc2",
+   "row": 35,
+   "field": "desc2",
+   "off": 4260,
+   "max": 24,
+   "jp": "行動を妨げます",
+   "en": ""
+  },
+  {
+   "id": "skill:36.name",
+   "row": 36,
+   "field": "name",
+   "off": 4336,
+   "max": 20,
+   "jp": "ポイゾクラウド",
+   "en": ""
+  },
+  {
+   "id": "skill:36.desc1",
+   "row": 36,
+   "field": "desc1",
+   "off": 4356,
+   "max": 24,
+   "jp": "対象者に毒による",
+   "en": ""
+  },
+  {
+   "id": "skill:36.desc2",
+   "row": 36,
+   "field": "desc2",
+   "off": 4380,
+   "max": 24,
+   "jp": "ダメージを数ＣＴ間",
+   "en": ""
+  },
+  {
+   "id": "skill:36.desc3",
+   "row": 36,
+   "field": "desc3",
+   "off": 4404,
+   "max": 24,
+   "jp": "与えます",
+   "en": ""
+  },
+  {
+   "id": "skill:37.name",
+   "row": 37,
+   "field": "name",
+   "off": 4456,
+   "max": 20,
+   "jp": "ファントムバブル",
+   "en": ""
+  },
+  {
+   "id": "skill:37.desc1",
+   "row": 37,
+   "field": "desc1",
+   "off": 4476,
+   "max": 24,
+   "jp": "対象範囲内に対し",
+   "en": ""
+  },
+  {
+   "id": "skill:37.desc2",
+   "row": 37,
+   "field": "desc2",
+   "off": 4500,
+   "max": 24,
+   "jp": "睡眠効果を及ぼし",
+   "en": ""
+  },
+  {
+   "id": "skill:37.desc3",
+   "row": 37,
+   "field": "desc3",
+   "off": 4524,
+   "max": 24,
+   "jp": "ユニットに眠りを",
+   "en": ""
+  },
+  {
+   "id": "skill:37.desc4",
+   "row": 37,
+   "field": "desc4",
+   "off": 4548,
+   "max": 20,
+   "jp": "与えます",
+   "en": ""
+  },
+  {
+   "id": "skill:38.name",
+   "row": 38,
+   "field": "name",
+   "off": 4576,
+   "max": 20,
+   "jp": "レジィゴースト",
+   "en": ""
+  },
+  {
+   "id": "skill:38.desc1",
+   "row": 38,
+   "field": "desc1",
+   "off": 4596,
+   "max": 24,
+   "jp": "対象者の能力値を",
+   "en": ""
+  },
+  {
+   "id": "skill:38.desc2",
+   "row": 38,
+   "field": "desc2",
+   "off": 4620,
+   "max": 24,
+   "jp": "低下させます",
+   "en": ""
+  },
+  {
+   "id": "skill:39.name",
+   "row": 39,
+   "field": "name",
+   "off": 4696,
+   "max": 20,
+   "jp": "フェザーサークル",
+   "en": ""
+  },
+  {
+   "id": "skill:39.desc1",
+   "row": 39,
+   "field": "desc1",
+   "off": 4716,
+   "max": 24,
+   "jp": "対象者のＷＴを軽減",
+   "en": ""
+  },
+  {
+   "id": "skill:39.desc2",
+   "row": 39,
+   "field": "desc2",
+   "off": 4740,
+   "max": 24,
+   "jp": "し数ＣＴ間の行動を",
+   "en": ""
+  },
+  {
+   "id": "skill:39.desc3",
+   "row": 39,
+   "field": "desc3",
+   "off": 4764,
+   "max": 24,
+   "jp": "素早くします",
+   "en": ""
+  },
+  {
+   "id": "skill:40.name",
+   "row": 40,
+   "field": "name",
+   "off": 4816,
+   "max": 20,
+   "jp": "ヘビーサークル",
+   "en": ""
+  },
+  {
+   "id": "skill:40.desc1",
+   "row": 40,
+   "field": "desc1",
+   "off": 4836,
+   "max": 24,
+   "jp": "対象者のＷＴを増加",
+   "en": ""
+  },
+  {
+   "id": "skill:40.desc2",
+   "row": 40,
+   "field": "desc2",
+   "off": 4860,
+   "max": 24,
+   "jp": "し数ＣＴ間の行動を",
+   "en": ""
+  },
+  {
+   "id": "skill:40.desc3",
+   "row": 40,
+   "field": "desc3",
+   "off": 4884,
+   "max": 24,
+   "jp": "鈍くします",
+   "en": ""
+  },
+  {
+   "id": "skill:41.name",
+   "row": 41,
+   "field": "name",
+   "off": 4936,
+   "max": 20,
+   "jp": "ルリックヒール",
+   "en": ""
+  },
+  {
+   "id": "skill:41.desc1",
+   "row": 41,
+   "field": "desc1",
+   "off": 4956,
+   "max": 24,
+   "jp": "対象範囲内に対し",
+   "en": ""
+  },
+  {
+   "id": "skill:41.desc2",
+   "row": 41,
+   "field": "desc2",
+   "off": 4980,
+   "max": 24,
+   "jp": "回復効果をもたらし",
+   "en": ""
+  },
+  {
+   "id": "skill:41.desc3",
+   "row": 41,
+   "field": "desc3",
+   "off": 5004,
+   "max": 24,
+   "jp": "ユニットのＨＰを",
+   "en": ""
+  },
+  {
+   "id": "skill:41.desc4",
+   "row": 41,
+   "field": "desc4",
+   "off": 5028,
+   "max": 20,
+   "jp": "回復します",
+   "en": ""
+  },
+  {
+   "id": "skill:42.name",
+   "row": 42,
+   "field": "name",
+   "off": 5056,
+   "max": 20,
+   "jp": "レイキュアー",
+   "en": ""
+  },
+  {
+   "id": "skill:42.desc1",
+   "row": 42,
+   "field": "desc1",
+   "off": 5076,
+   "max": 24,
+   "jp": "対象者の状態異常を",
+   "en": ""
+  },
+  {
+   "id": "skill:42.desc2",
+   "row": 42,
+   "field": "desc2",
+   "off": 5100,
+   "max": 24,
+   "jp": "回復します",
+   "en": ""
+  },
+  {
+   "id": "skill:43.name",
+   "row": 43,
+   "field": "name",
+   "off": 5176,
+   "max": 20,
+   "jp": "ネクロコマンド",
+   "en": ""
+  },
+  {
+   "id": "skill:43.desc1",
+   "row": 43,
+   "field": "desc1",
+   "off": 5196,
+   "max": 24,
+   "jp": "死神を召喚し",
+   "en": ""
+  },
+  {
+   "id": "skill:43.desc2",
+   "row": 43,
+   "field": "desc2",
+   "off": 5220,
+   "max": 24,
+   "jp": "瀕死状態ユニットを",
+   "en": ""
+  },
+  {
+   "id": "skill:43.desc3",
+   "row": 43,
+   "field": "desc3",
+   "off": 5244,
+   "max": 24,
+   "jp": "中心に広範囲に",
+   "en": ""
+  },
+  {
+   "id": "skill:43.desc4",
+   "row": 43,
+   "field": "desc4",
+   "off": 5268,
+   "max": 20,
+   "jp": "ダメージを与えます",
+   "en": ""
+  },
+  {
+   "id": "skill:44.name",
+   "row": 44,
+   "field": "name",
+   "off": 5296,
+   "max": 20,
+   "jp": "ノースレイス",
+   "en": ""
+  },
+  {
+   "id": "skill:44.desc1",
+   "row": 44,
+   "field": "desc1",
+   "off": 5316,
+   "max": 24,
+   "jp": "対象者１体を",
+   "en": ""
+  },
+  {
+   "id": "skill:44.desc2",
+   "row": 44,
+   "field": "desc2",
+   "off": 5340,
+   "max": 24,
+   "jp": "氷塊攻撃します",
+   "en": ""
+  },
+  {
+   "id": "skill:45.name",
+   "row": 45,
+   "field": "name",
+   "off": 5416,
+   "max": 20,
+   "jp": "サナトス",
+   "en": ""
+  },
+  {
+   "id": "skill:45.desc1",
+   "row": 45,
+   "field": "desc1",
+   "off": 5436,
+   "max": 24,
+   "jp": "対象範囲複数を",
+   "en": ""
+  },
+  {
+   "id": "skill:45.desc2",
+   "row": 45,
+   "field": "desc2",
+   "off": 5460,
+   "max": 24,
+   "jp": "落雷攻撃します",
+   "en": ""
+  },
+  {
+   "id": "skill:46.name",
+   "row": 46,
+   "field": "name",
+   "off": 5536,
+   "max": 20,
+   "jp": "ネメシスブロウ",
+   "en": ""
+  },
+  {
+   "id": "skill:46.desc1",
+   "row": 46,
+   "field": "desc1",
+   "off": 5556,
+   "max": 24,
+   "jp": "対象範囲広範囲を",
+   "en": ""
+  },
+  {
+   "id": "skill:46.desc2",
+   "row": 46,
+   "field": "desc2",
+   "off": 5580,
+   "max": 24,
+   "jp": "魔導攻撃します",
+   "en": ""
+  },
+  {
+   "id": "skill:47.name",
+   "row": 47,
+   "field": "name",
+   "off": 5656,
+   "max": 20,
+   "jp": "スティングブロウ",
+   "en": ""
+  },
+  {
+   "id": "skill:47.desc1",
+   "row": 47,
+   "field": "desc1",
+   "off": 5676,
+   "max": 24,
+   "jp": "対象者１体を",
+   "en": ""
+  },
+  {
+   "id": "skill:47.desc2",
+   "row": 47,
+   "field": "desc2",
+   "off": 5700,
+   "max": 24,
+   "jp": "結晶攻撃します",
+   "en": ""
+  },
+  {
+   "id": "skill:48.name",
+   "row": 48,
+   "field": "name",
+   "off": 5776,
+   "max": 20,
+   "jp": "アシッドゲイル",
+   "en": ""
+  },
+  {
+   "id": "skill:48.desc1",
+   "row": 48,
+   "field": "desc1",
+   "off": 5796,
+   "max": 24,
+   "jp": "対象範囲複数を",
+   "en": ""
+  },
+  {
+   "id": "skill:48.desc2",
+   "row": 48,
+   "field": "desc2",
+   "off": 5820,
+   "max": 24,
+   "jp": "砂塵攻撃します",
+   "en": ""
+  },
+  {
+   "id": "skill:49.name",
+   "row": 49,
+   "field": "name",
+   "off": 5896,
+   "max": 20,
+   "jp": "ヘルゲイザー",
+   "en": ""
+  },
+  {
+   "id": "skill:49.desc1",
+   "row": 49,
+   "field": "desc1",
+   "off": 5916,
+   "max": 24,
+   "jp": "対象範囲広範囲を",
+   "en": ""
+  },
+  {
+   "id": "skill:49.desc2",
+   "row": 49,
+   "field": "desc2",
+   "off": 5940,
+   "max": 24,
+   "jp": "火球攻撃します",
+   "en": ""
+  },
+  {
+   "id": "skill:50.name",
+   "row": 50,
+   "field": "name",
+   "off": 6016,
+   "max": 20,
+   "jp": "レジースプラッシュ",
+   "en": ""
+  },
+  {
+   "id": "skill:50.desc1",
+   "row": 50,
+   "field": "desc1",
+   "off": 6036,
+   "max": 24,
+   "jp": "対象範囲複数を",
+   "en": ""
+  },
+  {
+   "id": "skill:50.desc2",
+   "row": 50,
+   "field": "desc2",
+   "off": 6060,
+   "max": 24,
+   "jp": "水柱攻撃します",
+   "en": ""
+  },
+  {
+   "id": "skill:51.name",
+   "row": 51,
+   "field": "name",
+   "off": 6136,
+   "max": 20,
+   "jp": "イーブルリッパー",
+   "en": ""
+  },
+  {
+   "id": "skill:51.desc1",
+   "row": 51,
+   "field": "desc1",
+   "off": 6156,
+   "max": 24,
+   "jp": "対象範囲複数を",
+   "en": ""
+  },
+  {
+   "id": "skill:51.desc2",
+   "row": 51,
+   "field": "desc2",
+   "off": 6180,
+   "max": 24,
+   "jp": "竜巻攻撃します",
+   "en": ""
+  },
+  {
+   "id": "skill:52.name",
+   "row": 52,
+   "field": "name",
+   "off": 6256,
+   "max": 20,
+   "jp": "スレッジバースト",
+   "en": ""
+  },
+  {
+   "id": "skill:52.desc1",
+   "row": 52,
+   "field": "desc1",
+   "off": 6276,
+   "max": 24,
+   "jp": "対象範囲広範囲を",
+   "en": ""
+  },
+  {
+   "id": "skill:52.desc2",
+   "row": 52,
+   "field": "desc2",
+   "off": 6300,
+   "max": 24,
+   "jp": "爆裂攻撃します",
+   "en": ""
+  },
+  {
+   "id": "skill:53.name",
+   "row": 53,
+   "field": "name",
+   "off": 6376,
+   "max": 20,
+   "jp": "ヒール",
+   "en": ""
+  },
+  {
+   "id": "skill:53.desc1",
+   "row": 53,
+   "field": "desc1",
+   "off": 6396,
+   "max": 24,
+   "jp": "対象者１体に対し",
+   "en": ""
+  },
+  {
+   "id": "skill:53.desc2",
+   "row": 53,
+   "field": "desc2",
+   "off": 6420,
+   "max": 24,
+   "jp": "回復効果をもたらし",
+   "en": ""
+  },
+  {
+   "id": "skill:53.desc3",
+   "row": 53,
+   "field": "desc3",
+   "off": 6444,
+   "max": 24,
+   "jp": "ユニットのＨＰを",
+   "en": ""
+  },
+  {
+   "id": "skill:53.desc4",
+   "row": 53,
+   "field": "desc4",
+   "off": 6468,
+   "max": 20,
+   "jp": "回復します",
+   "en": ""
+  }
+ ]
+}

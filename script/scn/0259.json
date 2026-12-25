@@ -1,0 +1,24 @@
+{
+ "source": "SCENARIO/259",
+ "copies": [
+  "SCENARIO/259",
+  "SCENARIO/264"
+ ],
+ "name": "BE34X",
+ "strings": [
+  {
+   "id": "s0259:0001e",
+   "op": "09/17",
+   "kind": "dialogue",
+   "jp": "ＥＲＲＯＲ！",
+   "en": ""
+  },
+  {
+   "id": "s0259:00030",
+   "op": "09/17",
+   "kind": "dialogue",
+   "jp": "このシナリオは　呼ばれません！",
+   "en": ""
+  }
+ ]
+}

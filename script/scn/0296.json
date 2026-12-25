@@ -1,0 +1,23 @@
+{
+ "source": "SCENARIO/296",
+ "copies": [
+  "SCENARIO/296"
+ ],
+ "name": "CE27X",
+ "strings": [
+  {
+   "id": "s0296:0001e",
+   "op": "09/17",
+   "kind": "dialogue",
+   "jp": "ＥＲＲＯＲ！",
+   "en": ""
+  },
+  {
+   "id": "s0296:00030",
+   "op": "09/17",
+   "kind": "dialogue",
+   "jp": "このシナリオは呼ばれません！",
+   "en": ""
+  }
+ ]
+}

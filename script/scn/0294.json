@@ -1,0 +1,23 @@
+{
+ "source": "SCENARIO/294",
+ "copies": [
+  "SCENARIO/294"
+ ],
+ "name": "CE25X",
+ "strings": [
+  {
+   "id": "s0294:0001e",
+   "op": "09/17",
+   "kind": "dialogue",
+   "jp": "ＥＲＲＯＲ！",
+   "en": ""
+  },
+  {
+   "id": "s0294:00030",
+   "op": "09/17",
+   "kind": "dialogue",
+   "jp": "このシナリオは呼ばれません！",
+   "en": ""
+  }
+ ]
+}

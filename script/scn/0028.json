@@ -1,0 +1,16 @@
+{
+ "source": "SCENARIO/28",
+ "copies": [
+  "SCENARIO/28"
+ ],
+ "name": "A01AX",
+ "strings": [
+  {
+   "id": "s0028:0001e",
+   "op": "0a/14",
+   "kind": "char_base",
+   "jp": "レイジ",
+   "en": ""
+  }
+ ]
+}

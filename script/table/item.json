@@ -1,0 +1,482 @@
+{
+ "source": "SYSTEM/4.0.3",
+ "copies": [
+  "SYSTEM/4.0.3"
+ ],
+ "header": 16,
+ "stride": 120,
+ "fields": [
+  [
+   "name",
+   0,
+   20
+  ],
+  [
+   "desc1",
+   20,
+   24
+  ],
+  [
+   "desc2",
+   44,
+   24
+  ],
+  [
+   "desc3",
+   68,
+   24
+  ]
+ ],
+ "strings": [
+  {
+   "id": "item:0.name",
+   "row": 0,
+   "field": "name",
+   "off": 16,
+   "max": 20,
+   "jp": "ポーション",
+   "en": ""
+  },
+  {
+   "id": "item:0.desc1",
+   "row": 0,
+   "field": "desc1",
+   "off": 36,
+   "max": 24,
+   "jp": "ＨＰ５０回復",
+   "en": ""
+  },
+  {
+   "id": "item:0.desc2",
+   "row": 0,
+   "field": "desc2",
+   "off": 60,
+   "max": 24,
+   "jp": "瀕死状態",
+   "en": ""
+  },
+  {
+   "id": "item:0.desc3",
+   "row": 0,
+   "field": "desc3",
+   "off": 84,
+   "max": 24,
+   "jp": "ＨＰ１回復",
+   "en": ""
+  },
+  {
+   "id": "item:1.name",
+   "row": 1,
+   "field": "name",
+   "off": 136,
+   "max": 20,
+   "jp": "ハイポーション",
+   "en": ""
+  },
+  {
+   "id": "item:1.desc1",
+   "row": 1,
+   "field": "desc1",
+   "off": 156,
+   "max": 24,
+   "jp": "ＨＰ１００回復",
+   "en": ""
+  },
+  {
+   "id": "item:1.desc2",
+   "row": 1,
+   "field": "desc2",
+   "off": 180,
+   "max": 24,
+   "jp": "瀕死状態",
+   "en": ""
+  },
+  {
+   "id": "item:1.desc3",
+   "row": 1,
+   "field": "desc3",
+   "off": 204,
+   "max": 24,
+   "jp": "ＨＰ１割回復",
+   "en": ""
+  },
+  {
+   "id": "item:2.name",
+   "row": 2,
+   "field": "name",
+   "off": 256,
+   "max": 20,
+   "jp": "エリクサー",
+   "en": ""
+  },
+  {
+   "id": "item:2.desc1",
+   "row": 2,
+   "field": "desc1",
+   "off": 276,
+   "max": 24,
+   "jp": "ＨＰ完全回復",
+   "en": ""
+  },
+  {
+   "id": "item:2.desc2",
+   "row": 2,
+   "field": "desc2",
+   "off": 300,
+   "max": 24,
+   "jp": "瀕死状態",
+   "en": ""
+  },
+  {
+   "id": "item:2.desc3",
+   "row": 2,
+   "field": "desc3",
+   "off": 324,
+   "max": 24,
+   "jp": "ＨＰ完全回復",
+   "en": ""
+  },
+  {
+   "id": "item:3.name",
+   "row": 3,
+   "field": "name",
+   "off": 376,
+   "max": 20,
+   "jp": "血のボトル",
+   "en": ""
+  },
+  {
+   "id": "item:3.desc1",
+   "row": 3,
+   "field": "desc1",
+   "off": 396,
+   "max": 24,
+   "jp": "ＢＰ３０回復",
+   "en": ""
+  },
+  {
+   "id": "item:4.name",
+   "row": 4,
+   "field": "name",
+   "off": 496,
+   "max": 20,
+   "jp": "冥血のボトル",
+   "en": ""
+  },
+  {
+   "id": "item:4.desc1",
+   "row": 4,
+   "field": "desc1",
+   "off": 516,
+   "max": 24,
+   "jp": "ＢＰ１００回復",
+   "en": ""
+  },
+  {
+   "id": "item:5.name",
+   "row": 5,
+   "field": "name",
+   "off": 616,
+   "max": 20,
+   "jp": "力の水",
+   "en": ""
+  },
+  {
+   "id": "item:5.desc1",
+   "row": 5,
+   "field": "desc1",
+   "off": 636,
+   "max": 24,
+   "jp": "ＳＴＲ＋１",
+   "en": ""
+  },
+  {
+   "id": "item:6.name",
+   "row": 6,
+   "field": "name",
+   "off": 736,
+   "max": 20,
+   "jp": "知識の水",
+   "en": ""
+  },
+  {
+   "id": "item:6.desc1",
+   "row": 6,
+   "field": "desc1",
+   "off": 756,
+   "max": 24,
+   "jp": "ＩＮＴ＋１",
+   "en": ""
+  },
+  {
+   "id": "item:7.name",
+   "row": 7,
+   "field": "name",
+   "off": 856,
+   "max": 20,
+   "jp": "疾風の水",
+   "en": ""
+  },
+  {
+   "id": "item:7.desc1",
+   "row": 7,
+   "field": "desc1",
+   "off": 876,
+   "max": 24,
+   "jp": "ＤＥＸ＋１",
+   "en": ""
+  },
+  {
+   "id": "item:8.name",
+   "row": 8,
+   "field": "name",
+   "off": 976,
+   "max": 20,
+   "jp": "体力の水",
+   "en": ""
+  },
+  {
+   "id": "item:8.desc1",
+   "row": 8,
+   "field": "desc1",
+   "off": 996,
+   "max": 24,
+   "jp": "ＶＩＴ＋１",
+   "en": ""
+  },
+  {
+   "id": "item:9.name",
+   "row": 9,
+   "field": "name",
+   "off": 1096,
+   "max": 20,
+   "jp": "グリーンキュア",
+   "en": ""
+  },
+  {
+   "id": "item:9.desc1",
+   "row": 9,
+   "field": "desc1",
+   "off": 1116,
+   "max": 24,
+   "jp": "毒・睡眠・麻痺を",
+   "en": ""
+  },
+  {
+   "id": "item:9.desc2",
+   "row": 9,
+   "field": "desc2",
+   "off": 1140,
+   "max": 24,
+   "jp": "回復",
+   "en": ""
+  },
+  {
+   "id": "item:10.name",
+   "row": 10,
+   "field": "name",
+   "off": 1216,
+   "max": 20,
+   "jp": "シルバーキュア",
+   "en": ""
+  },
+  {
+   "id": "item:10.desc1",
+   "row": 10,
+   "field": "desc1",
+   "off": 1236,
+   "max": 24,
+   "jp": "石化・特殊封じを",
+   "en": ""
+  },
+  {
+   "id": "item:10.desc2",
+   "row": 10,
+   "field": "desc2",
+   "off": 1260,
+   "max": 24,
+   "jp": "回復",
+   "en": ""
+  },
+  {
+   "id": "item:11.name",
+   "row": 11,
+   "field": "name",
+   "off": 1336,
+   "max": 20,
+   "jp": "オレンジキュア",
+   "en": ""
+  },
+  {
+   "id": "item:11.desc1",
+   "row": 11,
+   "field": "desc1",
+   "off": 1356,
+   "max": 24,
+   "jp": "パラメータＤＯＷＮ",
+   "en": ""
+  },
+  {
+   "id": "item:11.desc2",
+   "row": 11,
+   "field": "desc2",
+   "off": 1380,
+   "max": 24,
+   "jp": "ＷＴ異常を回復",
+   "en": ""
+  },
+  {
+   "id": "item:12.name",
+   "row": 12,
+   "field": "name",
+   "off": 1456,
+   "max": 20,
+   "jp": "レインボーキュア",
+   "en": ""
+  },
+  {
+   "id": "item:12.desc1",
+   "row": 12,
+   "field": "desc1",
+   "off": 1476,
+   "max": 24,
+   "jp": "全ての状態を回復",
+   "en": ""
+  },
+  {
+   "id": "item:13.name",
+   "row": 13,
+   "field": "name",
+   "off": 1576,
+   "max": 20,
+   "jp": "１００ＢＰ",
+   "en": ""
+  },
+  {
+   "id": "item:13.desc1",
+   "row": 13,
+   "field": "desc1",
+   "off": 1596,
+   "max": 24,
+   "jp": "トータルＢＰ量に",
+   "en": ""
+  },
+  {
+   "id": "item:13.desc2",
+   "row": 13,
+   "field": "desc2",
+   "off": 1620,
+   "max": 24,
+   "jp": "＋１００",
+   "en": ""
+  },
+  {
+   "id": "item:14.name",
+   "row": 14,
+   "field": "name",
+   "off": 1696,
+   "max": 20,
+   "jp": "５００ＢＰ",
+   "en": ""
+  },
+  {
+   "id": "item:14.desc1",
+   "row": 14,
+   "field": "desc1",
+   "off": 1716,
+   "max": 24,
+   "jp": "トータルＢＰ量に",
+   "en": ""
+  },
+  {
+   "id": "item:14.desc2",
+   "row": 14,
+   "field": "desc2",
+   "off": 1740,
+   "max": 24,
+   "jp": "＋５００",
+   "en": ""
+  },
+  {
+   "id": "item:15.name",
+   "row": 15,
+   "field": "name",
+   "off": 1816,
+   "max": 20,
+   "jp": "１０００ＢＰ",
+   "en": ""
+  },
+  {
+   "id": "item:15.desc1",
+   "row": 15,
+   "field": "desc1",
+   "off": 1836,
+   "max": 24,
+   "jp": "トータルＢＰ量に",
+   "en": ""
+  },
+  {
+   "id": "item:15.desc2",
+   "row": 15,
+   "field": "desc2",
+   "off": 1860,
+   "max": 24,
+   "jp": "＋１０００",
+   "en": ""
+  },
+  {
+   "id": "item:16.name",
+   "row": 16,
+   "field": "name",
+   "off": 1936,
+   "max": 20,
+   "jp": "２５００ＢＰ",
+   "en": ""
+  },
+  {
+   "id": "item:16.desc1",
+   "row": 16,
+   "field": "desc1",
+   "off": 1956,
+   "max": 24,
+   "jp": "トータルＢＰ量に",
+   "en": ""
+  },
+  {
+   "id": "item:16.desc2",
+   "row": 16,
+   "field": "desc2",
+   "off": 1980,
+   "max": 24,
+   "jp": "＋２５００",
+   "en": ""
+  },
+  {
+   "id": "item:17.name",
+   "row": 17,
+   "field": "name",
+   "off": 2056,
+   "max": 20,
+   "jp": "５０００ＢＰ",
+   "en": ""
+  },
+  {
+   "id": "item:17.desc1",
+   "row": 17,
+   "field": "desc1",
+   "off": 2076,
+   "max": 24,
+   "jp": "トータルＢＰ量に",
+   "en": ""
+  },
+  {
+   "id": "item:17.desc2",
+   "row": 17,
+   "field": "desc2",
+   "off": 2100,
+   "max": 24,
+   "jp": "＋５０００",
+   "en": ""
+  }
+ ]
+}

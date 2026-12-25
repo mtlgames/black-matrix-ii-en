@@ -1,0 +1,1044 @@
+{
+ "source": "SYSTEM/4.0.1",
+ "copies": [
+  "SYSTEM/4.0.1"
+ ],
+ "header": 16,
+ "stride": 100,
+ "fields": [
+  [
+   "name",
+   0,
+   20
+  ],
+  [
+   "desc1",
+   20,
+   24
+  ],
+  [
+   "desc2",
+   44,
+   24
+  ]
+ ],
+ "strings": [
+  {
+   "id": "armor:0.name",
+   "row": 0,
+   "field": "name",
+   "off": 16,
+   "max": 20,
+   "jp": "チェインメイル",
+   "en": ""
+  },
+  {
+   "id": "armor:0.desc1",
+   "row": 0,
+   "field": "desc1",
+   "off": 36,
+   "max": 24,
+   "jp": "レベル１でも",
+   "en": ""
+  },
+  {
+   "id": "armor:0.desc2",
+   "row": 0,
+   "field": "desc2",
+   "off": 60,
+   "max": 24,
+   "jp": "装備できる鎧",
+   "en": ""
+  },
+  {
+   "id": "armor:1.name",
+   "row": 1,
+   "field": "name",
+   "off": 116,
+   "max": 20,
+   "jp": "バンデットメイル",
+   "en": ""
+  },
+  {
+   "id": "armor:1.desc1",
+   "row": 1,
+   "field": "desc1",
+   "off": 136,
+   "max": 24,
+   "jp": "中重量型に",
+   "en": ""
+  },
+  {
+   "id": "armor:1.desc2",
+   "row": 1,
+   "field": "desc2",
+   "off": 160,
+   "max": 24,
+   "jp": "レベル５、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:2.name",
+   "row": 2,
+   "field": "name",
+   "off": 216,
+   "max": 20,
+   "jp": "ブレスプレート",
+   "en": ""
+  },
+  {
+   "id": "armor:2.desc1",
+   "row": 2,
+   "field": "desc1",
+   "off": 236,
+   "max": 24,
+   "jp": "中重量型に",
+   "en": ""
+  },
+  {
+   "id": "armor:2.desc2",
+   "row": 2,
+   "field": "desc2",
+   "off": 260,
+   "max": 24,
+   "jp": "レベル９、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:3.name",
+   "row": 3,
+   "field": "name",
+   "off": 316,
+   "max": 20,
+   "jp": "ハーフアーマー",
+   "en": ""
+  },
+  {
+   "id": "armor:3.desc1",
+   "row": 3,
+   "field": "desc1",
+   "off": 336,
+   "max": 24,
+   "jp": "中重量型に",
+   "en": ""
+  },
+  {
+   "id": "armor:3.desc2",
+   "row": 3,
+   "field": "desc2",
+   "off": 360,
+   "max": 24,
+   "jp": "レベル１３、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:4.name",
+   "row": 4,
+   "field": "name",
+   "off": 416,
+   "max": 20,
+   "jp": "プレイトメイル",
+   "en": ""
+  },
+  {
+   "id": "armor:4.desc1",
+   "row": 4,
+   "field": "desc1",
+   "off": 436,
+   "max": 24,
+   "jp": "中重量型に",
+   "en": ""
+  },
+  {
+   "id": "armor:4.desc2",
+   "row": 4,
+   "field": "desc2",
+   "off": 460,
+   "max": 24,
+   "jp": "レベル１７、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:5.name",
+   "row": 5,
+   "field": "name",
+   "off": 516,
+   "max": 20,
+   "jp": "フルプレート",
+   "en": ""
+  },
+  {
+   "id": "armor:5.desc1",
+   "row": 5,
+   "field": "desc1",
+   "off": 536,
+   "max": 24,
+   "jp": "中重量型に",
+   "en": ""
+  },
+  {
+   "id": "armor:5.desc2",
+   "row": 5,
+   "field": "desc2",
+   "off": 560,
+   "max": 24,
+   "jp": "レベル２１、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:6.name",
+   "row": 6,
+   "field": "name",
+   "off": 616,
+   "max": 20,
+   "jp": "鬼神の具足",
+   "en": ""
+  },
+  {
+   "id": "armor:6.desc1",
+   "row": 6,
+   "field": "desc1",
+   "off": 636,
+   "max": 24,
+   "jp": "平均鎧の計算上の",
+   "en": ""
+  },
+  {
+   "id": "armor:6.desc2",
+   "row": 6,
+   "field": "desc2",
+   "off": 660,
+   "max": 24,
+   "jp": "レベル３０未使用",
+   "en": ""
+  },
+  {
+   "id": "armor:7.name",
+   "row": 7,
+   "field": "name",
+   "off": 716,
+   "max": 20,
+   "jp": "ストラグルメイル",
+   "en": ""
+  },
+  {
+   "id": "armor:7.desc1",
+   "row": 7,
+   "field": "desc1",
+   "off": 736,
+   "max": 24,
+   "jp": "平均鎧の計算上の",
+   "en": ""
+  },
+  {
+   "id": "armor:7.desc2",
+   "row": 7,
+   "field": "desc2",
+   "off": 760,
+   "max": 24,
+   "jp": "レベル３５未使用",
+   "en": ""
+  },
+  {
+   "id": "armor:8.name",
+   "row": 8,
+   "field": "name",
+   "off": 816,
+   "max": 20,
+   "jp": "クロスアーマー",
+   "en": ""
+  },
+  {
+   "id": "armor:8.desc1",
+   "row": 8,
+   "field": "desc1",
+   "off": 836,
+   "max": 24,
+   "jp": "軽量、距離型に",
+   "en": ""
+  },
+  {
+   "id": "armor:8.desc2",
+   "row": 8,
+   "field": "desc2",
+   "off": 860,
+   "max": 24,
+   "jp": "レベル５、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:9.name",
+   "row": 9,
+   "field": "name",
+   "off": 916,
+   "max": 20,
+   "jp": "キルトアーマー",
+   "en": ""
+  },
+  {
+   "id": "armor:9.desc1",
+   "row": 9,
+   "field": "desc1",
+   "off": 936,
+   "max": 24,
+   "jp": "軽量、距離型に",
+   "en": ""
+  },
+  {
+   "id": "armor:9.desc2",
+   "row": 9,
+   "field": "desc2",
+   "off": 960,
+   "max": 24,
+   "jp": "レベル９、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:10.name",
+   "row": 10,
+   "field": "name",
+   "off": 1016,
+   "max": 20,
+   "jp": "ソフトレザー",
+   "en": ""
+  },
+  {
+   "id": "armor:10.desc1",
+   "row": 10,
+   "field": "desc1",
+   "off": 1036,
+   "max": 24,
+   "jp": "軽量、距離型に",
+   "en": ""
+  },
+  {
+   "id": "armor:10.desc2",
+   "row": 10,
+   "field": "desc2",
+   "off": 1060,
+   "max": 24,
+   "jp": "レベル１３、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:11.name",
+   "row": 11,
+   "field": "name",
+   "off": 1116,
+   "max": 20,
+   "jp": "ハードレザー",
+   "en": ""
+  },
+  {
+   "id": "armor:11.desc1",
+   "row": 11,
+   "field": "desc1",
+   "off": 1136,
+   "max": 24,
+   "jp": "軽量、距離型に",
+   "en": ""
+  },
+  {
+   "id": "armor:11.desc2",
+   "row": 11,
+   "field": "desc2",
+   "off": 1160,
+   "max": 24,
+   "jp": "レベル１７、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:12.name",
+   "row": 12,
+   "field": "name",
+   "off": 1216,
+   "max": 20,
+   "jp": "ブリガンダイン",
+   "en": ""
+  },
+  {
+   "id": "armor:12.desc1",
+   "row": 12,
+   "field": "desc1",
+   "off": 1236,
+   "max": 24,
+   "jp": "軽量、距離型に",
+   "en": ""
+  },
+  {
+   "id": "armor:12.desc2",
+   "row": 12,
+   "field": "desc2",
+   "off": 1260,
+   "max": 24,
+   "jp": "レベル２１、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:13.name",
+   "row": 13,
+   "field": "name",
+   "off": 1316,
+   "max": 20,
+   "jp": "短甲",
+   "en": ""
+  },
+  {
+   "id": "armor:13.desc1",
+   "row": 13,
+   "field": "desc1",
+   "off": 1336,
+   "max": 24,
+   "jp": "平均鎧の計算上の",
+   "en": ""
+  },
+  {
+   "id": "armor:13.desc2",
+   "row": 13,
+   "field": "desc2",
+   "off": 1360,
+   "max": 24,
+   "jp": "レベル３０未使用",
+   "en": ""
+  },
+  {
+   "id": "armor:14.name",
+   "row": 14,
+   "field": "name",
+   "off": 1416,
+   "max": 20,
+   "jp": "シーフアーマー",
+   "en": ""
+  },
+  {
+   "id": "armor:14.desc1",
+   "row": 14,
+   "field": "desc1",
+   "off": 1436,
+   "max": 24,
+   "jp": "平均鎧の計算上の",
+   "en": ""
+  },
+  {
+   "id": "armor:14.desc2",
+   "row": 14,
+   "field": "desc2",
+   "off": 1460,
+   "max": 24,
+   "jp": "レベル３５未使用",
+   "en": ""
+  },
+  {
+   "id": "armor:15.name",
+   "row": 15,
+   "field": "name",
+   "off": 1516,
+   "max": 20,
+   "jp": "クロース",
+   "en": ""
+  },
+  {
+   "id": "armor:15.desc1",
+   "row": 15,
+   "field": "desc1",
+   "off": 1536,
+   "max": 24,
+   "jp": "魔法型に最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:15.desc2",
+   "row": 15,
+   "field": "desc2",
+   "off": 1560,
+   "max": 24,
+   "jp": "レベル５、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:16.name",
+   "row": 16,
+   "field": "name",
+   "off": 1616,
+   "max": 20,
+   "jp": "ローブ",
+   "en": ""
+  },
+  {
+   "id": "armor:16.desc1",
+   "row": 16,
+   "field": "desc1",
+   "off": 1636,
+   "max": 24,
+   "jp": "魔法型に最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:16.desc2",
+   "row": 16,
+   "field": "desc2",
+   "off": 1660,
+   "max": 24,
+   "jp": "レベル９、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:17.name",
+   "row": 17,
+   "field": "name",
+   "off": 1716,
+   "max": 20,
+   "jp": "チャーチローブ",
+   "en": ""
+  },
+  {
+   "id": "armor:17.desc1",
+   "row": 17,
+   "field": "desc1",
+   "off": 1736,
+   "max": 24,
+   "jp": "魔法型に最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:17.desc2",
+   "row": 17,
+   "field": "desc2",
+   "off": 1760,
+   "max": 24,
+   "jp": "レベル１３、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:18.name",
+   "row": 18,
+   "field": "name",
+   "off": 1816,
+   "max": 20,
+   "jp": "マジックローブ",
+   "en": ""
+  },
+  {
+   "id": "armor:18.desc1",
+   "row": 18,
+   "field": "desc1",
+   "off": 1836,
+   "max": 24,
+   "jp": "魔法型に最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:18.desc2",
+   "row": 18,
+   "field": "desc2",
+   "off": 1860,
+   "max": 24,
+   "jp": "レベル１７、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:19.name",
+   "row": 19,
+   "field": "name",
+   "off": 1916,
+   "max": 20,
+   "jp": "プロディジローブ",
+   "en": ""
+  },
+  {
+   "id": "armor:19.desc1",
+   "row": 19,
+   "field": "desc1",
+   "off": 1936,
+   "max": 24,
+   "jp": "魔法型に最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:19.desc2",
+   "row": 19,
+   "field": "desc2",
+   "off": 1960,
+   "max": 24,
+   "jp": "レベル２１、最適化",
+   "en": ""
+  },
+  {
+   "id": "armor:20.name",
+   "row": 20,
+   "field": "name",
+   "off": 2016,
+   "max": 20,
+   "jp": "プリーストローブ",
+   "en": ""
+  },
+  {
+   "id": "armor:20.desc1",
+   "row": 20,
+   "field": "desc1",
+   "off": 2036,
+   "max": 24,
+   "jp": "平均鎧の計算上の",
+   "en": ""
+  },
+  {
+   "id": "armor:20.desc2",
+   "row": 20,
+   "field": "desc2",
+   "off": 2060,
+   "max": 24,
+   "jp": "レベル３０未使用",
+   "en": ""
+  },
+  {
+   "id": "armor:21.name",
+   "row": 21,
+   "field": "name",
+   "off": 2116,
+   "max": 20,
+   "jp": "儀式の衣",
+   "en": ""
+  },
+  {
+   "id": "armor:21.desc1",
+   "row": 21,
+   "field": "desc1",
+   "off": 2136,
+   "max": 24,
+   "jp": "平均鎧の計算上の",
+   "en": ""
+  },
+  {
+   "id": "armor:21.desc2",
+   "row": 21,
+   "field": "desc2",
+   "off": 2160,
+   "max": 24,
+   "jp": "レベル３５未使用",
+   "en": ""
+  },
+  {
+   "id": "armor:22.name",
+   "row": 22,
+   "field": "name",
+   "off": 2216,
+   "max": 20,
+   "jp": "スケルメイル",
+   "en": ""
+  },
+  {
+   "id": "armor:22.desc1",
+   "row": 22,
+   "field": "desc1",
+   "off": 2236,
+   "max": 24,
+   "jp": "レベル９、",
+   "en": ""
+  },
+  {
+   "id": "armor:22.desc2",
+   "row": 22,
+   "field": "desc2",
+   "off": 2260,
+   "max": 24,
+   "jp": "重、軽平均",
+   "en": ""
+  },
+  {
+   "id": "armor:23.name",
+   "row": 23,
+   "field": "name",
+   "off": 2316,
+   "max": 20,
+   "jp": "リングメイル",
+   "en": ""
+  },
+  {
+   "id": "armor:23.desc1",
+   "row": 23,
+   "field": "desc1",
+   "off": 2336,
+   "max": 24,
+   "jp": "レベル１７、",
+   "en": ""
+  },
+  {
+   "id": "armor:23.desc2",
+   "row": 23,
+   "field": "desc2",
+   "off": 2360,
+   "max": 24,
+   "jp": "重、軽平均",
+   "en": ""
+  },
+  {
+   "id": "armor:24.name",
+   "row": 24,
+   "field": "name",
+   "off": 2416,
+   "max": 20,
+   "jp": "ラメラーアーマー",
+   "en": ""
+  },
+  {
+   "id": "armor:24.desc1",
+   "row": 24,
+   "field": "desc1",
+   "off": 2436,
+   "max": 24,
+   "jp": "レベル３０、",
+   "en": ""
+  },
+  {
+   "id": "armor:24.desc2",
+   "row": 24,
+   "field": "desc2",
+   "off": 2460,
+   "max": 24,
+   "jp": "重、軽平均",
+   "en": ""
+  },
+  {
+   "id": "armor:25.name",
+   "row": 25,
+   "field": "name",
+   "off": 2516,
+   "max": 20,
+   "jp": "ライトプレート",
+   "en": ""
+  },
+  {
+   "id": "armor:25.desc1",
+   "row": 25,
+   "field": "desc1",
+   "off": 2536,
+   "max": 24,
+   "jp": "レベル３５、",
+   "en": ""
+  },
+  {
+   "id": "armor:25.desc2",
+   "row": 25,
+   "field": "desc2",
+   "off": 2560,
+   "max": 24,
+   "jp": "重、軽平均",
+   "en": ""
+  },
+  {
+   "id": "armor:26.name",
+   "row": 26,
+   "field": "name",
+   "off": 2616,
+   "max": 20,
+   "jp": "シルバーアーマー",
+   "en": ""
+  },
+  {
+   "id": "armor:26.desc1",
+   "row": 26,
+   "field": "desc1",
+   "off": 2636,
+   "max": 24,
+   "jp": "レベル９、",
+   "en": ""
+  },
+  {
+   "id": "armor:26.desc2",
+   "row": 26,
+   "field": "desc2",
+   "off": 2660,
+   "max": 24,
+   "jp": "重、魔平均",
+   "en": ""
+  },
+  {
+   "id": "armor:27.name",
+   "row": 27,
+   "field": "name",
+   "off": 2716,
+   "max": 20,
+   "jp": "マジックプレート",
+   "en": ""
+  },
+  {
+   "id": "armor:27.desc1",
+   "row": 27,
+   "field": "desc1",
+   "off": 2736,
+   "max": 24,
+   "jp": "レベル１７、",
+   "en": ""
+  },
+  {
+   "id": "armor:27.desc2",
+   "row": 27,
+   "field": "desc2",
+   "off": 2760,
+   "max": 24,
+   "jp": "重、魔平均",
+   "en": ""
+  },
+  {
+   "id": "armor:28.name",
+   "row": 28,
+   "field": "name",
+   "off": 2816,
+   "max": 20,
+   "jp": "スクトゥムメイル",
+   "en": ""
+  },
+  {
+   "id": "armor:28.desc1",
+   "row": 28,
+   "field": "desc1",
+   "off": 2836,
+   "max": 24,
+   "jp": "レベル３０、",
+   "en": ""
+  },
+  {
+   "id": "armor:28.desc2",
+   "row": 28,
+   "field": "desc2",
+   "off": 2860,
+   "max": 24,
+   "jp": "重、魔平均",
+   "en": ""
+  },
+  {
+   "id": "armor:29.name",
+   "row": 29,
+   "field": "name",
+   "off": 2916,
+   "max": 20,
+   "jp": "パビスプレート",
+   "en": ""
+  },
+  {
+   "id": "armor:29.desc1",
+   "row": 29,
+   "field": "desc1",
+   "off": 2936,
+   "max": 24,
+   "jp": "レベル３５、",
+   "en": ""
+  },
+  {
+   "id": "armor:29.desc2",
+   "row": 29,
+   "field": "desc2",
+   "off": 2960,
+   "max": 24,
+   "jp": "重、魔平均",
+   "en": ""
+  },
+  {
+   "id": "armor:30.name",
+   "row": 30,
+   "field": "name",
+   "off": 3016,
+   "max": 20,
+   "jp": "トラキアアーマー",
+   "en": ""
+  },
+  {
+   "id": "armor:30.desc1",
+   "row": 30,
+   "field": "desc1",
+   "off": 3036,
+   "max": 24,
+   "jp": "レベル９、",
+   "en": ""
+  },
+  {
+   "id": "armor:30.desc2",
+   "row": 30,
+   "field": "desc2",
+   "off": 3060,
+   "max": 24,
+   "jp": "軽、魔平均",
+   "en": ""
+  },
+  {
+   "id": "armor:31.name",
+   "row": 31,
+   "field": "name",
+   "off": 3116,
+   "max": 20,
+   "jp": "ピロスアーマー",
+   "en": ""
+  },
+  {
+   "id": "armor:31.desc1",
+   "row": 31,
+   "field": "desc1",
+   "off": 3136,
+   "max": 24,
+   "jp": "レベル１７、",
+   "en": ""
+  },
+  {
+   "id": "armor:31.desc2",
+   "row": 31,
+   "field": "desc2",
+   "off": 3160,
+   "max": 24,
+   "jp": "軽、魔平均",
+   "en": ""
+  },
+  {
+   "id": "armor:32.name",
+   "row": 32,
+   "field": "name",
+   "off": 3216,
+   "max": 20,
+   "jp": "モリオンアーマー",
+   "en": ""
+  },
+  {
+   "id": "armor:32.desc1",
+   "row": 32,
+   "field": "desc1",
+   "off": 3236,
+   "max": 24,
+   "jp": "レベル３０、",
+   "en": ""
+  },
+  {
+   "id": "armor:32.desc2",
+   "row": 32,
+   "field": "desc2",
+   "off": 3260,
+   "max": 24,
+   "jp": "軽、魔平均",
+   "en": ""
+  },
+  {
+   "id": "armor:33.name",
+   "row": 33,
+   "field": "name",
+   "off": 3316,
+   "max": 20,
+   "jp": "シシャークメイル",
+   "en": ""
+  },
+  {
+   "id": "armor:33.desc1",
+   "row": 33,
+   "field": "desc1",
+   "off": 3336,
+   "max": 24,
+   "jp": "レベル３５、",
+   "en": ""
+  },
+  {
+   "id": "armor:33.desc2",
+   "row": 33,
+   "field": "desc2",
+   "off": 3360,
+   "max": 24,
+   "jp": "軽、魔平均",
+   "en": ""
+  },
+  {
+   "id": "armor:34.name",
+   "row": 34,
+   "field": "name",
+   "off": 3416,
+   "max": 20,
+   "jp": "クリスタルメイル",
+   "en": ""
+  },
+  {
+   "id": "armor:35.name",
+   "row": 35,
+   "field": "name",
+   "off": 3516,
+   "max": 20,
+   "jp": "背徳の鎧",
+   "en": ""
+  },
+  {
+   "id": "armor:36.name",
+   "row": 36,
+   "field": "name",
+   "off": 3616,
+   "max": 20,
+   "jp": "溺愛の具足",
+   "en": ""
+  },
+  {
+   "id": "armor:36.desc1",
+   "row": 36,
+   "field": "desc1",
+   "off": 3636,
+   "max": 24,
+   "jp": "エイサス専用",
+   "en": ""
+  },
+  {
+   "id": "armor:36.desc2",
+   "row": 36,
+   "field": "desc2",
+   "off": 3660,
+   "max": 24,
+   "jp": "名前も変える",
+   "en": ""
+  },
+  {
+   "id": "armor:37.name",
+   "row": 37,
+   "field": "name",
+   "off": 3716,
+   "max": 20,
+   "jp": "ビリーバーメイル",
+   "en": ""
+  },
+  {
+   "id": "armor:37.desc1",
+   "row": 37,
+   "field": "desc1",
+   "off": 3736,
+   "max": 24,
+   "jp": "エル用",
+   "en": ""
+  },
+  {
+   "id": "armor:38.name",
+   "row": 38,
+   "field": "name",
+   "off": 3816,
+   "max": 20,
+   "jp": "マスタープレート",
+   "en": ""
+  },
+  {
+   "id": "armor:38.desc1",
+   "row": 38,
+   "field": "desc1",
+   "off": 3836,
+   "max": 24,
+   "jp": "メル、エル共用",
+   "en": ""
+  },
+  {
+   "id": "armor:39.name",
+   "row": 39,
+   "field": "name",
+   "off": 3916,
+   "max": 20,
+   "jp": "モナークプレート",
+   "en": ""
+  },
+  {
+   "id": "armor:39.desc1",
+   "row": 39,
+   "field": "desc1",
+   "off": 3936,
+   "max": 24,
+   "jp": "最終用",
+   "en": ""
+  }
+ ]
+}
