@@ -21,3 +21,4 @@
 - pipeline.md §Checks: `batches.py` checks a glossary term per line; where the English wraps the term to the next string, move words so it stays on its own line.
 - translation.md §Review: never write a story verdict by hand after a fix; a fresh re-review found two Important misreadings in a chapter that had only "Minor" edits.
 - emulator-qa.md §sheet.py: `--changed` over 65 full-size frames takes over a minute in pure Python; pick frames by number instead.
+- pipeline.md §Checks: `romdiff.py` cannot gate a disc whose files grow; unpack both discs and compare per file and archive entry (`tests/test_insert.py`).
