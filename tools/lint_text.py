@@ -70,6 +70,9 @@ def main():
     bad = list(problems(rows, budgets))
     print('\n'.join(bad[:50]))
     print(f'{len(rows)} strings, {sum(bool(r[3]) for r in rows)} in English, {len(bad)} problems')
+    if not (ROOT / 'work/qa/shots').is_dir():  # a fresh clone: the proof shots are game images, not in git
+        print('boxes.py skipped: no work/qa/shots (test_every_group_has_a_box still checks the rows)')
+        return 1 if bad else 0
     gate = subprocess.run([sys.executable, '-X', 'utf8', f'{SKILL}/scripts/boxes.py', str(out), str(groups.BOXES),
                            '--root', str(ROOT)])
     return 1 if bad or gate.returncode else 0
