@@ -10,6 +10,7 @@ SKILL="$(python tools/skill.py)"
 
 - Build:    `python -X utf8 tools/build.py`        -> build/black_matrix_ii_en.bin + .cue (checks the dump against `rom.sha1` first; `--text marker|ruler|torture|jp` = test builds, `tools/insert.py`)
 - Check:    `python -X utf8 tools/check.py`  (all tests; the pre-commit hook runs this). Widths: `python -X utf8 tools/lint_text.py` (pixels per box, `docs/boxes.tsv`)
+- Text and art: `python -X utf8 tools/translated_check.py` (phase 6 gate). Edit English only through `tools/batches.py fix FILE --since none`; reviews: `tools/review.py`; artwork: `tools/gfx.py` (`docs/re/graphics.md`)
 - Look around: `tools/debug/warm.py` (many scenes at once), `walk.py` (button presses with shots), `poke.lua`: `docs/re/debug.md` §Fast tours. Marker build check: `python -X utf8 tools/debug/marker_check.py`
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/black_matrix_ii_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (before phase 3: the .cue in `rom/`)
 - Warp:     `python -X utf8 $SKILL/scripts/emu.py <cue> --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 12000` (names: `tools/debug/scenes.tsv`; never ask the user to play to a scene)

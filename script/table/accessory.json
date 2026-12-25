@@ -192,7 +192,7 @@
    "off": 1260,
    "max": 24,
    "jp": "異常を防ぐ",
-   "en": "parameters and WT"
+   "en": "stats and WT"
   },
   {
    "id": "accessory:13.name",

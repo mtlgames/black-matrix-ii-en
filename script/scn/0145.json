@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様……{ext1}",
-   "en": "Why, you...!!"
+   "en": "You bastard...!!"
   },
   {
    "id": "s0145:00502",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やっちまった……",
-   "en": "Now that's done it..."
+   "en": "She went and did it..."
   },
   {
    "id": "s0145:00b3a",
@@ -479,7 +479,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………バカも…の………が……",
-   "en": "...You... f-foo... l..."
+   "en": "...You... foo... l..."
   },
   {
    "id": "s0145:015e6",

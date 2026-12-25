@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あいつらの……仲間か{ext2}",
-   "en": "...You're one of... their friends!?"
+   "en": "...You're... with them!?"
   },
   {
    "id": "s0030:00386",
@@ -696,7 +696,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジェネラル・テンペストが配下",
-   "en": "Vidia of the \"Killing Dust\", in the service of General Tempest!"
+   "en": "Vidia, the \"Killing Dust\", in the service of General Tempest!"
   },
   {
    "id": "s0030:01b80",

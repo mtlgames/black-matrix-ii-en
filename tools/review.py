@@ -75,7 +75,7 @@ def run(name, story, force):
     return name, 'ok'
 
 
-FINDING = re.compile(r'^- `?([\w/.]+:[0-9a-f]+)`?\s+-\s+(.*?)\s+-\s+(?:\*\*)?EN:(?:\*\*)?\s*(.+)$')
+FINDING = re.compile(r'^- `?([\w/.]+:[\w.]+)`?\s+-\s+(.*?)\s+-\s+(?:\*\*)?EN:(?:\*\*)?\s*(.+)$')
 
 
 def findings(report):

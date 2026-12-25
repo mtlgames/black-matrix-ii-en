@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すみません",
-   "en": "I'm sorry, ①-san. I cannot..."
+   "en": "I am sorry, ①-san. I cannot..."
   },
   {
    "id": "s0189:00666",
@@ -227,7 +227,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すみません",
-   "en": "I'm sorry, ①-san. I am truly sorry."
+   "en": "I am sorry, ①-san. I am truly sorry."
   },
   {
    "id": "s0189:0078a",

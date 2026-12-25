@@ -13,3 +13,7 @@
 - emulator-qa.md §pcsx2-headless: `emu.py` waits silently for one of 8 slots shared by every repo on the machine; a wrapper's `timeout` then kills runs that never started. Look at the process list before calling a run slow.
 - pipeline.md §Marker: use text of odd and even length in every box; a one-letter last unit showed a renderer bug that full-width rulers hid.
 - pipeline.md §Marker: grep for `memcpy` callers among the functions that use each string: strings glued from fixed-size pieces break with any new encoding.
+- translation.md §Review: ask the reviewer for `EN: full corrected line` in every finding and collect them with a script (`tools/review.py --list / --fixes / --open`): 63 batches judged and fixed in one sitting, Minors included, so no polish backlog.
+- translation.md §Review: a reviewer enforces the exact words of `style-reference.md` and `glossary.md`; two rows for one term, or a sample line that differs from the brief's fixed lines, come back as false findings.
+- graphics.md §Edit and re-import: PS2 atlases here carry their own cut table (RWI +0x2c) and a layout file (ANP); widening a word is a data edit in both, no code patch.
+- emulator-qa.md §sheet.py: `--changed` over 65 full-size frames takes over a minute in pure Python; pick frames by number instead.
