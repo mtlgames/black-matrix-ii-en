@@ -101,7 +101,7 @@ def put(blob, off, room, raw, pool):
 def unit_name(jp, en, pool):
     """A unit name for its 16-byte field. The map letter (last character A-H) keeps the code the game compares."""
     letter = b''
-    if jp[-1] in MAP_LETTERS and en[-2:-1] == ' ':
+    if jp[-1] in MAP_LETTERS and en.endswith('ABCDEFGH'[MAP_LETTERS.index(jp[-1])]):
         letter, en = entext.table().encode(jp[-1]), en[:-1]
     raw = entext.encode(en)
     return (raw if len(raw + letter) <= NAME_BYTES else pool.ref(raw)) + letter

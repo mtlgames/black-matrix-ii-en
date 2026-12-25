@@ -51,6 +51,13 @@ def test_unit_name_keeps_the_map_letter_and_the_field_size():
         raw = insert.unit_name("兵士Ａ", en, pool)
         assert raw.endswith(letter) and len(raw) <= insert.NAME_BYTES
     assert insert.unit_name("ジュル", "Julius", pool) == b"Julius"
+    assert insert.unit_name("ＭＡ１４６３Ａ", "MA1463A", pool).endswith(letter)  # no space before the letter
+
+
+def test_code_joined_strings_keep_their_spaces():
+    en = {s["id"]: s["en"] for s in insert.json.loads((ROOT / "script/code/slps.json").read_text("utf-8"))["strings"]}
+    assert en["slps:002bfba8"].endswith(" ") and en["slps:002b5a20"].endswith(" ")  # a digit follows
+    assert en["slps:002bfbc8"].startswith(" ") and en["slps:002bfbc8"].endswith(" ")
 
 
 def test_skill_need_is_always_14_bytes():

@@ -24,3 +24,6 @@ were judged as they came in (`tools/review.py --list`): fixed at once, except th
 - [x] s0127:00bd2 - "Agh...!" for "Ah...!" - waived: her strength fades, it is no blow
 - [x] s0132:00542 - one "..." fewer - waived: the pause is a line break in the Japanese too
 - [x] s0376:00802 - "We should halt the advance" - waived: over the two-line box
+- [x] s0188:00dc0 - 天使ども ("you damned/wretched angels"; ども carries contempt per the style reference) - fixed: "you damned angels"
+- [x] s0350:00eb6 - 案ずるな すぐに送ってやる ……貴様の愛する その雑魚の元にな！ ("Do not worry, I shall send you at once... to the side of that small fry you love!") - waived: "there" is the place named right after ("to that small fry")
+- [x] s0377:00c7a - ①も ①よ こんなヤツといっしょにいたら サボり病がうつっちゃうわよ ("You're just as bad, ①! Hang around with this guy and you'll catch his slacking bug.") - waived: the doubled name keeps the scolding rhythm of the Japanese

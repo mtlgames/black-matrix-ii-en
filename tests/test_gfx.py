@@ -10,22 +10,29 @@ sys.path.append(str(ROOT / "tools"))
 
 import anp  # noqa: E402
 import dat  # noqa: E402
+import disc  # noqa: E402
 import gfx  # noqa: E402
 import gfx_atlas  # noqa: E402
 import numpy as np  # noqa: E402
+import pytest  # noqa: E402
 import rectcover  # noqa: E402
 import rwi  # noqa: E402
 
-FILES = ROOT / "work/iso/files"
+@pytest.fixture(scope="module")
+def files(tmp_path_factory):  # from the disc: work/ is not in git and clean.py empties it
+    out = tmp_path_factory.mktemp("files")
+    for name in gfx.ARCHIVES:
+        (out / f"{name}.DAT").write_bytes(disc.read(f"{name}.DAT"))
+    return out
 
 
-def leaves():
+def leaves(files):
     return {f"{name}/{'.'.join(map(str, path))}": leaf for name in gfx.ARCHIVES
-            for path, leaf in dat.walk((FILES / f"{name}.DAT").read_bytes())}
+            for path, leaf in dat.walk((files / f"{name}.DAT").read_bytes())}
 
 
-def test_layouts_round_trip():
-    layouts = [leaf for leaf in leaves().values() if leaf[:4] == b"ANP "]
+def test_layouts_round_trip(files):
+    layouts = [leaf for leaf in leaves(files).values() if leaf[:4] == b"ANP "]
     assert len(layouts) > 100
     assert all(anp.Anp(leaf).build() == leaf for leaf in layouts)
 
@@ -40,8 +47,8 @@ NEIGHBOUR = {
 }
 
 
-def test_label_boxes_cover_the_japanese():
-    images, short = leaves(), []
+def test_label_boxes_cover_the_japanese(files):
+    images, short = leaves(files), []
     for key, labels in gfx_atlas.label_rows().items():
         px = [list(map(tuple, row)) for row in np.asarray(rwi.decode(images[key]))[..., :3].tolist()]
         for box, *_ in labels:
@@ -51,10 +58,10 @@ def test_label_boxes_cover_the_japanese():
     assert not short
 
 
-def test_speaker_plates_let_the_portrait_through():
-    images = leaves()
+def test_speaker_plates_let_the_portrait_through(files):
+    images = leaves(files)
     old = [images[f"SYSTEM/24.5.{n}"] for n in range(11, 15)]
-    new = gfx.redrawn(FILES, "SYSTEM/24.5.")
+    new = gfx.redrawn(files, "SYSTEM/24.5.")
     tiles = np.concatenate([np.asarray(rwi.decode(new[hashlib.sha1(leaf).digest()][1]))[:256, :192, 3].reshape(8, 32, 192)
                             for leaf in old])[:31]
     bar = np.concatenate([np.asarray(rwi.decode(leaf))[:256, :192, 3].reshape(8, 32, 192) for leaf in old])[:31].min(0)
@@ -62,13 +69,13 @@ def test_speaker_plates_let_the_portrait_through():
     assert ((tiles == 0).sum((1, 2)) > 600).all()  # around the torn bar and the letters
 
 
-def test_survey_is_redrawn_or_kept():
+def test_survey_is_redrawn_or_kept(files):
     survey = (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8")
     rows = re.findall(r"^\| (\w+)/(\S[^|]*?) \|[^|]*\| (redrawn|kept: [^|]+) \|$", survey, re.M)
     table = survey.split("| Id | Content | State |")[1].split("\n## ")[0]
     assert len(rows) == table.count("\n| ")
-    images = {k: leaf for k, leaf in leaves().items() if leaf[:4] == b"RWI "}
-    new = gfx.redrawn(FILES)
+    images = {k: leaf for k, leaf in leaves(files).items() if leaf[:4] == b"RWI "}
+    new = gfx.redrawn(files)
     missing = []
     for archive, ids, state in rows:
         for one in ids.split(", "):

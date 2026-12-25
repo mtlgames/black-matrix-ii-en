@@ -14,7 +14,7 @@
    "sym": "@668",
    "kind": "text",
    "jp": "必要スキルＬＶ",
-   "en": "Requires Skill Level"
+   "en": "Requires Skill Level "
   },
   {
    "id": "slps:002b7370",
@@ -1114,7 +1114,7 @@
    "sym": "@933",
    "kind": "text",
    "jp": "章",
-   "en": "Chapter"
+   "en": "Chapter "
   },
   {
    "id": "slps:002bfbb8",
@@ -1136,7 +1136,7 @@
    "sym": "@936",
    "kind": "text",
    "jp": "戦闘",
-   "en": " Battle"
+   "en": " Battle "
   },
   {
    "id": "slps:002bfbd0",

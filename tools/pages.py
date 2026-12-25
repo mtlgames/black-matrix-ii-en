@@ -28,8 +28,10 @@ LINES = {'dialogue': 3, 'dialogue_battle': 3, 'caption': 2}
 PAGED = (*LINES, 'narration', 'narration_side')
 QUEUE = {'09/17': '09/18', '09/59': '09/5a', '09/64': '09/65'}  # line opcode -> the opcode that shows the queue
 BREAK = '\\n'  # a forced line break, written as backslash + n in the English
-# Widest value of a macro, in pixels: ① the hero's name (6 letters), ② an item or a name, ⑧ a number of 4 digits.
-MACROS = {'①': 75, '②': 212, '⑧': 44}
+# Widest value of a macro, in pixels: ① the hero's name (6 keys of the name screen), ② an item or a name,
+# ⑧ a number of 4 digits.
+MACROS = {'①': 6 * max(entext.advances()[c] for c in ''.join(groups.LATIN_GRID)), '②': 212,
+          '⑧': 4 * max(entext.advances()[c] for c in '0123456789')}
 JUMP, STOP =('03',), ('0d', '0f')
 ADD_ENEMY = '0a/18'  # SsmCharAddEnemy: puts the unit of the last SsmCharBase on the map
 
