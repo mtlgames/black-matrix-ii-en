@@ -15,5 +15,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | script.md | encoding, control codes, VM, pointers, non-script text | verified by test and disassembly; no in-game test yet |
 | font.md | glyphs and code map | verified |
 | graphics.md | image format and Japanese-art list | images verified; texture dictionaries unchecked |
+| debug.md | warps, string viewer, save format | verified in the emulator |
 
 No earlier English patch or public tools found locally; prequels' notes: `../black-matrix-en/docs/re/`.
