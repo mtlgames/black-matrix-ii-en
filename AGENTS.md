@@ -1,25 +1,34 @@
-# <Game title> (<platform>) English translation
+# Black/Matrix II (PS2 CD-ROM, SLPS-20187) English translation
 
-Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `$SKILL` = the directory holding its SKILL.md). Read it before ROM, text or QA work.
+Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `$SKILL` = the directory holding its SKILL.md, printed by `python tools/skill.py`). Read it before ROM, text or QA work, plus its `references/platform-ps2.md`.
 
-## Commands (run from repo root)
-- Build:    `<python -X utf8 build.py>`        -> build/<game>_en.<ext> (checks the dump against `rom.sha1` first)
-- Check:    `<python -X utf8 tools/check.py>`  (tests + lint; the pre-commit hook runs this)
-- Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/<game>_en.<ext> --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 $SKILL/scripts/emu.py build/<game>_en.<ext> --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.<ext>`; never ask the user to play to a scene)
-- Release:  `<python -X utf8 tools/release.py>` (patch + verify; never publish without the user)
+Fresh clone: `git config core.hooksPath tools/hooks`, then the `fetch_emu.py` targets under Paths.
+
+## Commands (run from repo root, Bash; first set the skill path)
+SKILL="$(python tools/skill.py)"
+(or, in any shell, `python -X utf8 tools/sk.py <script>.py <args>` runs a skill script)
+
+- Build:    `python -X utf8 tools/build.py`        -> build/black_matrix_ii_en.bin + .cue (checks the dump against `rom.sha1` first; written in phase 3)
+- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/black_matrix_ii_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (before phase 3: the .cue in `rom/`)
+- Warp:     `python -X utf8 $SKILL/scripts/emu.py build/black_matrix_ii_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (written in phase 2; never ask the user to play to a scene)
+- Release:  `python -X utf8 tools/release.py` (patch + verify; written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
-- Original ROM: `rom/<file>` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own copy in `tools/<emulator>/` (release `<version>`, `<download URL>`; gitignored; settings in `tools/emu-config/`). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (<format>). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Original disc: `rom/Black-Matrix II (Japan).bin` + `.cue` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
+- Tools, each `python -X utf8 $SKILL/scripts/fetch_emu.py <target>` (gitignored, `SOURCE.txt` in each folder has the URL): `pcsx2-headless` qa-1 (all QA), `ps2-bios`, `pcsx2` v2.8.2 (GUI, for playing), `mkpsxiso` v2.30, `armips` v0.11.0, `xdelta3` v3.1.0.
+- GUI settings: copy `tools/emu-config/PCSX2.ini` to `tools/pcsx2/inis/` and create an empty `tools/pcsx2/portable.ini`. Open the `.bin` there (it refuses the `.cue`). Keys: arrows, Return = start, L = circle, K = cross, I = triangle, J = square.
+- Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
+- Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Prequels, same developer (Flight-Plan), PS1, our own translations: `../black-matrix-en` (Black/Matrix +), `../black-matrix-00` (Black/Matrix Zero). Reuse their glossary, archive and engine notes.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.
-- Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester, graphics) shipped by the plugin as `translate-retro-game:<type>` (Claude Code), `.codex/agents/` (Codex) or `.opencode/agents/` (opencode), never general-purpose: their short tool list cuts each agent's start-up context from ~43k to ~9k tokens.
-- The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
+- Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester, graphics) shipped by the plugin as `translate-retro-game:<type>` (Claude Code), `.codex/agents/` (Codex) or `.opencode/agents/` (opencode), never general-purpose. Independent reviews: `review_agent.py` with the agent in `docs/decisions.md`.
+- The user's decisions: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
-- <project-specific gotchas: buffer limits, duplicate text sites, cold-boot needs, emulator file locks>
+- Circle confirms, the title takes input from about frame 1650. emu.py `--mash-key circle`.
 
 ## Status
 `docs/status.md`: done, next, open bugs. `docs/status.json`: each phase's check and whether it passed (rules inside); flip `passes` only after its check exits 0. Update both at the end of every session.

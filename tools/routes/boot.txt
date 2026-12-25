@@ -1,0 +1,8 @@
+# Cold boot -> logos -> title -> NEW GAME -> NORMAL -> name entry
+1950 -
+6 start
+300 -
+6 start
+300 -
+6 start
+600 -

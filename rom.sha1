@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+51355e0e5309ed7ced934e570893400dbd42ee08  rom/Black-Matrix II (Japan).bin
