@@ -10,70 +10,70 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "キシェル",
-   "en": ""
+   "en": "Kishel"
   },
   {
    "id": "s0332:001c8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "従兵Ａ",
-   "en": ""
+   "en": "Squire A"
   },
   {
    "id": "s0332:00298",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "従兵Ｂ",
-   "en": ""
+   "en": "Squire B"
   },
   {
    "id": "s0332:00368",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭猟兵Ａ",
-   "en": ""
+   "en": "Elite Ranger A"
   },
   {
    "id": "s0332:0043c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭猟兵Ｂ",
-   "en": ""
+   "en": "Elite Ranger B"
   },
   {
    "id": "s0332:00510",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭歩兵Ａ",
-   "en": ""
+   "en": "Elite Infantry A"
   },
   {
    "id": "s0332:005e4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭歩兵Ｂ",
-   "en": ""
+   "en": "Elite Infantry B"
   },
   {
    "id": "s0332:006b8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭歩兵Ｃ",
-   "en": ""
+   "en": "Elite Infantry C"
   },
   {
    "id": "s0332:0078c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭歩兵Ｄ",
-   "en": ""
+   "en": "Elite Infantry D"
   },
   {
    "id": "s0332:00860",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭歩兵Ｅ",
-   "en": ""
+   "en": "Elite Infantry E"
   },
   {
    "id": "s0332:0164e",
@@ -2355,98 +2355,98 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0332:09ce8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0332:09d5c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0332:09db8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0332:09f68",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0332:09fdc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0332:0a200",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0332:0a278",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0332:0a41c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0332:0a490",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0332:0a63c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0332:0a6b0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0332:0a874",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   },
   {
    "id": "s0332:0a970",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   }
  ]
 }

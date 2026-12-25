@@ -196,7 +196,8 @@ def tokenize(b):
 def rebuild(b, texts=None):
     """Rebuild a PSI3 script from its tokens.
 
-    texts: optional {token_off: new_string_bytes} (bytes without trailing 00 00).
+    texts: optional {token_off: new_string_bytes} (bytes without trailing 00 00). A list instead of bytes is a page
+    rewritten by tools/pages.py: [(op, sub, string or None), ...] replaces the token, an empty list drops it.
     Re-emits alignment padding, remaps every jump target, updates header end offset, and pads to 2048 bytes.
     """
     toks, end = tokenize(b)
@@ -204,6 +205,11 @@ def rebuild(b, texts=None):
     where, fixups = {}, []
     for t in toks:
         where[t.off] = len(out)
+        new = texts.get(t.off) if texts else None
+        if isinstance(new, list):
+            for op, sub, raw in new:
+                out += struct.pack('<2H', op, sub) + (b'' if raw is None else raw + b'\x00\x00')
+            continue
         for kind, v in t.parts:
             if kind == 'b':
                 out += v

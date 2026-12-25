@@ -9,21 +9,32 @@ import sys
 import entext
 import groups
 import insert
+import pages
 from skill import SKILL
 
 ROOT = groups.ROOT
-# Widest value of a macro, in pixels: ① the hero's name (6 letters), ② an item or a name, ⑧ a number of 4 digits.
-MACROS = {'①': 75, '②': 212, '⑧': 44}
+MACROS = pages.MACROS
 NO = ('slps:002c0d50', 'slps:002c1430')  # SeleceBox compares its second option with the second of these
 
 
 def records():
-    """Every string that is translated: (id, group, jp, en)."""
+    """Every string that is translated: (id, group, jp, en). Pages (tools/pages.py) come out as the lines the build
+    writes, a line the Japanese didn't have as `id+n`."""
+    budget = groups.budgets()
     for _, doc in insert.scripts():
-        for s in doc['strings']:
-            group = groups.of(s)
-            if group not in groups.FIXED:
-                yield s['id'], group, s['jp'], s['en']
+        strings = {s['id']: s for s in doc['strings']}
+        for page in pages.of(doc):
+            s = strings[page.ids[0]]
+            if page.group in groups.FIXED:
+                continue
+            if page.group not in pages.PAGED or not s['en']:
+                yield from ((i, page.group, strings[i]['jp'], strings[i]['en']) for i in page.ids)
+                continue
+            lines = sum(pages.layout(s['en'], budget[page.group], page.lines, page.free), [])
+            for n in range(max(len(lines), len(page.ids))):
+                known = n < len(page.ids)
+                yield (page.ids[n] if known else f'{s["id"]}+{n}', page.group, strings[page.ids[n]]['jp'] if known else '',
+                       lines[n] if n < len(lines) else '')
 
 
 def problems(rows, budgets):

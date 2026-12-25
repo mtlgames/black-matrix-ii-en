@@ -40,7 +40,7 @@
    "off": 16,
    "max": 20,
    "jp": "バースト",
-   "en": ""
+   "en": "Burst"
   },
   {
    "id": "skill:0.desc1",
@@ -49,7 +49,7 @@
    "off": 36,
    "max": 24,
    "jp": "対象者１体に対して",
-   "en": ""
+   "en": "Deals"
   },
   {
    "id": "skill:0.desc2",
@@ -58,7 +58,7 @@
    "off": 60,
    "max": 24,
    "jp": "大ダメージを",
-   "en": ""
+   "en": "heavy damage"
   },
   {
    "id": "skill:0.desc3",
@@ -67,7 +67,7 @@
    "off": 84,
    "max": 24,
    "jp": "与えます",
-   "en": ""
+   "en": "to one target."
   },
   {
    "id": "skill:0.desc4",
@@ -76,7 +76,7 @@
    "off": 108,
    "max": 20,
    "jp": "必要スキルＬＶ２",
-   "en": ""
+   "en": "Requires Skill Level 2"
   },
   {
    "id": "skill:1.name",
@@ -85,7 +85,7 @@
    "off": 136,
    "max": 20,
    "jp": "アディション",
-   "en": ""
+   "en": "Addition"
   },
   {
    "id": "skill:1.desc1",
@@ -94,7 +94,7 @@
    "off": 156,
    "max": 24,
    "jp": "対象者１体に対して",
-   "en": ""
+   "en": "Deals damage to one"
   },
   {
    "id": "skill:1.desc2",
@@ -103,7 +103,7 @@
    "off": 180,
    "max": 24,
    "jp": "ＬＶ分追加し",
-   "en": ""
+   "en": "target, with more added"
   },
   {
    "id": "skill:1.desc3",
@@ -112,7 +112,7 @@
    "off": 204,
    "max": 24,
    "jp": "ダメージを与えます",
-   "en": ""
+   "en": "for each level."
   },
   {
    "id": "skill:1.desc4",
@@ -121,7 +121,7 @@
    "off": 228,
    "max": 20,
    "jp": "必要スキルＬＶ２",
-   "en": ""
+   "en": "Requires Skill Level 2"
   },
   {
    "id": "skill:2.name",
@@ -130,7 +130,7 @@
    "off": 256,
    "max": 20,
    "jp": "フロントヒット",
-   "en": ""
+   "en": "Front Hit"
   },
   {
    "id": "skill:2.desc1",
@@ -139,7 +139,7 @@
    "off": 276,
    "max": 24,
    "jp": "前方の３体に対して",
-   "en": ""
+   "en": "Lets you attack the"
   },
   {
    "id": "skill:2.desc2",
@@ -148,7 +148,7 @@
    "off": 300,
    "max": 24,
    "jp": "攻撃を加える事が　",
-   "en": ""
+   "en": "three enemies"
   },
   {
    "id": "skill:2.desc3",
@@ -157,7 +157,7 @@
    "off": 324,
    "max": 24,
    "jp": "出来ます",
-   "en": ""
+   "en": "in front of you."
   },
   {
    "id": "skill:2.desc4",
@@ -166,7 +166,7 @@
    "off": 348,
    "max": 20,
    "jp": "必要スキルＬＶ３",
-   "en": ""
+   "en": "Requires Skill Level 3"
   },
   {
    "id": "skill:3.name",
@@ -175,7 +175,7 @@
    "off": 376,
    "max": 20,
    "jp": "クロスヒット",
-   "en": ""
+   "en": "Cross Hit"
   },
   {
    "id": "skill:3.desc1",
@@ -184,7 +184,7 @@
    "off": 396,
    "max": 24,
    "jp": "前方１体と左右２体",
-   "en": ""
+   "en": "Lets you attack one"
   },
   {
    "id": "skill:3.desc2",
@@ -193,7 +193,7 @@
    "off": 420,
    "max": 24,
    "jp": "に対し攻撃を加える",
-   "en": ""
+   "en": "enemy in front and"
   },
   {
    "id": "skill:3.desc3",
@@ -202,7 +202,7 @@
    "off": 444,
    "max": 24,
    "jp": "事が出来ます",
-   "en": ""
+   "en": "one to each side."
   },
   {
    "id": "skill:3.desc4",
@@ -211,7 +211,7 @@
    "off": 468,
    "max": 20,
    "jp": "必要スキルＬＶ４",
-   "en": ""
+   "en": "Requires Skill Level 4"
   },
   {
    "id": "skill:4.name",
@@ -220,7 +220,7 @@
    "off": 496,
    "max": 20,
    "jp": "ノックバック",
-   "en": ""
+   "en": "Knockback"
   },
   {
    "id": "skill:4.desc1",
@@ -229,7 +229,7 @@
    "off": 516,
    "max": 24,
    "jp": "攻撃した相手を",
-   "en": ""
+   "en": "Pushes the enemy you"
   },
   {
    "id": "skill:4.desc2",
@@ -238,7 +238,7 @@
    "off": 540,
    "max": 24,
    "jp": "１マス後退させる",
-   "en": ""
+   "en": "attack back"
   },
   {
    "id": "skill:4.desc3",
@@ -247,7 +247,7 @@
    "off": 564,
    "max": 24,
    "jp": "事が出来ます",
-   "en": ""
+   "en": "by one space."
   },
   {
    "id": "skill:4.desc4",
@@ -256,7 +256,7 @@
    "off": 588,
    "max": 20,
    "jp": "必要スキルＬＶ３",
-   "en": ""
+   "en": "Requires Skill Level 3"
   },
   {
    "id": "skill:5.name",
@@ -265,7 +265,7 @@
    "off": 616,
    "max": 20,
    "jp": "ヘビーアタック",
-   "en": ""
+   "en": "Heavy Attack"
   },
   {
    "id": "skill:5.desc1",
@@ -274,7 +274,7 @@
    "off": 636,
    "max": 24,
    "jp": "攻撃した相手のＷＴ",
-   "en": ""
+   "en": "Raises the WT of the"
   },
   {
    "id": "skill:5.desc2",
@@ -283,7 +283,7 @@
    "off": 660,
    "max": 24,
    "jp": "を増加し　一時的に",
-   "en": ""
+   "en": "enemy you attack, which"
   },
   {
    "id": "skill:5.desc3",
@@ -292,7 +292,7 @@
    "off": 684,
    "max": 24,
    "jp": "行動を後らせます",
-   "en": ""
+   "en": "delays them for a while."
   },
   {
    "id": "skill:5.desc4",
@@ -301,7 +301,7 @@
    "off": 708,
    "max": 20,
    "jp": "必要スキルＬＶ２",
-   "en": ""
+   "en": "Requires Skill Level 2"
   },
   {
    "id": "skill:6.name",
@@ -310,7 +310,7 @@
    "off": 736,
    "max": 20,
    "jp": "バンパイア",
-   "en": ""
+   "en": "Vampire"
   },
   {
    "id": "skill:6.desc1",
@@ -319,7 +319,7 @@
    "off": 756,
    "max": 24,
    "jp": "攻撃後に自分の",
-   "en": ""
+   "en": "Restores your own HP"
   },
   {
    "id": "skill:6.desc2",
@@ -328,7 +328,7 @@
    "off": 780,
    "max": 24,
    "jp": "ＨＰを回復します",
-   "en": ""
+   "en": "after an attack."
   },
   {
    "id": "skill:6.desc4",
@@ -337,7 +337,7 @@
    "off": 828,
    "max": 20,
    "jp": "必要スキルＬＶ３",
-   "en": ""
+   "en": "Requires Skill Level 3"
   },
   {
    "id": "skill:7.name",
@@ -346,7 +346,7 @@
    "off": 856,
    "max": 20,
    "jp": "ブラッディ",
-   "en": ""
+   "en": "Bloody"
   },
   {
    "id": "skill:7.desc1",
@@ -355,7 +355,7 @@
    "off": 876,
    "max": 24,
    "jp": "対象者のＢＰに対し",
-   "en": ""
+   "en": "Damages"
   },
   {
    "id": "skill:7.desc2",
@@ -364,7 +364,7 @@
    "off": 900,
    "max": 24,
    "jp": "ダメージを与え",
-   "en": ""
+   "en": "the target's BP"
   },
   {
    "id": "skill:7.desc3",
@@ -373,7 +373,7 @@
    "off": 924,
    "max": 24,
    "jp": "ＢＰを減少させます",
-   "en": ""
+   "en": "and so reduces it."
   },
   {
    "id": "skill:7.desc4",
@@ -382,7 +382,7 @@
    "off": 948,
    "max": 20,
    "jp": "必要スキルＬＶ２",
-   "en": ""
+   "en": "Requires Skill Level 2"
   },
   {
    "id": "skill:8.name",
@@ -391,7 +391,7 @@
    "off": 976,
    "max": 20,
    "jp": "レンジアップ",
-   "en": ""
+   "en": "Range Up"
   },
   {
    "id": "skill:8.desc1",
@@ -400,7 +400,7 @@
    "off": 996,
    "max": 24,
    "jp": "有効射程範囲を",
-   "en": ""
+   "en": "Extends your reach"
   },
   {
    "id": "skill:8.desc2",
@@ -409,7 +409,7 @@
    "off": 1020,
    "max": 24,
    "jp": "１マス拡大します",
-   "en": ""
+   "en": "by one space."
   },
   {
    "id": "skill:8.desc4",
@@ -418,7 +418,7 @@
    "off": 1068,
    "max": 20,
    "jp": "必要スキルＬＶ２",
-   "en": ""
+   "en": "Requires Skill Level 2"
   },
   {
    "id": "skill:9.name",
@@ -427,7 +427,7 @@
    "off": 1096,
    "max": 20,
    "jp": "レンジアップⅡ",
-   "en": ""
+   "en": "Range Up II"
   },
   {
    "id": "skill:9.desc1",
@@ -436,7 +436,7 @@
    "off": 1116,
    "max": 24,
    "jp": "有効射程範囲を",
-   "en": ""
+   "en": "Extends your reach"
   },
   {
    "id": "skill:9.desc2",
@@ -445,7 +445,7 @@
    "off": 1140,
    "max": 24,
    "jp": "２マス拡大します",
-   "en": ""
+   "en": "by two spaces."
   },
   {
    "id": "skill:9.desc4",
@@ -454,7 +454,7 @@
    "off": 1188,
    "max": 20,
    "jp": "必要スキルＬＶ４",
-   "en": ""
+   "en": "Requires Skill Level 4"
   },
   {
    "id": "skill:10.name",
@@ -463,7 +463,7 @@
    "off": 1216,
    "max": 20,
    "jp": "カウンター",
-   "en": ""
+   "en": "Counter"
   },
   {
    "id": "skill:10.desc1",
@@ -472,7 +472,7 @@
    "off": 1236,
    "max": 24,
    "jp": "待機型に関係無く",
-   "en": ""
+   "en": "Lets you counter for"
   },
   {
    "id": "skill:10.desc2",
@@ -481,7 +481,7 @@
    "off": 1260,
    "max": 24,
    "jp": "数ＣＴ間　反撃を",
-   "en": ""
+   "en": "several CT, whatever"
   },
   {
    "id": "skill:10.desc3",
@@ -490,7 +490,7 @@
    "off": 1284,
    "max": 24,
    "jp": "行う事が出来ます",
-   "en": ""
+   "en": "your stance is."
   },
   {
    "id": "skill:10.desc4",
@@ -499,7 +499,7 @@
    "off": 1308,
    "max": 20,
    "jp": "必要スキルＬＶ２",
-   "en": ""
+   "en": "Requires Skill Level 2"
   },
   {
    "id": "skill:11.name",
@@ -508,7 +508,7 @@
    "off": 1336,
    "max": 20,
    "jp": "ガードサプレス",
-   "en": ""
+   "en": "Guard Suppress"
   },
   {
    "id": "skill:11.desc1",
@@ -517,7 +517,7 @@
    "off": 1356,
    "max": 24,
    "jp": "待機型『防御』を",
-   "en": ""
+   "en": "Cancels the Guard"
   },
   {
    "id": "skill:11.desc2",
@@ -526,7 +526,7 @@
    "off": 1380,
    "max": 24,
    "jp": "無効化し通常の",
-   "en": ""
+   "en": "stance and deals"
   },
   {
    "id": "skill:11.desc3",
@@ -535,7 +535,7 @@
    "off": 1404,
    "max": 24,
    "jp": "ダメージを与えます",
-   "en": ""
+   "en": "normal damage."
   },
   {
    "id": "skill:11.desc4",
@@ -544,7 +544,7 @@
    "off": 1428,
    "max": 20,
    "jp": "必要スキルＬＶ２",
-   "en": ""
+   "en": "Requires Skill Level 2"
   },
   {
    "id": "skill:12.name",
@@ -553,7 +553,7 @@
    "off": 1456,
    "max": 20,
    "jp": "インバース",
-   "en": ""
+   "en": "Inverse"
   },
   {
    "id": "skill:12.desc1",
@@ -562,7 +562,7 @@
    "off": 1476,
    "max": 24,
    "jp": "待機型『反撃』を",
-   "en": ""
+   "en": "Cancels the Counter"
   },
   {
    "id": "skill:12.desc2",
@@ -571,7 +571,7 @@
    "off": 1500,
    "max": 24,
    "jp": "無効化し通常の",
-   "en": ""
+   "en": "stance and deals"
   },
   {
    "id": "skill:12.desc3",
@@ -580,7 +580,7 @@
    "off": 1524,
    "max": 24,
    "jp": "ダメージを与えます",
-   "en": ""
+   "en": "normal damage."
   },
   {
    "id": "skill:12.desc4",
@@ -589,7 +589,7 @@
    "off": 1548,
    "max": 20,
    "jp": "必要スキルＬＶ３",
-   "en": ""
+   "en": "Requires Skill Level 3"
   },
   {
    "id": "skill:13.name",
@@ -598,7 +598,7 @@
    "off": 1576,
    "max": 20,
    "jp": "クイックヒット",
-   "en": ""
+   "en": "Quick Hit"
   },
   {
    "id": "skill:13.desc1",
@@ -607,7 +607,7 @@
    "off": 1596,
    "max": 24,
    "jp": "待機型『回避』を",
-   "en": ""
+   "en": "Cancels the Evade"
   },
   {
    "id": "skill:13.desc2",
@@ -616,7 +616,7 @@
    "off": 1620,
    "max": 24,
    "jp": "無効化し通常の",
-   "en": ""
+   "en": "stance and deals"
   },
   {
    "id": "skill:13.desc3",
@@ -625,7 +625,7 @@
    "off": 1644,
    "max": 24,
    "jp": "ダメージを与えます",
-   "en": ""
+   "en": "normal damage."
   },
   {
    "id": "skill:13.desc4",
@@ -634,7 +634,7 @@
    "off": 1668,
    "max": 20,
    "jp": "必要スキルＬＶ２",
-   "en": ""
+   "en": "Requires Skill Level 2"
   },
   {
    "id": "skill:14.name",
@@ -643,7 +643,7 @@
    "off": 1696,
    "max": 20,
    "jp": "ディスリガード",
-   "en": ""
+   "en": "Disregard"
   },
   {
    "id": "skill:14.desc1",
@@ -652,7 +652,7 @@
    "off": 1716,
    "max": 24,
    "jp": "全ての待機型を",
-   "en": ""
+   "en": "Cancels every"
   },
   {
    "id": "skill:14.desc2",
@@ -661,7 +661,7 @@
    "off": 1740,
    "max": 24,
    "jp": "無効化し通常の",
-   "en": ""
+   "en": "stance and deals"
   },
   {
    "id": "skill:14.desc3",
@@ -670,7 +670,7 @@
    "off": 1764,
    "max": 24,
    "jp": "ダメージを与えます",
-   "en": ""
+   "en": "normal damage."
   },
   {
    "id": "skill:14.desc4",
@@ -679,7 +679,7 @@
    "off": 1788,
    "max": 20,
    "jp": "必要スキルＬＶ４",
-   "en": ""
+   "en": "Requires Skill Level 4"
   },
   {
    "id": "skill:15.name",
@@ -688,7 +688,7 @@
    "off": 1816,
    "max": 20,
    "jp": "エクスチェンジ",
-   "en": ""
+   "en": "Exchange"
   },
   {
    "id": "skill:15.desc1",
@@ -697,7 +697,7 @@
    "off": 1836,
    "max": 24,
    "jp": "攻守互いに装備が",
-   "en": ""
+   "en": "Swaps weapons with the"
   },
   {
    "id": "skill:15.desc2",
@@ -706,7 +706,7 @@
    "off": 1860,
    "max": 24,
    "jp": "可能な武器と交換",
-   "en": ""
+   "en": "target, if both of you"
   },
   {
    "id": "skill:15.desc3",
@@ -715,7 +715,7 @@
    "off": 1884,
    "max": 24,
    "jp": "出来ます",
-   "en": ""
+   "en": "can equip them."
   },
   {
    "id": "skill:15.desc4",
@@ -724,7 +724,7 @@
    "off": 1908,
    "max": 20,
    "jp": "必要スキルＬＶ１",
-   "en": ""
+   "en": "Requires Skill Level 1"
   },
   {
    "id": "skill:16.name",
@@ -733,7 +733,7 @@
    "off": 1936,
    "max": 20,
    "jp": "リプレイス",
-   "en": ""
+   "en": "Replace"
   },
   {
    "id": "skill:16.desc1",
@@ -742,7 +742,7 @@
    "off": 1956,
    "max": 24,
    "jp": "攻撃した相手と",
-   "en": ""
+   "en": "Trades places with"
   },
   {
    "id": "skill:16.desc2",
@@ -751,7 +751,7 @@
    "off": 1980,
    "max": 24,
    "jp": "場所を入れ替えます",
-   "en": ""
+   "en": "the enemy you attack."
   },
   {
    "id": "skill:16.desc4",
@@ -760,7 +760,7 @@
    "off": 2028,
    "max": 20,
    "jp": "必要スキルＬＶ２",
-   "en": ""
+   "en": "Requires Skill Level 2"
   },
   {
    "id": "skill:17.name",
@@ -769,7 +769,7 @@
    "off": 2056,
    "max": 20,
    "jp": "スキャニング",
-   "en": ""
+   "en": "Scanning"
   },
   {
    "id": "skill:17.desc1",
@@ -778,7 +778,7 @@
    "off": 2076,
    "max": 24,
    "jp": "攻撃した相手を再度",
-   "en": ""
+   "en": "Shows the damage you"
   },
   {
    "id": "skill:17.desc2",
@@ -787,7 +787,7 @@
    "off": 2100,
    "max": 24,
    "jp": "攻撃する際ダメージ",
-   "en": ""
+   "en": "will deal when you attack"
   },
   {
    "id": "skill:17.desc3",
@@ -796,7 +796,7 @@
    "off": 2124,
    "max": 24,
    "jp": "の値が判ります",
-   "en": ""
+   "en": "the same enemy again."
   },
   {
    "id": "skill:17.desc4",
@@ -805,7 +805,7 @@
    "off": 2148,
    "max": 20,
    "jp": "必要スキルＬＶ１",
-   "en": ""
+   "en": "Requires Skill Level 1"
   },
   {
    "id": "skill:18.name",
@@ -814,7 +814,7 @@
    "off": 2176,
    "max": 20,
    "jp": "ポイズン",
-   "en": ""
+   "en": "Poison"
   },
   {
    "id": "skill:18.desc1",
@@ -823,7 +823,7 @@
    "off": 2196,
    "max": 24,
    "jp": "対象者に毒による",
-   "en": ""
+   "en": "Poisons the target,"
   },
   {
    "id": "skill:18.desc2",
@@ -832,7 +832,7 @@
    "off": 2220,
    "max": 24,
    "jp": "ダメージを数ＣＴ間",
-   "en": ""
+   "en": "dealing damage"
   },
   {
    "id": "skill:18.desc3",
@@ -841,7 +841,7 @@
    "off": 2244,
    "max": 24,
    "jp": "与えます",
-   "en": ""
+   "en": "for several CT."
   },
   {
    "id": "skill:18.desc4",
@@ -850,7 +850,7 @@
    "off": 2268,
    "max": 20,
    "jp": "必要スキルＬＶ３",
-   "en": ""
+   "en": "Requires Skill Level 3"
   },
   {
    "id": "skill:19.name",
@@ -859,7 +859,7 @@
    "off": 2296,
    "max": 20,
    "jp": "パラライズ",
-   "en": ""
+   "en": "Paralyze"
   },
   {
    "id": "skill:19.desc1",
@@ -868,7 +868,7 @@
    "off": 2316,
    "max": 24,
    "jp": "対象者を麻痺させ",
-   "en": ""
+   "en": "Paralyzes the target"
   },
   {
    "id": "skill:19.desc2",
@@ -877,7 +877,7 @@
    "off": 2340,
    "max": 24,
    "jp": "行動を妨げます",
-   "en": ""
+   "en": "and hinders its actions."
   },
   {
    "id": "skill:19.desc4",
@@ -886,7 +886,7 @@
    "off": 2388,
    "max": 20,
    "jp": "必要スキルＬＶ３",
-   "en": ""
+   "en": "Requires Skill Level 3"
   },
   {
    "id": "skill:20.name",
@@ -895,7 +895,7 @@
    "off": 2416,
    "max": 20,
    "jp": "ストーン",
-   "en": ""
+   "en": "Stone"
   },
   {
    "id": "skill:20.desc1",
@@ -904,7 +904,7 @@
    "off": 2436,
    "max": 24,
    "jp": "対象者を石化し",
-   "en": ""
+   "en": "Petrifies the target,"
   },
   {
    "id": "skill:20.desc2",
@@ -913,7 +913,7 @@
    "off": 2460,
    "max": 24,
    "jp": "行動不能にします",
-   "en": ""
+   "en": "so that it cannot act."
   },
   {
    "id": "skill:20.desc4",
@@ -922,7 +922,7 @@
    "off": 2508,
    "max": 20,
    "jp": "必要スキルＬＶ４",
-   "en": ""
+   "en": "Requires Skill Level 4"
   },
   {
    "id": "skill:21.name",
@@ -931,7 +931,7 @@
    "off": 2536,
    "max": 20,
    "jp": "フォービット",
-   "en": ""
+   "en": "Forbid"
   },
   {
    "id": "skill:21.desc1",
@@ -940,7 +940,7 @@
    "off": 2556,
    "max": 24,
    "jp": "対象者の特殊を",
-   "en": ""
+   "en": "Seals the target's"
   },
   {
    "id": "skill:21.desc2",
@@ -949,7 +949,7 @@
    "off": 2580,
    "max": 24,
    "jp": "封じ『魔法・潜在』の",
-   "en": ""
+   "en": "specials: no magic"
   },
   {
    "id": "skill:21.desc3",
@@ -958,7 +958,7 @@
    "off": 2604,
    "max": 24,
    "jp": "使用を不能にします",
-   "en": ""
+   "en": "and no Latent Power."
   },
   {
    "id": "skill:21.desc4",
@@ -967,7 +967,7 @@
    "off": 2628,
    "max": 20,
    "jp": "必要スキルＬＶ４",
-   "en": ""
+   "en": "Requires Skill Level 4"
   },
   {
    "id": "skill:22.name",
@@ -976,7 +976,7 @@
    "off": 2656,
    "max": 20,
    "jp": "ヒーリング",
-   "en": ""
+   "en": "Healing"
   },
   {
    "id": "skill:22.desc1",
@@ -985,7 +985,7 @@
    "off": 2676,
    "max": 24,
    "jp": "回復効果を発動し",
-   "en": ""
+   "en": "Starts a healing effect"
   },
   {
    "id": "skill:22.desc2",
@@ -994,7 +994,7 @@
    "off": 2700,
    "max": 24,
    "jp": "数ＣＴ間ＨＰを",
-   "en": ""
+   "en": "that restores HP"
   },
   {
    "id": "skill:22.desc3",
@@ -1003,7 +1003,7 @@
    "off": 2724,
    "max": 24,
    "jp": "回復します",
-   "en": ""
+   "en": "for several CT."
   },
   {
    "id": "skill:22.desc4",
@@ -1012,7 +1012,7 @@
    "off": 2748,
    "max": 20,
    "jp": "必要スキルＬＶ１",
-   "en": ""
+   "en": "Requires Skill Level 1"
   },
   {
    "id": "skill:23.name",
@@ -1021,7 +1021,7 @@
    "off": 2776,
    "max": 20,
    "jp": "ウィズスタンド",
-   "en": ""
+   "en": "Withstand"
   },
   {
    "id": "skill:23.desc1",
@@ -1030,7 +1030,7 @@
    "off": 2796,
    "max": 24,
    "jp": "物理バリアを発生し",
-   "en": ""
+   "en": "Raises a barrier that"
   },
   {
    "id": "skill:23.desc2",
@@ -1039,7 +1039,7 @@
    "off": 2820,
    "max": 24,
    "jp": "数ＣＴ間通常攻撃を",
-   "en": ""
+   "en": "halves normal attacks"
   },
   {
    "id": "skill:23.desc3",
@@ -1048,7 +1048,7 @@
    "off": 2844,
    "max": 24,
    "jp": "１／２防ぎます",
-   "en": ""
+   "en": "for several CT."
   },
   {
    "id": "skill:23.desc4",
@@ -1057,7 +1057,7 @@
    "off": 2868,
    "max": 20,
    "jp": "必要スキルＬＶ４",
-   "en": ""
+   "en": "Requires Skill Level 4"
   },
   {
    "id": "skill:24.name",
@@ -1066,7 +1066,7 @@
    "off": 2896,
    "max": 20,
    "jp": "マジックバリア",
-   "en": ""
+   "en": "Magic Barrier"
   },
   {
    "id": "skill:24.desc1",
@@ -1075,7 +1075,7 @@
    "off": 2916,
    "max": 24,
    "jp": "魔法バリアを発生し",
-   "en": ""
+   "en": "Raises a barrier that"
   },
   {
    "id": "skill:24.desc2",
@@ -1084,7 +1084,7 @@
    "off": 2940,
    "max": 24,
    "jp": "数ＣＴ間魔法攻撃を",
-   "en": ""
+   "en": "halves magic attacks"
   },
   {
    "id": "skill:24.desc3",
@@ -1093,7 +1093,7 @@
    "off": 2964,
    "max": 24,
    "jp": "１／２防ぎます",
-   "en": ""
+   "en": "for several CT."
   },
   {
    "id": "skill:24.desc4",
@@ -1102,7 +1102,7 @@
    "off": 2988,
    "max": 20,
    "jp": "必要スキルＬＶ２",
-   "en": ""
+   "en": "Requires Skill Level 2"
   },
   {
    "id": "skill:25.name",
@@ -1111,7 +1111,7 @@
    "off": 3016,
    "max": 20,
    "jp": "プリベンド",
-   "en": ""
+   "en": "Prevend"
   },
   {
    "id": "skill:25.desc1",
@@ -1120,7 +1120,7 @@
    "off": 3036,
    "max": 24,
    "jp": "数ＣＴ間　ゾックを",
-   "en": ""
+   "en": "Widens your ZOC for"
   },
   {
    "id": "skill:25.desc2",
@@ -1129,7 +1129,7 @@
    "off": 3060,
    "max": 24,
    "jp": "拡大し相手の進入を",
-   "en": ""
+   "en": "several CT to stop"
   },
   {
    "id": "skill:25.desc3",
@@ -1138,7 +1138,7 @@
    "off": 3084,
    "max": 24,
    "jp": "阻む事が出来ます",
-   "en": ""
+   "en": "enemies from entering."
   },
   {
    "id": "skill:25.desc4",
@@ -1147,7 +1147,7 @@
    "off": 3108,
    "max": 20,
    "jp": "必要スキルＬＶ２",
-   "en": ""
+   "en": "Requires Skill Level 2"
   },
   {
    "id": "skill:26.name",
@@ -1156,7 +1156,7 @@
    "off": 3136,
    "max": 20,
    "jp": "予備",
-   "en": ""
+   "en": "Spare"
   },
   {
    "id": "skill:27.name",
@@ -1165,7 +1165,7 @@
    "off": 3256,
    "max": 20,
    "jp": "予備",
-   "en": ""
+   "en": "Spare"
   },
   {
    "id": "skill:28.name",
@@ -1174,7 +1174,7 @@
    "off": 3376,
    "max": 20,
    "jp": "予備",
-   "en": ""
+   "en": "Spare"
   },
   {
    "id": "skill:29.name",
@@ -1183,7 +1183,7 @@
    "off": 3496,
    "max": 20,
    "jp": "予備",
-   "en": ""
+   "en": "Spare"
   },
   {
    "id": "skill:30.name",
@@ -1192,7 +1192,7 @@
    "off": 3616,
    "max": 20,
    "jp": "予備",
-   "en": ""
+   "en": "Spare"
   },
   {
    "id": "skill:31.name",
@@ -1201,7 +1201,7 @@
    "off": 3736,
    "max": 20,
    "jp": "予備",
-   "en": ""
+   "en": "Spare"
   },
   {
    "id": "skill:32.name",
@@ -1210,7 +1210,7 @@
    "off": 3856,
    "max": 20,
    "jp": "インペリアルラス",
-   "en": ""
+   "en": "Imperial Wrath"
   },
   {
    "id": "skill:32.desc1",
@@ -1219,7 +1219,7 @@
    "off": 3876,
    "max": 24,
    "jp": "神秘的な力により",
-   "en": ""
+   "en": "Deals damage over a"
   },
   {
    "id": "skill:32.desc2",
@@ -1228,7 +1228,7 @@
    "off": 3900,
    "max": 24,
    "jp": "広範囲にダメージ",
-   "en": ""
+   "en": "wide area with a"
   },
   {
    "id": "skill:32.desc3",
@@ -1237,7 +1237,7 @@
    "off": 3924,
    "max": 24,
    "jp": "を与えます",
-   "en": ""
+   "en": "mystic power."
   },
   {
    "id": "skill:33.name",
@@ -1246,7 +1246,7 @@
    "off": 3976,
    "max": 20,
    "jp": "ストーンペトラ",
-   "en": ""
+   "en": "Stone Petra"
   },
   {
    "id": "skill:33.desc1",
@@ -1255,7 +1255,7 @@
    "off": 3996,
    "max": 24,
    "jp": "対象者を石化し",
-   "en": ""
+   "en": "Petrifies the target,"
   },
   {
    "id": "skill:33.desc2",
@@ -1264,7 +1264,7 @@
    "off": 4020,
    "max": 24,
    "jp": "行動不能にします",
-   "en": ""
+   "en": "so that it cannot act."
   },
   {
    "id": "skill:34.name",
@@ -1273,7 +1273,7 @@
    "off": 4096,
    "max": 20,
    "jp": "ブラッディカース",
-   "en": ""
+   "en": "Bloody Curse"
   },
   {
    "id": "skill:34.desc1",
@@ -1282,7 +1282,7 @@
    "off": 4116,
    "max": 24,
    "jp": "対象者の特殊を",
-   "en": ""
+   "en": "Seals the target's"
   },
   {
    "id": "skill:34.desc2",
@@ -1291,7 +1291,7 @@
    "off": 4140,
    "max": 24,
    "jp": "封じ『魔法・潜在』の",
-   "en": ""
+   "en": "specials: no magic"
   },
   {
    "id": "skill:34.desc3",
@@ -1300,7 +1300,7 @@
    "off": 4164,
    "max": 24,
    "jp": "使用を不能にします",
-   "en": ""
+   "en": "and no Latent Power."
   },
   {
    "id": "skill:35.name",
@@ -1309,7 +1309,7 @@
    "off": 4216,
    "max": 20,
    "jp": "パラライスカル",
-   "en": ""
+   "en": "Paralyskull"
   },
   {
    "id": "skill:35.desc1",
@@ -1318,7 +1318,7 @@
    "off": 4236,
    "max": 24,
    "jp": "対象者を麻痺させ",
-   "en": ""
+   "en": "Paralyzes the target"
   },
   {
    "id": "skill:35.desc2",
@@ -1327,7 +1327,7 @@
    "off": 4260,
    "max": 24,
    "jp": "行動を妨げます",
-   "en": ""
+   "en": "and hinders its actions."
   },
   {
    "id": "skill:36.name",
@@ -1336,7 +1336,7 @@
    "off": 4336,
    "max": 20,
    "jp": "ポイゾクラウド",
-   "en": ""
+   "en": "Poiso Cloud"
   },
   {
    "id": "skill:36.desc1",
@@ -1345,7 +1345,7 @@
    "off": 4356,
    "max": 24,
    "jp": "対象者に毒による",
-   "en": ""
+   "en": "Poisons the target,"
   },
   {
    "id": "skill:36.desc2",
@@ -1354,7 +1354,7 @@
    "off": 4380,
    "max": 24,
    "jp": "ダメージを数ＣＴ間",
-   "en": ""
+   "en": "dealing damage"
   },
   {
    "id": "skill:36.desc3",
@@ -1363,7 +1363,7 @@
    "off": 4404,
    "max": 24,
    "jp": "与えます",
-   "en": ""
+   "en": "for several CT."
   },
   {
    "id": "skill:37.name",
@@ -1372,7 +1372,7 @@
    "off": 4456,
    "max": 20,
    "jp": "ファントムバブル",
-   "en": ""
+   "en": "Phantom Bubble"
   },
   {
    "id": "skill:37.desc1",
@@ -1381,7 +1381,7 @@
    "off": 4476,
    "max": 24,
    "jp": "対象範囲内に対し",
-   "en": ""
+   "en": "Spreads sleep over"
   },
   {
    "id": "skill:37.desc2",
@@ -1390,7 +1390,7 @@
    "off": 4500,
    "max": 24,
    "jp": "睡眠効果を及ぼし",
-   "en": ""
+   "en": "the target area"
   },
   {
    "id": "skill:37.desc3",
@@ -1399,7 +1399,7 @@
    "off": 4524,
    "max": 24,
    "jp": "ユニットに眠りを",
-   "en": ""
+   "en": "and puts the units"
   },
   {
    "id": "skill:37.desc4",
@@ -1408,7 +1408,7 @@
    "off": 4548,
    "max": 20,
    "jp": "与えます",
-   "en": ""
+   "en": "there to sleep."
   },
   {
    "id": "skill:38.name",
@@ -1417,7 +1417,7 @@
    "off": 4576,
    "max": 20,
    "jp": "レジィゴースト",
-   "en": ""
+   "en": "Lazy Ghost"
   },
   {
    "id": "skill:38.desc1",
@@ -1426,7 +1426,7 @@
    "off": 4596,
    "max": 24,
    "jp": "対象者の能力値を",
-   "en": ""
+   "en": "Lowers the target's"
   },
   {
    "id": "skill:38.desc2",
@@ -1435,7 +1435,7 @@
    "off": 4620,
    "max": 24,
    "jp": "低下させます",
-   "en": ""
+   "en": "abilities."
   },
   {
    "id": "skill:39.name",
@@ -1444,7 +1444,7 @@
    "off": 4696,
    "max": 20,
    "jp": "フェザーサークル",
-   "en": ""
+   "en": "Feather Circle"
   },
   {
    "id": "skill:39.desc1",
@@ -1453,7 +1453,7 @@
    "off": 4716,
    "max": 24,
    "jp": "対象者のＷＴを軽減",
-   "en": ""
+   "en": "Reduces the target's"
   },
   {
    "id": "skill:39.desc2",
@@ -1462,7 +1462,7 @@
    "off": 4740,
    "max": 24,
    "jp": "し数ＣＴ間の行動を",
-   "en": ""
+   "en": "WT, so that it acts"
   },
   {
    "id": "skill:39.desc3",
@@ -1471,7 +1471,7 @@
    "off": 4764,
    "max": 24,
    "jp": "素早くします",
-   "en": ""
+   "en": "faster for several CT."
   },
   {
    "id": "skill:40.name",
@@ -1480,7 +1480,7 @@
    "off": 4816,
    "max": 20,
    "jp": "ヘビーサークル",
-   "en": ""
+   "en": "Heavy Circle"
   },
   {
    "id": "skill:40.desc1",
@@ -1489,7 +1489,7 @@
    "off": 4836,
    "max": 24,
    "jp": "対象者のＷＴを増加",
-   "en": ""
+   "en": "Increases the target's"
   },
   {
    "id": "skill:40.desc2",
@@ -1498,7 +1498,7 @@
    "off": 4860,
    "max": 24,
    "jp": "し数ＣＴ間の行動を",
-   "en": ""
+   "en": "WT, so that it acts"
   },
   {
    "id": "skill:40.desc3",
@@ -1507,7 +1507,7 @@
    "off": 4884,
    "max": 24,
    "jp": "鈍くします",
-   "en": ""
+   "en": "slower for several CT."
   },
   {
    "id": "skill:41.name",
@@ -1516,7 +1516,7 @@
    "off": 4936,
    "max": 20,
    "jp": "ルリックヒール",
-   "en": ""
+   "en": "Ruric Heal"
   },
   {
    "id": "skill:41.desc1",
@@ -1525,7 +1525,7 @@
    "off": 4956,
    "max": 24,
    "jp": "対象範囲内に対し",
-   "en": ""
+   "en": "Spreads healing over"
   },
   {
    "id": "skill:41.desc2",
@@ -1534,7 +1534,7 @@
    "off": 4980,
    "max": 24,
    "jp": "回復効果をもたらし",
-   "en": ""
+   "en": "the target area and"
   },
   {
    "id": "skill:41.desc3",
@@ -1543,7 +1543,7 @@
    "off": 5004,
    "max": 24,
    "jp": "ユニットのＨＰを",
-   "en": ""
+   "en": "restores the HP of"
   },
   {
    "id": "skill:41.desc4",
@@ -1552,7 +1552,7 @@
    "off": 5028,
    "max": 20,
    "jp": "回復します",
-   "en": ""
+   "en": "the units there."
   },
   {
    "id": "skill:42.name",
@@ -1561,7 +1561,7 @@
    "off": 5056,
    "max": 20,
    "jp": "レイキュアー",
-   "en": ""
+   "en": "Ray Cure"
   },
   {
    "id": "skill:42.desc1",
@@ -1570,7 +1570,7 @@
    "off": 5076,
    "max": 24,
    "jp": "対象者の状態異常を",
-   "en": ""
+   "en": "Cures the target's"
   },
   {
    "id": "skill:42.desc2",
@@ -1579,7 +1579,7 @@
    "off": 5100,
    "max": 24,
    "jp": "回復します",
-   "en": ""
+   "en": "ailments."
   },
   {
    "id": "skill:43.name",
@@ -1588,7 +1588,7 @@
    "off": 5176,
    "max": 20,
    "jp": "ネクロコマンド",
-   "en": ""
+   "en": "Necro Command"
   },
   {
    "id": "skill:43.desc1",
@@ -1597,7 +1597,7 @@
    "off": 5196,
    "max": 24,
    "jp": "死神を召喚し",
-   "en": ""
+   "en": "Summons a reaper and"
   },
   {
    "id": "skill:43.desc2",
@@ -1606,7 +1606,7 @@
    "off": 5220,
    "max": 24,
    "jp": "瀕死状態ユニットを",
-   "en": ""
+   "en": "deals damage over a"
   },
   {
    "id": "skill:43.desc3",
@@ -1615,7 +1615,7 @@
    "off": 5244,
    "max": 24,
    "jp": "中心に広範囲に",
-   "en": ""
+   "en": "wide area centered"
   },
   {
    "id": "skill:43.desc4",
@@ -1624,7 +1624,7 @@
    "off": 5268,
    "max": 20,
    "jp": "ダメージを与えます",
-   "en": ""
+   "en": "on a downed unit."
   },
   {
    "id": "skill:44.name",
@@ -1633,7 +1633,7 @@
    "off": 5296,
    "max": 20,
    "jp": "ノースレイス",
-   "en": ""
+   "en": "North Wraith"
   },
   {
    "id": "skill:44.desc1",
@@ -1642,7 +1642,7 @@
    "off": 5316,
    "max": 24,
    "jp": "対象者１体を",
-   "en": ""
+   "en": "Attacks one target"
   },
   {
    "id": "skill:44.desc2",
@@ -1651,7 +1651,7 @@
    "off": 5340,
    "max": 24,
    "jp": "氷塊攻撃します",
-   "en": ""
+   "en": "with a block of ice."
   },
   {
    "id": "skill:45.name",
@@ -1660,7 +1660,7 @@
    "off": 5416,
    "max": 20,
    "jp": "サナトス",
-   "en": ""
+   "en": "Thanatos"
   },
   {
    "id": "skill:45.desc1",
@@ -1669,7 +1669,7 @@
    "off": 5436,
    "max": 24,
    "jp": "対象範囲複数を",
-   "en": ""
+   "en": "Strikes several targets"
   },
   {
    "id": "skill:45.desc2",
@@ -1678,7 +1678,7 @@
    "off": 5460,
    "max": 24,
    "jp": "落雷攻撃します",
-   "en": ""
+   "en": "with lightning."
   },
   {
    "id": "skill:46.name",
@@ -1687,7 +1687,7 @@
    "off": 5536,
    "max": 20,
    "jp": "ネメシスブロウ",
-   "en": ""
+   "en": "Nemesis Blow"
   },
   {
    "id": "skill:46.desc1",
@@ -1696,7 +1696,7 @@
    "off": 5556,
    "max": 24,
    "jp": "対象範囲広範囲を",
-   "en": ""
+   "en": "Attacks a wide area"
   },
   {
    "id": "skill:46.desc2",
@@ -1705,7 +1705,7 @@
    "off": 5580,
    "max": 24,
    "jp": "魔導攻撃します",
-   "en": ""
+   "en": "with sorcery."
   },
   {
    "id": "skill:47.name",
@@ -1714,7 +1714,7 @@
    "off": 5656,
    "max": 20,
    "jp": "スティングブロウ",
-   "en": ""
+   "en": "Sting Blow"
   },
   {
    "id": "skill:47.desc1",
@@ -1723,7 +1723,7 @@
    "off": 5676,
    "max": 24,
    "jp": "対象者１体を",
-   "en": ""
+   "en": "Attacks one target"
   },
   {
    "id": "skill:47.desc2",
@@ -1732,7 +1732,7 @@
    "off": 5700,
    "max": 24,
    "jp": "結晶攻撃します",
-   "en": ""
+   "en": "with crystals."
   },
   {
    "id": "skill:48.name",
@@ -1741,7 +1741,7 @@
    "off": 5776,
    "max": 20,
    "jp": "アシッドゲイル",
-   "en": ""
+   "en": "Acid Gale"
   },
   {
    "id": "skill:48.desc1",
@@ -1750,7 +1750,7 @@
    "off": 5796,
    "max": 24,
    "jp": "対象範囲複数を",
-   "en": ""
+   "en": "Attacks several targets"
   },
   {
    "id": "skill:48.desc2",
@@ -1759,7 +1759,7 @@
    "off": 5820,
    "max": 24,
    "jp": "砂塵攻撃します",
-   "en": ""
+   "en": "with a sandstorm."
   },
   {
    "id": "skill:49.name",
@@ -1768,7 +1768,7 @@
    "off": 5896,
    "max": 20,
    "jp": "ヘルゲイザー",
-   "en": ""
+   "en": "Hell Geyser"
   },
   {
    "id": "skill:49.desc1",
@@ -1777,7 +1777,7 @@
    "off": 5916,
    "max": 24,
    "jp": "対象範囲広範囲を",
-   "en": ""
+   "en": "Attacks a wide area"
   },
   {
    "id": "skill:49.desc2",
@@ -1786,7 +1786,7 @@
    "off": 5940,
    "max": 24,
    "jp": "火球攻撃します",
-   "en": ""
+   "en": "with fireballs."
   },
   {
    "id": "skill:50.name",
@@ -1795,7 +1795,7 @@
    "off": 6016,
    "max": 20,
    "jp": "レジースプラッシュ",
-   "en": ""
+   "en": "Lazy Splash"
   },
   {
    "id": "skill:50.desc1",
@@ -1804,7 +1804,7 @@
    "off": 6036,
    "max": 24,
    "jp": "対象範囲複数を",
-   "en": ""
+   "en": "Attacks several targets"
   },
   {
    "id": "skill:50.desc2",
@@ -1813,7 +1813,7 @@
    "off": 6060,
    "max": 24,
    "jp": "水柱攻撃します",
-   "en": ""
+   "en": "with pillars of water."
   },
   {
    "id": "skill:51.name",
@@ -1822,7 +1822,7 @@
    "off": 6136,
    "max": 20,
    "jp": "イーブルリッパー",
-   "en": ""
+   "en": "Evil Ripper"
   },
   {
    "id": "skill:51.desc1",
@@ -1831,7 +1831,7 @@
    "off": 6156,
    "max": 24,
    "jp": "対象範囲複数を",
-   "en": ""
+   "en": "Attacks several targets"
   },
   {
    "id": "skill:51.desc2",
@@ -1840,7 +1840,7 @@
    "off": 6180,
    "max": 24,
    "jp": "竜巻攻撃します",
-   "en": ""
+   "en": "with tornadoes."
   },
   {
    "id": "skill:52.name",
@@ -1849,7 +1849,7 @@
    "off": 6256,
    "max": 20,
    "jp": "スレッジバースト",
-   "en": ""
+   "en": "Sledge Burst"
   },
   {
    "id": "skill:52.desc1",
@@ -1858,7 +1858,7 @@
    "off": 6276,
    "max": 24,
    "jp": "対象範囲広範囲を",
-   "en": ""
+   "en": "Attacks a wide area"
   },
   {
    "id": "skill:52.desc2",
@@ -1867,7 +1867,7 @@
    "off": 6300,
    "max": 24,
    "jp": "爆裂攻撃します",
-   "en": ""
+   "en": "with explosions."
   },
   {
    "id": "skill:53.name",
@@ -1876,7 +1876,7 @@
    "off": 6376,
    "max": 20,
    "jp": "ヒール",
-   "en": ""
+   "en": "Heal"
   },
   {
    "id": "skill:53.desc1",
@@ -1885,7 +1885,7 @@
    "off": 6396,
    "max": 24,
    "jp": "対象者１体に対し",
-   "en": ""
+   "en": "Brings healing to"
   },
   {
    "id": "skill:53.desc2",
@@ -1894,7 +1894,7 @@
    "off": 6420,
    "max": 24,
    "jp": "回復効果をもたらし",
-   "en": ""
+   "en": "one target and"
   },
   {
    "id": "skill:53.desc3",
@@ -1903,7 +1903,7 @@
    "off": 6444,
    "max": 24,
    "jp": "ユニットのＨＰを",
-   "en": ""
+   "en": "restores the"
   },
   {
    "id": "skill:53.desc4",
@@ -1912,7 +1912,7 @@
    "off": 6468,
    "max": 20,
    "jp": "回復します",
-   "en": ""
+   "en": "unit's HP."
   }
  ]
 }

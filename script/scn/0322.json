@@ -10,49 +10,49 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ユーニ",
-   "en": ""
+   "en": "Uni"
   },
   {
    "id": "s0322:001c8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ユーニ分身Ａ",
-   "en": ""
+   "en": "Uni Clone A"
   },
   {
    "id": "s0322:002a4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ユーニ分身Ｂ",
-   "en": ""
+   "en": "Uni Clone B"
   },
   {
    "id": "s0322:00380",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ユーニ分身Ｃ",
-   "en": ""
+   "en": "Uni Clone C"
   },
   {
    "id": "s0322:0045c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ユーニ分身Ｄ",
-   "en": ""
+   "en": "Uni Clone D"
   },
   {
    "id": "s0322:00538",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ユーニ分身Ｅ",
-   "en": ""
+   "en": "Uni Clone E"
   },
   {
    "id": "s0322:00614",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ユーニ分身Ｆ",
-   "en": ""
+   "en": "Uni Clone F"
   },
   {
    "id": "s0322:00f46",
@@ -2334,98 +2334,98 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0322:098a8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0322:0991c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0322:09978",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0322:09b28",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0322:09b9c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0322:09dc0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0322:09e38",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0322:09fdc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0322:0a050",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0322:0a1fc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0322:0a270",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0322:0a434",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   },
   {
    "id": "s0322:0a530",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   }
  ]
 }

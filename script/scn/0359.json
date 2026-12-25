@@ -10,637 +10,637 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "キシェル",
-   "en": ""
+   "en": "Kishel"
   },
   {
    "id": "s0359:003c2",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エッジ",
-   "en": ""
+   "en": "Edge"
   },
   {
    "id": "s0359:0053c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神聖軽歩兵",
-   "en": ""
+   "en": "Holy Skirmisher"
   },
   {
    "id": "s0359:00658",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭歩兵Ａ",
-   "en": ""
+   "en": "Elite Infantry A"
   },
   {
    "id": "s0359:00760",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭歩兵Ｂ",
-   "en": ""
+   "en": "Elite Infantry B"
   },
   {
    "id": "s0359:00868",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ａ",
-   "en": ""
+   "en": "Infantry A"
   },
   {
    "id": "s0359:0096c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ｂ",
-   "en": ""
+   "en": "Infantry B"
   },
   {
    "id": "s0359:00a70",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ｃ",
-   "en": ""
+   "en": "Infantry C"
   },
   {
    "id": "s0359:00b74",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ｄ",
-   "en": ""
+   "en": "Infantry D"
   },
   {
    "id": "s0359:00c78",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵",
-   "en": ""
+   "en": "Ranger"
   },
   {
    "id": "s0359:00dac",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神聖軽歩兵",
-   "en": ""
+   "en": "Holy Skirmisher"
   },
   {
    "id": "s0359:00ec8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "軽装歩兵Ａ",
-   "en": ""
+   "en": "Light Infantry A"
   },
   {
    "id": "s0359:00fe4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "軽装歩兵Ｂ",
-   "en": ""
+   "en": "Light Infantry B"
   },
   {
    "id": "s0359:01100",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剣士Ａ",
-   "en": ""
+   "en": "Swordsman A"
   },
   {
    "id": "s0359:01204",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剣士Ｂ",
-   "en": ""
+   "en": "Swordsman B"
   },
   {
    "id": "s0359:01308",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ａ",
-   "en": ""
+   "en": "Infantry A"
   },
   {
    "id": "s0359:0140c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ｂ",
-   "en": ""
+   "en": "Infantry B"
   },
   {
    "id": "s0359:01510",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ｃ",
-   "en": ""
+   "en": "Infantry C"
   },
   {
    "id": "s0359:0164a",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "セラス",
-   "en": ""
+   "en": "Seras"
   },
   {
    "id": "s0359:017d8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神聖軽歩兵",
-   "en": ""
+   "en": "Holy Skirmisher"
   },
   {
    "id": "s0359:018f4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ａ",
-   "en": ""
+   "en": "Elite Fencer A"
   },
   {
    "id": "s0359:019fc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ｂ",
-   "en": ""
+   "en": "Elite Fencer B"
   },
   {
    "id": "s0359:01b04",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ａ",
-   "en": ""
+   "en": "Infantry A"
   },
   {
    "id": "s0359:01c08",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ｂ",
-   "en": ""
+   "en": "Infantry B"
   },
   {
    "id": "s0359:01d0c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ａ",
-   "en": ""
+   "en": "Ranger A"
   },
   {
    "id": "s0359:01e24",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ｂ",
-   "en": ""
+   "en": "Ranger B"
   },
   {
    "id": "s0359:01f3c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ｃ",
-   "en": ""
+   "en": "Ranger C"
   },
   {
    "id": "s0359:0208c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神聖軽歩兵",
-   "en": ""
+   "en": "Holy Skirmisher"
   },
   {
    "id": "s0359:021a8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ａ",
-   "en": ""
+   "en": "Elite Fencer A"
   },
   {
    "id": "s0359:022b0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ｂ",
-   "en": ""
+   "en": "Elite Fencer B"
   },
   {
    "id": "s0359:023b8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剣士Ａ",
-   "en": ""
+   "en": "Swordsman A"
   },
   {
    "id": "s0359:024bc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剣士Ｂ",
-   "en": ""
+   "en": "Swordsman B"
   },
   {
    "id": "s0359:025c0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ａ",
-   "en": ""
+   "en": "Ranger A"
   },
   {
    "id": "s0359:026d8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ｂ",
-   "en": ""
+   "en": "Ranger B"
   },
   {
    "id": "s0359:027f0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ｃ",
-   "en": ""
+   "en": "Ranger C"
   },
   {
    "id": "s0359:0293e",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "トリッシュ",
-   "en": ""
+   "en": "Trish"
   },
   {
    "id": "s0359:02b04",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神聖軽歩兵",
-   "en": ""
+   "en": "Holy Skirmisher"
   },
   {
    "id": "s0359:02c20",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭突撃兵Ａ",
-   "en": ""
+   "en": "Elite Trooper A"
   },
   {
    "id": "s0359:02d28",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭突撃兵Ｂ",
-   "en": ""
+   "en": "Elite Trooper B"
   },
   {
    "id": "s0359:02e30",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剣士Ａ",
-   "en": ""
+   "en": "Swordsman A"
   },
   {
    "id": "s0359:02f34",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剣士Ｂ",
-   "en": ""
+   "en": "Swordsman B"
   },
   {
    "id": "s0359:03038",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ａ",
-   "en": ""
+   "en": "Ranger A"
   },
   {
    "id": "s0359:03150",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ｂ",
-   "en": ""
+   "en": "Ranger B"
   },
   {
    "id": "s0359:03268",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ｃ",
-   "en": ""
+   "en": "Ranger C"
   },
   {
    "id": "s0359:033ae",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ガットスン",
-   "en": ""
+   "en": "Gattson"
   },
   {
    "id": "s0359:03560",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神聖軽歩兵",
-   "en": ""
+   "en": "Holy Skirmisher"
   },
   {
    "id": "s0359:0367c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭歩兵Ａ",
-   "en": ""
+   "en": "Elite Infantry A"
   },
   {
    "id": "s0359:03784",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭歩兵Ｂ",
-   "en": ""
+   "en": "Elite Infantry B"
   },
   {
    "id": "s0359:0388c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剣士Ａ",
-   "en": ""
+   "en": "Swordsman A"
   },
   {
    "id": "s0359:03990",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剣士Ｂ",
-   "en": ""
+   "en": "Swordsman B"
   },
   {
    "id": "s0359:03a94",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ａ",
-   "en": ""
+   "en": "Infantry A"
   },
   {
    "id": "s0359:03b98",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ｂ",
-   "en": ""
+   "en": "Infantry B"
   },
   {
    "id": "s0359:03c9c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "歩兵Ｃ",
-   "en": ""
+   "en": "Infantry C"
   },
   {
    "id": "s0359:03df8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神聖軽歩兵",
-   "en": ""
+   "en": "Holy Skirmisher"
   },
   {
    "id": "s0359:03f14",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ａ",
-   "en": ""
+   "en": "Elite Fencer A"
   },
   {
    "id": "s0359:0401c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ｂ",
-   "en": ""
+   "en": "Elite Fencer B"
   },
   {
    "id": "s0359:04124",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "突撃兵Ａ",
-   "en": ""
+   "en": "Shock Trooper A"
   },
   {
    "id": "s0359:04228",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "突撃兵Ｂ",
-   "en": ""
+   "en": "Shock Trooper B"
   },
   {
    "id": "s0359:0432c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ａ",
-   "en": ""
+   "en": "Ranger A"
   },
   {
    "id": "s0359:04444",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ｂ",
-   "en": ""
+   "en": "Ranger B"
   },
   {
    "id": "s0359:0455c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "猟兵Ｃ",
-   "en": ""
+   "en": "Ranger C"
   },
   {
    "id": "s0359:046a2",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ルジュナ",
-   "en": ""
+   "en": "Rujuna"
   },
   {
    "id": "s0359:04832",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "リフェリス",
-   "en": ""
+   "en": "Rifelis"
   },
   {
    "id": "s0359:049c2",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ザックボルド",
-   "en": ""
+   "en": "Zackbold"
   },
   {
    "id": "s0359:04b34",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "豪魔兵士",
-   "en": ""
+   "en": "Dire Soldier"
   },
   {
    "id": "s0359:04c54",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "魔騎士Ａ",
-   "en": ""
+   "en": "Demon Knight A"
   },
   {
    "id": "s0359:04d74",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "魔騎士Ｂ",
-   "en": ""
+   "en": "Demon Knight B"
   },
   {
    "id": "s0359:04e94",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剛魔闘士Ａ",
-   "en": ""
+   "en": "Dire Fighter A"
   },
   {
    "id": "s0359:04fa4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剛魔闘士Ｂ",
-   "en": ""
+   "en": "Dire Fighter B"
   },
   {
    "id": "s0359:050b4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "魔闘士Ａ",
-   "en": ""
+   "en": "Demon Fighter A"
   },
   {
    "id": "s0359:051c0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "魔闘士Ｂ",
-   "en": ""
+   "en": "Demon Fighter B"
   },
   {
    "id": "s0359:052cc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "魔闘士Ｃ",
-   "en": ""
+   "en": "Demon Fighter C"
   },
   {
    "id": "s0359:05406",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ルジュナ",
-   "en": ""
+   "en": "Rujuna"
   },
   {
    "id": "s0359:05596",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "リフェリス",
-   "en": ""
+   "en": "Rifelis"
   },
   {
    "id": "s0359:05726",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ザックボルド",
-   "en": ""
+   "en": "Zackbold"
   },
   {
    "id": "s0359:05898",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "狂魔騎士",
-   "en": ""
+   "en": "Mad Knight"
   },
   {
    "id": "s0359:059b8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "魔兵士Ａ",
-   "en": ""
+   "en": "Demon Soldier A"
   },
   {
    "id": "s0359:05ad8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "魔兵士Ｂ",
-   "en": ""
+   "en": "Demon Soldier B"
   },
   {
    "id": "s0359:05bf8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剛魔闘士Ａ",
-   "en": ""
+   "en": "Dire Fighter A"
   },
   {
    "id": "s0359:05d08",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "剛魔闘士Ｂ",
-   "en": ""
+   "en": "Dire Fighter B"
   },
   {
    "id": "s0359:05e18",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "魔闘士Ａ",
-   "en": ""
+   "en": "Demon Fighter A"
   },
   {
    "id": "s0359:05f24",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "魔闘士Ｂ",
-   "en": ""
+   "en": "Demon Fighter B"
   },
   {
    "id": "s0359:06030",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "魔闘士Ｃ",
-   "en": ""
+   "en": "Demon Fighter C"
   },
   {
    "id": "s0359:0616c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神聖軽歩兵",
-   "en": ""
+   "en": "Holy Skirmisher"
   },
   {
    "id": "s0359:06288",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ａ",
-   "en": ""
+   "en": "Elite Fencer A"
   },
   {
    "id": "s0359:06390",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ｂ",
-   "en": ""
+   "en": "Elite Fencer B"
   },
   {
    "id": "s0359:06498",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神官Ａ",
-   "en": ""
+   "en": "Priest A"
   },
   {
    "id": "s0359:0659c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神官Ｂ",
-   "en": ""
+   "en": "Priest B"
   },
   {
    "id": "s0359:066a0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "軽装歩兵Ａ",
-   "en": ""
+   "en": "Light Infantry A"
   },
   {
    "id": "s0359:067bc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "軽装歩兵Ｂ",
-   "en": ""
+   "en": "Light Infantry B"
   },
   {
    "id": "s0359:068d8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "軽装歩兵Ｃ",
-   "en": ""
+   "en": "Light Infantry C"
   },
   {
    "id": "s0359:09e2c",
@@ -2803,98 +2803,98 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0359:11dc4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0359:11e38",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0359:11e94",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0359:12044",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0359:120b8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0359:122dc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0359:12354",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0359:124f8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0359:1256c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0359:12718",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0359:1278c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0359:12950",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   },
   {
    "id": "s0359:12a4c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   }
  ]
 }

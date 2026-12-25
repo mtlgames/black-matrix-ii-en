@@ -16,6 +16,7 @@ from pathlib import Path
 import dat
 import entext
 import groups
+import pages
 import psi
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -120,18 +121,25 @@ def exe_rooms(strings):
 
 def apply(files, mode='en'):
     files = Path(files)
-    choose, pool, jobs = chooser(mode), Pool(), []
+    choose, pool, jobs, budget = chooser(mode), Pool(), [], groups.budgets()
     scn = dat.unpack((files / 'SCENARIO.DAT').read_bytes())
     system = dat.unpack((files / 'SYSTEM.DAT').read_bytes())
     exe_path = files / 'SLPS_201.87'
     exe = bytearray(exe_path.read_bytes())
     for path, doc in scripts():
         kind = path.parent.name
-        new = {}
+        new, paged = {}, set()
+        if mode == 'en' and kind == 'scn':  # dialogue, captions and narration are written page by page (pages.py)
+            en = {s['id']: s['en'] for s in doc['strings']}
+            for page in pages.of(doc):
+                if page.group in pages.PAGED and en[page.ids[0]]:
+                    new |= {f'{path.stem}:{off:x}': raw
+                            for off, raw in pages.tokens(page, en[page.ids[0]], budget[page.group]).items()}
+                    paged.update(page.ids)
         for s in doc['strings']:
             text = choose(s)
             group = groups.of(s)
-            if not text:
+            if not text or s['id'] in paged:
                 continue
             if group == 'grid' or s['id'] == groups.HERO:
                 new[s['id']] = entext.singles(text)

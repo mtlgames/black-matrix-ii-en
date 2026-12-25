@@ -10,70 +10,70 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "フォレスター",
-   "en": ""
+   "en": "Forester"
   },
   {
    "id": "s0341:0020c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "マリアージュⅡ",
-   "en": ""
+   "en": "Mariage II"
   },
   {
    "id": "s0341:00296",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ＭＡＲ１４６３",
-   "en": ""
+   "en": "MAR1463"
   },
   {
    "id": "s0341:002f8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "マリアージュ",
-   "en": ""
+   "en": "Mariage"
   },
   {
    "id": "s0341:003dc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ＭＡ１４６３Ａ",
-   "en": ""
+   "en": "MA1463A"
   },
   {
    "id": "s0341:004bc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ＭＡ１４６３Ｂ",
-   "en": ""
+   "en": "MA1463B"
   },
   {
    "id": "s0341:0059c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ＭＡ１４６３Ｃ",
-   "en": ""
+   "en": "MA1463C"
   },
   {
    "id": "s0341:0067c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ＭＡ１４６３Ｄ",
-   "en": ""
+   "en": "MA1463D"
   },
   {
    "id": "s0341:0075c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ＭＡ１４６３Ｅ",
-   "en": ""
+   "en": "MA1463E"
   },
   {
    "id": "s0341:0083c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ＭＡ１４６３Ｆ",
-   "en": ""
+   "en": "MA1463F"
   },
   {
    "id": "s0341:013f6",
@@ -2565,98 +2565,98 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0341:0a3d8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0341:0a44c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0341:0a4a8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0341:0a658",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0341:0a6cc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0341:0a8f0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0341:0a968",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0341:0ab0c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0341:0ab80",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0341:0ad2c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0341:0ada0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0341:0af64",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   },
   {
    "id": "s0341:0b060",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   }
  ]
 }

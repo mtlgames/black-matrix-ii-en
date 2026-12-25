@@ -30,7 +30,7 @@
    "off": 16,
    "max": 20,
    "jp": "チェインメイル",
-   "en": ""
+   "en": "Chain Mail"
   },
   {
    "id": "armor:0.desc1",
@@ -57,7 +57,7 @@
    "off": 116,
    "max": 20,
    "jp": "バンデットメイル",
-   "en": ""
+   "en": "Bandit Mail"
   },
   {
    "id": "armor:1.desc1",
@@ -84,7 +84,7 @@
    "off": 216,
    "max": 20,
    "jp": "ブレスプレート",
-   "en": ""
+   "en": "Breastplate"
   },
   {
    "id": "armor:2.desc1",
@@ -111,7 +111,7 @@
    "off": 316,
    "max": 20,
    "jp": "ハーフアーマー",
-   "en": ""
+   "en": "Half Armor"
   },
   {
    "id": "armor:3.desc1",
@@ -138,7 +138,7 @@
    "off": 416,
    "max": 20,
    "jp": "プレイトメイル",
-   "en": ""
+   "en": "Plate Mail"
   },
   {
    "id": "armor:4.desc1",
@@ -165,7 +165,7 @@
    "off": 516,
    "max": 20,
    "jp": "フルプレート",
-   "en": ""
+   "en": "Full Plate"
   },
   {
    "id": "armor:5.desc1",
@@ -192,7 +192,7 @@
    "off": 616,
    "max": 20,
    "jp": "鬼神の具足",
-   "en": ""
+   "en": "Fierce God Armor"
   },
   {
    "id": "armor:6.desc1",
@@ -219,7 +219,7 @@
    "off": 716,
    "max": 20,
    "jp": "ストラグルメイル",
-   "en": ""
+   "en": "Struggle Mail"
   },
   {
    "id": "armor:7.desc1",
@@ -246,7 +246,7 @@
    "off": 816,
    "max": 20,
    "jp": "クロスアーマー",
-   "en": ""
+   "en": "Cross Armor"
   },
   {
    "id": "armor:8.desc1",
@@ -273,7 +273,7 @@
    "off": 916,
    "max": 20,
    "jp": "キルトアーマー",
-   "en": ""
+   "en": "Quilt Armor"
   },
   {
    "id": "armor:9.desc1",
@@ -300,7 +300,7 @@
    "off": 1016,
    "max": 20,
    "jp": "ソフトレザー",
-   "en": ""
+   "en": "Soft Leather"
   },
   {
    "id": "armor:10.desc1",
@@ -327,7 +327,7 @@
    "off": 1116,
    "max": 20,
    "jp": "ハードレザー",
-   "en": ""
+   "en": "Hard Leather"
   },
   {
    "id": "armor:11.desc1",
@@ -354,7 +354,7 @@
    "off": 1216,
    "max": 20,
    "jp": "ブリガンダイン",
-   "en": ""
+   "en": "Brigandine"
   },
   {
    "id": "armor:12.desc1",
@@ -381,7 +381,7 @@
    "off": 1316,
    "max": 20,
    "jp": "短甲",
-   "en": ""
+   "en": "Tanko"
   },
   {
    "id": "armor:13.desc1",
@@ -408,7 +408,7 @@
    "off": 1416,
    "max": 20,
    "jp": "シーフアーマー",
-   "en": ""
+   "en": "Thief Armor"
   },
   {
    "id": "armor:14.desc1",
@@ -435,7 +435,7 @@
    "off": 1516,
    "max": 20,
    "jp": "クロース",
-   "en": ""
+   "en": "Cloth"
   },
   {
    "id": "armor:15.desc1",
@@ -462,7 +462,7 @@
    "off": 1616,
    "max": 20,
    "jp": "ローブ",
-   "en": ""
+   "en": "Robe"
   },
   {
    "id": "armor:16.desc1",
@@ -489,7 +489,7 @@
    "off": 1716,
    "max": 20,
    "jp": "チャーチローブ",
-   "en": ""
+   "en": "Church Robe"
   },
   {
    "id": "armor:17.desc1",
@@ -516,7 +516,7 @@
    "off": 1816,
    "max": 20,
    "jp": "マジックローブ",
-   "en": ""
+   "en": "Magic Robe"
   },
   {
    "id": "armor:18.desc1",
@@ -543,7 +543,7 @@
    "off": 1916,
    "max": 20,
    "jp": "プロディジローブ",
-   "en": ""
+   "en": "Prodigy Robe"
   },
   {
    "id": "armor:19.desc1",
@@ -570,7 +570,7 @@
    "off": 2016,
    "max": 20,
    "jp": "プリーストローブ",
-   "en": ""
+   "en": "Priest Robe"
   },
   {
    "id": "armor:20.desc1",
@@ -597,7 +597,7 @@
    "off": 2116,
    "max": 20,
    "jp": "儀式の衣",
-   "en": ""
+   "en": "Ritual Garb"
   },
   {
    "id": "armor:21.desc1",
@@ -624,7 +624,7 @@
    "off": 2216,
    "max": 20,
    "jp": "スケルメイル",
-   "en": ""
+   "en": "Scale Mail"
   },
   {
    "id": "armor:22.desc1",
@@ -651,7 +651,7 @@
    "off": 2316,
    "max": 20,
    "jp": "リングメイル",
-   "en": ""
+   "en": "Ring Mail"
   },
   {
    "id": "armor:23.desc1",
@@ -678,7 +678,7 @@
    "off": 2416,
    "max": 20,
    "jp": "ラメラーアーマー",
-   "en": ""
+   "en": "Lamellar Armor"
   },
   {
    "id": "armor:24.desc1",
@@ -705,7 +705,7 @@
    "off": 2516,
    "max": 20,
    "jp": "ライトプレート",
-   "en": ""
+   "en": "Light Plate"
   },
   {
    "id": "armor:25.desc1",
@@ -732,7 +732,7 @@
    "off": 2616,
    "max": 20,
    "jp": "シルバーアーマー",
-   "en": ""
+   "en": "Silver Armor"
   },
   {
    "id": "armor:26.desc1",
@@ -759,7 +759,7 @@
    "off": 2716,
    "max": 20,
    "jp": "マジックプレート",
-   "en": ""
+   "en": "Magic Plate"
   },
   {
    "id": "armor:27.desc1",
@@ -786,7 +786,7 @@
    "off": 2816,
    "max": 20,
    "jp": "スクトゥムメイル",
-   "en": ""
+   "en": "Scutum Mail"
   },
   {
    "id": "armor:28.desc1",
@@ -813,7 +813,7 @@
    "off": 2916,
    "max": 20,
    "jp": "パビスプレート",
-   "en": ""
+   "en": "Pavise Plate"
   },
   {
    "id": "armor:29.desc1",
@@ -840,7 +840,7 @@
    "off": 3016,
    "max": 20,
    "jp": "トラキアアーマー",
-   "en": ""
+   "en": "Thracian Armor"
   },
   {
    "id": "armor:30.desc1",
@@ -867,7 +867,7 @@
    "off": 3116,
    "max": 20,
    "jp": "ピロスアーマー",
-   "en": ""
+   "en": "Pyrrhus Armor"
   },
   {
    "id": "armor:31.desc1",
@@ -894,7 +894,7 @@
    "off": 3216,
    "max": 20,
    "jp": "モリオンアーマー",
-   "en": ""
+   "en": "Morion Armor"
   },
   {
    "id": "armor:32.desc1",
@@ -921,7 +921,7 @@
    "off": 3316,
    "max": 20,
    "jp": "シシャークメイル",
-   "en": ""
+   "en": "Shishak Mail"
   },
   {
    "id": "armor:33.desc1",
@@ -948,7 +948,7 @@
    "off": 3416,
    "max": 20,
    "jp": "クリスタルメイル",
-   "en": ""
+   "en": "Crystal Mail"
   },
   {
    "id": "armor:35.name",
@@ -957,7 +957,7 @@
    "off": 3516,
    "max": 20,
    "jp": "背徳の鎧",
-   "en": ""
+   "en": "Armor of Vice"
   },
   {
    "id": "armor:36.name",
@@ -966,7 +966,7 @@
    "off": 3616,
    "max": 20,
    "jp": "溺愛の具足",
-   "en": ""
+   "en": "Doting Armor"
   },
   {
    "id": "armor:36.desc1",
@@ -993,7 +993,7 @@
    "off": 3716,
    "max": 20,
    "jp": "ビリーバーメイル",
-   "en": ""
+   "en": "Believer Mail"
   },
   {
    "id": "armor:37.desc1",
@@ -1011,7 +1011,7 @@
    "off": 3816,
    "max": 20,
    "jp": "マスタープレート",
-   "en": ""
+   "en": "Master Plate"
   },
   {
    "id": "armor:38.desc1",
@@ -1029,7 +1029,7 @@
    "off": 3916,
    "max": 20,
    "jp": "モナークプレート",
-   "en": ""
+   "en": "Monarch Plate"
   },
   {
    "id": "armor:39.desc1",

@@ -30,7 +30,7 @@
    "off": 16,
    "max": 20,
    "jp": "クロムリング",
-   "en": ""
+   "en": "Chrome Ring"
   },
   {
    "id": "accessory:1.name",
@@ -39,7 +39,7 @@
    "off": 116,
    "max": 20,
    "jp": "シルバーリング",
-   "en": ""
+   "en": "Silver Ring"
   },
   {
    "id": "accessory:2.name",
@@ -48,7 +48,7 @@
    "off": 216,
    "max": 20,
    "jp": "ゴールドリング",
-   "en": ""
+   "en": "Gold Ring"
   },
   {
    "id": "accessory:3.name",
@@ -57,7 +57,7 @@
    "off": 316,
    "max": 20,
    "jp": "プラチナリング",
-   "en": ""
+   "en": "Platinum Ring"
   },
   {
    "id": "accessory:4.name",
@@ -66,7 +66,7 @@
    "off": 416,
    "max": 20,
    "jp": "クリスタルリング",
-   "en": ""
+   "en": "Crystal Ring"
   },
   {
    "id": "accessory:5.name",
@@ -75,7 +75,7 @@
    "off": 516,
    "max": 20,
    "jp": "オニキスリング",
-   "en": ""
+   "en": "Onyx Ring"
   },
   {
    "id": "accessory:6.name",
@@ -84,7 +84,7 @@
    "off": 616,
    "max": 20,
    "jp": "トパーズリング",
-   "en": ""
+   "en": "Topaz Ring"
   },
   {
    "id": "accessory:7.name",
@@ -93,7 +93,7 @@
    "off": 716,
    "max": 20,
    "jp": "アメジストリング",
-   "en": ""
+   "en": "Amethyst Ring"
   },
   {
    "id": "accessory:8.name",
@@ -102,7 +102,7 @@
    "off": 816,
    "max": 20,
    "jp": "ターコイズリング",
-   "en": ""
+   "en": "Turquoise Ring"
   },
   {
    "id": "accessory:9.name",
@@ -111,7 +111,7 @@
    "off": 916,
    "max": 20,
    "jp": "ラピスリング",
-   "en": ""
+   "en": "Lapis Ring"
   },
   {
    "id": "accessory:10.name",
@@ -120,7 +120,7 @@
    "off": 1016,
    "max": 20,
    "jp": "深緑の指輪",
-   "en": ""
+   "en": "Deep Green Ring"
   },
   {
    "id": "accessory:10.desc1",
@@ -129,7 +129,7 @@
    "off": 1036,
    "max": 24,
    "jp": "毒・睡眠・麻痺を",
-   "en": ""
+   "en": "Prevents poison, sleep"
   },
   {
    "id": "accessory:10.desc2",
@@ -138,7 +138,7 @@
    "off": 1060,
    "max": 24,
    "jp": "防ぐ",
-   "en": ""
+   "en": "and paralysis"
   },
   {
    "id": "accessory:11.name",
@@ -147,7 +147,7 @@
    "off": 1116,
    "max": 20,
    "jp": "白銀の指輪",
-   "en": ""
+   "en": "White Silver Ring"
   },
   {
    "id": "accessory:11.desc1",
@@ -156,7 +156,7 @@
    "off": 1136,
    "max": 24,
    "jp": "石化・特殊封じを",
-   "en": ""
+   "en": "Prevents petrification"
   },
   {
    "id": "accessory:11.desc2",
@@ -165,7 +165,7 @@
    "off": 1160,
    "max": 24,
    "jp": "防ぐ",
-   "en": ""
+   "en": "and sealed specials"
   },
   {
    "id": "accessory:12.name",
@@ -174,7 +174,7 @@
    "off": 1216,
    "max": 20,
    "jp": "赤黄の指輪",
-   "en": ""
+   "en": "Red-Yellow Ring"
   },
   {
    "id": "accessory:12.desc1",
@@ -183,7 +183,7 @@
    "off": 1236,
    "max": 24,
    "jp": "パラメータ・ＷＴの",
-   "en": ""
+   "en": "Prevents abnormal"
   },
   {
    "id": "accessory:12.desc2",
@@ -192,7 +192,7 @@
    "off": 1260,
    "max": 24,
    "jp": "異常を防ぐ",
-   "en": ""
+   "en": "parameters and WT"
   },
   {
    "id": "accessory:13.name",
@@ -201,7 +201,7 @@
    "off": 1316,
    "max": 20,
    "jp": "虹色の指輪",
-   "en": ""
+   "en": "Rainbow Ring"
   },
   {
    "id": "accessory:13.desc1",
@@ -210,7 +210,7 @@
    "off": 1336,
    "max": 24,
    "jp": "状態異常を防ぐ",
-   "en": ""
+   "en": "Prevents ailments"
   },
   {
    "id": "accessory:14.name",
@@ -219,7 +219,7 @@
    "off": 1416,
    "max": 20,
    "jp": "剛力の指輪",
-   "en": ""
+   "en": "Ring of Might"
   },
   {
    "id": "accessory:14.desc1",
@@ -228,7 +228,7 @@
    "off": 1436,
    "max": 24,
    "jp": "状態異常を防ぐ",
-   "en": ""
+   "en": "Prevents ailments"
   },
   {
    "id": "accessory:15.name",
@@ -237,7 +237,7 @@
    "off": 1516,
    "max": 20,
    "jp": "高魔の指輪",
-   "en": ""
+   "en": "Ring of High Magic"
   },
   {
    "id": "accessory:15.desc1",
@@ -246,7 +246,7 @@
    "off": 1536,
    "max": 24,
    "jp": "状態異常を防ぐ",
-   "en": ""
+   "en": "Prevents ailments"
   },
   {
    "id": "accessory:16.name",
@@ -255,7 +255,7 @@
    "off": 1616,
    "max": 20,
    "jp": "生者の指輪",
-   "en": ""
+   "en": "Ring of the Living"
   },
   {
    "id": "accessory:16.desc1",
@@ -264,7 +264,7 @@
    "off": 1636,
    "max": 24,
    "jp": "状態異常を防ぐ",
-   "en": ""
+   "en": "Prevents ailments"
   },
   {
    "id": "accessory:16.desc2",
@@ -273,7 +273,7 @@
    "off": 1660,
    "max": 24,
    "jp": "疲労状態無視",
-   "en": ""
+   "en": "Ignores fatigue"
   },
   {
    "id": "accessory:17.name",
@@ -282,7 +282,7 @@
    "off": 1716,
    "max": 20,
    "jp": "天信の指輪",
-   "en": ""
+   "en": "Heaven's Faith Ring"
   },
   {
    "id": "accessory:17.desc1",
@@ -291,7 +291,7 @@
    "off": 1736,
    "max": 24,
    "jp": "状態異常を防ぐ",
-   "en": ""
+   "en": "Prevents ailments"
   },
   {
    "id": "accessory:18.name",
@@ -300,7 +300,7 @@
    "off": 1816,
    "max": 20,
    "jp": "天命の指輪",
-   "en": ""
+   "en": "Heaven's Will Ring"
   },
   {
    "id": "accessory:18.desc1",
@@ -309,7 +309,7 @@
    "off": 1836,
    "max": 24,
    "jp": "状態異常を防ぐ",
-   "en": ""
+   "en": "Prevents ailments"
   },
   {
    "id": "accessory:18.desc2",
@@ -318,7 +318,7 @@
    "off": 1860,
    "max": 24,
    "jp": "疲労状態無視",
-   "en": ""
+   "en": "Ignores fatigue"
   },
   {
    "id": "accessory:19.name",
@@ -327,7 +327,7 @@
    "off": 1916,
    "max": 20,
    "jp": "覇王の指輪",
-   "en": ""
+   "en": "Ring of the Overlord"
   },
   {
    "id": "accessory:19.desc1",
@@ -336,7 +336,7 @@
    "off": 1936,
    "max": 24,
    "jp": "状態異常を防ぐ",
-   "en": ""
+   "en": "Prevents ailments"
   },
   {
    "id": "accessory:19.desc2",
@@ -345,7 +345,7 @@
    "off": 1960,
    "max": 24,
    "jp": "疲労状態無視",
-   "en": ""
+   "en": "Ignores fatigue"
   },
   {
    "id": "accessory:20.name",
@@ -354,7 +354,7 @@
    "off": 2016,
    "max": 20,
    "jp": "ブラックベルト",
-   "en": ""
+   "en": "Black Belt"
   },
   {
    "id": "accessory:20.desc1",
@@ -363,7 +363,7 @@
    "off": 2036,
    "max": 24,
    "jp": "スキル熟練度",
-   "en": ""
+   "en": "Skill proficiency"
   },
   {
    "id": "accessory:20.desc2",
@@ -372,7 +372,7 @@
    "off": 2060,
    "max": 24,
    "jp": "２倍",
-   "en": ""
+   "en": "doubled"
   },
   {
    "id": "accessory:21.name",
@@ -381,7 +381,7 @@
    "off": 2116,
    "max": 20,
    "jp": "ガリアンベルト",
-   "en": ""
+   "en": "Galian Belt"
   },
   {
    "id": "accessory:21.desc1",
@@ -390,7 +390,7 @@
    "off": 2136,
    "max": 24,
    "jp": "取得金",
-   "en": ""
+   "en": "Money gained"
   },
   {
    "id": "accessory:21.desc2",
@@ -399,7 +399,7 @@
    "off": 2160,
    "max": 24,
    "jp": "２倍",
-   "en": ""
+   "en": "doubled"
   },
   {
    "id": "accessory:22.name",
@@ -408,7 +408,7 @@
    "off": 2216,
    "max": 20,
    "jp": "モスキートベルト",
-   "en": ""
+   "en": "Mosquito Belt"
   },
   {
    "id": "accessory:22.desc1",
@@ -417,7 +417,7 @@
    "off": 2236,
    "max": 24,
    "jp": "取得ＢＰ",
-   "en": ""
+   "en": "BP gained"
   },
   {
    "id": "accessory:22.desc2",
@@ -426,7 +426,7 @@
    "off": 2260,
    "max": 24,
    "jp": "２倍",
-   "en": ""
+   "en": "doubled"
   },
   {
    "id": "accessory:23.name",
@@ -435,7 +435,7 @@
    "off": 2316,
    "max": 20,
    "jp": "ホワイトベルト",
-   "en": ""
+   "en": "White Belt"
   },
   {
    "id": "accessory:23.desc1",
@@ -444,7 +444,7 @@
    "off": 2336,
    "max": 24,
    "jp": "取得経験値",
-   "en": ""
+   "en": "Experience gained"
   },
   {
    "id": "accessory:23.desc2",
@@ -453,7 +453,7 @@
    "off": 2360,
    "max": 24,
    "jp": "２倍",
-   "en": ""
+   "en": "doubled"
   }
  ]
 }

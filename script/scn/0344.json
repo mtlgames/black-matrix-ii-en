@@ -10,56 +10,56 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルバラム",
-   "en": ""
+   "en": "Elbaram"
   },
   {
    "id": "s0344:001c0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルラザク",
-   "en": ""
+   "en": "Elrazak"
   },
   {
    "id": "s0344:0029c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "熾天使",
-   "en": ""
+   "en": "Seraph"
   },
   {
    "id": "s0344:00374",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "座天使Ａ",
-   "en": ""
+   "en": "Throne A"
   },
   {
    "id": "s0344:0044c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "座天使Ｂ",
-   "en": ""
+   "en": "Throne B"
   },
   {
    "id": "s0344:00524",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "力天使",
-   "en": ""
+   "en": "Virtue"
   },
   {
    "id": "s0344:005fc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "能天使",
-   "en": ""
+   "en": "Power"
   },
   {
    "id": "s0344:006d4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "智天使",
-   "en": ""
+   "en": "Cherub"
   },
   {
    "id": "s0344:00f22",
@@ -2341,98 +2341,98 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0344:093fc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0344:09470",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0344:094cc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0344:0967c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0344:096f0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0344:09914",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0344:0998c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0344:09b30",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0344:09ba4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0344:09d50",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0344:09dc4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0344:09f88",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   },
   {
    "id": "s0344:0a084",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   }
  ]
 }

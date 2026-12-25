@@ -10,35 +10,35 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "メルディエズ",
-   "en": ""
+   "en": "Meldiez"
   },
   {
    "id": "s0348:001cc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "分身Ａ",
-   "en": ""
+   "en": "Double A"
   },
   {
    "id": "s0348:002a4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "分身Ｂ",
-   "en": ""
+   "en": "Double B"
   },
   {
    "id": "s0348:0037c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "分身Ｃ",
-   "en": ""
+   "en": "Double C"
   },
   {
    "id": "s0348:00454",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "分身Ｄ",
-   "en": ""
+   "en": "Double D"
   },
   {
    "id": "s0348:00c1a",
@@ -2271,98 +2271,98 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0348:0933c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0348:093b0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0348:0940c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0348:095bc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0348:09630",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0348:09854",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0348:098cc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0348:09a70",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0348:09ae4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0348:09c90",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0348:09d04",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0348:09ec8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   },
   {
    "id": "s0348:09fc4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   }
  ]
 }

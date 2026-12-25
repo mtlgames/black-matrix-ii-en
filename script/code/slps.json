@@ -14,7 +14,7 @@
    "sym": "@668",
    "kind": "text",
    "jp": "必要スキルＬＶ",
-   "en": ""
+   "en": "Requires Skill Level"
   },
   {
    "id": "slps:002b7370",
@@ -322,7 +322,7 @@
    "sym": "@63",
    "kind": "text",
    "jp": "セーブしますか？",
-   "en": ""
+   "en": "Save your game?"
   },
   {
    "id": "slps:002bd9e0",
@@ -333,7 +333,7 @@
    "sym": "@67",
    "kind": "text",
    "jp": "クリアデータをロードすると",
-   "en": ""
+   "en": "If you load clear data, you can"
   },
   {
    "id": "slps:002bda00",
@@ -344,7 +344,7 @@
    "sym": "@68",
    "kind": "text",
    "jp": "データの一部を継承して",
-   "en": ""
+   "en": "start again from the beginning"
   },
   {
    "id": "slps:002bda20",
@@ -355,7 +355,7 @@
    "sym": "@69",
    "kind": "text",
    "jp": "初めからプレイ出来ます",
-   "en": ""
+   "en": "with part of that data carried over."
   },
   {
    "id": "slps:002bda40",
@@ -366,7 +366,7 @@
    "sym": "@327",
    "kind": "text",
    "jp": "ここまでをセーブしますか？",
-   "en": ""
+   "en": "Save your progress up to here?"
   },
   {
    "id": "slps:002bda60",
@@ -377,7 +377,7 @@
    "sym": "@329",
    "kind": "text",
    "jp": "セーブを終了しますか？",
-   "en": ""
+   "en": "Stop saving?"
   },
   {
    "id": "slps:002bda80",
@@ -388,7 +388,7 @@
    "sym": "@363",
    "kind": "text",
    "jp": "ロードしちゃう？",
-   "en": ""
+   "en": "Load it, then?"
   },
   {
    "id": "slps:002bdaa0",
@@ -399,7 +399,7 @@
    "sym": "@365",
    "kind": "text",
    "jp": "差込口を選択して下さい。",
-   "en": ""
+   "en": "Please choose a slot."
   },
   {
    "id": "slps:002bdac0",
@@ -410,7 +410,7 @@
    "sym": "@367",
    "kind": "text",
    "jp": "差込口１",
-   "en": ""
+   "en": "Slot 1"
   },
   {
    "id": "slps:002bdad0",
@@ -421,7 +421,7 @@
    "sym": "@368",
    "kind": "text",
    "jp": "差込口２",
-   "en": ""
+   "en": "Slot 2"
   },
   {
    "id": "slps:002bdb98",
@@ -432,7 +432,7 @@
    "sym": "@759",
    "kind": "text",
    "jp": "レイジ",
-   "en": ""
+   "en": "Reiji"
   },
   {
    "id": "slps:002bf200",
@@ -520,7 +520,7 @@
    "sym": "@29",
    "kind": "text",
    "jp": "メモリーカード差込口を選択して下さい",
-   "en": ""
+   "en": "Please choose a memory card slot."
   },
   {
    "id": "slps:002bf710",
@@ -531,7 +531,7 @@
    "sym": "@30",
    "kind": "text",
    "jp": "メモリーカード差込口１",
-   "en": ""
+   "en": "Memory Card Slot 1"
   },
   {
    "id": "slps:002bf730",
@@ -542,7 +542,7 @@
    "sym": "@31",
    "kind": "text",
    "jp": "メモリーカード差込口２",
-   "en": ""
+   "en": "Memory Card Slot 2"
   },
   {
    "id": "slps:002bf750",
@@ -553,7 +553,7 @@
    "sym": "@32",
    "kind": "text",
    "jp": "チェック中です",
-   "en": ""
+   "en": "Checking..."
   },
   {
    "id": "slps:002bf760",
@@ -564,7 +564,7 @@
    "sym": "@33",
    "kind": "text",
    "jp": "メモリーカード（ＰＳ２）を",
-   "en": ""
+   "en": "Please do not insert or remove"
   },
   {
    "id": "slps:002bf780",
@@ -575,7 +575,7 @@
    "sym": "@34",
    "kind": "text",
    "jp": "抜き差ししないでください",
-   "en": ""
+   "en": "the Memory Card (PS2)."
   },
   {
    "id": "slps:002bf7a0",
@@ -586,7 +586,7 @@
    "sym": "@35",
    "kind": "text",
    "jp": "メモリーカード（ＰＳ２）が",
-   "en": ""
+   "en": "The Memory Card (PS2)"
   },
   {
    "id": "slps:002bf7c0",
@@ -597,7 +597,7 @@
    "sym": "@36",
    "kind": "text",
    "jp": "見つかりません",
-   "en": ""
+   "en": "was not found."
   },
   {
    "id": "slps:002bf7d0",
@@ -608,7 +608,7 @@
    "sym": "@37",
    "kind": "text",
    "jp": "セーブデータが有りません",
-   "en": ""
+   "en": "There is no save data."
   },
   {
    "id": "slps:002bf7f0",
@@ -619,7 +619,7 @@
    "sym": "@38",
    "kind": "text",
    "jp": "抜き差しされました",
-   "en": ""
+   "en": "was inserted or removed."
   },
   {
    "id": "slps:002bf810",
@@ -630,7 +630,7 @@
    "sym": "@39",
    "kind": "text",
    "jp": "初期化されていません",
-   "en": ""
+   "en": "is not formatted."
   },
   {
    "id": "slps:002bf830",
@@ -641,7 +641,7 @@
    "sym": "@40",
    "kind": "text",
    "jp": "初期化してもよろしいですか？",
-   "en": ""
+   "en": "Format it now?"
   },
   {
    "id": "slps:002bf850",
@@ -652,7 +652,7 @@
    "sym": "@41",
    "kind": "text",
    "jp": "初期化中です",
-   "en": ""
+   "en": "Formatting..."
   },
   {
    "id": "slps:002bf860",
@@ -663,7 +663,7 @@
    "sym": "@42",
    "kind": "text",
    "jp": "メモリーカード（ＰＳ２）の",
-   "en": ""
+   "en": "Memory Card (PS2)"
   },
   {
    "id": "slps:002bf880",
@@ -674,7 +674,7 @@
    "sym": "@43",
    "kind": "text",
    "jp": "初期化を完了しました",
-   "en": ""
+   "en": "formatting is complete."
   },
   {
    "id": "slps:002bf8a0",
@@ -685,7 +685,7 @@
    "sym": "@44",
    "kind": "text",
    "jp": "初期化に失敗しました",
-   "en": ""
+   "en": "Formatting failed."
   },
   {
    "id": "slps:002bf8c0",
@@ -696,7 +696,7 @@
    "sym": "@45",
    "kind": "text",
    "jp": "未初期化してもよろしいですか？",
-   "en": ""
+   "en": "Undo the formatting?"
   },
   {
    "id": "slps:002bf8e0",
@@ -707,7 +707,7 @@
    "sym": "@46",
    "kind": "text",
    "jp": "新しくセーブデータを作成しますか？",
-   "en": ""
+   "en": "Create new save data?"
   },
   {
    "id": "slps:002bf910",
@@ -718,7 +718,7 @@
    "sym": "@47",
    "kind": "text",
    "jp": "空き容量が足りません",
-   "en": ""
+   "en": "There is not enough free space."
   },
   {
    "id": "slps:002bf930",
@@ -729,7 +729,7 @@
    "sym": "@48",
    "kind": "text",
    "jp": "必要空き容量は６６ＫＢ以上です",
-   "en": ""
+   "en": "At least 66 KB of free space is needed."
   },
   {
    "id": "slps:002bf950",
@@ -740,7 +740,7 @@
    "sym": "@49",
    "kind": "text",
    "jp": "上書きしてよろしいですか？",
-   "en": ""
+   "en": "Overwrite this data?"
   },
   {
    "id": "slps:002bf970",
@@ -751,7 +751,7 @@
    "sym": "@50",
    "kind": "text",
    "jp": "セーブ中です",
-   "en": ""
+   "en": "Saving..."
   },
   {
    "id": "slps:002bf980",
@@ -762,7 +762,7 @@
    "sym": "@51",
    "kind": "text",
    "jp": "セーブに失敗しました",
-   "en": ""
+   "en": "Saving failed."
   },
   {
    "id": "slps:002bf9a0",
@@ -773,7 +773,7 @@
    "sym": "@52",
    "kind": "text",
    "jp": "セーブ完了しました",
-   "en": ""
+   "en": "Saving is complete."
   },
   {
    "id": "slps:002bf9c0",
@@ -784,7 +784,7 @@
    "sym": "@53",
    "kind": "text",
    "jp": "このセーブデータは",
-   "en": ""
+   "en": "This save data"
   },
   {
    "id": "slps:002bf9e0",
@@ -795,7 +795,7 @@
    "sym": "@55",
    "kind": "text",
    "jp": "ロードしますか？",
-   "en": ""
+   "en": "Load this data?"
   },
   {
    "id": "slps:002bf9f8",
@@ -806,7 +806,7 @@
    "sym": "@56",
    "kind": "text",
    "jp": "ロード中です",
-   "en": ""
+   "en": "Loading..."
   },
   {
    "id": "slps:002bfa10",
@@ -817,7 +817,7 @@
    "sym": "@57",
    "kind": "text",
    "jp": "ロードに失敗しました",
-   "en": ""
+   "en": "Loading failed."
   },
   {
    "id": "slps:002bfa30",
@@ -828,7 +828,7 @@
    "sym": "@58",
    "kind": "text",
    "jp": "ロード完了しました",
-   "en": ""
+   "en": "Loading is complete."
   },
   {
    "id": "slps:002bfa50",
@@ -839,7 +839,7 @@
    "sym": "@63",
    "kind": "text",
    "jp": "ロード出来ません",
-   "en": ""
+   "en": "cannot be loaded."
   },
   {
    "id": "slps:002bfa70",
@@ -850,7 +850,7 @@
    "sym": "@64",
    "kind": "text",
    "jp": "このセーブデータには",
-   "en": ""
+   "en": "With this save data, you"
   },
   {
    "id": "slps:002bfa90",
@@ -861,7 +861,7 @@
    "sym": "@65",
    "kind": "text",
    "jp": "セーブする事が出来ません",
-   "en": ""
+   "en": "cannot save."
   },
   {
    "id": "slps:002bfab0",
@@ -872,7 +872,7 @@
    "sym": "@66",
    "kind": "text",
    "jp": "ロードする事が出来ません",
-   "en": ""
+   "en": "cannot load."
   },
   {
    "id": "slps:002bfad0",
@@ -883,7 +883,7 @@
    "sym": "@67",
    "kind": "text",
    "jp": "セーブファイルを書き出します",
-   "en": ""
+   "en": "Writing out the save file."
   },
   {
    "id": "slps:002bfaf0",
@@ -894,7 +894,7 @@
    "sym": "@68",
    "kind": "text",
    "jp": "セーブファイルを取り込みます",
-   "en": ""
+   "en": "Reading in the save file."
   },
   {
    "id": "slps:002bfb10",
@@ -905,7 +905,7 @@
    "sym": "@890",
    "kind": "digit",
    "jp": "０",
-   "en": ""
+   "en": "0"
   },
   {
    "id": "slps:002bfb18",
@@ -916,7 +916,7 @@
    "sym": "@891",
    "kind": "digit",
    "jp": "Ⅰ",
-   "en": ""
+   "en": "1"
   },
   {
    "id": "slps:002bfb20",
@@ -927,7 +927,7 @@
    "sym": "@892",
    "kind": "digit",
    "jp": "Ⅱ",
-   "en": ""
+   "en": "2"
   },
   {
    "id": "slps:002bfb28",
@@ -938,7 +938,7 @@
    "sym": "@893",
    "kind": "digit",
    "jp": "Ⅲ",
-   "en": ""
+   "en": "3"
   },
   {
    "id": "slps:002bfb30",
@@ -949,7 +949,7 @@
    "sym": "@894",
    "kind": "digit",
    "jp": "Ⅳ",
-   "en": ""
+   "en": "4"
   },
   {
    "id": "slps:002bfb38",
@@ -960,7 +960,7 @@
    "sym": "@895",
    "kind": "digit",
    "jp": "Ⅴ",
-   "en": ""
+   "en": "5"
   },
   {
    "id": "slps:002bfb40",
@@ -971,7 +971,7 @@
    "sym": "@896",
    "kind": "digit",
    "jp": "Ⅵ",
-   "en": ""
+   "en": "6"
   },
   {
    "id": "slps:002bfb48",
@@ -982,7 +982,7 @@
    "sym": "@897",
    "kind": "digit",
    "jp": "Ⅶ",
-   "en": ""
+   "en": "7"
   },
   {
    "id": "slps:002bfb50",
@@ -993,7 +993,7 @@
    "sym": "@898",
    "kind": "digit",
    "jp": "Ⅷ",
-   "en": ""
+   "en": "8"
   },
   {
    "id": "slps:002bfb58",
@@ -1004,7 +1004,7 @@
    "sym": "@899",
    "kind": "digit",
    "jp": "Ⅸ",
-   "en": ""
+   "en": "9"
   },
   {
    "id": "slps:002bfb60",
@@ -1015,7 +1015,7 @@
    "sym": "@901",
    "kind": "digit",
    "jp": "１",
-   "en": ""
+   "en": "1"
   },
   {
    "id": "slps:002bfb68",
@@ -1026,7 +1026,7 @@
    "sym": "@902",
    "kind": "digit",
    "jp": "２",
-   "en": ""
+   "en": "2"
   },
   {
    "id": "slps:002bfb70",
@@ -1037,7 +1037,7 @@
    "sym": "@903",
    "kind": "digit",
    "jp": "３",
-   "en": ""
+   "en": "3"
   },
   {
    "id": "slps:002bfb78",
@@ -1048,7 +1048,7 @@
    "sym": "@904",
    "kind": "digit",
    "jp": "４",
-   "en": ""
+   "en": "4"
   },
   {
    "id": "slps:002bfb80",
@@ -1059,7 +1059,7 @@
    "sym": "@905",
    "kind": "digit",
    "jp": "５",
-   "en": ""
+   "en": "5"
   },
   {
    "id": "slps:002bfb88",
@@ -1070,7 +1070,7 @@
    "sym": "@906",
    "kind": "digit",
    "jp": "６",
-   "en": ""
+   "en": "6"
   },
   {
    "id": "slps:002bfb90",
@@ -1081,7 +1081,7 @@
    "sym": "@907",
    "kind": "digit",
    "jp": "７",
-   "en": ""
+   "en": "7"
   },
   {
    "id": "slps:002bfb98",
@@ -1092,7 +1092,7 @@
    "sym": "@908",
    "kind": "digit",
    "jp": "８",
-   "en": ""
+   "en": "8"
   },
   {
    "id": "slps:002bfba0",
@@ -1103,7 +1103,7 @@
    "sym": "@909",
    "kind": "digit",
    "jp": "９",
-   "en": ""
+   "en": "9"
   },
   {
    "id": "slps:002bfba8",
@@ -1114,7 +1114,7 @@
    "sym": "@933",
    "kind": "text",
    "jp": "章",
-   "en": ""
+   "en": "Chapter"
   },
   {
    "id": "slps:002bfbb8",
@@ -1125,7 +1125,7 @@
    "sym": "@935",
    "kind": "text",
    "jp": "ワールドマップ",
-   "en": ""
+   "en": " World Map"
   },
   {
    "id": "slps:002bfbc8",
@@ -1136,7 +1136,7 @@
    "sym": "@936",
    "kind": "text",
    "jp": "戦闘",
-   "en": ""
+   "en": " Battle"
   },
   {
    "id": "slps:002bfbd0",
@@ -1147,7 +1147,7 @@
    "sym": "@937",
    "kind": "text",
    "jp": "クリア",
-   "en": ""
+   "en": "Clear"
   },
   {
    "id": "slps:002bfe10",
@@ -1158,7 +1158,7 @@
    "sym": "@29",
    "kind": "text",
    "jp": "装備を外しますか？",
-   "en": ""
+   "en": "Remove this equipment?"
   },
   {
    "id": "slps:002bfe30",
@@ -1169,7 +1169,7 @@
    "sym": "@30",
    "kind": "text",
    "jp": "出撃するキャラクタを選択して下さい",
-   "en": ""
+   "en": "Please choose the characters to sortie."
   },
   {
    "id": "slps:002bfe60",
@@ -1180,7 +1180,7 @@
    "sym": "@31",
    "kind": "text",
    "jp": "出撃キャラに武器を装備させてください",
-   "en": ""
+   "en": "Please equip a weapon on everyone in the sortie."
   },
   {
    "id": "slps:002bfe90",
@@ -1191,7 +1191,7 @@
    "sym": "@32",
    "kind": "text",
    "jp": "編制を終了してよいですか？",
-   "en": ""
+   "en": "Finish the formation?"
   },
   {
    "id": "slps:002bfeb0",
@@ -1202,7 +1202,7 @@
    "sym": "@33",
    "kind": "text",
    "jp": "短剣を用いて　　　",
-   "en": ""
+   "en": "Fights with a dagger,"
   },
   {
    "id": "slps:002bfed0",
@@ -1213,7 +1213,7 @@
    "sym": "@34",
    "kind": "text",
    "jp": "素早さを生かす　　",
-   "en": ""
+   "en": "making use of speed."
   },
   {
    "id": "slps:002bfef0",
@@ -1224,7 +1224,7 @@
    "sym": "@35",
    "kind": "text",
    "jp": "十字方向攻撃　　　",
-   "en": ""
+   "en": "Strikes in 4 directions"
   },
   {
    "id": "slps:002bff30",
@@ -1235,7 +1235,7 @@
    "sym": "@37",
    "kind": "text",
    "jp": "薙ぎ払い剣で　　　",
-   "en": ""
+   "en": "Sweeping sword blows"
   },
   {
    "id": "slps:002bff50",
@@ -1246,7 +1246,7 @@
    "sym": "@38",
    "kind": "text",
    "jp": "広い攻撃範囲をもつ",
-   "en": ""
+   "en": "with a wide reach."
   },
   {
    "id": "slps:002bff70",
@@ -1257,7 +1257,7 @@
    "sym": "@39",
    "kind": "text",
    "jp": "八方向攻撃　　　　",
-   "en": ""
+   "en": "Strikes in 8 directions"
   },
   {
    "id": "slps:002bff90",
@@ -1268,7 +1268,7 @@
    "sym": "@40",
    "kind": "text",
    "jp": "長剣を振り下ろし　",
-   "en": ""
+   "en": "Swings a long sword"
   },
   {
    "id": "slps:002bffb0",
@@ -1279,7 +1279,7 @@
    "sym": "@41",
    "kind": "text",
    "jp": "斬撃をくわえる　　",
-   "en": ""
+   "en": "down in heavy slashes."
   },
   {
    "id": "slps:002bffd0",
@@ -1290,7 +1290,7 @@
    "sym": "@42",
    "kind": "text",
    "jp": "腕力で重武器を　　",
-   "en": ""
+   "en": "Brings heavy weapons"
   },
   {
    "id": "slps:002bfff0",
@@ -1301,7 +1301,7 @@
    "sym": "@43",
    "kind": "text",
    "jp": "振り下ろす　　　　",
-   "en": ""
+   "en": "down by sheer strength."
   },
   {
    "id": "slps:002c0010",
@@ -1312,7 +1312,7 @@
    "sym": "@44",
    "kind": "text",
    "jp": "素早さと威力を　　",
-   "en": ""
+   "en": "Combines both speed"
   },
   {
    "id": "slps:002c0030",
@@ -1323,7 +1323,7 @@
    "sym": "@45",
    "kind": "text",
    "jp": "併せ持つ　　　　　",
-   "en": ""
+   "en": "and power."
   },
   {
    "id": "slps:002c0050",
@@ -1334,7 +1334,7 @@
    "sym": "@46",
    "kind": "text",
    "jp": "遠方の敵に打撃を　",
-   "en": ""
+   "en": "Strikes enemies from"
   },
   {
    "id": "slps:002c0070",
@@ -1345,7 +1345,7 @@
    "sym": "@47",
    "kind": "text",
    "jp": "与える　　　　　　",
-   "en": ""
+   "en": "far away."
   },
   {
    "id": "slps:002c0090",
@@ -1356,7 +1356,7 @@
    "sym": "@48",
    "kind": "text",
    "jp": "十字遠距離攻撃　　",
-   "en": ""
+   "en": "Long range, 4 directions"
   },
   {
    "id": "slps:002c00b0",
@@ -1367,7 +1367,7 @@
    "sym": "@49",
    "kind": "text",
    "jp": "血の契約をもって　",
-   "en": ""
+   "en": "Casts magic through"
   },
   {
    "id": "slps:002c00d0",
@@ -1378,7 +1378,7 @@
    "sym": "@50",
    "kind": "text",
    "jp": "魔法を発動する　　",
-   "en": ""
+   "en": "a pact of blood."
   },
   {
    "id": "slps:002c00f0",
@@ -1389,7 +1389,7 @@
    "sym": "@51",
    "kind": "text",
    "jp": "遠距離魔法　　　　",
-   "en": ""
+   "en": "Long-range magic"
   },
   {
    "id": "slps:002c0110",
@@ -1400,7 +1400,7 @@
    "sym": "@1491",
    "kind": "label",
    "jp": "あ　　　　　　　　　",
-   "en": ""
+   "en": "a"
   },
   {
    "id": "slps:002c0130",
@@ -1411,7 +1411,7 @@
    "sym": "@1492",
    "kind": "label",
    "jp": "い　　　　　　　　　",
-   "en": ""
+   "en": "i"
   },
   {
    "id": "slps:002c0150",
@@ -1422,7 +1422,7 @@
    "sym": "@1493",
    "kind": "label",
    "jp": "う　　　　　　　　　",
-   "en": ""
+   "en": "u"
   },
   {
    "id": "slps:002c0170",
@@ -1433,7 +1433,7 @@
    "sym": "@1494",
    "kind": "label",
    "jp": "え　　　　　　　　　",
-   "en": ""
+   "en": "e"
   },
   {
    "id": "slps:002c0188",
@@ -1884,7 +1884,7 @@
    "sym": "@2339",
    "kind": "text",
    "jp": "装備していません",
-   "en": ""
+   "en": "Nothing equipped"
   },
   {
    "id": "slps:002c02e8",
@@ -1895,7 +1895,7 @@
    "sym": "@2346",
    "kind": "text",
    "jp": "攻撃した回数",
-   "en": ""
+   "en": "Attacks made"
   },
   {
    "id": "slps:002c02f8",
@@ -1906,7 +1906,7 @@
    "sym": "@2347",
    "kind": "text",
    "jp": "　敵　：",
-   "en": ""
+   "en": " On enemies:"
   },
   {
    "id": "slps:002c0308",
@@ -1917,7 +1917,7 @@
    "sym": "@2348",
    "kind": "text",
    "jp": "　味方：",
-   "en": ""
+   "en": " On allies:"
   },
   {
    "id": "slps:002c0320",
@@ -1928,7 +1928,7 @@
    "sym": "@2349",
    "kind": "text",
    "jp": "攻撃を受けた回数",
-   "en": ""
+   "en": "Attacks taken"
   },
   {
    "id": "slps:002c0338",
@@ -1939,7 +1939,7 @@
    "sym": "@2350",
    "kind": "text",
    "jp": "　通常：",
-   "en": ""
+   "en": " Normal:"
   },
   {
    "id": "slps:002c0348",
@@ -1950,7 +1950,7 @@
    "sym": "@2351",
    "kind": "text",
    "jp": "　特殊：",
-   "en": ""
+   "en": " Special:"
   },
   {
    "id": "slps:002c0360",
@@ -1961,7 +1961,7 @@
    "sym": "@2352",
    "kind": "text",
    "jp": "瀕死にさせた回数",
-   "en": ""
+   "en": "Units downed"
   },
   {
    "id": "slps:002c0378",
@@ -1972,7 +1972,7 @@
    "sym": "@2353",
    "kind": "text",
    "jp": "　天使：",
-   "en": ""
+   "en": " Angels:"
   },
   {
    "id": "slps:002c0388",
@@ -1983,7 +1983,7 @@
    "sym": "@2354",
    "kind": "text",
    "jp": "　人間：",
-   "en": ""
+   "en": " Humans:"
   },
   {
    "id": "slps:002c0398",
@@ -1994,7 +1994,7 @@
    "sym": "@2355",
    "kind": "text",
    "jp": "　悪魔：",
-   "en": ""
+   "en": " Demons:"
   },
   {
    "id": "slps:002c03b0",
@@ -2005,7 +2005,7 @@
    "sym": "@2356",
    "kind": "text",
    "jp": "死亡させた回数",
-   "en": ""
+   "en": "Units killed"
   },
   {
    "id": "slps:002c03c0",
@@ -2016,7 +2016,7 @@
    "sym": "@2368",
    "kind": "text",
    "jp": "出撃回数：",
-   "en": ""
+   "en": "Sorties:"
   },
   {
    "id": "slps:002c03d0",
@@ -2027,7 +2027,7 @@
    "sym": "@2369",
    "kind": "text",
    "jp": "生還回数：",
-   "en": ""
+   "en": "Safe returns:"
   },
   {
    "id": "slps:002c03e0",
@@ -2038,7 +2038,7 @@
    "sym": "@2370",
    "kind": "text",
    "jp": "瀕死回数：",
-   "en": ""
+   "en": "Times downed:"
   },
   {
    "id": "slps:002c03f0",
@@ -2049,7 +2049,7 @@
    "sym": "@2371",
    "kind": "text",
    "jp": "撤退回数：",
-   "en": ""
+   "en": "Retreats:"
   },
   {
    "id": "slps:002c0400",
@@ -2060,7 +2060,7 @@
    "sym": "@2372",
    "kind": "text",
    "jp": "復活回数：",
-   "en": ""
+   "en": "Revivals:"
   },
   {
    "id": "slps:002c0410",
@@ -2071,7 +2071,7 @@
    "sym": "@2373",
    "kind": "text",
    "jp": "特殊回数：",
-   "en": ""
+   "en": "Specials used:"
   },
   {
    "id": "slps:002c0420",
@@ -2082,7 +2082,7 @@
    "sym": "@2374",
    "kind": "text",
    "jp": "道具回数：",
-   "en": ""
+   "en": "Items used:"
   },
   {
    "id": "slps:002c0430",
@@ -2093,7 +2093,7 @@
    "sym": "@2375",
    "kind": "text",
    "jp": "使用量",
-   "en": ""
+   "en": "Amount spent"
   },
   {
    "id": "slps:002c0438",
@@ -2104,7 +2104,7 @@
    "sym": "@2376",
    "kind": "text",
    "jp": "　ＢＰ　：",
-   "en": ""
+   "en": " BP:"
   },
   {
    "id": "slps:002c0448",
@@ -2115,7 +2115,7 @@
    "sym": "@2377",
    "kind": "text",
    "jp": "　ＥＸＰ：",
-   "en": ""
+   "en": " EXP:"
   },
   {
    "id": "slps:002c04a0",
@@ -2126,7 +2126,7 @@
    "sym": "@2609",
    "kind": "text",
    "jp": "射程",
-   "en": ""
+   "en": "Range"
   },
   {
    "id": "slps:002c04a8",
@@ -2137,7 +2137,7 @@
    "sym": "@2610",
    "kind": "text",
    "jp": "　上",
-   "en": ""
+   "en": " Up"
   },
   {
    "id": "slps:002c04b0",
@@ -2148,7 +2148,7 @@
    "sym": "@2611",
    "kind": "text",
    "jp": "　下",
-   "en": ""
+   "en": " Down"
   },
   {
    "id": "slps:002c04b8",
@@ -2159,7 +2159,7 @@
    "sym": "@2612",
    "kind": "text",
    "jp": "射程　－",
-   "en": ""
+   "en": "Range -"
   },
   {
    "id": "slps:002c04d0",
@@ -2170,7 +2170,7 @@
    "sym": "@2613",
    "kind": "text",
    "jp": "　上　－　下　－",
-   "en": ""
+   "en": " Height -"
   },
   {
    "id": "slps:002c04e8",
@@ -2181,7 +2181,7 @@
    "sym": "@2614",
    "kind": "text",
    "jp": "範囲",
-   "en": ""
+   "en": "Area"
   },
   {
    "id": "slps:002c0568",
@@ -2280,7 +2280,7 @@
    "sym": "@854",
    "kind": "text",
    "jp": "速剣術",
-   "en": ""
+   "en": "Swift Blade"
   },
   {
    "id": "slps:002c05b0",
@@ -2291,7 +2291,7 @@
    "sym": "@855",
    "kind": "text",
    "jp": "護剣術",
-   "en": ""
+   "en": "Guard Blade"
   },
   {
    "id": "slps:002c05b8",
@@ -2302,7 +2302,7 @@
    "sym": "@856",
    "kind": "text",
    "jp": "撃剣術",
-   "en": ""
+   "en": "Great Blade"
   },
   {
    "id": "slps:002c05c0",
@@ -2313,7 +2313,7 @@
    "sym": "@857",
    "kind": "text",
    "jp": "斬殴術",
-   "en": ""
+   "en": "Smashing"
   },
   {
    "id": "slps:002c05c8",
@@ -2324,7 +2324,7 @@
    "sym": "@858",
    "kind": "text",
    "jp": "突穿術",
-   "en": ""
+   "en": "Piercing"
   },
   {
    "id": "slps:002c05d0",
@@ -2335,7 +2335,7 @@
    "sym": "@859",
    "kind": "text",
    "jp": "弓射術",
-   "en": ""
+   "en": "Archery"
   },
   {
    "id": "slps:002c05d8",
@@ -2346,7 +2346,7 @@
    "sym": "@860",
    "kind": "text",
    "jp": "魔導術",
-   "en": ""
+   "en": "Sorcery"
   },
   {
    "id": "slps:002c05e0",
@@ -2357,7 +2357,7 @@
    "sym": "@1696",
    "kind": "text",
    "jp": "レイジ",
-   "en": ""
+   "en": "Reiji"
   },
   {
    "id": "slps:002c05e8",
@@ -2368,7 +2368,7 @@
    "sym": "@1697",
    "kind": "text",
    "jp": "ヴィディア",
-   "en": ""
+   "en": "Vidia"
   },
   {
    "id": "slps:002c05f8",
@@ -2379,7 +2379,7 @@
    "sym": "@1698",
    "kind": "text",
    "jp": "ギルヴァイス",
-   "en": ""
+   "en": "Gilvise"
   },
   {
    "id": "slps:002c0910",
@@ -2390,7 +2390,7 @@
    "sym": "@29",
    "kind": "text",
    "jp": "②を捨てますか？",
-   "en": ""
+   "en": "Throw away ②?"
   },
   {
    "id": "slps:002c0930",
@@ -2401,7 +2401,7 @@
    "sym": "@30",
    "kind": "text",
    "jp": "②を捨てました",
-   "en": ""
+   "en": "Threw away ②."
   },
   {
    "id": "slps:002c0940",
@@ -2412,7 +2412,7 @@
    "sym": "@31",
    "kind": "text",
    "jp": "これ以上アイテムを持てません",
-   "en": ""
+   "en": "You cannot carry any more items."
   },
   {
    "id": "slps:002c0960",
@@ -2423,7 +2423,7 @@
    "sym": "@32",
    "kind": "text",
    "jp": "捨てるアイテムを選んで下さい",
-   "en": ""
+   "en": "Please choose an item to throw away."
   },
   {
    "id": "slps:002c0980",
@@ -2434,7 +2434,7 @@
    "sym": "@33",
    "kind": "text",
    "jp": "装備中のアイテムは",
-   "en": ""
+   "en": "An item that is equipped"
   },
   {
    "id": "slps:002c09a0",
@@ -2445,7 +2445,7 @@
    "sym": "@34",
    "kind": "text",
    "jp": "捨てることが出来ません",
-   "en": ""
+   "en": "cannot be thrown away."
   },
   {
    "id": "slps:002c09b8",
@@ -2566,7 +2566,7 @@
    "sym": "@244",
    "kind": "text",
    "jp": "は　い",
-   "en": ""
+   "en": "Yes"
   },
   {
    "id": "slps:002c0d50",
@@ -2577,7 +2577,7 @@
    "sym": "@245",
    "kind": "text",
    "jp": "いいえ",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "slps:002c0d60",
@@ -2588,7 +2588,7 @@
    "sym": "@319",
    "kind": "text",
    "jp": "武器にＢＰを入れることにより",
-   "en": ""
+   "en": "Putting BP into a weapon lets you use"
   },
   {
    "id": "slps:002c0d80",
@@ -2599,7 +2599,7 @@
    "sym": "@320",
    "kind": "text",
    "jp": "戦闘で潜在　魔法を使えるようにします",
-   "en": ""
+   "en": "its Latent Power and magic in battle."
   },
   {
    "id": "slps:002c0db0",
@@ -2610,7 +2610,7 @@
    "sym": "@321",
    "kind": "text",
    "jp": "最大ＢＰ以上にＢＰを入れることにより",
-   "en": ""
+   "en": "Putting in more BP than its maximum"
   },
   {
    "id": "slps:002c0de0",
@@ -2621,7 +2621,7 @@
    "sym": "@322",
    "kind": "text",
    "jp": "武器の性能アップをする事が出来ます",
-   "en": ""
+   "en": "raises the weapon's performance."
   },
   {
    "id": "slps:002c0e10",
@@ -2632,7 +2632,7 @@
    "sym": "@323",
    "kind": "text",
    "jp": "武器選択リストでＳＥＬＥＣＴボタンを",
-   "en": ""
+   "en": "In the weapon list, press the SELECT"
   },
   {
    "id": "slps:002c0e40",
@@ -2643,7 +2643,7 @@
    "sym": "@324",
    "kind": "text",
    "jp": "押すことにより　全武器リストと",
-   "en": ""
+   "en": "button to switch between the list of all"
   },
   {
    "id": "slps:002c0e60",
@@ -2654,7 +2654,7 @@
    "sym": "@325",
    "kind": "text",
    "jp": "装備武器リストの切り替えができます",
-   "en": ""
+   "en": "weapons and that of equipped weapons."
   },
   {
    "id": "slps:002c0e90",
@@ -2665,7 +2665,7 @@
    "sym": "@326",
    "kind": "text",
    "jp": "出撃するキャラクタを選択して下さい",
-   "en": ""
+   "en": "Please choose the characters to sortie."
   },
   {
    "id": "slps:002c0ec0",
@@ -2676,7 +2676,7 @@
    "sym": "@327",
    "kind": "text",
    "jp": "床マスが明るいキャラは強制出撃キャラで",
-   "en": ""
+   "en": "Those whose floor panel is lit must"
   },
   {
    "id": "slps:002c0ef0",
@@ -2687,7 +2687,7 @@
    "sym": "@328",
    "kind": "text",
    "jp": "戦闘から外すことは出来ません",
-   "en": ""
+   "en": "sortie and cannot be left out."
   },
   {
    "id": "slps:002c0f10",
@@ -2698,7 +2698,7 @@
    "sym": "@329",
    "kind": "text",
    "jp": "魔法　潜在を使用するために必要なＢＰは",
-   "en": ""
+   "en": "The BP needed for magic and Latent Power"
   },
   {
    "id": "slps:002c0f40",
@@ -2709,7 +2709,7 @@
    "sym": "@330",
    "kind": "text",
    "jp": "剣血であらかじめ準備をしておかないと",
-   "en": ""
+   "en": "must be prepared beforehand with"
   },
   {
    "id": "slps:002c0f70",
@@ -2720,7 +2720,7 @@
    "sym": "@331",
    "kind": "text",
    "jp": "使用することはできません",
-   "en": ""
+   "en": "Sword-Blood, or you cannot use them."
   },
   {
    "id": "slps:002c0f90",
@@ -2731,7 +2731,7 @@
    "sym": "@332",
    "kind": "text",
    "jp": "初期配置変更では○ボタンで",
-   "en": ""
+   "en": "During Deployment, you can use the"
   },
   {
    "id": "slps:002c0fb0",
@@ -2742,7 +2742,7 @@
    "sym": "@333",
    "kind": "text",
    "jp": "味方ユニットの配置を変更",
-   "en": ""
+   "en": "Circle button to change the positions"
   },
   {
    "id": "slps:002c0fd0",
@@ -2753,7 +2753,7 @@
    "sym": "@334",
    "kind": "text",
    "jp": "することが出来ます",
-   "en": ""
+   "en": "of your allied units."
   },
   {
    "id": "slps:002c0ff0",
@@ -2764,7 +2764,7 @@
    "sym": "@335",
    "kind": "text",
    "jp": "△ボタンで移動範囲と攻撃範囲の確認",
-   "en": ""
+   "en": "Triangle button: check move and attack range."
   },
   {
    "id": "slps:002c1020",
@@ -2775,7 +2775,7 @@
    "sym": "@336",
    "kind": "text",
    "jp": "□ボタンで向きの変更を",
-   "en": ""
+   "en": "Square button: change the way"
   },
   {
    "id": "slps:002c1040",
@@ -2786,7 +2786,7 @@
    "sym": "@337",
    "kind": "text",
    "jp": "する事も出来ます",
-   "en": ""
+   "en": "a unit is facing."
   },
   {
    "id": "slps:002c1060",
@@ -2797,7 +2797,7 @@
    "sym": "@338",
    "kind": "text",
    "jp": "初期配置変更はＳＴＡＲＴボタンで",
-   "en": ""
+   "en": "Press the START button to finish"
   },
   {
    "id": "slps:002c1088",
@@ -2808,7 +2808,7 @@
    "sym": "@339",
    "kind": "text",
    "jp": "終了できます",
-   "en": ""
+   "en": "Deployment."
   },
   {
    "id": "slps:002c10a0",
@@ -2819,7 +2819,7 @@
    "sym": "@340",
    "kind": "text",
    "jp": "武器の性能が最大になりました",
-   "en": ""
+   "en": "This weapon has reached its full power."
   },
   {
    "id": "slps:002c10c0",
@@ -2830,7 +2830,7 @@
    "sym": "@341",
    "kind": "text",
    "jp": "最大になった武器には★マークがつきます",
-   "en": ""
+   "en": "Such weapons are marked with a star."
   },
   {
    "id": "slps:002c10f0",
@@ -2841,7 +2841,7 @@
    "sym": "@342",
    "kind": "text",
    "jp": "スキルの取得は仲間が味方になって",
-   "en": ""
+   "en": "A new ally can learn one additional"
   },
   {
    "id": "slps:002c1120",
@@ -2852,7 +2852,7 @@
    "sym": "@343",
    "kind": "text",
    "jp": "参加した最初の戦闘後に",
-   "en": ""
+   "en": "skill, only once, after the first battle"
   },
   {
    "id": "slps:002c1140",
@@ -2863,7 +2863,7 @@
    "sym": "@344",
    "kind": "text",
    "jp": "１回だけ追加する事ができます",
-   "en": ""
+   "en": "they have joined you in."
   },
   {
    "id": "slps:002c1160",
@@ -2874,7 +2874,7 @@
    "sym": "@345",
    "kind": "text",
    "jp": "追加出来るスキルは",
-   "en": ""
+   "en": "The skills you can add are only those"
   },
   {
    "id": "slps:002c1180",
@@ -2885,7 +2885,7 @@
    "sym": "@346",
    "kind": "text",
    "jp": "現在取得しているスキルの",
-   "en": ""
+   "en": "right next to the skills that the"
   },
   {
    "id": "slps:002c11a0",
@@ -2896,7 +2896,7 @@
    "sym": "@347",
    "kind": "text",
    "jp": "両隣のスキルのみです",
-   "en": ""
+   "en": "character already has."
   },
   {
    "id": "slps:002c11c0",
@@ -2907,7 +2907,7 @@
    "sym": "@348",
    "kind": "text",
    "jp": "コンティニューを選ぶと",
-   "en": ""
+   "en": "If you choose Continue, the"
   },
   {
    "id": "slps:002c11e0",
@@ -2918,7 +2918,7 @@
    "sym": "@349",
    "kind": "text",
    "jp": "【ＥＮＥＭＹ　ＲＡＮＫ】＝敵の強さが",
-   "en": ""
+   "en": "[ENEMY RANK] = strength of the enemy"
   },
   {
    "id": "slps:002c1210",
@@ -2929,7 +2929,7 @@
    "sym": "@350",
    "kind": "text",
    "jp": "下がり出撃前の状態に戻ります",
-   "en": ""
+   "en": "drops and you return to before the sortie."
   },
   {
    "id": "slps:002c1230",
@@ -2940,7 +2940,7 @@
    "sym": "@351",
    "kind": "text",
    "jp": "ＢＰ　スキルレベル　アイテム等も",
-   "en": ""
+   "en": "BP, skill levels, items and the like"
   },
   {
    "id": "slps:002c1260",
@@ -2951,7 +2951,7 @@
    "sym": "@352",
    "kind": "text",
    "jp": "出撃前の状態に戻ります",
-   "en": ""
+   "en": "also go back to how they were."
   },
   {
    "id": "slps:002c1280",
@@ -2962,7 +2962,7 @@
    "sym": "@353",
    "kind": "text",
    "jp": "自由戦闘では【ＥＮＥＭＹ　ＲＡＮＫ】は",
-   "en": ""
+   "en": "In free battles, the [ENEMY RANK]"
   },
   {
    "id": "slps:002c12a8",
@@ -2973,7 +2973,7 @@
    "sym": "@354",
    "kind": "text",
    "jp": "下がりません",
-   "en": ""
+   "en": "does not drop."
   },
   {
    "id": "slps:002c12c0",
@@ -2984,7 +2984,7 @@
    "sym": "@355",
    "kind": "text",
    "jp": "リトライを選ぶと",
-   "en": ""
+   "en": "If you choose Retry, the"
   },
   {
    "id": "slps:002c12e0",
@@ -2995,7 +2995,7 @@
    "sym": "@356",
    "kind": "text",
    "jp": "【ＥＮＥＭＹ　ＲＡＮＫ】＝敵の強さは",
-   "en": ""
+   "en": "[ENEMY RANK] = strength of the enemy"
   },
   {
    "id": "slps:002c1310",
@@ -3006,7 +3006,7 @@
    "sym": "@357",
    "kind": "text",
    "jp": "変わらず出撃前の状態に戻ります",
-   "en": ""
+   "en": "stays, and you return to before the sortie."
   },
   {
    "id": "slps:002c1430",
@@ -3017,7 +3017,7 @@
    "sym": "@1368",
    "kind": "text",
    "jp": "いいえ",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "slps:002c1a00",
@@ -3028,7 +3028,7 @@
    "sym": "@4161",
    "kind": "text",
    "jp": "初期配置変更",
-   "en": ""
+   "en": "Deployment"
   },
   {
    "id": "slps:002c1a10",
@@ -3039,7 +3039,7 @@
    "sym": "@4162",
    "kind": "text",
    "jp": "移　動",
-   "en": ""
+   "en": "Move"
   },
   {
    "id": "slps:002c1a18",
@@ -3050,7 +3050,7 @@
    "sym": "@4163",
    "kind": "text",
    "jp": "攻　撃",
-   "en": ""
+   "en": "Attack"
   },
   {
    "id": "slps:002c1a20",
@@ -3061,7 +3061,7 @@
    "sym": "@4164",
    "kind": "text",
    "jp": "特　殊",
-   "en": ""
+   "en": "Special"
   },
   {
    "id": "slps:002c1a28",
@@ -3072,7 +3072,7 @@
    "sym": "@4165",
    "kind": "text",
    "jp": "道　具",
-   "en": ""
+   "en": "Item"
   },
   {
    "id": "slps:002c1a30",
@@ -3083,7 +3083,7 @@
    "sym": "@4166",
    "kind": "text",
    "jp": "残行動表示",
-   "en": ""
+   "en": "Remaining Actions"
   },
   {
    "id": "slps:002c1a40",
@@ -3094,7 +3094,7 @@
    "sym": "@4167",
    "kind": "text",
    "jp": "ＺＯＣ表示",
-   "en": ""
+   "en": "ZOC Display"
   },
   {
    "id": "slps:002c1a50",
@@ -3105,7 +3105,7 @@
    "sym": "@4168",
    "kind": "text",
    "jp": "待機型変更",
-   "en": ""
+   "en": "Change Stance"
   },
   {
    "id": "slps:002c1a60",
@@ -3116,7 +3116,7 @@
    "sym": "@4249",
    "kind": "text",
    "jp": "初期配置変更を終了しますか？",
-   "en": ""
+   "en": "Finish Deployment?"
   },
   {
    "id": "slps:002c1a80",
@@ -3127,7 +3127,7 @@
    "sym": "@4250",
    "kind": "text",
    "jp": "撤退しますか？",
-   "en": ""
+   "en": "Retreat?"
   },
   {
    "id": "slps:002c1a90",
@@ -3138,7 +3138,7 @@
    "sym": "@4251",
    "kind": "text",
    "jp": "リトライしますか？",
-   "en": ""
+   "en": "Retry?"
   },
   {
    "id": "slps:002c1ab0",
@@ -3149,7 +3149,7 @@
    "sym": "@4252",
    "kind": "text",
    "jp": "待機型変更を終了しますか？",
-   "en": ""
+   "en": "Finish changing stances?"
   },
   {
    "id": "slps:002c1ad0",
@@ -3160,7 +3160,7 @@
    "sym": "@4253",
    "kind": "text",
    "jp": "②　入手",
-   "en": ""
+   "en": "Obtained ②"
   },
   {
    "id": "slps:002c1ae0",
@@ -3171,7 +3171,7 @@
    "sym": "@4254",
    "kind": "text",
    "jp": "②　レベルアップ",
-   "en": ""
+   "en": "② leveled up"
   },
   {
    "id": "slps:002c1b00",
@@ -3182,7 +3182,7 @@
    "sym": "@4255",
    "kind": "text",
    "jp": "ＳＴ潜在　使用可能",
-   "en": ""
+   "en": "ST Latent Power can now be used"
   },
   {
    "id": "slps:002c1b20",
@@ -3193,7 +3193,7 @@
    "sym": "@4256",
    "kind": "text",
    "jp": "ＡＤ武器　装備可能",
-   "en": ""
+   "en": "AD weapons can now be equipped"
   },
   {
    "id": "slps:002c1b40",
@@ -3204,7 +3204,7 @@
    "sym": "@4257",
    "kind": "text",
    "jp": "ＡＤ潜在　使用可能",
-   "en": ""
+   "en": "AD Latent Power can now be used"
   },
   {
    "id": "slps:002c1b60",
@@ -3215,7 +3215,7 @@
    "sym": "@4258",
    "kind": "text",
    "jp": "武器　装備制限　解除",
-   "en": ""
+   "en": "Weapon equip limits are lifted"
   },
   {
    "id": "slps:002c1b80",
@@ -3226,7 +3226,7 @@
    "sym": "@4259",
    "kind": "text",
    "jp": "ＢＰ消費量１／２",
-   "en": ""
+   "en": "BP consumption is halved"
   },
   {
    "id": "slps:002c2390",
@@ -3237,7 +3237,7 @@
    "sym": "@29",
    "kind": "text",
    "jp": "ＢＰの最大保有量が増えました",
-   "en": ""
+   "en": "The most BP you can hold has increased."
   },
   {
    "id": "slps:002c23b0",
@@ -3248,7 +3248,7 @@
    "sym": "@30",
    "kind": "text",
    "jp": "ＡＴＫが増えました",
-   "en": ""
+   "en": "ATK has increased."
   },
   {
    "id": "slps:002c23d0",
@@ -3259,7 +3259,7 @@
    "sym": "@31",
    "kind": "text",
    "jp": "ＭＡＧが増えました",
-   "en": ""
+   "en": "MAG has increased."
   },
   {
    "id": "slps:002c23f0",
@@ -3270,7 +3270,7 @@
    "sym": "@32",
    "kind": "text",
    "jp": "ＤＥＦが増えました",
-   "en": ""
+   "en": "DEF has increased."
   },
   {
    "id": "slps:002c2410",
@@ -3281,7 +3281,7 @@
    "sym": "@33",
    "kind": "text",
    "jp": "ＡＧＬが増えました",
-   "en": ""
+   "en": "AGL has increased."
   },
   {
    "id": "slps:002c2430",
@@ -3292,7 +3292,7 @@
    "sym": "@34",
    "kind": "text",
    "jp": "潜在が覚醒しました",
-   "en": ""
+   "en": "The Latent Power has awakened."
   },
   {
    "id": "slps:002c2470",
@@ -3303,7 +3303,7 @@
    "sym": "@29",
    "kind": "text",
    "jp": "②を買いますか？",
-   "en": ""
+   "en": "Buy ②?"
   },
   {
    "id": "slps:002c2490",
@@ -3314,7 +3314,7 @@
    "sym": "@30",
    "kind": "text",
    "jp": "②を売りますか？",
-   "en": ""
+   "en": "Sell ②?"
   },
   {
    "id": "slps:002c24b0",
@@ -3325,7 +3325,7 @@
    "sym": "@31",
    "kind": "text",
    "jp": "装備中ですが売りますか？",
-   "en": ""
+   "en": "This is equipped. Sell it anyway?"
   },
   {
    "id": "slps:002c24d0",
@@ -3336,7 +3336,7 @@
    "sym": "@32",
    "kind": "text",
    "jp": "②を装備しますか？",
-   "en": ""
+   "en": "Equip ②?"
   },
   {
    "id": "slps:002c24f0",
@@ -3347,7 +3347,7 @@
    "sym": "@33",
    "kind": "text",
    "jp": "お金が足りません",
-   "en": ""
+   "en": "You don't have enough money."
   },
   {
    "id": "slps:002c2510",
@@ -3358,7 +3358,7 @@
    "sym": "@34",
    "kind": "text",
    "jp": "これ以上持てません",
-   "en": ""
+   "en": "You cannot carry any more."
   },
   {
    "id": "slps:002c2530",
@@ -3369,7 +3369,7 @@
    "sym": "@35",
    "kind": "text",
    "jp": "装備出来ませんが買いますか？",
-   "en": ""
+   "en": "You cannot equip this. Buy it anyway?"
   },
   {
    "id": "slps:002c28b0",
@@ -3380,7 +3380,7 @@
    "sym": "@29",
    "kind": "text",
    "jp": "レベルアップを終了してよいですか？",
-   "en": ""
+   "en": "Finish leveling up?"
   },
   {
    "id": "slps:002c28e0",
@@ -3391,7 +3391,7 @@
    "sym": "@30",
    "kind": "text",
    "jp": "レベルアップしますか？",
-   "en": ""
+   "en": "Level up?"
   },
   {
    "id": "slps:002c2900",
@@ -3402,7 +3402,7 @@
    "sym": "@31",
    "kind": "text",
    "jp": "経験値が足りません",
-   "en": ""
+   "en": "You don't have enough experience."
   },
   {
    "id": "slps:002c2920",
@@ -3413,7 +3413,7 @@
    "sym": "@32",
    "kind": "text",
    "jp": "ボーナスポイントが残っています",
-   "en": ""
+   "en": "You still have Bonus Points left."
   },
   {
    "id": "slps:002c2940",
@@ -3424,7 +3424,7 @@
    "sym": "@33",
    "kind": "text",
    "jp": "②を覚えますか？",
-   "en": ""
+   "en": "Learn ②?"
   },
   {
    "id": "slps:002c2960",
@@ -3435,7 +3435,7 @@
    "sym": "@34",
    "kind": "text",
    "jp": "②をパワーアップさせますか？",
-   "en": ""
+   "en": "Power up ②?"
   },
   {
    "id": "slps:002c2980",
@@ -3446,7 +3446,7 @@
    "sym": "@35",
    "kind": "text",
    "jp": "新たなスキルの取得が出来ます",
-   "en": ""
+   "en": "You can learn a new skill."
   },
   {
    "id": "slps:002c29a0",
@@ -3457,7 +3457,7 @@
    "sym": "@36",
    "kind": "text",
    "jp": "新たなスキルの取得か",
-   "en": ""
+   "en": "You can learn a new skill"
   },
   {
    "id": "slps:002c29c0",
@@ -3468,7 +3468,7 @@
    "sym": "@37",
    "kind": "text",
    "jp": "現在のスキルのパワーアップが",
-   "en": ""
+   "en": "or power up a skill that"
   },
   {
    "id": "slps:002c29e0",
@@ -3479,7 +3479,7 @@
    "sym": "@38",
    "kind": "text",
    "jp": "出来ます",
-   "en": ""
+   "en": "you already have."
   },
   {
    "id": "slps:002c2b60",
@@ -3490,7 +3490,7 @@
    "sym": "@29",
    "kind": "text",
    "jp": "この名前でよろしいですか？",
-   "en": ""
+   "en": "Is this name all right?"
   },
   {
    "id": "slps:002c2c10",
@@ -3501,7 +3501,7 @@
    "sym": "@29",
    "kind": "text",
    "jp": "メッセージ表示の速さを設定します",
-   "en": ""
+   "en": "Sets the speed of message display."
   },
   {
    "id": "slps:002c2c40",
@@ -3512,7 +3512,7 @@
    "sym": "@30",
    "kind": "text",
    "jp": "サウンドのボリュームを設定します",
-   "en": ""
+   "en": "Sets the volume of the sound."
   },
   {
    "id": "slps:002c2c70",
@@ -3523,7 +3523,7 @@
    "sym": "@31",
    "kind": "text",
    "jp": "サウンドモードの設定をします",
-   "en": ""
+   "en": "Sets the sound mode."
   },
   {
    "id": "slps:002c2c90",
@@ -3534,7 +3534,7 @@
    "sym": "@32",
    "kind": "text",
    "jp": "効果音の設定をします",
-   "en": ""
+   "en": "Sets the sound effects."
   },
   {
    "id": "slps:002c2cb0",
@@ -3545,7 +3545,7 @@
    "sym": "@33",
    "kind": "text",
    "jp": "アナログコントローラの振動を設定します",
-   "en": ""
+   "en": "Sets the vibration of the analog controller."
   },
   {
    "id": "slps:002c2ce0",
@@ -3556,7 +3556,7 @@
    "sym": "@34",
    "kind": "text",
    "jp": "戦闘中の一部カメラ演出制限を設定します",
-   "en": ""
+   "en": "Limits some of the camera work during battle."
   },
   {
    "id": "slps:002c2d10",
@@ -3567,7 +3567,7 @@
    "sym": "@35",
    "kind": "text",
    "jp": "戦闘中のＭＡＰ上障害物の",
-   "en": ""
+   "en": "Makes obstacles on the battle map"
   },
   {
    "id": "slps:002c2d30",
@@ -3578,7 +3578,7 @@
    "sym": "@36",
    "kind": "text",
    "jp": "半透明処理を設定します",
-   "en": ""
+   "en": "see-through."
   },
   {
    "id": "slps:002c2d50",
@@ -3589,7 +3589,7 @@
    "sym": "@37",
    "kind": "text",
    "jp": "コンフィグを終了します",
-   "en": ""
+   "en": "Ends the configuration."
   }
  ]
 }

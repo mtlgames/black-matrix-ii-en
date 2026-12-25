@@ -10,63 +10,63 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "リディエール",
-   "en": ""
+   "en": "Ridiel"
   },
   {
    "id": "s0347:001e8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神聖重歩兵",
-   "en": ""
+   "en": "Holy Hoplite"
   },
   {
    "id": "s0347:002bc",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "神官",
-   "en": ""
+   "en": "Priest"
   },
   {
    "id": "s0347:00388",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭突撃兵",
-   "en": ""
+   "en": "Elite Trooper"
   },
   {
    "id": "s0347:0045c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ａ",
-   "en": ""
+   "en": "Elite Fencer A"
   },
   {
    "id": "s0347:00530",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ｂ",
-   "en": ""
+   "en": "Elite Fencer B"
   },
   {
    "id": "s0347:00604",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ｃ",
-   "en": ""
+   "en": "Elite Fencer C"
   },
   {
    "id": "s0347:006d8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ｄ",
-   "en": ""
+   "en": "Elite Fencer D"
   },
   {
    "id": "s0347:007ac",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "精鋭剣士Ｅ",
-   "en": ""
+   "en": "Elite Fencer E"
   },
   {
    "id": "s0347:011a6",
@@ -2362,98 +2362,98 @@
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0347:09828",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0347:0989c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0347:098f8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules"
   },
   {
    "id": "s0347:09aa8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0347:09b1c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "ランス",
-   "en": ""
+   "en": "Lance"
   },
   {
    "id": "s0347:09d40",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0347:09db8",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "グリムグリド",
-   "en": ""
+   "en": "Grimgrid"
   },
   {
    "id": "s0347:09f5c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0347:09fd0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パリア",
-   "en": ""
+   "en": "Paria"
   },
   {
    "id": "s0347:0a17c",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0347:0a1f0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "パルメ",
-   "en": ""
+   "en": "Palme"
   },
   {
    "id": "s0347:0a3b4",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   },
   {
    "id": "s0347:0a4b0",
    "op": "0a/14",
    "kind": "char_base",
    "jp": "エルニクス",
-   "en": ""
+   "en": "Elnix"
   }
  ]
 }

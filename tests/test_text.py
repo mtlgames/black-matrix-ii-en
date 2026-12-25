@@ -11,6 +11,8 @@ import groups  # noqa: E402
 import insert  # noqa: E402
 import lint_text  # noqa: E402
 import make_font  # noqa: E402
+import pages  # noqa: E402
+import psi  # noqa: E402
 
 
 def units(raw):
@@ -84,5 +86,20 @@ def test_width_gate_catches_a_long_line_and_different_no():
 def test_windows_file_is_current():
     ids = groups.windows()
     assert set(ids.values()) == {"dialogue_battle", "narration_side"}
-    known = {i for i, g, _, _ in lint_text.records() if g in ("dialogue_battle", "narration_side")}
+    known = {i.split("+")[0] for i, g, _, _ in lint_text.records() if g in ("dialogue_battle", "narration_side")}
     assert known == set(ids)
+
+
+def test_page_layout_and_rebuild():
+    long = "This sentence fills about one line of the box. " * 4
+    shown = pages.layout(long.strip(), 369, 3, True)
+    assert len(shown) == 2 and all(len(p) <= 3 for p in shown) and shown[0][-1].endswith("box.")
+    assert " ".join(sum(shown, [])) == long.strip()
+    assert all(entext.width(line) <= 369 for p in shown for line in p)
+    assert len(pages.layout(long.strip(), 369, 2, False)) == 1  # not free: stays one page, for the gate to report
+    assert pages.layout(r"One\nTwo", 369, 3, True) == [["One", "Two"]]
+    blob = b"PSI3" + struct.pack("<3I", 0x20, 0, 0) + struct.pack("<2H", 9, 0x17) + b"\x82\xa0\0\0" \
+        + struct.pack("<4H", 9, 0x17, 0, 0x0d)
+    page = pages.Page(["s:10", "s:18"], "dialogue", "", 3, True)
+    toks = psi.tokenize(psi.rebuild(blob, pages.tokens(page, long.strip(), 369)))[0]
+    assert [t.key for t in toks] == ["09/17"] * 3 + ["09/18"] + ["09/17"] * len(shown[1]) + ["0d"]
