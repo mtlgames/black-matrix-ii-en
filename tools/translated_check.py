@@ -11,8 +11,9 @@ CHECKS = (
     '-m pytest -q tests/test_gfx.py',
 )
 
-runs = [(c, subprocess.Popen([sys.executable, '-X', 'utf8', *c.split()], cwd=ROOT, stdout=subprocess.PIPE,
-                             stderr=subprocess.STDOUT, text=True, encoding='utf-8')) for c in CHECKS]
+# stdin: the harness runs this with an invalid stdin handle, which Popen would try to duplicate
+runs = [(c, subprocess.Popen([sys.executable, '-X', 'utf8', *c.split()], cwd=ROOT, stdin=subprocess.DEVNULL,
+                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding='utf-8')) for c in CHECKS]
 bad = 0
 for name, run in runs:
     out = run.communicate()[0].strip()
