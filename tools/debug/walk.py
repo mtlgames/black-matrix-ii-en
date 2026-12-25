@@ -1,10 +1,11 @@
 """Press buttons from saved states and shoot after every press: one emulator run per walk, all walks at once, one sheet.
 
 `python -X utf8 tools/debug/walk.py IMAGE.cue OUTDIR "NAME=STATE.p2s: circle down circle+90 ..." ["NAME2=..."]`
-press+N waits N frames before the shot (default 80). OUTDIR/NAME/ gets fNNNNNN.png per press and end.p2s; OUTDIR/NAME.png
+press+N waits N frames before the shot (default 80), press-N waits without a shot, press*K is K presses. OUTDIR/NAME/ gets fNNNNNN.png per press and end.p2s; OUTDIR/NAME.png
 is that walk's sheet, first tile = the first press. States come from warm.py or an earlier walk's end.p2s (same build).
 """
 import argparse
+import re
 import shutil
 import subprocess
 import sys
@@ -24,13 +25,15 @@ def walk(image, out, extra, spec):
     name, state = head.split('=')
     route, shots, at = ['10 -'], [], 10
     for press in presses.split():
-        key, _, wait = press.partition('+')
+        key, sign, wait, times = re.fullmatch(r'(\w+)(?:([+-])(\d+))?(?:\*(\d+))?', press).groups()
         wait = int(wait or 80)
-        route += [f'6 {key}', f'{wait} -']
-        at += 6 + wait
-        shots.append(at - 2)
+        for _ in range(int(times or 1)):
+            route += [f'6 {key}', f'{wait} -']
+            at += 6 + wait
+            if sign != '-':
+                shots.append(at - 2)
     dest = out / name
-    for old in dest.glob('f*.png'):
+    for old in dest.glob('*.png'):
         old.unlink()
     card = Path(state).parent / 'memcard1.ps2'  # the card isn't in the state: start from the one it was made with
     if card.is_file():

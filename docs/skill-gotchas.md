@@ -23,3 +23,10 @@
 - emulator-qa.md §sheet.py: `--changed` over 65 full-size frames takes over a minute in pure Python; pick frames by number instead.
 - pipeline.md §Checks: `romdiff.py` cannot gate a disc whose files grow; unpack both discs and compare per file and archive entry (`tests/test_insert.py`).
 - translation.md: the Write/Edit tools strip trailing spaces from a fix TSV; strings the code joins ("Chapter ") need the fix file written by a script.
+- emulator-qa.md §Hooks: a script VM makes the best string viewer: put a small script of only text ops in RAM and let the game's own loader run it; 22,000 boxes took minutes, no story state needed (`tools/debug/sweep.py`).
+- platform-ps2: pcsx2-headless with `EMU_PS2_RENDERER=dx11` is about 2.8 times faster than software; text and sprites look the same.
+- emulator-qa.md §Visual QA: on packed text sheets the review model reads small quotes, dots and capitals wrong (17 of 347 sheets flagged, 0 real). Re-ask with a 3x crop of just the flagged boxes, then rule the rest from a 4x crop against the script.
+- emulator-qa.md §Text coverage: strings the code joins before drawing never reach the draw hook at their own address: log the joined buffer, or waive the pieces and name the run that shows the whole.
+- graphics.md §Survey: RenderWare PS2 textures: `colours` in the header counts a 0x50 GIF packet, palettes are 16 or 32 bits a colour, and a texture uploaded at half width is swizzled (`tools/rwtex.py`).
+- graphics.md §Lettering: Latin strokes in the median colour of the old kanji look dim: take its 95th percentile. Centre labels by the baseline, not the ink, or words with g/y ride up.
+- emulator-qa.md §Stress saves: also fill counters drawn at a fixed x beside a name: a longer English name hides the overlap until the count has two digits.

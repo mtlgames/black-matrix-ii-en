@@ -10,12 +10,28 @@ sys.path.append(str(ROOT / 'tools' / 'debug'))
 
 import dat  # noqa: E402
 import disc  # noqa: E402
+import force  # noqa: E402
+import numpy as np  # noqa: E402
+import psi  # noqa: E402
+import rwtex  # noqa: E402
 import save  # noqa: E402
 import strings  # noqa: E402
 
 WARP = (ROOT / 'tools/debug/warp.lua').read_text('utf-8')
 LISTED = [line.split('\t')[0] for line in (ROOT / 'tools/debug/scenes.tsv').read_text('utf-8').splitlines()
           if not line.startswith('#')]
+
+
+def test_unswizzle_moves_every_pixel_once():
+    for w, h in ((32, 32), (128, 64), (256, 256)):
+        block = np.arange(w * h)
+        assert (np.sort(rwtex.unswizzle8(block, w, h), axis=None) == block).all()
+
+
+def test_forced_script_is_a_whole_psi3_script():
+    code = force.script('0a/46;09/04 1')
+    assert code[:4] == b'PSI3' and len(code) % 4 == 0
+    assert [t.key for t in psi.tokenize(code)[0]][:3] == ['0a/46', '09/04', '10']
 
 
 def test_scene_ids_match_the_script_table():

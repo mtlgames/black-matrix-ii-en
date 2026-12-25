@@ -528,4 +528,21 @@ append:
     nop
 .endarea
 
+; statViewSkillWinCallBack: "12/ 29" beside a weapon school's name. The names are wider now: the count and the slash move
+; into the empty hundreds place after the slash (the highest value is 71), and all with the two icons 3 px to the right.
+.org 0x1bca28
+    addiu   a1, zero, 0xa6          ; was 0xa3
+.org 0x1bca88
+    addiu   a1, zero, 0xc1          ; was 0xbe
+.org 0x1bcb1c
+    addiu   a3, zero, 0x5d          ; was 0x50
+.org 0x1bcb2c
+    addiu   a1, zero, 0x81          ; was 0x74
+.org 0x1bcba4
+    addiu   a3, zero, 0x82          ; was 0x7f
+
+; config menu, x of "Slow": clear of the cursor around the 1
+.org 0x2b7654
+    .word 305                       ; was 313
+
 .close

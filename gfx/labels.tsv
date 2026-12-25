@@ -1,12 +1,13 @@
 # image	x,y,w,h (the box cleared and drawn in)	align (l, c = like the Japanese; b = middle of the box)	style	text
-SYSTEM/1.0	208,160,96,32	l	serif	Need
-SYSTEM/1.0	384,192,96,32	l	serif	Free Space
-SYSTEM/1.0	448,96,64,32	l	serif	
+SYSTEM/1.0	208,160,40,32	l	tall	Need
+SYSTEM/1.0	248,160,8,32	l	tall	
+SYSTEM/1.0	384,192,96,32	b	tall	Free Space
+SYSTEM/1.0	448,96,64,32	l	tall	or more
 SYSTEM/1.0	96,160,112,32	l	serif	Files
 SYSTEM/1.0	0,224,176,32	l	serif	Memory Card Slot
 SYSTEM/1.0	336,224,160,32	l	serif	Damaged File
 SYSTEM/1.0	272,448,192,32	l	serif	Wrong Version
-SYSTEM/15.2	0,0,248,24	b	sans	Move to this location.
+SYSTEM/15.2	0,0,248,24	b	sans	Move to this location?
 SYSTEM/15.2	0,24,56,24	b	sans	Yes
 SYSTEM/15.2	56,24,80,24	b	sans	No
 SYSTEM/15.6	0,0,256,32	b	italic	Demon Lord's Castle
@@ -36,10 +37,10 @@ SYSTEM/19.1	88,182,110,20	l	report	Ranks Earned
 SYSTEM/19.1	88,247,120,20	l	report	Clear Bonus
 SYSTEM/20.0	0,288,224,64	b	ember	Title Screen
 SYSTEM/20.0	0,352,224,64	b	ember	Continue
-SYSTEM/21.0	0,64,80,32	l	sans	Stereo
-SYSTEM/21.0	80,64,64,32	l	sans	Mono
-SYSTEM/21.0	0,96,80,32	l	sans	Stereo
-SYSTEM/21.0	80,96,64,32	l	sans	Mono
+SYSTEM/21.0	0,64,80,32	c	sans	Stereo
+SYSTEM/21.0	80,64,64,32	c	sans	Mono
+SYSTEM/21.0	0,96,80,32	c	sans	Stereo
+SYSTEM/21.0	80,96,64,32	c	sans	Mono
 SYSTEM/21.0	0,128,32,32	b	sans	Slow
 SYSTEM/21.0	32,128,32,32	b	sans	Fast
 SYSTEM/21.0	96,128,144,32	l	sans	Message Speed
@@ -50,8 +51,8 @@ SYSTEM/21.0	144,224,96,32	l	sans	Transparency
 SYSTEM/21.2	560,273,42,20	l	panel	Select
 SYSTEM/21.2	560,299,42,20	l	panel	OK
 SYSTEM/21.2	560,325,42,20	l	panel	Back
-SYSTEM/24.1.0	160,128,64,16	l	thin	Range
-SYSTEM/24.1.0	0,144,32,16	l	thin	Need
+SYSTEM/24.1.0	160,128,64,16	l	small	Range
+SYSTEM/24.1.0	0,144,32,16	l	small	Need
 SYSTEM/24.1.4	160,0,52,32	l	sans	Weapon
 SYSTEM/24.1.4	160,32,48,32	l	sans	Armor
 SYSTEM/24.1.4	160,64,64,32	l	sans	Items

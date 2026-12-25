@@ -47,7 +47,7 @@ def asm_ranges():
         else:
             size = 0
             for r in lines[i + 1:]:
-                if not r or r.startswith("."):
+                if not r or r.startswith(".") and not r.startswith(".word"):
                     break
                 size += 4
         out.append((at - insert.EXE_BASE, size))

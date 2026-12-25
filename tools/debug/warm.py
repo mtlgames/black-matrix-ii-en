@@ -20,6 +20,15 @@ EMU = [sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts/emu.py')]
 WARP = 'tools/debug/warp.lua'
 
 
+def base(image, folder):
+    """The state just before the warp, for this build; made when it is missing or older than the image."""
+    state = folder / f'warm-{image.stem}.p2s'
+    if not state.is_file() or state.stat().st_mtime < image.with_suffix('.bin').stat().st_mtime:
+        subprocess.run([*EMU, str(image), '--out', str(folder / 'warm'), '--script', WARP, '--var', "SCENE='A04BX'",
+                        '--frames', '2900', '--state-out', str(state)], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
+    return state
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('image', type=Path)
@@ -31,14 +40,11 @@ def main():
     ap.add_argument('--script', action='append', default=[])
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
-    base = a.out.parent / f'warm-{a.image.stem}.p2s'
-    if not base.is_file() or base.stat().st_mtime < a.image.with_suffix('.bin').stat().st_mtime:
-        subprocess.run([*EMU, str(a.image), '--out', str(a.out.parent / 'warm'), '--script', WARP, '--var', "SCENE='A04BX'",
-                        '--frames', '2900', '--state-out', str(base)], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
+    state = base(a.image, a.out.parent)
 
     def go(scene):
         out = a.out / scene.replace(':', '_')
-        cmd = [*EMU, str(a.image), '--out', str(out), '--state-in', str(base), '--state-out', str(out / 'scene.p2s'),
+        cmd = [*EMU, str(a.image), '--out', str(out), '--state-in', str(state), '--state-out', str(out / 'scene.p2s'),
                '--frames', a.frames, '--script', WARP, '--var', f"SCENE='{scene}'", '--var', 'WARM=1']
         for s in a.script:
             cmd += ['--script', s]

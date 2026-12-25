@@ -21,8 +21,27 @@
 - String viewer: `tools/debug/viewer.lua` header. Dialogue box only.
 - A cold-boot warp takes about 3,400 frames (title, NEW GAME, the prologue mashed through).
 
-## Not covered yet
-Narration/caption boxes in the viewer; shop buy/sell detail, level-up, game over, total battle report, staff roll scenes.
+## Whole-game tours (phase 8)
+Both share one warm boot per build, run in parallel and stop with exit 1 when a run fails. `EMU_PS2_RENDERER=dx11` is about
+2.8 times faster than software and looks the same; `EMU_SLOTS=14` takes slots of its own. Order for a new build:
+1. `sweep.py`: every story text box (22,147, about 9,700 different ones) through the game's own box code, from script
+   blobs put in RAM. Sheets `work/qa/tour/text/`, strings shown in `work/qa/cover/sweep/`, table `build/strings.tsv`. Blocks
+   whose blobs did not change are skipped.
+2. `tour.py`: every other screen, sheets `work/qa/tour/<group>_NN.png`; then `tour.py --jp`, the same pictures from the
+   original disc in `work/qa/tour_jp/`. Groups: `plates` (place names), `cards` (battle cards), `endings` (boot, credits,
+   report, world map, card warnings, level up, game over), `menus`, `pokes` (screens that need a rare state), `full` (menus of
+   a full party: `stress.lua`), `messages` (every message box), `units` (all 162 unit names). `--only GROUP,GROUP`.
+3. `qa_gate.py init`/`todo`, then `vqa.py` with `docs/visual-qa-brief.md`; `tools/qa_check.py` is the gate.
+
+Parts they are made of, also useful alone:
+- `force.py`: runs any PSI3 script ops from the warm state (`"over=0a/46"`); `sheets.py`: packs pictures on sheets.
+- `walk.py --script tools/debug/poke.lua --var ...`: rare states without a playthrough; the variables are in its header.
+- `card.lua` (battle card N with condition M), `mash.lua`, `messages.lua`, `names.lua`, `cover.lua` (logs `TEXT <address>`).
+
+What a forced state gets wrong: story letterbox bars over the memory card warnings; a card's 3D model in its first frames.
+
+## Not covered
+Speech at a battle's end that depends on who is alive (its text is in the sweep). Scenery is checked on one map per battle.
 
 ## Fast tours (phase 5)
 - `tools/debug/warm.py IMAGE.cue OUTDIR SCENE...`: one shared boot, then all warps at once from its state; `OUTDIR/<scene>/final.png` and `scene.p2s`. The states are for that build only. Title-menu scenes (`config`, `load`, `title`) need the cold boot: use `camp_config`, `camp_load`.

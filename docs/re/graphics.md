@@ -44,7 +44,20 @@ Ids are `archive/dat-path`. `redrawn` rows are checked by `tests/test_gfx.py` ag
 ## Already English
 Title, logos, NEW GAME / LOAD / CONFIG, difficulty, turn banners, "You did it!!", "RETRY!!", chapter CGs, staff roll.
 
-## Not checked (phase 8 must cover)
-- RenderWare texture dictionaries (chunk 0x16: SYSTEM/9.3, 10.3, 11.3, 13.4, 15.0, 24.6.*, 24.7.*, BATTLE many) are not
-  decoded; `0x10` clumps may embed textures. Look for Japanese on screen there.
+## Surveyed in phase 8
+- **verified** RenderWare textures (chunk 0x15, in dictionaries and models): `tools/rwtex.py OUT` puts all 1,328 different ones
+  of SYSTEM.DAT and BATTLE.DAT on sheets. Characters, weapons, scenery, spell effects: Greek letters and invented runes, no
+  Japanese. EVENT.DAT has none.
 - `*.2` backdrops behind battle titles carry a decorative English-like line only.
+- Every redrawn row above was seen in English in the emulator (`tools/debug/tour.py`), beside the original's screen.
+
+## Widths found in the emulator
+- Battle card conditions: 376 px of picture show (the frame covers the rest). World map place names: 206 px (the plate).
+- Ailment badges: letters are thinner than the kanji, so they are drawn darker than the original's ink to stay readable.
+- Plain labels (`gfx/labels.tsv`) take the bright part of the old ink for the same reason, and are centred without the tails
+  of g and y, so words side by side share a line.
+
+## Screens where wider words needed a code change (`asm/text.asm`)
+- Weapon-school list (`statViewSkillWinCallBack`): the count and slash moved 10 px right, into the empty hundreds place, then
+  the whole row with its icons 3 px more.
+- Config: x of "Slow" (table 0x2b7650, one word per picture; y at 0x2b76d0, cut number at 0x2b7750) 313 -> 305.

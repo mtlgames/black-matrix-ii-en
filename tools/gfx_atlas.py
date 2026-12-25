@@ -10,16 +10,18 @@ import numpy as np
 from PIL import Image, ImageFilter
 
 import groups
-from gfx import CINZEL, NARROW, fit, ink_box, ramp, rows
+from gfx import CINZEL, NARROW, fit, font, ink_box, ramp, rows
 
 SERIF, SERIF_IT = 'Tinos-Bold.ttf', 'Tinos-BoldItalic.ttf'
 # style: font, sizes tried from the largest, mask options, outline radius
 STYLES = {'sans': (NARROW, range(19, 10, -1), {}, 2), 'serif': (SERIF, range(18, 11, -1), {}, 1),
           'italic': (SERIF_IT, range(23, 14, -1), {}, 2), 'thin': (SERIF, range(14, 9, -1), {}, 0),
-          'mark': (NARROW, range(15, 8, -1), {}, 2), 'panel': (NARROW, range(18, 9, -1), {}, 1),
+          'tall': (NARROW, range(23, 11, -1), {}, 1), 'small': (NARROW, range(15, 9, -1), {}, 0), 'mark': (NARROW, range(15, 8, -1), {}, 2),
+          'panel': (NARROW, range(18, 9, -1), {}, 1),
           'report': (SERIF_IT, range(21, 11, -1), {}, 0), 'brush': (CINZEL, range(19, 10, -1), dict(weight=800), 5),
           'ember': (CINZEL, range(30, 18, -1), dict(weight=800), 0)}
-EMBER = [(0, (0, 0, 0)), (.35, (70, 8, 0)), (.7, (190, 70, 10)), (1, (255, 150, 50))]
+WIDEST = {'italic': 206}  # world map: the black plate behind the name is narrower than the name's picture
+EMBER = [(0,(0, 0, 0)), (.35, (70, 8, 0)), (.7, (190, 70, 10)), (1, (255, 150, 50))]
 BRUSH = [(0, (0, 0, 0)), (.5, (60, 20, 2)), (1, (120, 54, 16))]
 # rectangles of an image's own cut table that must be wider for the English: image -> {cut: rectangle}
 CUTS = {'SYSTEM/21.0': {24: (0, 192, 96, 32), 25: (96, 192, 96, 32)},
@@ -57,10 +59,12 @@ def old_ink(a):
     box = xs[0], ys[0], xs[-1] + 1, ys[-1] + 1
     mid = (box[1] + box[3]) // 2
     halves = [a[t:b][ink[t:b]][:, :3] for t, b in ((0, mid), (mid, len(a)))]
-    return box, *[np.median(h, 0) if len(h) else np.median(a[ink][:, :3], 0) for h in halves]
+    # Latin strokes are thinner than the kanji's: the bright part of the old ink, or the word looks dimmer than it was
+    return box, *[np.percentile(h if len(h) else a[ink][:, :3], 95, 0) for h in halves]
 
 
 def lines_mask(text, style, width):
+    """(the word's ink, its last baseline: tails of g and y don't count when the word is centred)"""
     name, sizes, kw, _ = STYLES[style]
     ms = [fit(t, name, sizes, width, **kw) for t in text.split('\\n')]
     h = max(ink_box(m)[1] - ink_box(m)[0] for m in ms)
@@ -69,7 +73,8 @@ def lines_mask(text, style, width):
         a, _ = ink_box(m)
         piece = m.crop((0, a - 2, m.width, min(m.height, a + h + 6)))
         out.paste(piece, ((out.width - m.width) // 2, 2 + i * (h + 5) - 2), piece)
-    return out
+    asc, desc = font(name, 100).getmetrics()
+    return out, i * (h + 5) + 2 - a + round(m.height * asc / (asc + desc))
 
 
 def label(im, box, align, style, text):
@@ -88,13 +93,16 @@ def label(im, box, align, style, text):
         a[:] = (0, 0, 0, 255) if solid else 0
     if text:
         (x0, y0, x1, y1), top, low = seen
-        m = lines_mask(text, style, w - 2 * edge - 2)
+        m, base = lines_mask(text, style, min(w - 2 * edge - 2, WIDEST.get(style, w)))
         t, b = ink_box(m)
         px = {'l': x0, 'c': (x0 + x1 - m.width) // 2, 'b': (w - m.width) // 2, 'l2': 2}[align]
         px = min(max(px, edge), w - m.width - edge)
-        py = min(max((y0 + y1 - t - b + 1) // 2, edge - t), h - b - edge)
+        py = min(max((y0 + y1 - t - min(b, base) + 1) // 2, edge - t), h - b - edge)
         ink = Image.new('L', (w, h))
         ink.paste(m, (px, py), m)
+        if style == 'mark':  # five letters in 26 pixels, over a portrait
+            ink = ink.point(lambda v: min(255, v * 3 // 2))
+            top, low = (np.minimum(c * 1.1, 255) for c in (top, low))
         a = draw(a, ink, top, low, style, edge)
     out = im.copy()
     out.paste(Image.fromarray(a), (x, y))
@@ -302,9 +310,9 @@ def card_layout(anp):
 
 
 def condition(im, text):
-    """BATTLE/50.5-50.10, flush left like the Japanese"""
+    """BATTLE/50.5-50.10, flush left like the Japanese. BtlTtlMgr draws the first 408 px only (rect at 0x2c5c88)."""
     import gfx
-    m = fit(text, CINZEL, range(36, 20, -1), 440, weight=800)
+    m = fit(text, CINZEL, range(36, 20, -1), 376, weight=800)
     core = Image.new('L', im.size)
     core.paste(m, (18, 46 - sum(ink_box(m)) // 2), m)
     a = np.asarray(gfx.glow(im.size, core, r=(1.8, 5))).copy()
@@ -360,7 +368,7 @@ def badges(im, _):
         inner = tile[4:16, 4:16, :3].reshape(-1, 3)
         lum = inner.sum(1)
         dark, light = inner[lum <= np.percentile(lum, 30)].mean(0), inner[lum >= np.percentile(lum, 70)].mean(0)
-        back, front = (dark, light) if text == 'Sp' else (light, dark)
+        back, front = (dark, np.minimum(light * 1.8, 255)) if text == 'Sp' else (light, dark * .45)  # letters are thinner than the kanji
         m = fit(text, NARROW, range(17, 9, -1), 15)
         t, b = ink_box(m)
         ink = Image.new('L', (18, 18))
@@ -508,8 +516,8 @@ def letters(page, box, word):
     return out
 
 
-def set_word(a, alphabet, word, x, y, width, height):
-    """word from (x, y): letters scaled to one height, spread evenly over at most width"""
+def set_word(a, alphabet, word, x, y, width, height, fill=False):
+    """word from (x, y): letters scaled to one height, in at most width; fill: spread evenly over the whole width"""
     pieces = [alphabet[c].resize((max(1, round(alphabet[c].width * height / alphabet[c].height)), height), Image.LANCZOS)
               for c in word]
     gap = max(1, round(height * .09))
@@ -517,9 +525,11 @@ def set_word(a, alphabet, word, x, y, width, height):
     if total > width:
         pieces = [p.resize((max(1, int(p.width * (width - gap * len(pieces)) / (total - gap * len(pieces)))), height),
                            Image.LANCZOS) for p in pieces]
+    if fill:
+        gap = (width - sum(p.width for p in pieces)) / (len(pieces) - 1)
     ink = Image.new('L', (a.shape[1], a.shape[0]))
     for p in pieces:
-        ink.paste(p, (x, y))
+        ink.paste(p, (round(x), y))
         x += p.width + gap
     on = grow(ink, 2) > 60  # white on a black rim, clear elsewhere
     a[on] = np.dstack([np.asarray(ink)] * 3 + [np.full(on.shape, 255, np.uint8)])[on]
@@ -533,7 +543,7 @@ def staff(im, n, pages):
     small = {14: ((196, 128), (169, 188), (213, 248), (187, 308), (257, 367)), 16: ((178, 117), (231, 183), (275, 242))}
     for x, y in small.get(n, ()):
         a[y:y + 24, x:x + 115] = 0
-        set_word(a, abc, 'INTERCHANNEL', x + 3, y + 4, 106, 14)
+        set_word(a, abc, 'INTERCHANNEL', x + 3, y + 4, 106, 14, fill=True)
     if n == 19:
         a[185:240, 276:480] = 0
         f = dict(abc, F=letter_f(pages[16]), **{'-': Image.new('L', (8, 24))})

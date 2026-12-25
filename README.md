@@ -13,11 +13,11 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, items, skills, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
-| Name entry | Not started |
-| Songs, voiced lines, credits roll | Not started |
+| Dialogue / story | Done |
+| Menus, items, skills, system messages | Done |
+| Title screen, logos, graphics with text | Done |
+| Name entry | Done (Latin letters) |
+| Credits roll | Done |
 
 ## What's here
 

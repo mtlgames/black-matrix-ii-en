@@ -15,6 +15,7 @@ SKILL="$(python tools/skill.py)"
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/black_matrix_ii_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (before phase 3: the .cue in `rom/`)
 - Warp:     `python -X utf8 $SKILL/scripts/emu.py <cue> --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 12000` (names: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - Scenes:   `python -X utf8 tools/debug/check.py [--rom <cue>]` -> states + proof shots in `work/states/` (~20 min). String viewer and save editor: `docs/re/debug.md`.
+- QA:       `python -X utf8 tools/qa_check.py` (phase 8 gate; needs `work/qa/` from `tools/debug/sweep.py`, `tour.py` and `vqa.py`: `docs/re/debug.md` §Whole-game tours)
 - Release:  `python -X utf8 tools/release.py` (patch + verify; written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

@@ -49,7 +49,7 @@
    "off": 36,
    "max": 24,
    "jp": "対象者１体に対して",
-   "en": "Deals"
+   "en": "Deals a great deal"
   },
   {
    "id": "skill:0.desc2",
@@ -58,7 +58,7 @@
    "off": 60,
    "max": 24,
    "jp": "大ダメージを",
-   "en": "heavy damage"
+   "en": "of damage to"
   },
   {
    "id": "skill:0.desc3",
@@ -67,7 +67,7 @@
    "off": 84,
    "max": 24,
    "jp": "与えます",
-   "en": "to one target."
+   "en": "one target."
   },
   {
    "id": "skill:0.desc4",
@@ -355,7 +355,7 @@
    "off": 876,
    "max": 24,
    "jp": "対象者のＢＰに対し",
-   "en": "Damages"
+   "en": "Strikes at the BP of"
   },
   {
    "id": "skill:7.desc2",
@@ -364,7 +364,7 @@
    "off": 900,
    "max": 24,
    "jp": "ダメージを与え",
-   "en": "the target's BP"
+   "en": "the target and"
   },
   {
    "id": "skill:7.desc3",
@@ -373,7 +373,7 @@
    "off": 924,
    "max": 24,
    "jp": "ＢＰを減少させます",
-   "en": "and so reduces it."
+   "en": "reduces it."
   },
   {
    "id": "skill:7.desc4",
@@ -1336,7 +1336,7 @@
    "off": 4336,
    "max": 20,
    "jp": "ポイゾクラウド",
-   "en": "Poiso Cloud"
+   "en": "Poison Cloud"
   },
   {
    "id": "skill:36.desc1",
