@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なるほどねぇ……",
-   "en": "I get it... So you both had something to gain, and it all worked out."
+   "en": "I get it... So your interests happened to line up, huh?"
   },
   {
    "id": "s0224:00418",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とにかく",
-   "en": "Anyway, if Forester-sama isn't here, there's no point in us staying, either."
+   "en": "Anyway, if Forester-sama isn't here, there's no point in us staying."
   },
   {
    "id": "s0224:00524",
@@ -248,7 +248,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0224:018dc",

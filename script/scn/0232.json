@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ちぇっ……",
-   "en": "Tch... You sure look after that one, don't you? You're always together, too."
+   "en": "Tch... You're sure protective of that one, aren't you? You're always together, too."
   },
   {
    "id": "s0232:0048e",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふーん　まあ　①も",
-   "en": "Hmm. Well, ①'s still not back to normal, so maybe you do need bodyguards."
+   "en": "Hmm. Well, ①'s still not back to normal, so maybe he really does need bodyguards."
   },
   {
    "id": "s0232:005be",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あのな　ユーニ……",
-   "en": "Look, Uni... Don't just go and decide they're \"mine\", okay?"
+   "en": "Look, Uni... Don't just go around calling them \"yours\", okay?"
   },
   {
    "id": "s0232:00bc6",
@@ -465,7 +465,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0232:01ebc",

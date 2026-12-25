@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とっとと　戦いを終わらせて",
-   "en": "I want this battle over with, so that I can go home."
+   "en": "I want this battle over with quickly so I can return."
   },
   {
    "id": "s0056:00982",
@@ -542,7 +542,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0056:03658",
@@ -857,7 +857,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "記憶が欠けているからなのか…？",
-   "en": "Is it because my memory is missing...?\\nIs it because I'm the one they attack...?"
+   "en": "Is it because my memory is missing...?\\nIs it because I'm a target of attack...?"
   },
   {
    "id": "s0056:05a1e",
@@ -906,7 +906,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "…取り戻すのか…",
-   "en": "...do I get it back..."
+   "en": "...will I reclaim it..."
   },
   {
    "id": "s0056:05c52",
@@ -969,7 +969,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "慕う者と襲う者",
-   "en": "Those who love me and those who attack me"
+   "en": "Those who adore me and those who attack me"
   },
   {
    "id": "s0056:05f1a",
@@ -1123,7 +1123,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "これからが　オレの本当の答えだ",
-   "en": "My real answer starts from here"
+   "en": "My real answer starts from here."
   },
   {
    "id": "s0056:0651e",

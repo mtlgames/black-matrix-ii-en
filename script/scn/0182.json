@@ -451,7 +451,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "させん……殺させん{ext1}",
-   "en": "I won't let you... I won't let you kill her!! Die, every last one of you humans!!"
+   "en": "I will not let you... I will not let you kill her!! Die, every last one of you humans!!"
   },
   {
    "id": "s0182:01580",
@@ -493,7 +493,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0182:02870",

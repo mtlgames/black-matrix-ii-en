@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔界の混乱もおさまり",
-   "en": "The chaos in the Demon World settles down, and the demons' strength comes together as one."
+   "en": "...the chaos in the Demon World settles down, and the demons' strength comes together as one."
   },
   {
    "id": "s0063:00774",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……記憶を　なくしたとしても",
-   "en": "...Even with your memories gone, you still... Jenarose-sama..."
+   "en": "...Even with your memories gone, it's still Jenarose-sama..."
   },
   {
    "id": "s0063:01840",
@@ -535,7 +535,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0063:02b70",

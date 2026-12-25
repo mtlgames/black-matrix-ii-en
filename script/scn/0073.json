@@ -87,7 +87,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "と　申されますと？",
-   "en": "What do you mean by that?"
+   "en": "Might I ask what you mean by that?"
   },
   {
    "id": "s0073:002b6",
@@ -248,7 +248,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "敵である悪魔に",
-   "en": "A rebel who has gone over to our enemies, the demons, must be repaid in kind."
+   "en": "A rebel who has gone over to our enemies, the demons, must be dealt fitting retribution."
   },
   {
    "id": "s0073:0062a",
@@ -360,7 +360,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0073:01a80",

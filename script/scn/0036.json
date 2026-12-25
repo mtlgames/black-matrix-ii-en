@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…その　フォレスターに",
-   "en": "...I owe this Forester something of a debt..."
+   "en": "...I owe Forester something of a debt..."
   },
   {
    "id": "s0036:0042e",
@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…おもしろいじゃない？",
-   "en": "...is kinda fun, don't you think?"
+   "en": "...is pretty interesting, don't you think?"
   },
   {
    "id": "s0036:0162a",
@@ -451,7 +451,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "もとより　そのつもりだ！",
-   "en": "That was our intent from the start! You traitor, siding with demons!"
+   "en": "We meant to kill you from the start! You traitor, siding with demons!"
   },
   {
    "id": "s0036:017c8",
@@ -696,7 +696,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0036:03548",

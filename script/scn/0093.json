@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ただ　あいつらを　やっつけたい",
-   "en": "I just wanted to beat them. That's all it was."
+   "en": "I just wanted to take them down. That's all it was."
   },
   {
    "id": "s0093:004cc",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ヴィディアは　魔界を奪われたのが",
-   "en": "Having the Demon World taken from you must have really hurt, Vidia."
+   "en": "Having the Demon World taken from you must have really stung, Vidia."
   },
   {
    "id": "s0093:0052c",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①　あなたを２度と",
-   "en": "(①, I'll never let any human kill you again. I'm going to protect you...)"
+   "en": "(①, I'll never let the likes of humans kill you again. I'm going to protect you...)"
   },
   {
    "id": "s0093:00d9e",
@@ -479,7 +479,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0093:021bc",

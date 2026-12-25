@@ -262,7 +262,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "しかも　味方を攻撃するなんていう",
-   "en": "And he'd go so far as to attack his own side, no matter how it looks..."
+   "en": "And he'd go so far as to attack his own side, stopping at nothing..."
   },
   {
    "id": "s0150:007fe",
@@ -346,7 +346,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0150:01c4c",

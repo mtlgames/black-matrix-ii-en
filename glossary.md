@@ -138,7 +138,6 @@ Shared series terms: `../black-matrix-en/glossary.md` (Black/Matrix +) and `../b
 | ペンダント | pendant | | Elrazak's and Saphael's pair | |
 | 傷病者キャンプ | Relief Camp | | Saphael's camp; キャンプ alone "camp" | |
 | 自由戦闘 | Free Battle / free battle | | | |
-| 失敗作 | failure | | Forester's word for people he made | |
 | 神罰 | divine punishment | | | |
 | 御使い / 神の使い | messenger | | of God; the angels | |
 | 切り札 | trump card | | | |

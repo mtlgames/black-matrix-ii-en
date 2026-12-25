@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたちが",
-   "en": "Are you saying we killed our own friends!?"
+   "en": "Are you saying we killed our own!?"
   },
   {
    "id": "s0051:00136",
@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "後ろから　敵襲です！",
-   "en": "Enemy attack from the rear! Their number is... one!"
+   "en": "Enemy attack from the rear! There's only... one!"
   },
   {
    "id": "s0051:0129c",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……リディ…",
-   "en": "...Ridi...el... sa...ma... Please... run..."
+   "en": "...Ridi...el-sa...ma... Please... run..."
   },
   {
    "id": "s0051:020f8",
@@ -892,7 +892,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……キミがいうなら",
-   "en": "...Well, if you say so, I guess I have to. But in return..."
+   "en": "...Well, if you say so, I guess I've got no choice. But in return..."
   },
   {
    "id": "s0051:03016",
@@ -1046,7 +1046,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0051:04870",

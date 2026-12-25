@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにせ",
-   "en": "I mean, you came all the way to the Demon World just to go around killing demons."
+   "en": "I mean, you came all the way to the Demon World just to slaughter demons left and right."
   },
   {
    "id": "s0055:00b50",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "後ろから　敵襲です！",
-   "en": "Enemy attack from the rear! Their number is... one!"
+   "en": "Enemy attack from the rear! There's only... one!"
   },
   {
    "id": "s0055:019bc",
@@ -647,7 +647,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……リディ…",
-   "en": "...Ridi...el... sa...ma... Please... run..."
+   "en": "...Ridi...el-sa...ma... Please... run..."
   },
   {
    "id": "s0055:0282c",
@@ -990,7 +990,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……キミがいうなら",
-   "en": "...Well, if you say so, I guess I have to. But in return..."
+   "en": "...Well, if you say so, I guess I've got no choice. But in return..."
   },
   {
    "id": "s0055:034fe",
@@ -1137,7 +1137,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0055:04c7c",

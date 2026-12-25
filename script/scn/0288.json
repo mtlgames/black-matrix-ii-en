@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そろそろ　慣れておかないと",
-   "en": "...I thought it was about time I started getting used to it."
+   "en": "...I thought it was about time she started getting used to it."
   },
   {
    "id": "s0288:00362",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だからさ　アンジェラに",
-   "en": "So I'm letting Angela get used to not having me around."
+   "en": "So I'm getting Angela used to not having me around."
   },
   {
    "id": "s0288:0066a",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃあ……",
-   "en": "Then... what would you have me do!?"
+   "en": "Then... what am I supposed to do!?"
   },
   {
    "id": "s0288:00b4a",
@@ -612,7 +612,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0288:025c4",

@@ -374,7 +374,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "多少は魔王城にいる人間の数も",
-   "en": "There's a few less humans in the Demon Lord's Castle now, but we've still got a long way to go."
+   "en": "The humans in the Demon Lord's Castle have thinned out a bit, but we've still got a long way to go."
   },
   {
    "id": "s0240:00d00",
@@ -661,7 +661,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様は",
-   "en": "Parge-sama was no good, was she..."
+   "en": "We had no luck with Parge-sama, did we..."
   },
   {
    "id": "s0240:01588",
@@ -871,7 +871,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "パージュ様は",
-   "en": "Parge-sama was no good, was she..."
+   "en": "We had no luck with Parge-sama, did we..."
   },
   {
    "id": "s0240:01b68",
@@ -1305,7 +1305,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここで一気に叩いておくのも",
-   "en": "...why not go all out and crush them there and then?"
+   "en": "...why not go all out and crush them right here and now?"
   },
   {
    "id": "s0240:02706",
@@ -1641,7 +1641,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0240:0431c",

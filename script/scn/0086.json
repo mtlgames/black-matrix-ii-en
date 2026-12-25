@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "へぇ……",
-   "en": "Huh... This mansion of yours is awful pretty, Uni-sama."
+   "en": "Huh... Uni-sama's mansion is awfully spotless."
   },
   {
    "id": "s0086:00118",
@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "「セイカツカン」って",
-   "en": "\"Livdin Feel\"? What's that?"
+   "en": "\"Lived-in feel\"? What's that?"
   },
   {
    "id": "s0086:00248",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "う～ん……　じゃあ　たぶん",
-   "en": "Hmmm... Then I guess there isn't any of that \"Livdin Feel\" here."
+   "en": "Hmmm... Then I guess there isn't any of that \"lived-in feel\" here."
   },
   {
    "id": "s0086:0031e",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だからボク",
-   "en": "So I went outside to play instead."
+   "en": "So I'd go out to play instead."
   },
   {
    "id": "s0086:0058a",
@@ -388,7 +388,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それからだよ　ボクが",
-   "en": "And ever since then, ① and I have played together!"
+   "en": "And that's when ① and I started playing together!"
   },
   {
    "id": "s0086:00c10",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ボク　ずっとうれしかったな",
-   "en": "That's what always made me really happy."
+   "en": "That made me way happier."
   },
   {
    "id": "s0086:00d06",
@@ -640,7 +640,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0086:0245c",

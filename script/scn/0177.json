@@ -66,7 +66,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんだ　貴様{ext2}",
-   "en": "What are you!? Have you come all this way just to be killed?"
+   "en": "Who are you!? Have you come all this way just to be killed?"
   },
   {
    "id": "s0177:002de",
@@ -192,7 +192,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0177:017b0",

@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……アンジェラには",
-   "en": "...You'll not lay one finger on Angela!!"
+   "en": "...You'll not lay a finger on Angela!!"
   },
   {
    "id": "s0041:00cfa",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "２体まとめて　殺してしまえぇっ{ext1}",
-   "en": "Kill the both of them together!!"
+   "en": "Kill both of them at once!!"
   },
   {
    "id": "s0041:010fa",
@@ -416,7 +416,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ぐはぁっ！",
-   "en": "Guhaah!"
+   "en": "Gah!"
   },
   {
    "id": "s0041:01762",
@@ -745,7 +745,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間ども！　あたしが相手よ{ext1}",
-   "en": "Humans! I'm the one you're fighting!! Come and get me!"
+   "en": "You damned humans! I'm the one you're fighting!! Come and get me!"
   },
   {
    "id": "s0041:02ea4",
@@ -815,7 +815,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0041:042e0",

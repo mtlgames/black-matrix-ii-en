@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……それは……",
-   "en": "...I learned it... from a book, at Forester's castle..."
+   "en": "...I learned it... from a book at Forester's..."
   },
   {
    "id": "s0037:0027e",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふーん　書物ねぇ……",
-   "en": "Hmm, a book, huh... Well, let's leave it at that."
+   "en": "Hmm, a book, huh... Well, let's go with that."
   },
   {
    "id": "s0037:00310",
@@ -626,7 +626,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……よろしく…頼む……",
-   "en": "...I am... in your hands..."
+   "en": "...I am... counting on you..."
   },
   {
    "id": "s0037:010da",
@@ -668,7 +668,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0037:023a8",

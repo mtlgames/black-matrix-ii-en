@@ -115,7 +115,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私は　天使である前に",
-   "en": "Before I am an angel, I am a living being named Saphael."
+   "en": "Before I am an angel, I am an individual named Saphael."
   },
   {
    "id": "s0186:005c0",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえの大切な妹を",
-   "en": "You're about to wipe out your own precious sister!!"
+   "en": "You're about to erase your own precious sister!!"
   },
   {
    "id": "s0186:00c78",
@@ -493,7 +493,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0186:02118",
@@ -661,7 +661,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いよいよ敵本陣への突入だ",
-   "en": "This is it, we're storming the enemy's HQ. Wanna head back to the Demon World first and get good and ready?"
+   "en": "This is it, we're storming the enemy's headquarters. Wanna head back to the Demon World first and get good and ready?"
   },
   {
    "id": "s0186:02ef8",

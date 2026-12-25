@@ -535,7 +535,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こう魔界が　混乱していては",
-   "en": "With the Demon World in such chaos, I cannot do my research in peace either. I shall cooperate."
+   "en": "With the Demon World in such chaos, even I cannot do my research in peace. I shall cooperate."
   },
   {
    "id": "s0098:0102a",
@@ -1032,7 +1032,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちの城に入るのに",
-   "en": "It's our own castle. Who do we gotta be shy about when we walk in?"
+   "en": "It's our own castle. Who do we gotta hold back for when we walk in?"
   },
   {
    "id": "s0098:01dc2",
@@ -1158,7 +1158,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0098:03374",

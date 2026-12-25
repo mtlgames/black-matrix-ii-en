@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　ゲートから　天界に乗りこみ",
-   "en": "Yeah. We're going through the Gate to storm Heaven, and we'll take down... Meldiez!"
+   "en": "Yeah. We're going through the Gate to storm Heaven, and... take Meldiez down!"
   },
   {
    "id": "s0180:00e68",
@@ -787,7 +787,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0180:02ba8",

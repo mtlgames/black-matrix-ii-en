@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "不完全な天使と悪魔",
-   "en": "Imperfect angels and demons, and you humans, botched from the start..."
+   "en": "Imperfect angels and demons, and you defective humans..."
   },
   {
    "id": "s0197:00684",
@@ -395,7 +395,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様のような失敗作が",
-   "en": "That a failure such as you can defeat me, your Creator?"
+   "en": "That a failed creation such as you can defeat me, your Creator?"
   },
   {
    "id": "s0197:00bb2",
@@ -542,7 +542,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0197:021ec",

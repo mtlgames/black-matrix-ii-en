@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……羽　もがれるぜ",
-   "en": "...There go your wings."
+   "en": "...He'll rip your wings off."
   },
   {
    "id": "s0058:005ea",
@@ -283,7 +283,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やれやれ　好意ってのは",
-   "en": "Good grief. When somebody's being nice to you, you're supposed to just take it."
+   "en": "Good grief. When somebody shows you kindness, you're supposed to just take it."
   },
   {
    "id": "s0058:009e6",
@@ -297,7 +297,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "好意だと？",
-   "en": "Nice, you say?"
+   "en": "Kindness, you say?"
   },
   {
    "id": "s0058:00a3e",
@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やめろ",
-   "en": "Stop it! This is no time to argue! Anyway, let's hurry!!"
+   "en": "Stop it! This is no time to argue! Come on, let's hurry!!"
   },
   {
    "id": "s0058:00f9a",
@@ -724,7 +724,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……けっ！",
-   "en": "...Tch! Now he's proud of it."
+   "en": "...Tch! Now he's getting all defiant."
   },
   {
    "id": "s0058:01946",
@@ -738,7 +738,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいたい　魔王様がいなくなって",
-   "en": "Anyway, the Demon Lord's gone and you've lost your power. What good are you Quartet types now!?"
+   "en": "In the first place, the Demon Lord's gone and you've lost your power. What good are you Quartet types now!?"
   },
   {
    "id": "s0058:019a6",
@@ -773,7 +773,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ましてや　名ばかりの",
-   "en": "Least of all from a Quartet that's nothing but a name!"
+   "en": "Least of all from a Quartet in name only!"
   },
   {
    "id": "s0058:01a38",
@@ -899,7 +899,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……聞いたろ　将軍さんよ",
-   "en": "...You heard her, General. That's how humans really feel."
+   "en": "...You heard her, General-san. That's how humans really feel."
   },
   {
    "id": "s0058:01d6c",
@@ -955,7 +955,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたたちも　容赦はしない！",
-   "en": "...we won't go easy on you, either!"
+   "en": "...we won't show you any mercy, either!"
   },
   {
    "id": "s0058:01f36",
@@ -1081,7 +1081,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0058:034e0",

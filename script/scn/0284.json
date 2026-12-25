@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だがな……",
-   "en": "But see... us and the angels..."
+   "en": "But see... us and those damned angels..."
   },
   {
    "id": "s0284:00860",
@@ -458,7 +458,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……やれやれ",
-   "en": "...Good grief. That stubborn streak of yours is the one thing that never changes."
+   "en": "...Good grief. That stubborn streak of yours is the one thing that hasn't changed since way back."
   },
   {
    "id": "s0284:00ca0",
@@ -675,7 +675,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0284:0254c",

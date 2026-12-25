@@ -143,7 +143,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "問題は　その「いけにえ」さ",
-   "en": "The trouble is who the \"sacrifice\" is."
+   "en": "The trouble is the \"sacrifice\" itself."
   },
   {
    "id": "s0154:00532",
@@ -479,7 +479,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "リディエールがいなくなることで",
-   "en": "With Ridiel gone, the Human Army's gonna come apart at the seams, a little at least."
+   "en": "With Ridiel gone, the Human Army's unity's gonna crack, a little at least."
   },
   {
    "id": "s0154:00d62",
@@ -633,7 +633,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0154:02268",

@@ -20,8 +20,7 @@
                                                           --id: that entry's limit and every check, as check runs them
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
 
-Copied from the skill's assets/batches.py. Fit the ADAPTER section to this game's text format; the rest is shared.
---selftest exercises the shipped ADAPTER's format ([n], [var], max): refit its fixture or drop it once you fit yours.
+Copied from the skill's assets/batches.py (its --selftest covers the shared part); the ADAPTER section is this game's.
 Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>English, every id once, same order
 (or bNNN.out.json, one {"id": "English"} object in the same order).
 """
@@ -597,71 +596,6 @@ def main(argv):
     return 1 if failed else 0
 
 
-def _selftest():
-    import tempfile
-    global ROOT, TL, SCRIPT, GLOSSARY
-    with tempfile.TemporaryDirectory() as d:
-        ROOT = Path(d)
-        TL, SCRIPT, GLOSSARY = ROOT / "work/tl", ROOT / "script", ROOT / "glossary.md"
-        SCRIPT.mkdir()
-        GLOSSARY.write_text("| JP | EN | max | notes | Avoid |\n|---|---|---|---|---|\n| ミン | Min | | | Mynn, Minn |\n", encoding="utf-8")
-        script = [{"id": "a", "jp": "ミンが来た[n]", "en": "", "max": 20}, {"id": "b", "jp": "タイミング", "en": ""},
-                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "[var]番", "en": "", "max": 8}]
-        (SCRIPT / "s.json").write_text(json.dumps(script), encoding="utf-8")
-        assert main(["split"]) is None
-        assert [r[0] for r in read_tsv(TL / "b001.tsv")] == ["a", "b", "d"]  # c has no JP
-        assert "ミン\tMin" in (ROOT / "build/terms_b001.txt").read_text(encoding="utf-8")
-        split(3500)
-        assert len(existing()) == 1  # a repeat run makes no duplicate batch
-        out = TL / "b001.out.tsv"
-        out.write_text("a\tHe came\nb\tTiming\n", encoding="utf-8")
-        assert main(["check", "b001"]) == 1  # d missing, a lacks the glossary term
-        out.write_text("a\tMin came\nb\tTiming\nd\t[var]th\n", encoding="utf-8")
-        assert main(["merge", "b001"]) == 1  # ordinal after a variable: nothing written
-        assert index()["a"]["en"] == ""
-        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. [var]\n", encoding="utf-8")
-        assert main(["check", "b001"]) == 1  # the Avoid spelling
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        assert main(["merge", "b001"]) == 0 and index()["b"]["en"] == "The timing" and "status" not in index()["b"]
-        assert main(["check"]) == 0
-        assert main(["check", "--overflow-out", "work/over.tsv"]) == 0 and not (ROOT / "work/over.tsv").read_text()
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNumber [var] of many\n", encoding="utf-8")
-        assert main(["check", "b001", "--overflow-out", "work/over.tsv"]) == 1
-        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t8\tover the 8 limit\t")
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        try:
-            main(["merge", "b001"])
-            raise AssertionError("merge replaced English")
-        except SystemExit:
-            pass
-        assert main(["merge", "b001", "--overwrite"]) == 0 and index()["a"]["en"] == "Min arrived"
-        assert main(["pairs", "b001", "--out", "work/review/b001.txt"]) == 0
-        (ROOT / "edit.tsv").write_text("b\tThe right timing\n", encoding="utf-8")
-        assert main(["fix", "edit.tsv"]) == 0  # someone edits b after the review
-        (ROOT / "review.tsv").write_text("a\tMin came back\nb\tTiming!\n", encoding="utf-8")
-        assert main(["fix", "review.tsv", "--since", "work/review/b001.txt"]) == 0
-        assert index()["a"]["en"] == "Min came back" and index()["b"]["en"] == "The right timing"  # b skipped
-        assert reviewed("work/tl/fix_b001.tsv") == "work/review/b001.txt"
-        assert not any(map(reviewed, ("story/ch1.fix.tsv", "fix_b0012.tsv", "fix_b001-004.tsv")))
-        (ROOT / "fix_b001.tsv").write_text("a\tMin came back\nb\tTiming!\n", encoding="utf-8")
-        assert not stale([("a", "Min came back")], "work/review/b001.txt")[0]  # already applied: nothing to review
-        assert main(["fix", "fix_b001.tsv"]) == 0 and index()["b"]["en"] == "The right timing"  # by name, no --since
-        assert main(["fix", "fix_b001.tsv", "--since", "none"]) == 0 and index()["b"]["en"] == "Timing!"
-        # a phrasing ruling from play (humanqa.py rule): any line, any case, never read as a name row
-        GLOSSARY.write_text(GLOSSARY.read_text(encoding="utf-8") + "\n## Phrasing (from play)\n\n"
-                            "| Avoid | Prefer | why | from |\n|---|---|---|---|\n"
-                            "| thou art / ye | you are | plain modern speech | human QA 003 |\n", encoding="utf-8")
-        t = glossary()
-        assert ([], ["you are"], ["thou art", "ye"]) in t and not any("Avoid" in j for j, _, _ in t)
-        assert problems({"jp": "タイミング"}, "Thou art late", t) == ["phrasing Avoid: thou art (prefer you are)"]
-        assert problems({"jp": "タイミング"}, "Yes, you are late", t) == []  # 'ye' only as a word
-    print("selftest ok")
-
-
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    if sys.argv[1:] == ["--selftest"]:
-        _selftest()
-    else:
-        sys.exit(main(sys.argv[1:]))
+    sys.exit(main(sys.argv[1:]))

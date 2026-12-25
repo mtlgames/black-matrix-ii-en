@@ -122,7 +122,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "流れの勢いは強くって",
-   "en": "The current's so strong, it'll sweep you off if you don't watch yourself."
+   "en": "The current's so strong, it'll sweep you away if you don't watch yourself."
   },
   {
    "id": "s0173:00392",
@@ -752,7 +752,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今さら　嫌だなんていうかよ",
-   "en": "It's too late to tell me you don't want to. Of course you're coming with us, Langer."
+   "en": "Like I'd turn you down now! Of course you're coming with us, Langer."
   },
   {
    "id": "s0173:0148e",
@@ -1158,7 +1158,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今さら　嫌だなんていうかよ",
-   "en": "It's too late to tell me you don't want to. Of course you're coming with us, Langer."
+   "en": "Like I'd turn you down now! Of course you're coming with us, Langer."
   },
   {
    "id": "s0173:01f5e",
@@ -1207,7 +1207,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0173:03264",

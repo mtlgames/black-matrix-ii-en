@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふふっ……",
-   "en": "Heheh..."
+   "en": "Heh..."
   },
   {
    "id": "s0061:00272",
@@ -479,7 +479,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まず　魔界の混乱をおさめ",
-   "en": "So first we settle the chaos in the Demon World, and then we go for the castle..."
+   "en": "So first we settle the chaos in the Demon World, and then we aim to take it back..."
   },
   {
    "id": "s0061:00cf4",
@@ -521,7 +521,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…ふ…ふざけるな！",
-   "en": "...D-Do not mock me!"
+   "en": "...Y-You cannot be serious!"
   },
   {
    "id": "s0061:00e5e",
@@ -668,14 +668,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……き　貴様ぁッ！",
-   "en": "...Y-You bastard!"
+   "en": "...Y-You wretch!"
   },
   {
    "id": "s0061:011ba",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったく　ギルのやつ",
-   "en": "Honestly, Gil. Did he have to rile her up that much...?"
+   "en": "Honestly, that Gil... Did he have to rile her up that much...?"
   },
   {
    "id": "s0061:011d4",
@@ -717,7 +717,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0061:024d0",

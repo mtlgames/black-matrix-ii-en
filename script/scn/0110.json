@@ -17,7 +17,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①……",
-   "en": "①... Hey, ①! Pull yourself together!!"
+   "en": "①... Hey, ①! Wake up!!"
   },
   {
    "id": "s0110:00156",
@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "人間に愛されないのなら",
-   "en": "If the humans won't love her, there's no point in coming back to life... That's what she said."
+   "en": "If the humans won't love her, there's no point in being revived... That's what she said."
   },
   {
    "id": "s0110:002fc",
@@ -115,14 +115,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そっか……",
-   "en": "...I see..."
+   "en": "...Right..."
   },
   {
    "id": "s0110:0038e",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "すまない　みんな",
-   "en": "I'm sorry, everyone. If only I'd been strong enough..."
+   "en": "I'm sorry, everyone. It's all because I fell short..."
   },
   {
    "id": "s0110:003a4",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "未だに　人間にこだわるか",
-   "en": "Still so fixated on the humans? How very like Jenarose. Well, perhaps it is only to be expected."
+   "en": "Still so fixated on humans? How very like Jenarose. Well, perhaps it cannot be helped."
   },
   {
    "id": "s0110:008bc",
@@ -521,7 +521,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0110:021bc",
@@ -836,7 +836,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "記憶が欠けているからなのか…？",
-   "en": "Is it because my memory is missing...?\\nIs it because I'm the one they attack...?"
+   "en": "Is it because my memory is missing...?\\nIs it because I'm a target of attack...?"
   },
   {
    "id": "s0110:04582",
@@ -885,7 +885,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "…取り戻すのか…",
-   "en": "...do I get it back..."
+   "en": "...will I reclaim it..."
   },
   {
    "id": "s0110:047b6",
@@ -948,7 +948,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "慕う者と襲う者",
-   "en": "Those who love me and those who attack me"
+   "en": "Those who adore me and those who attack me"
   },
   {
    "id": "s0110:04a7e",
@@ -1102,7 +1102,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "これからが　オレの本当の答えだ",
-   "en": "My real answer starts from here"
+   "en": "My real answer starts from here."
   },
   {
    "id": "s0110:05082",

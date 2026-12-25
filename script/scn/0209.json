@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "本来ならば　こんな高原には",
-   "en": "It should not be able to bloom this high in the mountains..."
+   "en": "Ordinarily, it would not bloom in highlands like these..."
   },
   {
    "id": "s0209:009d6",
@@ -325,7 +325,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぁ　姉さん……",
-   "en": "Hey, Sister... What are you so happy about?"
+   "en": "Hey, Sister... Why do you look so happy?"
   },
   {
    "id": "s0209:00a2c",
@@ -570,7 +570,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0209:02274",

@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "当たり…だな　おっさん！",
-   "en": "Bull's-eye... eh, old man!?"
+   "en": "Bull's-eye... eh, old man!"
   },
   {
    "id": "s0046:01338",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使軍の全権をあずかるほどの",
-   "en": "An angel of such rank that the whole of the angels' army is in his charge..."
+   "en": "An angel of such rank as to hold full command of the angels' army..."
   },
   {
    "id": "s0046:01634",
@@ -906,7 +906,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたは　２度と殺させない！",
-   "en": "I won't let them kill you a second time!"
+   "en": "I won't let anyone kill you a second time!"
   },
   {
    "id": "s0046:01d52",
@@ -955,7 +955,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0046:03050",

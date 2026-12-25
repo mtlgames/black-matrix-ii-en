@@ -101,7 +101,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……バケモンの　あたしに……",
-   "en": "...To a monster like me..."
+   "en": "...A monster like me..."
   },
   {
    "id": "s0083:0023c",
@@ -122,7 +122,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "ぬくもりを",
-   "en": "You were the one... who taught me... what warmth is..."
+   "en": "...you showed... what warmth is... and yet..."
   },
   {
    "id": "s0083:00286",
@@ -206,7 +206,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "だから　ふたりで……",
-   "en": "So the two of us... ...we stayed here..."
+   "en": "So the two of us... we stayed here..."
   },
   {
    "id": "s0083:003d4",
@@ -220,7 +220,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "ずっと……いたのに！",
-   "en": "We were always... together here!"
+   "en": "We stayed right here... all this time, and still...!"
   },
   {
    "id": "s0083:00414",
@@ -500,7 +500,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0083:02cd0",

@@ -745,7 +745,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ええい　黙れ！",
-   "en": "Enough, be silent! Even now, you would seduce my sister with your words!?"
+   "en": "Enough, be silent! Even now, you would beguile my sister!?"
   },
   {
    "id": "s0171:013e2",
@@ -941,7 +941,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0171:02be0",

@@ -339,7 +339,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "子供みたいな悪魔っていわれて",
-   "en": "I say \"demon like a child\" and it doesn't ring any bells!?"
+   "en": "You hear \"demon like a child\" and it doesn't ring any bells!?"
   },
   {
    "id": "s0048:00978",
@@ -990,7 +990,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "キャーーーーーーーーーッ{ext1}",
-   "en": "Kyaaaaaaaaaah!!"
+   "en": "Aaaaaaaaaaaah!!"
   },
   {
    "id": "s0048:02e5e",
@@ -1025,7 +1025,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0048:02f1c",

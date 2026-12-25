@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "どうする……だと？",
-   "en": "What do I mean to do...? Isn't it obvious?"
+   "en": "What do I mean to do...? That should be obvious."
   },
   {
    "id": "s0183:001c2",
@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①",
-   "en": "①, you must not kill...Whatever happens, you must never kill humans!"
+   "en": "①, you must not kill... Whatever happens, you must never kill humans!"
   },
   {
    "id": "s0183:003c6",
@@ -255,7 +255,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……許さん……",
-   "en": "...I won't forgive you... I will never forgive any of you!!"
+   "en": "...I will not forgive you... I will never forgive any of you!!"
   },
   {
    "id": "s0183:00a94",
@@ -346,7 +346,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "人間ども……今は　殺さん！",
-   "en": "Humans... For now, I will not kill you!"
+   "en": "You damned humans... For now, I will not kill you!"
   },
   {
    "id": "s0183:00cfe",
@@ -745,7 +745,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0183:02ec8",
@@ -1060,7 +1060,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "記憶が欠けているからなのか…？",
-   "en": "Is it because my memory is missing...?\\nIs it because I'm the one they attack...?"
+   "en": "Is it because my memory is missing...?\\nIs it because I'm a target of attack...?"
   },
   {
    "id": "s0183:0528e",
@@ -1109,7 +1109,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "…取り戻すのか…",
-   "en": "...do I get it back..."
+   "en": "...will I reclaim it..."
   },
   {
    "id": "s0183:054c2",
@@ -1172,7 +1172,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "慕う者と襲う者",
-   "en": "Those who love me and those who attack me"
+   "en": "Those who adore me and those who attack me"
   },
   {
    "id": "s0183:0578a",
@@ -1326,7 +1326,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "これからが　オレの本当の答えだ",
-   "en": "My real answer starts from here"
+   "en": "My real answer starts from here."
   },
   {
    "id": "s0183:05d8e",

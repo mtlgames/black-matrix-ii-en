@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あー　疲れた…………",
-   "en": "Aah, I'm beat... Guess I went a little overboard... That ain't my style, dammit..."
+   "en": "Aah, I'm beat... Guess I went a little overboard... Seriously, that ain't my style..."
   },
   {
    "id": "s0033:0014e",
@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とりあえず　私たちは",
-   "en": "For the time being, we thought to survey the surrounding area, sir..."
+   "en": "For the time being, we thought we might survey the surrounding area, sir..."
   },
   {
    "id": "s0033:00334",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "とりあえず　私は",
-   "en": "For the time being, I thought to survey the surrounding area, sir..."
+   "en": "For the time being, I thought I might survey the surrounding area, sir..."
   },
   {
    "id": "s0033:0038a",
@@ -787,7 +787,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "特にヴィディアは………な！！",
-   "en": "Especially Vidia here... right!!"
+   "en": "Especially Vidia here... y'know!!"
   },
   {
    "id": "s0033:01906",
@@ -1340,7 +1340,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……この　ありさまだからな……",
-   "en": "...it's like this..."
+   "en": "...we're in this mess..."
   },
   {
    "id": "s0033:0275e",
@@ -1550,7 +1550,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "じゃあ　ジーナローズ…",
-   "en": "Then if only Jenarose... if only my sister came back..."
+   "en": "Then if Jenarose... if my sister just comes back..."
   },
   {
    "id": "s0033:02cba",
@@ -2026,7 +2026,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よろしく……かな？",
-   "en": "I guess this is where I say... nice to meet you? Vidia, Gilvise."
+   "en": "I guess this is where I say... pleased to work with you? Vidia, Gilvise."
   },
   {
    "id": "s0033:036da",
@@ -2110,7 +2110,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0033:04c34",
@@ -2425,7 +2425,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "記憶が欠けているからなのか…？",
-   "en": "Is it because my memory is missing...?\\nIs it because I'm the one they attack...?"
+   "en": "Is it because my memory is missing...?\\nIs it because I'm a target of attack...?"
   },
   {
    "id": "s0033:06ffa",
@@ -2474,7 +2474,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "…取り戻すのか…",
-   "en": "...do I get it back..."
+   "en": "...will I reclaim it..."
   },
   {
    "id": "s0033:0722e",
@@ -2537,7 +2537,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "慕う者と襲う者",
-   "en": "Those who love me and those who attack me"
+   "en": "Those who adore me and those who attack me"
   },
   {
    "id": "s0033:074f6",
@@ -2691,7 +2691,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "これからが　オレの本当の答えだ",
-   "en": "My real answer starts from here"
+   "en": "My real answer starts from here."
   },
   {
    "id": "s0033:07afa",

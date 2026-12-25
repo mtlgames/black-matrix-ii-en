@@ -38,7 +38,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　おあいにくさまね！！",
-   "en": "Sorry to disappoint you!! We're not about to fall behind the likes of you!"
+   "en": "Sorry to disappoint you!! We're not about to lose to the likes of you!"
   },
   {
    "id": "s0031:0025e",
@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……なっ？！",
-   "en": "...Whoa!?"
+   "en": "...What!?"
   },
   {
    "id": "s0031:00a76",
@@ -157,7 +157,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……わたしは……",
-   "en": "...I shall never... by the likes of you..."
+   "en": "...I shall never let the likes of you..."
   },
   {
    "id": "s0031:00b00",
@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "殺されはせん{ext1}",
-   "en": "be killed!!"
+   "en": "kill me!!"
   },
   {
    "id": "s0031:00e8a",
@@ -192,14 +192,14 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "………声…の………",
-   "en": "...That... voice..."
+   "en": "...From the voice..."
   },
   {
    "id": "s0031:00f56",
    "op": "09/64",
    "kind": "narration",
    "jp": "………像の………",
-   "en": "...That statue..."
+   "en": "...From the statue..."
   },
   {
    "id": "s0031:012a2",
@@ -332,14 +332,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにが！！！！",
-   "en": "What isn't!!"
+   "en": "What do you mean!!"
   },
   {
    "id": "s0031:01aa6",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……さっきから！！",
-   "en": "...Ever since before!! I don't get any of this!!"
+   "en": "...This whole time!! I don't get any of this!!"
   },
   {
    "id": "s0031:01abe",
@@ -451,7 +451,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0031:03090",

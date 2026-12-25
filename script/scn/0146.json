@@ -73,7 +73,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの者たちは",
-   "en": "Sooner or later, those people will do us harm. It is best to cut off the source of trouble early."
+   "en": "Sooner or later, they will do us harm. It is best to cut off the source of trouble early."
   },
   {
    "id": "s0146:003f8",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あの　やりかたは……！",
-   "en": "But to do it that way is...!"
+   "en": "...to do it that way is...!"
   },
   {
    "id": "s0146:0072a",
@@ -584,7 +584,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……他の……悪魔や…人間の",
-   "en": "...and goes around... healing... other people... demons... and humans..."
+   "en": "...and heals... the wounds of others... demons and humans..."
   },
   {
    "id": "s0146:0106a",
@@ -1018,7 +1018,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "話は後で！",
-   "en": "I'll explain later! The angels are on to us!!"
+   "en": "I'll explain later! Those damned angels are on to us!!"
   },
   {
    "id": "s0146:020aa",
@@ -1312,7 +1312,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "話は後で！",
-   "en": "I'll explain later! The angels are on to us!!"
+   "en": "I'll explain later! Those damned angels are on to us!!"
   },
   {
    "id": "s0146:02e1e",
@@ -1354,7 +1354,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0146:04194",

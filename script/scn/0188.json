@@ -10,7 +10,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "悪魔ども",
-   "en": "Demons! You shall go no further!"
+   "en": "Wretched demons! You shall go no further!"
   },
   {
    "id": "s0188:00242",
@@ -80,7 +80,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使軍も　本気に",
-   "en": "Looks like the angel army's finally getting serious..."
+   "en": "Looks like the angels' army's finally getting serious..."
   },
   {
    "id": "s0188:00446",
@@ -178,7 +178,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このおれを　怒らせたこと……",
-   "en": "You made me angry... Regret that all you like, while your minds are being erased."
+   "en": "You made me angry... Regret that all you like, as your consciousness vanishes."
   },
   {
    "id": "s0188:006f6",
@@ -430,7 +430,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "消されたくないのなら",
-   "en": "Out of my way, angels, if you don't want to be wiped out. Defy me, and I will show no mercy."
+   "en": "Out of my way, angels, if you do not want to be wiped out. Defy her, and I will show no mercy."
   },
   {
    "id": "s0188:00dda",
@@ -486,7 +486,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ならば　消え去るがいい",
-   "en": "Then be gone, you foolish angels!!"
+   "en": "Then vanish, you foolish angels!!"
   },
   {
    "id": "s0188:00f2a",
@@ -563,7 +563,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ならば　消え去るがいい",
-   "en": "Then be gone, you foolish angels!!"
+   "en": "Then vanish, you foolish angels!!"
   },
   {
    "id": "s0188:01146",
@@ -640,7 +640,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0188:02574",
@@ -808,7 +808,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いよいよ敵本陣への突入だ",
-   "en": "This is it, we're storming the enemy's HQ. Wanna head back to the Demon World first and get good and ready?"
+   "en": "This is it, we're storming the enemy's headquarters. Wanna head back to the Demon World first and get good and ready?"
   },
   {
    "id": "s0188:03354",

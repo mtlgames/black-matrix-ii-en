@@ -41,7 +41,7 @@ plain, faithful, spoken English; cut filler, keep the beats.
 | うちの大将 | our boss | Gilvise about Reiji |
 | ランガーのおっさん | old man Langer | |
 | 死ねえぇぇっ！！ | Diiiie!! | a scream stays a scream |
-| ……さぁ 殺しなさい | ...Now. Kill. | the dream: the object is left out on purpose |
+| ……さぁ 殺しなさい | ...Now. Kill... | the dream: the object is left out on purpose |
 | ふえぇ…… | Fweeeh... | Mariage |
 | 天使どもが | Those damned angels | ども is contempt |
 | 兄さま / エルラザク兄さま | Brother / Brother Elrazak | Saphael; not enforced as an honorific |

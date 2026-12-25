@@ -6,6 +6,8 @@
     python -X utf8 tools/review.py [--story] NAME ... --list              findings with old -> new English, to judge
     python -X utf8 tools/review.py [--story] NAME ... --fixes FILE [--drop id ...]   those suggestions as a
                                                         `batches.py fix` file, without the rejected ones
+    python -X utf8 tools/review.py --open      exit 1 while a batch has no report, or a Critical/Important finding has
+                                               neither a changed line nor a ruling (docs/review-rulings.tsv: id, reason)
 
 A report without an Assessment counts as failed (exit 1). The controller reads reports, fixes and writes verdicts.
 """
@@ -91,17 +93,21 @@ def findings(report):
     return good, odd
 
 
-def collect(names, story, fixes, drop):
-    old = {}
+def english():
+    out = {}
     for f in (ROOT / 'script').rglob('*.json'):
-        old |= {s['id']: s['en'].replace('\n', '\\n') for s in json.loads(f.read_text(encoding='utf-8')).get('strings', ())}
-    rows = {}
+        out |= {s['id']: s['en'].replace('\n', '\\n') for s in json.loads(f.read_text(encoding='utf-8')).get('strings', ())}
+    return out
+
+
+def collect(names, story, fixes, drop):
+    old, rows = english(), {}
     for name in names:
         good, odd = findings((OUT / ('story' if story else '') / f'{name}.md').read_text(encoding='utf-8'))
         if not fixes:
             print(f'== {name}')
             for level, key, why, en in good:
-                print(f'{level} {key} {why}\n    {old.get(key, "?")}\n -> {en}')
+                print(f'{level} {key} {why[:150 if level == "M" else 400]}\n    {old.get(key, "?")}\n -> {en}')
             print(*(f'?? {x}' for x in odd), sep='\n')
         rows |= {key: en for _, key, _, en in good if key not in drop}
     if fixes:
@@ -109,9 +115,31 @@ def collect(names, story, fixes, drop):
         print(f'{len(rows)} rows in {fixes}')
 
 
+def unresolved():
+    """Batches without a report, and Critical/Important findings whose English is as it was, with no ruling."""
+    now = english()
+    ruled = {line.split('\t')[0] for line in text('docs/review-rulings.tsv').splitlines()[1:]}
+    bad = []
+    for b in sorted(p.stem for p in (ROOT / 'work/tl').glob('b???.tsv')):
+        report, pairs = OUT / f'{b}.md', OUT / f'{b}.txt'
+        if not report.is_file() or 'Assessment' not in report.read_text(encoding='utf-8'):
+            bad.append(f'{b}: no review')
+            continue
+        then = dict(re.findall(r'^>> (\S+) \| .*\n   (.*)$', pairs.read_text(encoding='utf-8'), re.M))
+        good, odd = findings(report.read_text(encoding='utf-8'))
+        bad += [f'{b}: {key} {why[:100]}' for level, key, why, _ in good
+                if level in 'CI' and key not in ruled and now.get(key) == then.get(key)]
+        for line in odd:
+            key = re.search(r'[\w/.]+:[0-9a-f]+', line)
+            if line[0] in 'CI' and 'none' not in line.lower()[:12] and not (key and key[0] in ruled):
+                bad.append(f'{b}: {line[:100]}')
+    return bad
+
+
 def main():
-    ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('names', nargs='+')
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('names', nargs='*')
+    ap.add_argument('--open', action='store_true')
     ap.add_argument('--story', action='store_true')
     ap.add_argument('--force', action='store_true')
     ap.add_argument('--jobs', type=int, default=4)
@@ -119,6 +147,10 @@ def main():
     ap.add_argument('--fixes')
     ap.add_argument('--drop', nargs='*', default=[])
     a = ap.parse_args()
+    if a.open:
+        bad = unresolved()
+        print(*bad, f'{len(bad)} open', sep='\n')
+        sys.exit(bool(bad))
     if a.list or a.fixes:
         return collect(a.names, a.story, a.fixes, a.drop)
     bad = 0

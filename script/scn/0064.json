@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そいつらを　悲しませたくはない",
-   "en": "I don't want to make them grieve. That's why I take good care of my life."
+   "en": "I don't want to make them grieve. That's why I value my life."
   },
   {
    "id": "s0064:00ff2",
@@ -794,7 +794,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったくもって　不思議なやつだ",
-   "en": "What a truly strange man. So there are misfits even among demons..."
+   "en": "What a truly strange one. So there are misfits even among demons..."
   },
   {
    "id": "s0064:01740",
@@ -1515,7 +1515,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だが　産みの親である魔王は",
-   "en": "Then who was the Demon Lord who gave birth to us born of? It could only be God."
+   "en": "But if the Demon Lord bore us, who was she born of? It could only be God."
   },
   {
    "id": "s0064:02a4e",
@@ -1585,7 +1585,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だとしたら　神ってやつも",
-   "en": "If He did, then this God of yours isn't much to speak of."
+   "en": "If He did, then this God of yours isn't all that great."
   },
   {
    "id": "s0064:02bc8",
@@ -2054,7 +2054,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "まったくもって　不思議なやつだ",
-   "en": "What a truly strange man. So there are misfits even among demons..."
+   "en": "What a truly strange one. So there are misfits even among demons..."
   },
   {
    "id": "s0064:03672",
@@ -2124,7 +2124,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0064:04a0c",

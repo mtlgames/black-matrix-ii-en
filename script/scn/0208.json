@@ -360,7 +360,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたの　戦いぶりから　ついたの",
-   "en": "That comes from the way you fight. A storm that mows down everything near it and makes it rain blood..."
+   "en": "That comes from the way you fight. A raging storm that mows down everything near it and makes it rain blood..."
   },
   {
    "id": "s0208:00d50",
@@ -542,7 +542,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それは　あたしたちが　悪魔だからよ",
-   "en": "Because we're demons. Humans won't forgive demons for that. And they do as the angels say..."
+   "en": "Because we're demons. Humans won't tolerate demons. And they do as the angels say..."
   },
   {
    "id": "s0208:012d6",
@@ -752,7 +752,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "オレたちの力の源であり",
-   "en": "Jenarose-sama, who gives us our power and keeps our spirits up, still hasn't come back to life..."
+   "en": "Jenarose-sama, the source of our power and the one who keeps our spirits up, still hasn't come back to life..."
   },
   {
    "id": "s0208:0189a",
@@ -1011,7 +1011,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なにせ　生まれた時から",
-   "en": "I mean, we've known each other's faces since the day we were born. We're stuck with each other, you might say."
+   "en": "I mean, we've known each other since the day we were born. We're stuck with each other, you might say."
   },
   {
    "id": "s0208:01fd6",
@@ -1977,7 +1977,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おそらくは　結界かなにかだろうが",
-   "en": "It's probably some kinda barrier, but we've gotta undo it."
+   "en": "It's probably some kinda barrier, and we've gotta undo it."
   },
   {
    "id": "s0208:03aa4",
@@ -2215,7 +2215,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんでも",
-   "en": "I hear a human army is throwing everything it has at Parge-sama's castle."
+   "en": "I hear a human army is pressing an attack on Parge-sama's castle."
   },
   {
    "id": "s0208:040e8",
@@ -2327,7 +2327,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "本気になった　パージュ様と",
-   "en": "If we run into Parge-sama when she's fighting in earnest... we won't get off lightly."
+   "en": "If we run into Parge-sama when she gets serious... we won't get off lightly."
   },
   {
    "id": "s0208:04402",
@@ -2670,7 +2670,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このおっさんが　いったとおり",
-   "en": "It's like the old man here says. Seems there's angels waiting for us up ahead."
+   "en": "It's like the old man here says. Seems there's angels up ahead."
   },
   {
    "id": "s0208:04e10",
@@ -2985,7 +2985,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0208:06780",

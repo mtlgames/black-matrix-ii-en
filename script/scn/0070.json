@@ -108,7 +108,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いや",
-   "en": "...No. You have all, well..."
+   "en": "...No. You all, well..."
   },
   {
    "id": "s0070:00424",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おまえは　十分",
-   "en": "You have kept your promise well enough!"
+   "en": "You have more than kept your promise!"
   },
   {
    "id": "s0070:006c0",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これでも　その……",
-   "en": "Even I... well... I am grateful to you, you know."
+   "en": "Believe it or not... well... I am grateful to you, you know."
   },
   {
    "id": "s0070:00722",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いいかげんにしないと",
-   "en": "Cut it out already, or we're leaving you behind, boss!"
+   "en": "Hurry it up already, or we're leaving you behind, boss!"
   },
   {
    "id": "s0070:00e7c",
@@ -577,7 +577,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0070:024a4",

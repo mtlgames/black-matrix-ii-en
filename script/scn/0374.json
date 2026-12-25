@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "いや　恐くはない",
-   "en": "No, I am not afraid. It feels almost... as if I have missed this place..."
+   "en": "No, I am not afraid. It feels somehow... nostalgic..."
   },
   {
    "id": "s0374:00234",
@@ -129,7 +129,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……なぜ{ext2}　それは失敗作だ",
-   "en": "...Why!? They are failures. A botched thing is to be disposed of, nothing more."
+   "en": "...Why!? They are failed creations. A botched thing is to be disposed of, nothing more."
   },
   {
    "id": "s0374:004a2",
@@ -255,7 +255,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "とにかく　破棄は決定している",
-   "en": "In any case, their disposal is decided. You, too, should stop wasting your time on those \"Hito\"."
+   "en": "In any case, their disposal is decided. You should stop concerning yourself with those \"Hito\"."
   },
   {
    "id": "s0374:006b8",
@@ -864,7 +864,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0374:029c4",

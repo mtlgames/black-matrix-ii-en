@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "よくも　あっさりと",
-   "en": "How dare you take my sister down just like that?"
+   "en": "How dare you take my sister down just like that!"
   },
   {
    "id": "s0384:001aa",
@@ -199,7 +199,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これまで",
-   "en": "Of all the demons I have dealt with to this day..."
+   "en": "Of all the demons I have slain to this day..."
   },
   {
    "id": "s0384:004c2",
@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "このままでは",
-   "en": "At this rate, I shall be forced to raise my hand against you, Saphael-sama."
+   "en": "At this rate, I shall be forced to slay Saphael-sama."
   },
   {
    "id": "s0384:0052e",
@@ -472,7 +472,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この体に流れる",
-   "en": "By the angel's blood that runs in this body..."
+   "en": "By the angel blood that runs through my veins..."
   },
   {
    "id": "s0384:00afa",
@@ -514,7 +514,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "証明して見せます{ext1}",
-   "en": "...I will prove it to you!!"
+   "en": "...I will prove it, you'll see!!"
   },
   {
    "id": "s0384:00bc6",
@@ -570,7 +570,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "………………………………",
-   "en": "... ...Hm!!"
+   "en": "...\\n...\\nHuh!?"
   },
   {
    "id": "s0384:00d76",
@@ -605,7 +605,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "みんな配置に付け",
-   "en": "Everyone, to your posts. We shall meet them here."
+   "en": "Everyone, to your posts. We'll fight them off."
   },
   {
    "id": "s0384:00dea",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…………………………………",
-   "en": "...Huh?"
+   "en": "...\\n...\\n...Huh?"
   },
   {
    "id": "s0384:00ef0",
@@ -710,7 +710,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この体に流れる",
-   "en": "By the angel's blood that runs in this body..."
+   "en": "By the angel blood that runs through my veins..."
   },
   {
    "id": "s0384:0107e",
@@ -752,7 +752,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "証明して見せます{ext1}",
-   "en": "...I will prove it to you!!"
+   "en": "...I will prove it, you'll see!!"
   },
   {
    "id": "s0384:0114a",
@@ -1312,7 +1312,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "げっパリア姉ぇの",
-   "en": "Uh-oh. There goes Big Sis Paria's old-man fever again."
+   "en": "Uh-oh. There goes Big Sis Paria's older-man fever again."
   },
   {
    "id": "s0384:01e60",
@@ -1417,7 +1417,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "兄さん",
-   "en": "Brother, Kishel, watch over me as I fight!!"
+   "en": "Brother, Sis Kishel, watch over me as I fight!!"
   },
   {
    "id": "s0384:0209c",
@@ -1599,7 +1599,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様達に",
-   "en": "If you have what it takes to do battle with me..."
+   "en": "If you are worthy to do battle with me..."
   },
   {
    "id": "s0384:02446",
@@ -2089,7 +2089,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "むかついてんだよね",
-   "en": "I'm sick to my stomach with it. I'll never forgive a single thing that goes by the name of demon!!"
+   "en": "I'm so damn furious. I'll never forgive a single thing that goes by the name of demon!!"
   },
   {
    "id": "s0384:0304c",
@@ -2586,7 +2586,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "同じ日に産まれたあたし達",
-   "en": "We were born on the same day. By the time I can remember, we were big sister and little sister..."
+   "en": "We were born on the same day. For as long as I can remember, we were big sister and little sister..."
   },
   {
    "id": "s0384:03ab6",
@@ -3055,7 +3055,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ボクは…",
-   "en": "To settle the grudge... of my brother and my sister-in-law..."
+   "en": "To avenge... my brother and my sister-in-law..."
   },
   {
    "id": "s0384:045c4",
@@ -3097,7 +3097,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ボクは…",
-   "en": "To settle... my brother's grudge..."
+   "en": "To avenge... my brother..."
   },
   {
    "id": "s0384:04660",
@@ -3447,7 +3447,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "この戦いの行く末",
-   "en": "Where this war will lead... I have to see it through... to the very end..."
+   "en": "Where this war leads... I have to witness it... to the very end..."
   },
   {
    "id": "s0384:04dd4",

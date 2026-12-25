@@ -143,7 +143,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "力を取り戻した悪魔たちに　",
-   "en": "The demons had regained their power, and they killed the humans like so many scraps of paper."
+   "en": "The demons had regained their power, and they cut the humans down like scraps of paper."
   },
   {
    "id": "s0376:003e6",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "休むヒマがあるのなら　",
-   "en": "If you've got time to rest, go kill even one more of those vermin!"
+   "en": "If you've got time to rest, kill as many more of those vermin as you can!"
   },
   {
    "id": "s0376:009ea",
@@ -500,7 +500,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "『なにを……こいつらは　",
-   "en": "\"What are they... What are these people saying?\""
+   "en": "\"What are they... What are these fools saying?\""
   },
   {
    "id": "s0376:00f88",
@@ -899,7 +899,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0376:02d94",

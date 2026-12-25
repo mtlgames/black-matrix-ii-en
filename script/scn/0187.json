@@ -17,7 +17,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "……強く……なった……な",
-   "en": "...You've grown... strong... Sapha... el..."
+   "en": "...You have grown... strong... Sapha... el..."
   },
   {
    "id": "s0187:00110",
@@ -192,7 +192,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "あぁ　ここだ！",
-   "en": "Yeah, over here! I'm right here!!"
+   "en": "Yeah, right here! I'm right here!!"
   },
   {
    "id": "s0187:00398",
@@ -332,7 +332,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "あぁ　わかった！",
-   "en": "Yeah, I will! Leave it to me!!"
+   "en": "Yeah, I got it! Leave it to me!!"
   },
   {
    "id": "s0187:00572",
@@ -549,7 +549,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0187:01c9c",

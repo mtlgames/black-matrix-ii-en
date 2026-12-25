@@ -241,7 +241,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そっか",
-   "en": "...Yeah?"
+   "en": "...I see."
   },
   {
    "id": "s0275:0082a",
@@ -304,7 +304,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0275:01b84",

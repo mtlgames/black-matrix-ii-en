@@ -45,7 +45,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ここは　神聖なる場所",
-   "en": "This is a sacred place. It is not for the likes of you to make a clamor in. Will you not learn your place?"
+   "en": "This is a sacred place, not somewhere for the likes of you to raise a clamor. Will you not show some restraint?"
   },
   {
    "id": "s0194:00268",
@@ -563,7 +563,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0194:0230c",

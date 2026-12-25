@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "見つめたくない運命から",
-   "en": "So that I can look away from a fate I do not want to see..."
+   "en": "Just to look away from a fate I do not want to face..."
   },
   {
    "id": "s0241:0051c",
@@ -332,7 +332,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0241:019f8",

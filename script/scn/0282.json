@@ -171,7 +171,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……どうして　姉さんは",
-   "en": "...So why is it always them you...!"
+   "en": "...So why is it always people like them you...!"
   },
   {
    "id": "s0282:00658",
@@ -255,7 +255,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0282:01b94",

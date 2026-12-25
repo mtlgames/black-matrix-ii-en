@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "は　はいっ！",
-   "en": "Y-Yes, sir! Langer-san!"
+   "en": "Y-Yes! Langer-san!"
   },
   {
    "id": "s0328:016d8",
@@ -192,14 +192,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "は　はいっ！",
-   "en": "Y-Yes, sir!"
+   "en": "Y-Yes!"
   },
   {
    "id": "s0328:0188a",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "えっ戦闘？",
-   "en": "Huh, a fight? Geez, don't just start without me! This place is one big pile of treasure!"
+   "en": "Huh, a fight? Geez, don't just go starting one on your own! This place is one big pile of treasure!"
   },
   {
    "id": "s0328:0189a",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "これ以上は無理か……",
-   "en": "I can't go any further... Sorry. I leave the rest to you!"
+   "en": "I can't go any further... Sorry. I'll leave the rest to you!"
   },
   {
    "id": "s0328:021c0",
@@ -941,7 +941,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ぐはっ…………くそーっ……",
-   "en": "Gwah... Damn iiit... Even I... end up getting beat..."
+   "en": "Gwah... Damn iiit... To think even I... would get done in..."
   },
   {
    "id": "s0328:03c86",
@@ -1543,7 +1543,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "キシェル義姉さん……",
-   "en": "Kishel..."
+   "en": "Sis Kishel..."
   },
   {
    "id": "s0328:060bc",
@@ -1599,7 +1599,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "正しかったって……",
-   "en": "It just means... it was the right one... doesn't it?"
+   "en": "...just turned out to be the right one... didn't it?"
   },
   {
    "id": "s0328:063f0",
@@ -1648,7 +1648,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ああ……",
-   "en": "Aah... Looks like I'll be joining you soon, love."
+   "en": "Aah... Looks like I'll be joining you soon."
   },
   {
    "id": "s0328:066ec",
@@ -2026,7 +2026,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "使命に燃える人類最強の男",
-   "en": "The strongest man in all humanity, burning with a sense of duty! It's Lance-sama, baby!"
+   "en": "The strongest man in all humanity, burning with a sense of mission! It's Lance-sama, baby!"
   },
   {
    "id": "s0328:07c98",
@@ -2040,7 +2040,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "俺の使命は",
-   "en": "Though if you ask me what my duty is, it's love >>>>>>>>> work."
+   "en": "Though my mission is love >>>>>>>>> duty."
   },
   {
    "id": "s0328:07cc0",
@@ -2278,7 +2278,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "堅ぇ～事いうなよ",
-   "en": "Aw, don't be so uptight, Grim, my boy. It's a change of pace."
+   "en": "Aw, don't be so uptight, Grim-chan. It's a change of pace."
   },
   {
    "id": "s0328:0832e",

@@ -752,7 +752,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ったく　なんでオレたちが",
-   "en": "Sheesh, why do we have to go looking for some..."
+   "en": "Sheesh, why do we have to go hunting for lost stuff..."
   },
   {
    "id": "s0095:01748",
@@ -787,7 +787,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こっちのあたりにも",
-   "en": "Nothing that looks like it around here, eith..."
+   "en": "Nothing that looks like it around here, either..."
   },
   {
    "id": "s0095:01872",
@@ -934,7 +934,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ったく　だからいったんだ",
-   "en": "Damn it, this is why I said..."
+   "en": "Damn it, I told you so!"
   },
   {
    "id": "s0095:01cf2",
@@ -1326,7 +1326,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0095:0416c",

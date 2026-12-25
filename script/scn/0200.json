@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "姉さんは……",
-   "en": "My sister... My sister's love isn't going to anyone... Not to anyone."
+   "en": "My sister... I won't give my sister's love to anyone... Not to anyone."
   },
   {
    "id": "s0200:005f6",
@@ -276,7 +276,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0200:01a90",

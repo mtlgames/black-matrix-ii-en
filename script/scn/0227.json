@@ -507,7 +507,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……そうだな",
-   "en": "...I see. Perhaps... that would not be so bad..."
+   "en": "...Perhaps so. That would not be so bad..."
   },
   {
    "id": "s0227:00d2c",
@@ -577,7 +577,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0227:02154",

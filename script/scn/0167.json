@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "今回は助かったから",
-   "en": "You got away with it this time, but... Don't go running off on your own again!"
+   "en": "You're lucky you survived this time, but... Don't go running off on your own again!"
   },
   {
    "id": "s0167:00514",
@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえ　約束したろ？",
-   "en": "...You promised me, didn't you? That \"we'll always be together.\""
+   "en": "...You promised me, didn't you? \"We'll always be together.\""
   },
   {
    "id": "s0167:005f8",
@@ -437,7 +437,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0167:01f10",

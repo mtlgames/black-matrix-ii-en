@@ -269,7 +269,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "みんなで暮らした　魔王城も",
-   "en": "The Demon Lord's Castle, where we all lived together... Lake Phalek, where we used to go and play..."
+   "en": "The Demon Lord's Castle, where we all lived together... Lake Phalek, where we used to go for fun..."
   },
   {
    "id": "s0202:00928",
@@ -304,7 +304,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……もう　いいよ",
-   "en": "...It's all right now. A world without my sister... What does it matter anymore..."
+   "en": "...Forget it. A world without my sister... What does it matter anymore..."
   },
   {
    "id": "s0202:009d8",
@@ -367,7 +367,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0202:01d74",

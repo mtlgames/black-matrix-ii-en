@@ -220,7 +220,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "実験だよ　はるか古に",
-   "en": "An experiment. One that was abandoned in the distant past. This time, I shall make it succeed..."
+   "en": "An experiment. One that fell through in the distant past. This time, I shall make it succeed..."
   },
   {
    "id": "s0152:00748",
@@ -556,7 +556,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "知恵を持たない",
-   "en": "...was nothing more than a botched thing without wisdom!!"
+   "en": "...was nothing more than a defective thing without wisdom!!"
   },
   {
    "id": "s0152:00ee4",
@@ -577,7 +577,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "違うわ！　あの子たちは",
-   "en": "You are wrong! Those children are no botched thing!!"
+   "en": "You are wrong! Those children are no botched things!!"
   },
   {
    "id": "s0152:00f94",
@@ -710,7 +710,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "そう　人間などという失敗作を",
-   "en": "Yes. That failure called humanity was brought into being"
+   "en": "Yes. That failed creation called humanity was brought into being"
   },
   {
    "id": "s0152:01220",
@@ -787,7 +787,7 @@
    "op": "09/59",
    "kind": "caption",
    "jp": "神でさえもなしえなかった偉業を",
-   "en": "I shall achieve the great work that not even God could accomplish!!"
+   "en": "It is I who shall achieve the great work that not even God could accomplish!!"
   },
   {
    "id": "s0152:01368",
@@ -1088,7 +1088,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "止められん……止められはせん！",
-   "en": "It cannot be stopped... I will not let it be stopped!"
+   "en": "It cannot be stopped... It can never be stopped!"
   },
   {
    "id": "s0152:0344a",
@@ -1123,7 +1123,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0152:03508",

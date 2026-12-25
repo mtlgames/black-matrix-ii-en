@@ -94,7 +94,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "魔界の混乱を　防ぐためには",
-   "en": "If we wanna keep the Demon World from falling into chaos..."
+   "en": "If we wanna stop the chaos in the Demon World..."
   },
   {
    "id": "s0074:007a4",
@@ -185,7 +185,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それができなきゃ　元も子もないぞ",
-   "en": "Without one, this whole plan's a non-starter."
+   "en": "If we can't pull that off, the whole thing's pointless."
   },
   {
    "id": "s0074:009a2",
@@ -689,7 +689,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "私も　みなさんといっしょに",
-   "en": "I want to help bring Jenarose-san back too, together with all of you!"
+   "en": "I will help bring Jenarose-san back too, together with all of you!"
   },
   {
    "id": "s0074:01660",
@@ -1375,7 +1375,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "言い出しっぺには　最後まで",
-   "en": "You came up with it, so you get to see it through to the end."
+   "en": "Guess we'll have the one who brought it up see it through to the end."
   },
   {
    "id": "s0074:02828",
@@ -1865,7 +1865,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0074:04830",

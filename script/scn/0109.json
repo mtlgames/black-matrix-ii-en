@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって……　その傷こそが",
-   "en": "Because... those very wounds are the proof that the humans and I were able to be joined."
+   "en": "Because... those very wounds are proof that I could be joined with the humans."
   },
   {
    "id": "s0109:00834",
@@ -353,7 +353,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なんて場所なんでしょう",
-   "en": "What a terrible place this is. Sorrow rules over everything..."
+   "en": "What a place this is... Sorrow rules over everything..."
   },
   {
    "id": "s0109:0098a",
@@ -717,7 +717,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって……　その傷こそが",
-   "en": "Because... those very wounds are the proof that the humans and I were able to be joined."
+   "en": "Because... those very wounds are proof that I could be joined with the humans."
   },
   {
    "id": "s0109:01264",
@@ -1060,7 +1060,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だって……　その傷こそが",
-   "en": "Because... those very wounds are the proof that the humans and I were able to be joined."
+   "en": "Because... those very wounds are proof that I could be joined with the humans."
   },
   {
    "id": "s0109:01a6c",
@@ -1312,7 +1312,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも！　あんたが復活すれば",
-   "en": "But! If you come back to life, we can get our power back!"
+   "en": "But! If you're revived, we can get our power back!"
   },
   {
    "id": "s0109:01fae",
@@ -1564,7 +1564,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも！　あんたが復活すれば",
-   "en": "But! If you come back to life, we can get our power back!"
+   "en": "But! If you're revived, we can get our power back!"
   },
   {
    "id": "s0109:025b0",
@@ -1606,7 +1606,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうすりゃ　仲間同士で争うなんて",
-   "en": "Then we could put an end to this stupid fighting among ourselves, and the humans would..."
+   "en": "Then we could put an end to this stupid fighting among ourselves, and as for the humans..."
   },
   {
    "id": "s0109:02674",
@@ -1655,7 +1655,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ジーナローズさんが",
-   "en": "If you would only come back to life, Jenarose-san..."
+   "en": "If you would only revive, Jenarose-san..."
   },
   {
    "id": "s0109:027b0",
@@ -1725,7 +1725,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたは　知らないのですか？",
-   "en": "Do you not know? What Meldiez thinks of the humans, and what he is doing to them..."
+   "en": "Do you not know? What Meldiez thinks of the humans, and how he acts toward them..."
   },
   {
    "id": "s0109:02930",
@@ -2117,7 +2117,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0109:0455c",

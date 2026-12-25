@@ -59,7 +59,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……このあたりには",
-   "en": "...Doesn't look like there's anything wrong around he..."
+   "en": "...Doesn't look like there's anything wrong around here..."
   },
   {
    "id": "s0067:00562",
@@ -290,7 +290,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "でも　よく似ているよ",
-   "en": "But you are a lot like me. That way you push folk off the minute they come near, for one."
+   "en": "But you are a lot like me. That way you're so quick to push folk away, for one."
   },
   {
    "id": "s0067:00ed0",
@@ -682,7 +682,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふふっ！",
-   "en": "Haha!"
+   "en": "Heh!"
   },
   {
    "id": "s0067:01778",
@@ -885,7 +885,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ふふっ！",
-   "en": "Haha!"
+   "en": "Heh!"
   },
   {
    "id": "s0067:01c9c",
@@ -906,7 +906,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あたしのアンジェラを",
-   "en": "And he's the one who protected my Angela."
+   "en": "He's the one who protected my Angela."
   },
   {
    "id": "s0067:01ce8",
@@ -1018,7 +1018,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0067:03170",

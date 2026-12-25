@@ -598,7 +598,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……手を放せ　ヴィディア",
-   "en": "...Let go of my hand, Vidia."
+   "en": "...Let go of me, Vidia."
   },
   {
    "id": "s0104:01c8a",
@@ -682,14 +682,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "①ーッ！",
-   "en": "①!"
+   "en": "①!!"
   },
   {
    "id": "s0104:022de",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あの日からよ",
-   "en": "...It's been like this ever since that day. When I hear thunder, I get so scared I can't stand it."
+   "en": "...It's been like this ever since that day. When I hear thunder, I'm filled with a dread I can't control."
   },
   {
    "id": "s0104:022f4",
@@ -1165,7 +1165,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0104:042a4",

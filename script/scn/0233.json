@@ -129,7 +129,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ケチんぼって　おまえなぁ",
-   "en": "Stingy? Now, look here..."
+   "en": "Stingy? Come on, seriously..."
   },
   {
    "id": "s0233:0045a",
@@ -150,7 +150,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……あの　ユーニ様",
-   "en": "...Um, Uni-sama. As I've said before, these are..."
+   "en": "...Um, Uni-sama. Like I said, that's really..."
   },
   {
    "id": "s0233:004fe",
@@ -192,7 +192,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "他の連中が　おびえて困るんだ",
-   "en": "It's scaring the others, and that's a problem. Besides, these are your own friends' wings, and..."
+   "en": "It's scaring the others, and that's a problem. Besides, they're still your allies' wings, and..."
   },
   {
    "id": "s0233:00658",
@@ -332,7 +332,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だからオレは　ながめるだけです",
-   "en": "That's why I only look. Even while I'm wanting it, I just look, and that's all..."
+   "en": "That's why I only look. Wanting it all the while, I just look, and that's all..."
   },
   {
    "id": "s0233:00b1a",
@@ -402,7 +402,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0233:01ef8",

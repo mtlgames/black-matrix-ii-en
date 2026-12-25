@@ -24,7 +24,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……マリアージュ",
-   "en": "...Mariage. Who are these people?"
+   "en": "...Mariage. What are they doing here?"
   },
   {
    "id": "s0096:001b6",
@@ -654,7 +654,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "マリアージュだけではない",
-   "en": "Not Mariage alone. I did as well."
+   "en": "Not Mariage alone. I told them as well."
   },
   {
    "id": "s0096:0110c",
@@ -703,7 +703,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……その前に　質問に答えろ",
-   "en": "...First, answer my question. That human child, what is it?"
+   "en": "...First, answer my question. What is that human child doing here?"
   },
   {
    "id": "s0096:01222",
@@ -752,7 +752,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……いっとくけど　この子には",
-   "en": "...I'll tell you this now. You'll not lay one finger on this child!"
+   "en": "...I'll tell you this now. You'll not lay a finger on this child!"
   },
   {
    "id": "s0096:013c0",
@@ -920,7 +920,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……このあたりも　人間どもが",
-   "en": "...Humans have begun prowling about these parts as well. The noise is unbearable."
+   "en": "...Humans have begun prowling about these parts as well. They are an unbearable nuisance."
   },
   {
    "id": "s0096:018b8",
@@ -1347,7 +1347,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0096:03760",

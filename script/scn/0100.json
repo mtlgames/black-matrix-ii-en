@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "なぜ人間と俺たちがこうまでして",
-   "en": "Why do humans and demons have to go this far to fight each other?"
+   "en": "Why do we and the humans have to go to such extremes fighting each other?"
   },
   {
    "id": "s0100:0062a",
@@ -353,7 +353,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0100:01f54",

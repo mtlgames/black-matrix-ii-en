@@ -136,7 +136,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "おれたちの敵は　天使であって",
-   "en": "Our enemies are the angels, not you people. Would you pull back, just this once?"
+   "en": "Our enemies are the angels, not you people. Would you pull back for now?"
   },
   {
    "id": "s0172:005ee",
@@ -388,7 +388,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0172:021b4",
@@ -703,7 +703,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "記憶が欠けているからなのか…？",
-   "en": "Is it because my memory is missing...?\\nIs it because I'm the one they attack...?"
+   "en": "Is it because my memory is missing...?\\nIs it because I'm a target of attack...?"
   },
   {
    "id": "s0172:0457a",
@@ -752,7 +752,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "…取り戻すのか…",
-   "en": "...do I get it back..."
+   "en": "...will I reclaim it..."
   },
   {
    "id": "s0172:047ae",
@@ -815,7 +815,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "慕う者と襲う者",
-   "en": "Those who love me and those who attack me"
+   "en": "Those who adore me and those who attack me"
   },
   {
    "id": "s0172:04a76",
@@ -969,7 +969,7 @@
    "op": "09/64",
    "kind": "narration",
    "jp": "これからが　オレの本当の答えだ",
-   "en": "My real answer starts from here"
+   "en": "My real answer starts from here."
   },
   {
    "id": "s0172:0507a",

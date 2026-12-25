@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あぁ　オレたちも　やばい！！",
-   "en": "Yeah, then we're in deep trouble, too!! No time to dither, ①!?"
+   "en": "Yeah, then we're in deep trouble, too!! No time to hesitate, ①!"
   },
   {
    "id": "s0034:00f34",
@@ -437,7 +437,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "敵を混乱させ　スキをつこう！",
-   "en": "Let's throw them into confusion!"
+   "en": "Let's confuse them and seize an opening!"
   },
   {
    "id": "s0034:01016",
@@ -549,7 +549,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0034:02600",

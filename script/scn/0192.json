@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "貴様らの大事な者を",
-   "en": "Have you kill the ones you hold dear, each the other's..."
+   "en": "Have you kill each other's loved ones..."
   },
   {
    "id": "s0192:00958",
@@ -654,7 +654,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0192:02450",

@@ -157,14 +157,14 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "…ちょ…ちょっと　多すぎない{ext2}",
-   "en": "...U-Um... Isn't that a few too many of them!?"
+   "en": "...W-Wait... Aren't there way too many of them!?"
   },
   {
    "id": "s0069:005fa",
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あれは……リディエール様！",
-   "en": "Is that... Ridiel-sama! Are you unharmed!?"
+   "en": "That's... Ridiel-sama! Are you unharmed!?"
   },
   {
    "id": "s0069:0061a",
@@ -206,7 +206,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "さすがは　神の御子！",
-   "en": "That's the Child of God for you! Even the demons couldn't lay a hand on her!"
+   "en": "That's the Child of God for you! Even those damned demons couldn't lay a hand on her!"
   },
   {
    "id": "s0069:0075a",
@@ -1074,7 +1074,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0069:032c4",

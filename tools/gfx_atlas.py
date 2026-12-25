@@ -295,7 +295,7 @@ def card_layout(anp):
     anp.cuts[0] = [0, 0, 128, 96]
     anp.cuts.append([128, 0, 64, 96])
     dash = list(chapter)
-    chapter[1] -= 42
+    chapter[1] -= 53
     dash[1] += 214 - 32 - CARD_X
     dash[4] = len(anp.cuts) - 1
     anp.frames[0].append(dash)

@@ -164,7 +164,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "やつらの血肉で",
-   "en": "If I fill this missing piece with their flesh and blood, then maybe..."
+   "en": "If I fill this hole with their flesh and blood, then maybe..."
   },
   {
    "id": "s0185:005b6",
@@ -381,7 +381,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……おまえの　望むままに",
-   "en": "...Whatever you want. That's what I exist for, after all."
+   "en": "...As you wish. That's what I exist for, after all."
   },
   {
    "id": "s0185:00b84",
@@ -493,7 +493,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "冗談か……はははっ！",
-   "en": "A joke, huh... Hahaha! Yeah, you're right. My feelings are about as good as a joke, ain't they!!"
+   "en": "A joke, huh... Hahaha! Yeah, you're right. My feelings are nothing but a joke, ain't they!!"
   },
   {
    "id": "s0185:00f00",
@@ -696,7 +696,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0185:02580",

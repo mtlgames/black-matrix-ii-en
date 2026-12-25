@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうそう",
-   "en": "That's right! So it burned down. You can always just build another one!"
+   "en": "That's right! So you burned it down. You can always just build another one!"
   },
   {
    "id": "s0148:00a40",
@@ -304,7 +304,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "天使どもの動向は探りにくいが",
-   "en": "It's harder to keep tabs on the angels from there, but we can't be picky right now."
+   "en": "It's harder to keep tabs on those angels from there, but we can't be picky right now."
   },
   {
    "id": "s0148:00bf8",
@@ -318,7 +318,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "それじゃ　行こうぜ",
-   "en": "So let's hit the road. Hang around here forever and the angels'll catch us all over again."
+   "en": "So let's hit the road. Hang around here forever and those angels'll catch us all over again."
   },
   {
    "id": "s0148:00c2e",
@@ -409,7 +409,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0148:02350",

@@ -423,7 +423,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……けっ！",
-   "en": "...Tch! Now he's proud of it."
+   "en": "...Tch! Now he's getting all defiant."
   },
   {
    "id": "s0057:01152",
@@ -437,7 +437,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "だいたい　魔王様がいなくなって",
-   "en": "Anyway, the Demon Lord's gone and you've lost your power. What good are you Quartet types now!?"
+   "en": "In the first place, the Demon Lord's gone and you've lost your power. What good are you Quartet types now!?"
   },
   {
    "id": "s0057:011b2",
@@ -465,7 +465,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ましてや　名ばかりの",
-   "en": "Least of all from a Quartet that's nothing but a name!"
+   "en": "Least of all from a Quartet in name only!"
   },
   {
    "id": "s0057:01240",
@@ -570,7 +570,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あなたがたは　永遠にこの戦いを",
-   "en": "Do you mean to go on repeating this battle forever!?"
+   "en": "Do you mean to go on repeating this fighting forever!?"
   },
   {
    "id": "s0057:014ea",
@@ -619,7 +619,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "あんたたちも　容赦はしない！",
-   "en": "...we won't go easy on you, either!"
+   "en": "...we won't show you any mercy, either!"
   },
   {
    "id": "s0057:016da",
@@ -738,7 +738,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0057:02c6c",

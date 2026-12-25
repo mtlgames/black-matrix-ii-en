@@ -52,7 +52,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そうね……",
-   "en": "You're right... I want it to be over soon."
+   "en": "You're right... I want to end this soon."
   },
   {
    "id": "s0283:002e2",
@@ -409,7 +409,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0283:020a0",

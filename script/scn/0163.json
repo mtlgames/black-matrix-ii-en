@@ -234,7 +234,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "フッ……　血は争えんか",
-   "en": "Heh... Blood will tell. That you and Jenarose both should go so far for a worthless failure..."
+   "en": "Heh... Blood will tell. That you and Jenarose both should go so far for worthless failed creations..."
   },
   {
    "id": "s0163:0088e",
@@ -255,7 +255,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……失敗作だと{ext2}",
-   "en": "...A failure!?"
+   "en": "...Failed creations!?"
   },
   {
    "id": "s0163:00934",
@@ -311,7 +311,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "こやつらのような失敗作を",
-   "en": "As if God in His greatness would ever create such a failure as these."
+   "en": "As if God in His greatness would ever fashion such failed creations as these."
   },
   {
    "id": "s0163:00b6c",
@@ -367,7 +367,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "……笑わせるな",
-   "en": "...Do not make me laugh. Had the power of us angels alone been poured in, no such failure would have come of it."
+   "en": "...Do not make me laugh. Had the power of us angels alone been poured in, no such failed creations would exist."
   },
   {
    "id": "s0163:00c92",
@@ -388,7 +388,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "そう……できたのは",
-   "en": "Yes... What came of it was a monstrous failure."
+   "en": "Yes... What came of it was a monstrous failed creation."
   },
   {
    "id": "s0163:00cee",
@@ -402,7 +402,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "その上　あの女が",
-   "en": "And on top of that, that woman had to go and give them wisdom..."
+   "en": "And worse still, that woman dared bestow wisdom upon them..."
   },
   {
    "id": "s0163:00d26",
@@ -661,7 +661,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ひとつは　貴様らの創造主である",
-   "en": "One: obey the word of the angels, your Creators, and return your lives to God!"
+   "en": "One: obey the word of us angels, your Creators, and return your lives to God!"
   },
   {
    "id": "s0163:01578",
@@ -682,7 +682,7 @@
    "op": "09/17",
    "kind": "dialogue",
    "jp": "ひとつは　貴様らの",
-   "en": "The other: go crawling to the demons, who are your Creators as well!"
+   "en": "The other: submit to the demons, your other Creators!"
   },
   {
    "id": "s0163:015ca",
@@ -1319,7 +1319,7 @@
    "op": "09/19",
    "kind": "choice",
    "jp": "やり過ごそう",
-   "en": "Let's slip past them"
+   "en": "Let's avoid them"
   },
   {
    "id": "s0163:03858",
