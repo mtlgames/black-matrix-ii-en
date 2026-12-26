@@ -80,7 +80,7 @@ def centring():
 def main():
     jobs = {
         'smoke': lambda: skill('emu.py', 'build/black_matrix_ii_en.cue', '--out', 'work/qa/smoke', '--route',
-                               'tools/routes/boot.txt', '--smoke'),
+                               'tools/routes/boot.txt', '--smoke', '--timeout', '1500'),  # slow beside other emulators
         'verdicts': lambda: skill('qa_gate.py', 'check', 'work/qa/manifest.tsv', 'work/qa/verdicts', '--polish', 'docs/polish.md'),
         'coverage': coverage,
         'centring': centring,

@@ -33,3 +33,5 @@
 - graphics.md §Survey: RenderWare PS2 textures: `colours` in the header counts a 0x50 GIF packet, palettes are 16 or 32 bits a colour, and a texture uploaded at half width is swizzled (`tools/rwtex.py`).
 - graphics.md §Lettering: Latin strokes in the median colour of the old kanji look dim: take its 95th percentile. Centre labels by the baseline, not the ink, or words with g/y ride up.
 - emulator-qa.md §Stress saves: also fill counters drawn at a fixed x beside a name: a longer English name hides the overlap until the count has two digits.
+- human-qa.md: `humanqa.py` has no PS2 (PCSX2) backend; stand-in here: `tools/debug/human_watch.py` plus Page Down hotkeys in the PCSX2 ini.
+- emulator-qa.md: `emu.py --smoke` at its default 300 s limit times out (exit 124) when 8 other emulators run; pass `--timeout 1500`.

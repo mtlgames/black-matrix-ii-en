@@ -43,6 +43,9 @@ What a forced state gets wrong: story letterbox bars over the memory card warnin
 ## Not covered
 Speech at a battle's end that depends on who is alive (its text is in the sweep). Scenery is checked on one map per battle.
 
+## Human QA session
+The skill's `humanqa.py` has no PS2 backend. Open the `.bin` in the PCSX2 GUI with `tools/emu-config/PCSX2.ini` and run `tools/debug/human_watch.py` beside it: Page Down files a shot and a savestate in `work/qa/human/NNN/`. Not yet tried with a real key press.
+
 ## Fast tours (phase 5)
 - `tools/debug/warm.py IMAGE.cue OUTDIR SCENE...`: one shared boot, then all warps at once from its state; `OUTDIR/<scene>/final.png` and `scene.p2s`. The states are for that build only. Title-menu scenes (`config`, `load`, `title`) need the cold boot: use `camp_config`, `camp_load`.
 - `tools/debug/walk.py IMAGE.cue OUTDIR "NAME=STATE.p2s: circle down ..."`: presses from such a state, a shot after each, one sheet per walk.
